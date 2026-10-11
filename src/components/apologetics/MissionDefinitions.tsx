@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useLayoutEffect, useRef, useState } from 'react';
 import { Church, CircleHelp, CircleSlash, UsersRound, X } from 'lucide-react';
 import snapshot from '../../../content/missions/muslim-world.json';
 import './mission-definitions.css';
@@ -6,11 +6,17 @@ import './mission-definitions.css';
 export default function MissionDefinitions() {
   const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(false);
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!open) return;
     const previous = document.body.style.overflow;
+    const root = document.documentElement;
+    const previousGutter = root.style.scrollbarGutter;
+    root.style.scrollbarGutter = 'stable';
     document.body.style.overflow = 'hidden';
-    return () => { document.body.style.overflow = previous; };
+    return () => {
+      document.body.style.overflow = previous;
+      root.style.scrollbarGutter = previousGutter;
+    };
   }, [open]);
   function show() { dialog.current?.showModal(); setOpen(true); }
   return <div className="mw-definitions">
