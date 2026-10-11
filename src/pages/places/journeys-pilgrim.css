@@ -150,22 +150,20 @@
 @keyframes atlas-float { 50% { translate: 0 0 11px; } }
 .atlas-plane-graticule { fill: none; stroke: color-mix(in srgb, var(--ink) 18%, transparent); stroke-width: .12; }
 .atlas-plane-coast { fill: var(--iso-land); stroke: color-mix(in srgb, var(--ink) 40%, transparent); stroke-width: .14; }
-.atlas-plane-path { fill: none; stroke: var(--accent); stroke-width: .5; stroke-linejoin: round; stroke-linecap: round; filter: drop-shadow(0 0 .35px var(--accent)); }
-/* The mask's adjacent bands form one fixed-length tail, dim at the back and bright at the head. */
-.atlas-snake-slice { fill: none; stroke: white; stroke-width: 1; stroke-linejoin: round; }
-.atlas-snake-slice, .atlas-snake-head { stroke-dashoffset: var(--snake-offset); animation: atlas-snake 10s linear infinite; }
-.atlas-snake-head { fill: none; stroke: var(--accent); stroke-width: .65; stroke-linecap: round; stroke-dasharray: .004 .996; filter: drop-shadow(0 0 .4px var(--accent)); }
-@keyframes atlas-snake { from { stroke-dashoffset: var(--snake-offset); } to { stroke-dashoffset: calc(var(--snake-offset) - 1px); } }
-.atlas-plane-dots circle { fill: var(--surface); stroke: var(--iso-dot); stroke-width: .22; opacity: .45; }
-.atlas-plane-dots .atlas-dot-end { fill: var(--accent); stroke: var(--accent); }
+.atlas-plane-path { fill: none; stroke: var(--accent); stroke-width: .5; stroke-linejoin: round; stroke-linecap: round; filter: drop-shadow(0 0 1px var(--accent)); }
+/* White reveals the advancing head; black removes the path behind the advancing trailing end. */
+.atlas-route-head, .atlas-route-tail { fill: none; stroke-dasharray: 1 1; stroke-dashoffset: 1; stroke-linejoin: round; stroke-linecap: butt; animation-duration: var(--atlas-cycle); animation-timing-function: linear; animation-iteration-count: infinite; }
+.atlas-route-head { stroke: white; stroke-width: 1; animation-name: atlas-route-head; }
+.atlas-route-tail { stroke: black; stroke-width: 1.4; animation-name: atlas-route-tail; }
+.atlas-plane-dots circle { fill: var(--surface); stroke: var(--iso-dot); stroke-width: .22; transform-box: fill-box; transform-origin: center; animation: var(--atlas-stop) var(--atlas-cycle) linear infinite; }
+.atlas-plane-dots .atlas-dot-end { fill: var(--accent); stroke: var(--accent); filter: drop-shadow(0 0 1px var(--accent)); }
 .atlas-iso-cap { position: absolute; right: 2%; bottom: -4%; white-space: nowrap; font: 500 .66rem ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
 
 @media (prefers-reduced-motion: reduce) {
   .pg-stars circle, .pg-glow, .pg-birds, .pg-road, .pg-mile, .atlas-plane-land, .atlas-plane-route { animation: none; }
   .pg-person:hover .pg-emblem path, .pg-draw-in .pg-emblem path { animation: none; }
   .atlas-plane-path { mask: none; }
-  .atlas-snake-slice, .atlas-snake-head { animation: none; }
-  .atlas-snake-head { display: none; }
+  .atlas-route-head, .atlas-route-tail, .atlas-plane-dots circle { animation: none; }
 }
 @media (max-width: 1100px) { .pg-people { grid-template-columns: repeat(3, minmax(0, 1fr)); } .atlas-iso { height: 210px; } .atlas-stack { scale: .56; } }
 @media (max-width: 767px) {

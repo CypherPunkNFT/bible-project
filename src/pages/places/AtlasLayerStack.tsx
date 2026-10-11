@@ -21,32 +21,50 @@ const GRID = (() => {
 })();
 const ROUTE_POINTS = FIRST_JOURNEY.map(([lon, lat]) => project(lon, lat));
 const ROUTE = `M${ROUTE_POINTS.map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join("L")}`;
-// A constant-length snake occupies 22% of the route. Its head and fading tail move together,
-// wrapping from the route's end to its start without a pause or a whole-line fade.
-const CYCLE_SECONDS = 10;
-const SNAKE_LENGTH = 0.22;
-const TAIL_SLICES = 24;
-const SLICE_LENGTH = SNAKE_LENGTH / TAIL_SLICES;
-const DOTS = [...new Map(ROUTE_POINTS.map(([x, y], i) => [`${x},${y}`, { x, y, end: i === 0 || i === ROUTE_POINTS.length - 1 }])).values()];
-const snakeTiming = (offset: number) => ({ "--snake-offset": `${offset}px`, animationDuration: `${CYCLE_SECONDS}s` }) as CSSProperties;
+// Draw from the beginning. Only when the head reaches the third stop does the trailing end
+// start moving along the same path at the same speed. The tail clears the route before it repeats.
+const DRAW_SECONDS = 8;
+const HEAD_START = 0.01;
+const LENGTHS = ROUTE_POINTS.reduce<number[]>((acc, point, i) => [...acc, i ? acc[i - 1] + Math.hypot(point[0] - ROUTE_POINTS[i - 1][0], point[1] - ROUTE_POINTS[i - 1][1]) : 0], []);
+const TOTAL = LENGTHS.at(-1) || 1;
+const SPEED = (1 - HEAD_START) / DRAW_SECONDS;
+const TAIL_START_SECONDS = (LENGTHS[2] / TOTAL - HEAD_START) / SPEED;
+const CYCLE_SECONDS = TAIL_START_SECONDS + 1 / SPEED;
+const percent = (seconds: number) => (seconds / CYCLE_SECONDS * 100).toFixed(5);
+const DOTS = [...new Map(ROUTE_POINTS.map(([x, y], i) => [`${x},${y}`, { x, y, arrival: Math.max(0, (LENGTHS[i] / TOTAL - HEAD_START) / SPEED), end: i === 0 || i === ROUTE_POINTS.length - 1 }])).values()];
+const timing = { "--atlas-cycle": `${CYCLE_SECONDS}s` } as CSSProperties;
 
 const plane = (className: string, children: React.ReactNode) => <svg className={`atlas-plane ${className}`} viewBox={VIEW} preserveAspectRatio="xMidYMid slice" aria-hidden>{children}</svg>;
 
 export function AtlasLayerStack() {
-  const tailMask = useId();
+  const routeMask = useId();
   return <div className="atlas-iso" aria-hidden>
+    <style>{`
+      @keyframes atlas-route-head {
+        0% { stroke-dashoffset: ${1 - HEAD_START}; }
+        ${percent(DRAW_SECONDS)}%, 100% { stroke-dashoffset: 0; }
+      }
+      @keyframes atlas-route-tail {
+        0%, ${percent(TAIL_START_SECONDS)}% { stroke-dashoffset: 1; }
+        100% { stroke-dashoffset: 0; }
+      }
+      ${DOTS.map(({ arrival }, i) => `@keyframes atlas-stop-${i} {
+        0%, ${percent(arrival)}% { opacity: 0; scale: 0; }
+        ${percent(arrival + .3)}%, 100% { opacity: 1; scale: 1; }
+      }`).join("\n")}
+    `}</style>
     <div className="atlas-stack">
       {plane("atlas-plane-grid", <path className="atlas-plane-graticule" d={GRID} />)}
       {plane("atlas-plane-land", <path className="atlas-plane-coast" d={map.land} />)}
       {plane("atlas-plane-route", <>
         <defs>
-          <mask id={tailMask} maskUnits="userSpaceOnUse" x={x0} y={y0} width={x1 - x0} height={y1 - y0}>
-            {Array.from({ length: TAIL_SLICES }, (_, i) => <path key={i} className="atlas-snake-slice" pathLength={1} d={ROUTE} strokeDasharray={`${SLICE_LENGTH} ${1 - SLICE_LENGTH}`} opacity={((i + 1) / TAIL_SLICES) ** 1.5} style={snakeTiming(-i * SLICE_LENGTH)} />)}
+          <mask id={routeMask} maskUnits="userSpaceOnUse" x={x0} y={y0} width={x1 - x0} height={y1 - y0}>
+            <path className="atlas-route-head" pathLength={1} d={ROUTE} style={timing} />
+            <path className="atlas-route-tail" pathLength={1} d={ROUTE} style={timing} />
           </mask>
         </defs>
-        <path className="atlas-plane-path" d={ROUTE} mask={`url(#${tailMask})`} />
-        <path className="atlas-snake-head" pathLength={1} d={ROUTE} style={snakeTiming(-(SNAKE_LENGTH - 0.004))} />
-        <g className="atlas-plane-dots">{DOTS.map(({ x, y, end }) => <circle key={`${x},${y}`} className={end ? "atlas-dot-end" : undefined} cx={x} cy={y} r={end ? 0.7 : 0.55} />)}</g>
+        <path className="atlas-plane-path" d={ROUTE} mask={`url(#${routeMask})`} />
+        <g className="atlas-plane-dots">{DOTS.map(({ x, y, end }, i) => <circle key={`${x},${y}`} className={end ? "atlas-dot-end" : undefined} cx={x} cy={y} r={end ? 0.7 : 0.55} style={{ ...timing, "--atlas-stop": `atlas-stop-${i}` } as CSSProperties} />)}</g>
       </>)}
     </div>
     <span className="atlas-iso-cap">Eastern Mediterranean · First journey</span>
