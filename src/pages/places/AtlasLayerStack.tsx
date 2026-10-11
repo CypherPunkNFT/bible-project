@@ -31,7 +31,7 @@ const SPEED = (1 - HEAD_START) / DRAW_SECONDS;
 const TAIL_START_SECONDS = (LENGTHS[2] / TOTAL - HEAD_START) / SPEED;
 const CYCLE_SECONDS = TAIL_START_SECONDS + 1 / SPEED;
 const percent = (seconds: number) => (seconds / CYCLE_SECONDS * 100).toFixed(5);
-const DOTS = [...new Map(ROUTE_POINTS.map(([x, y], i) => [`${x},${y}`, { x, y, arrival: Math.max(0, (LENGTHS[i] / TOTAL - HEAD_START) / SPEED), end: i === 0 || i === ROUTE_POINTS.length - 1 }])).values()];
+const DOTS = [...new Map(ROUTE_POINTS.map(([x, y], i) => [`${x},${y}`, { x, y, arrival: Math.max(0, (LENGTHS[i] / TOTAL - HEAD_START) / SPEED), departure: TAIL_START_SECONDS + LENGTHS[i] / TOTAL / SPEED, end: i === 0 || i === ROUTE_POINTS.length - 1 }])).values()];
 const timing = { "--atlas-cycle": `${CYCLE_SECONDS}s` } as CSSProperties;
 
 const plane = (className: string, children: React.ReactNode) => <svg className={`atlas-plane ${className}`} viewBox={VIEW} preserveAspectRatio="xMidYMid slice" aria-hidden>{children}</svg>;
@@ -48,9 +48,10 @@ export function AtlasLayerStack() {
         0%, ${percent(TAIL_START_SECONDS)}% { stroke-dashoffset: 1; }
         100% { stroke-dashoffset: 0; }
       }
-      ${DOTS.map(({ arrival }, i) => `@keyframes atlas-stop-${i} {
+      ${DOTS.map(({ arrival, departure }, i) => `@keyframes atlas-stop-${i} {
         0%, ${percent(arrival)}% { opacity: 0; scale: 0; }
-        ${percent(arrival + .3)}%, 100% { opacity: 1; scale: 1; }
+        ${percent(arrival + .3)}% { opacity: 1; scale: 1; animation-timing-function: steps(1, end); }
+        ${percent(departure)}%, 100% { opacity: 0; scale: 0; }
       }`).join("\n")}
     `}</style>
     <div className="atlas-stack">
