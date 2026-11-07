@@ -1,0 +1,181 @@
+// The study page's Atlas window data (built in the mock-ups, live since 2026-11-06), tripled (owner, 2026-11-06: "condense this map and add more items ...
+// triple the content of the map points and categories"). Three categories become nine, five overview points become
+// fifteen, and every point carries a line and its passages. Ids and coordinates are the site's own places.json entries,
+// so each point opens its real place in the Atlas. Not used by any live page.
+import type { LucideIcon } from "lucide-react";
+import { Anchor, Box, Castle, Church, Crown, Footprints, Landmark, LifeBuoy, Map as MapIcon, Mountain, MountainSnow, Pyramid, Ship, Sunrise, Tent } from "lucide-react";
+
+export interface AtlasPlace { key: string; id: string; name: string; lon: number; lat: number; note: string; uncertain: boolean }
+export interface AtlasCategory {
+  id: string; group: "Places" | "Journeys" | "Stories"; title: string; small: string; intro: string; icon: LucideIcon;
+  href: string; places: AtlasPlace[]; routes?: string[][]; caveat?: string;
+  /** Places in an order that is not a journey (the seven churches): lit one by one, with no road drawn. */
+  order?: string[];
+}
+
+interface PlaceBase { name: string; id: string; lon: number; lat: number; note: string }
+/** Places whose location places.json rates below 0.5 confidence: the page marks them "Location uncertain". */
+const UNCERTAIN = new Set(["Emmaus", "Succoth", "Marah", "Rephidim", "Bethsaida", "Sychar", "Mount Nebo", "Elim", "Mount Sinai", "Ebenezer", "Ezion-geber"]);
+const PLACES: PlaceBase[] = [
+  { name: "Rome", id: "afc8e7a", lon: 12.49, lat: 41.89, note: "Capital of the empire. Paul wrote to its church, then reached it under guard. Romans 1:7; Acts 28:14–16." },
+  { name: "Corinth", id: "a6f437a", lon: 22.88, lat: 37.91, note: "A port city where Paul stayed eighteen months; two of his letters answer its church. Acts 18:1–11." },
+  { name: "Athens", id: "a1fe6e7", lon: 23.73, lat: 37.97, note: "Paul reasoned in the marketplace and spoke before the Areopagus. Acts 17:16–34." },
+  { name: "Ephesus", id: "a5feb15", lon: 27.34, lat: 37.94, note: "Paul taught here for more than two years, and all Asia heard the word. Acts 19:8–10." },
+  { name: "Antioch", id: "ae41ab4", lon: 36.17, lat: 36.23, note: "The disciples were first called Christians here, and the church sent out Paul and Barnabas. Acts 11:26; 13:1–3." },
+  { name: "Alexandria", id: "aee7248", lon: 29.9, lat: 31.18, note: "Egypt's great harbour city, home of Apollos. Acts 18:24." },
+  { name: "Jerusalem", id: "a15257a", lon: 35.23, lat: 31.78, note: "The city of David and of the temple, where Jesus was crucified and rose. 2 Samuel 5:6–7; Luke 24:1–7." },
+  { name: "Babylon", id: "a217d18", lon: 44.42, lat: 32.54, note: "Capital of the empire that carried Judah into exile. 2 Kings 25:8–11; Daniel 1:1–2." },
+  { name: "Nineveh", id: "a70fd5d", lon: 43.15, lat: 36.36, note: "Assyria's great city, called to repent through Jonah. Jonah 3:1–10." },
+  { name: "Damascus", id: "a69c1d4", lon: 36.31, lat: 33.51, note: "On the road to this city the risen Jesus stopped Saul. Acts 9:1–19." },
+  { name: "Tyre", id: "a160272", lon: 35.2, lat: 33.27, note: "The Phoenician sea power whose king sent cedar for the temple. 1 Kings 5:1–12." },
+  { name: "Memphis", id: "a8ec269", lon: 31.25, lat: 29.85, note: "An ancient capital of Egypt, named by the prophets. Jeremiah 46:14; Hosea 9:6." },
+  { name: "Ur", id: "a6cf75c", lon: 46.1, lat: 30.96, note: "Ur of the Chaldeans, where Abram's family set out. Genesis 11:31." },
+  { name: "Susa", id: "a033b84", lon: 48.26, lat: 32.19, note: "A Persian royal city: the setting of Esther and of Nehemiah's service. Esther 1:2; Nehemiah 1:1." },
+  { name: "Tarsus", id: "a666ea0", lon: 34.89, lat: 36.91, note: "Paul's home city in Cilicia. Acts 21:39; 22:3." },
+  { name: "Dan", id: "a513646", lon: 35.65, lat: 33.25, note: "The northern edge of the land, \"from Dan to Beersheba\". Judges 20:1." },
+  { name: "Hazor", id: "a6f33c5", lon: 35.57, lat: 33.02, note: "The chief Canaanite city of the north, taken by Joshua. Joshua 11:10–11." },
+  { name: "Capernaum", id: "af2161c", lon: 35.58, lat: 32.88, note: "Jesus' home by the Sea of Galilee. Matthew 4:13; Mark 2:1." },
+  { name: "Nazareth", id: "af5884f", lon: 35.3, lat: 32.7, note: "Where Jesus grew up, and where his own town rejected him. Luke 2:51; 4:16–30." },
+  { name: "Megiddo", id: "a8554e3", lon: 35.18, lat: 32.59, note: "A fortress over the Jezreel Valley, built up by Solomon. 1 Kings 9:15." },
+  { name: "Samaria", id: "a041bb3", lon: 35.2, lat: 32.28, note: "Capital of the northern kingdom, built by Omri. 1 Kings 16:24." },
+  { name: "Shechem", id: "adf74d4", lon: 35.28, lat: 32.21, note: "Where the LORD promised the land to Abram, and Joshua renewed the covenant. Genesis 12:6–7; Joshua 24:1–25." },
+  { name: "Shiloh", id: "aa4680a", lon: 35.29, lat: 32.06, note: "The tabernacle's home in the days of the judges and of Samuel. Joshua 18:1; 1 Samuel 1:3." },
+  { name: "Bethel", id: "a64f355", lon: 35.24, lat: 31.92, note: "Where Jacob saw the stairway reaching to heaven. Genesis 28:10–19." },
+  { name: "Jericho", id: "a231f80", lon: 35.44, lat: 31.87, note: "The first city taken across the Jordan. Joshua 6:1–20." },
+  { name: "Bethlehem", id: "a112427", lon: 35.21, lat: 31.7, note: "Town of Ruth and David, and the birthplace of Jesus. Ruth 1:19; Micah 5:2; Luke 2:4–7." },
+  { name: "Hebron", id: "a85151a", lon: 35.1, lat: 31.53, note: "Abraham's home by the oaks of Mamre, and David's first capital. Genesis 13:18; 2 Samuel 2:1–4." },
+  { name: "Beersheba", id: "ad2f6c2", lon: 34.84, lat: 31.24, note: "The well town of Abraham and Isaac in the south. Genesis 21:31–33." },
+  { name: "Gaza", id: "aa8edd2", lon: 34.46, lat: 31.5, note: "A Philistine city, where Samson died. Judges 16:21–30." },
+  { name: "Seleucia", id: "a6d306d", lon: 35.92, lat: 36.12, note: "Antioch's port, where Paul and Barnabas set sail for Cyprus. Acts 13:4." },
+  { name: "Salamis", id: "afa863b", lon: 33.9, lat: 35.18, note: "They proclaimed the word of God in the synagogues. Acts 13:5." },
+  { name: "Paphos", id: "a314765", lon: 32.4, lat: 34.76, note: "The proconsul Sergius Paulus believed. Acts 13:6–12." },
+  { name: "Perga", id: "aff04b8", lon: 30.85, lat: 36.96, note: "John Mark left them here and went back to Jerusalem. Acts 13:13." },
+  { name: "Antioch in Pisidia", id: "a6c704a", lon: 31.19, lat: 38.31, note: "Paul's sermon in the synagogue, then the turn to the Gentiles. Acts 13:14–48." },
+  { name: "Iconium", id: "ae425aa", lon: 32.49, lat: 37.87, note: "A great number believed, until opposition drove them on. Acts 14:1–6." },
+  { name: "Lystra", id: "af0719d", lon: 32.34, lat: 37.6, note: "A lame man healed; Paul stoned and left for dead. Acts 14:8–20." },
+  { name: "Derbe", id: "aa401a9", lon: 33.36, lat: 37.35, note: "Many disciples made before the road home. Acts 14:20–21." },
+  { name: "Haran", id: "a6d9af3", lon: 39.03, lat: 36.86, note: "Terah's family settled here; Abram left at the LORD's call. Genesis 11:31–12:4." },
+  { name: "Egypt", id: "af301ca", lon: 31.31, lat: 30.13, note: "Abram went down to Egypt in a famine; Genesis names no city, so the dot marks the land. Genesis 12:10." },
+  { name: "Rameses", id: "a079b21", lon: 31.83, lat: 30.8, note: "Israel set out from Rameses. Exodus 12:37; Numbers 33:3." },
+  { name: "Succoth", id: "aa28709", lon: 32.1, lat: 30.55, note: "The first camp on the way out of Egypt. Exodus 12:37." },
+  { name: "Marah", id: "ad3970d", lon: 32.94, lat: 29.35, note: "Bitter water made sweet. Exodus 15:23–25." },
+  { name: "Elim", id: "a2410c1", lon: 32.92, lat: 29.25, note: "Twelve springs and seventy palm trees. Exodus 15:27." },
+  { name: "Rephidim", id: "a05ebb7", lon: 33.88, lat: 28.62, note: "Water from the rock, and victory over Amalek. Exodus 17:1–13." },
+  { name: "Mount Sinai", id: "abfba2a", lon: 33.97, lat: 28.54, note: "The LORD gave the law and made his covenant with Israel. Exodus 19–20." },
+  { name: "Kadesh-barnea", id: "ac2cef0", lon: 34.42, lat: 30.65, note: "The spies returned here, and Israel refused to enter the land. Numbers 13:26; 14:1–35." },
+  { name: "Mount Nebo", id: "aefaa2d", lon: 35.75, lat: 31.77, note: "Moses saw the land of promise, and died. Deuteronomy 34:1–5." },
+  { name: "Cana", id: "a031bda", lon: 35.3, lat: 32.82, note: "The first sign: water turned into wine. John 2:1–11." },
+  { name: "Bethsaida", id: "a91b732", lon: 35.63, lat: 32.91, note: "Sight given to a blind man. Mark 8:22–26." },
+  { name: "Caesarea Philippi", id: "ab7bf48", lon: 35.69, lat: 33.25, note: "Peter's confession: \"You are the Christ.\" Matthew 16:13–16." },
+  { name: "Nain", id: "aee679c", lon: 35.35, lat: 32.63, note: "A widow's only son raised. Luke 7:11–15." },
+  { name: "Sychar", id: "a27b472", lon: 35.29, lat: 32.22, note: "The woman at the well. John 4:5–42." },
+  { name: "Bethany", id: "a4f35bc", lon: 35.26, lat: 31.77, note: "Lazarus raised from the tomb. John 11:1–44." },
+  { name: "Emmaus", id: "ae7274b", lon: 35.16, lat: 31.79, note: "The risen Lord made known in the breaking of the bread. Luke 24:13–35." },
+  { name: "Patmos", id: "a8f60f3", lon: 26.54, lat: 37.33, note: "John received the Revelation on this island. Revelation 1:9." },
+  { name: "Smyrna", id: "a2e65fb", lon: 27.14, lat: 38.42, note: "Faithful in suffering: \"Be faithful even unto death.\" Revelation 2:8–11." },
+  { name: "Pergamum", id: "a75d2c1", lon: 27.18, lat: 39.13, note: "Held fast to Christ's name in the city of Satan's throne. Revelation 2:12–17." },
+  { name: "Thyatira", id: "a94b661", lon: 27.84, lat: 38.92, note: "Growing in love and service, yet tolerating Jezebel. Revelation 2:18–29." },
+  { name: "Sardis", id: "aab4a5f", lon: 28.04, lat: 38.49, note: "A reputation for being alive, yet dead. Revelation 3:1–6." },
+  { name: "Philadelphia", id: "a1c7cc1", lon: 28.52, lat: 38.35, note: "An open door that no one can shut. Revelation 3:7–13." },
+  { name: "Laodicea", id: "a83fb1e", lon: 29.11, lat: 37.84, note: "Neither cold nor hot. Revelation 3:14–22." },
+  { name: "Riblah", id: "ab2bde8", lon: 36.57, lat: 34.46, note: "Zedekiah brought before Nebuchadnezzar and judged. 2 Kings 25:6–7." },
+  { name: "Ecbatana", id: "a212ef7", lon: 48.52, lat: 34.81, note: "The scroll of Cyrus's decree to rebuild the temple was found in its fortress. Ezra 6:1–3." },
+  { name: "Gozan", id: "a924b16", lon: 40.04, lat: 36.83, note: "Israelites from Samaria were settled in Gozan by the Habor River. 2 Kings 17:6." },
+  // Added 2026-11-06 for the mountains, seats of empire, ports, Jacob, the voyage to Rome and the ark.
+  { name: "Ararat", id: "ab89be9", lon: 44.3, lat: 39.7, note: "The ark came to rest on the mountains of Ararat; Genesis names the range, not a peak. Genesis 8:4." },
+  { name: "Mount Hermon", id: "a341fe8", lon: 35.85, lat: 33.4, note: "The psalm likens brothers living in unity to the dew of Hermon. Psalm 133:1–3." },
+  { name: "Mount Tabor", id: "acd63ee", lon: 35.39, lat: 32.69, note: "Barak came down from Mount Tabor with ten thousand men against Sisera. Judges 4:6–14." },
+  { name: "Mount Carmel", id: "a3e21c6", lon: 35.02, lat: 32.67, note: "Elijah faced the prophets of Baal, and the fire of the LORD fell. 1 Kings 18:19–39." },
+  { name: "Mount Gilboa", id: "acf57c5", lon: 35.41, lat: 32.43, note: "Saul and his sons fell in battle with the Philistines. 1 Samuel 31:1–4." },
+  { name: "Mount Gerizim", id: "a30e967", lon: 35.27, lat: 32.2, note: "The blessing was proclaimed on Mount Gerizim, the curse on Mount Ebal. Deuteronomy 11:29; Joshua 8:33." },
+  { name: "Mount Moriah", id: "aac1fcf", lon: 35.24, lat: 31.78, note: "Abraham was sent to the land of Moriah with Isaac; Solomon built the temple on Mount Moriah. Genesis 22:2; 2 Chronicles 3:1." },
+  { name: "Thebes", id: "a9674fc", lon: 32.61, lat: 25.72, note: "Egypt's great city on the Nile, whose fall Nahum held up as a warning to Nineveh. Nahum 3:8–10." },
+  { name: "Joppa", id: "ae023a9", lon: 34.75, lat: 32.05, note: "Jonah found a ship for Tarshish here; Peter saw the vision of the sheet on a rooftop. Jonah 1:3; Acts 10:9–16." },
+  { name: "Caesarea", id: "a58735e", lon: 34.89, lat: 32.5, note: "Cornelius heard the gospel here, and Paul was held two years. Acts 10:1, 24–48; 24:27." },
+  { name: "Sidon", id: "a98e4d7", lon: 35.37, lat: 33.56, note: "Paul's ship landed here, and Julius let him visit his friends. Acts 27:3." },
+  { name: "Ezion-geber", id: "a8e53d5", lon: 34.86, lat: 29.46, note: "Solomon assembled a fleet of ships here, on the shore of the Red Sea. 1 Kings 9:26." },
+  { name: "Cenchrea", id: "aa31dd3", lon: 23.0, lat: 37.88, note: "Corinth's eastern port, home of the church Phoebe served. Romans 16:1." },
+  { name: "Troas", id: "a91c509", lon: 26.16, lat: 39.75, note: "Paul saw the man of Macedonia in a vision. Acts 16:8–10." },
+  { name: "Puteoli", id: "a4488e9", lon: 14.12, lat: 40.83, note: "Paul landed in Italy and found brothers, who had him stay a week. Acts 28:13–14." },
+  { name: "Peniel", id: "a8a9ff9", lon: 35.69, lat: 32.19, note: "Jacob wrestled until daybreak and was named Israel. Genesis 32:24–30." },
+  { name: "Myra", id: "aa4b3e2", lon: 29.99, lat: 36.26, note: "The centurion moved them onto an Alexandrian ship sailing for Italy. Acts 27:5–6." },
+  { name: "Fair Havens", id: "aae626a", lon: 24.8, lat: 34.93, note: "Paul warned that the voyage would end in disaster; the centurion sailed on. Acts 27:8–11." },
+  { name: "Malta", id: "a57835d", lon: 14.41, lat: 35.93, note: "After the shipwreck all 276 on board reached land, and Paul healed the sick of the island. Acts 27:37, 44; 28:1–9." },
+  { name: "Syracuse", id: "a1e3697", lon: 15.29, lat: 37.06, note: "They put in and stayed three days. Acts 28:12." },
+  { name: "Rhegium", id: "a63bb26", lon: 15.64, lat: 38.11, note: "From Syracuse they came to Rhegium, then sailed on to Puteoli. Acts 28:13." },
+  { name: "Ebenezer", id: "abfdefc", lon: 34.96, lat: 32.1, note: "Israel camped here and was defeated, and the ark of God was captured. 1 Samuel 4:1–11." },
+  { name: "Ashdod", id: "a30c937", lon: 34.66, lat: 31.76, note: "The ark was set in Dagon's temple, and Dagon fell on his face before it. 1 Samuel 5:1–5." },
+  { name: "Gath", id: "a18873f", lon: 34.85, lat: 31.7, note: "The ark was moved here, and the LORD struck the city with tumors. 1 Samuel 5:8–9." },
+  { name: "Ekron", id: "a3fc47a", lon: 34.85, lat: 31.78, note: "The Ekronites cried out to send the ark away. 1 Samuel 5:10–12." },
+  { name: "Beth-shemesh", id: "a3b5b53", lon: 34.97, lat: 31.75, note: "Two cows drew the ark home on a new cart. 1 Samuel 6:7–14." },
+  { name: "Kiriath-jearim", id: "a9bba61", lon: 35.1, lat: 31.81, note: "The ark stayed in Abinadab's house for twenty years. 1 Samuel 7:1–2." },
+];
+const PLACE_BY_NAME = new Map(PLACES.map(place => [place.name, place]));
+
+/** One place in a category; `note` replaces the place's own line when the category tells a different part of its story. */
+function at(name: string, note?: string): AtlasPlace {
+  const base = PLACE_BY_NAME.get(name);
+  if (!base) throw new Error(`Atlas window: no place named "${name}" in PLACES`);
+  const { id, lon, lat, note: own } = base;
+  return { key: name, id, name, lon, lat, note: note ?? own, uncertain: UNCERTAIN.has(name) };
+}
+
+export const CATEGORIES: AtlasCategory[] = [
+  { id: "map", group: "Places", title: "Explore the map", small: "A place for every passage", icon: MapIcon, href: "/study/atlas/map",
+    intro: "Fifteen places from Rome to Susa. Choose one to see why it matters, then open it in the Atlas.",
+    places: ["Rome", "Corinth", "Athens", "Ephesus", "Tarsus", "Antioch", "Damascus", "Tyre", "Jerusalem", "Alexandria", "Memphis", "Nineveh", "Babylon", "Ur", "Susa"].map(n => at(n)) },
+  { id: "cities", group: "Places", title: "Ancient cities", small: "The world behind the words", icon: Landmark, href: "/study/atlas/cities",
+    intro: "Nine cities that shaped the biblical story, from imperial capitals to the ports of Paul's letters.",
+    places: ["Jerusalem", "Rome", "Corinth", "Athens", "Ephesus", "Antioch", "Alexandria", "Babylon", "Nineveh"].map(n => at(n)) },
+  { id: "land", group: "Places", title: "The Holy Land", small: "From Dan to Beersheba", icon: Mountain, href: "/study/atlas/map",
+    intro: "The land of the promise, north to south: its fortresses, its altars and its towns.",
+    places: ["Dan", "Hazor", "Capernaum", "Nazareth", "Megiddo", "Samaria", "Shechem", "Shiloh", "Bethel", "Jericho", "Jerusalem", "Bethlehem", "Hebron", "Gaza", "Beersheba"].map(n => at(n)) },
+  { id: "mountains", group: "Places", title: "Mountains", small: "From Ararat to Sinai", icon: MountainSnow, href: "/study/atlas/map",
+    intro: "Nine mountains where the story turns, from the mountains of Ararat to Sinai.",
+    places: ["Ararat", "Mount Hermon", "Mount Tabor", "Mount Carmel", "Mount Gilboa", "Mount Gerizim", "Mount Moriah", "Mount Nebo", "Mount Sinai"].map(n => at(n)) },
+  { id: "empires", group: "Places", title: "Seats of empire", small: "Egypt to Rome", icon: Pyramid, href: "/study/atlas/cities",
+    intro: "The capitals of the powers around Israel, from Egypt to Rome.",
+    places: [at("Memphis"), at("Thebes"), at("Damascus", "Capital of Aram, whose king Rezin waged war against Jerusalem. Isaiah 7:8; 2 Kings 16:5."), at("Nineveh", "Capital of Assyria; Sennacherib returned here from Judah. 2 Kings 19:36."), at("Babylon"), at("Susa"), at("Ecbatana"), at("Rome", "Capital of the empire whose census sent Joseph to Bethlehem. Luke 2:1–4.")] },
+  { id: "ports", group: "Places", title: "Ports & the sea", small: "Ships and harbours", icon: Anchor, href: "/study/atlas/map",
+    intro: "Harbours of the Bible, from Solomon's fleet on the Red Sea to Paul's landing in Italy.",
+    places: [at("Ezion-geber"), at("Alexandria", "Egypt's great harbour; an Alexandrian ship carried Paul toward Italy. Acts 27:6."), at("Joppa"), at("Caesarea"), at("Tyre"), at("Sidon"), at("Cenchrea"), at("Troas"), at("Puteoli")] },
+  { id: "paul", group: "Journeys", title: "Follow Paul", small: "The road, the churches, the letters", icon: Ship, href: "/study/atlas/journeys?focus=paul&lens=story",
+    intro: "The first journey outward, from Antioch through Cyprus into Asia Minor. Acts 13–14.",
+    places: ["Antioch", "Seleucia", "Salamis", "Paphos", "Perga", "Antioch in Pisidia", "Iconium", "Lystra", "Derbe"].map(n => at(n)),
+    routes: [["Antioch", "Seleucia", "Salamis", "Paphos", "Perga", "Antioch in Pisidia", "Iconium", "Lystra", "Derbe"]] },
+  { id: "abraham", group: "Journeys", title: "Abraham's journey", small: "Called to go", icon: Tent, href: "/study/atlas/journeys?focus=abraham&lens=story",
+    intro: "From Ur of the Chaldeans to the land of promise. Genesis 11–21.",
+    places: [at("Ur"), at("Haran"), at("Shechem"), at("Bethel", "Abram built an altar between Bethel and Ai, and came back to it from Egypt. Genesis 12:8; 13:3."), at("Egypt"), at("Hebron", "Abram settled by the oaks of Mamre at Hebron. Genesis 13:18."), at("Beersheba")],
+    routes: [["Ur", "Haran", "Shechem", "Bethel", "Egypt", "Bethel", "Hebron", "Beersheba"]] },
+  { id: "exodus", group: "Journeys", title: "The Exodus", small: "Egypt & the wilderness", icon: Footprints, href: "/study/atlas/journeys?focus=moses&lens=story",
+    intro: "Out of Egypt, through the wilderness, to the edge of the land.",
+    caveat: "Many stations on this route are traditional locations; scholars place several of them differently.",
+    places: ["Rameses", "Succoth", "Marah", "Elim", "Rephidim", "Mount Sinai", "Kadesh-barnea", "Mount Nebo", "Jericho"].map(n => at(n)).map(p => p.key === "Jericho" ? { ...p, note: "Israel crossed the Jordan and took Jericho. Joshua 3–6." } : p),
+    routes: [["Rameses", "Succoth", "Marah", "Elim", "Rephidim", "Mount Sinai", "Kadesh-barnea", "Mount Nebo", "Jericho"]] },
+  { id: "jacob", group: "Journeys", title: "Jacob's journey", small: "Bethel, Haran and home", icon: Sunrise, href: "/study/atlas/map",
+    intro: "Jacob flees to Haran and comes home twenty years later. Genesis 28–35.",
+    places: [at("Beersheba", "Jacob left Beersheba and set out for Haran. Genesis 28:10."), at("Bethel", "Jacob saw the stairway to heaven on the way out, and built an altar here on the way home. Genesis 28:10–19; 35:1–7."), at("Haran", "Jacob served Laban twenty years: fourteen for his two daughters, six for the flocks. Genesis 29:4; 31:41."), at("Peniel"), at("Shechem", "Jacob bought the ground where he camped and set up an altar. Genesis 33:18–20."), at("Bethlehem", "Rachel died and was buried on the way to Ephrath, that is, Bethlehem. Genesis 35:16–20."), at("Hebron", "Jacob came home to his father Isaac at Mamre, near Hebron. Genesis 35:27.")],
+    routes: [["Beersheba", "Bethel", "Haran", "Peniel", "Shechem", "Bethel", "Bethlehem", "Hebron"]] },
+  { id: "voyage", group: "Journeys", title: "Paul's voyage to Rome", small: "Storm, shipwreck, Rome", icon: LifeBuoy, href: "/study/atlas/journeys?focus=paul&lens=story",
+    intro: "Under guard from Caesarea, through storm and shipwreck, to Rome. Acts 27–28.",
+    places: [at("Caesarea", "Paul, who had appealed to Caesar, was handed to a centurion named Julius to sail for Italy. Acts 25:11–12; 27:1."), at("Sidon"), at("Myra"), at("Fair Havens"), at("Malta"), at("Syracuse"), at("Rhegium"), at("Puteoli"), at("Rome", "Paul stayed two full years in his own rented house, proclaiming the kingdom of God. Acts 28:16, 30–31.")],
+    routes: [["Caesarea", "Sidon", "Myra", "Fair Havens", "Malta", "Syracuse", "Rhegium", "Puteoli", "Rome"]] },
+  { id: "ark", group: "Journeys", title: "The ark of the covenant", small: "Captured and brought home", icon: Box, href: "/study/atlas/map",
+    intro: "Taken from Shiloh into battle, captured by the Philistines, sent back, and brought up to Jerusalem by David. 1 Samuel 4–7; 2 Samuel 6.",
+    places: [at("Shiloh", "The elders sent to Shiloh for the ark, to take it into battle. 1 Samuel 4:3–4."), at("Ebenezer"), at("Ashdod"), at("Gath"), at("Ekron"), at("Beth-shemesh"), at("Kiriath-jearim"), at("Jerusalem", "David brought the ark up into the City of David with rejoicing. 2 Samuel 6:12–15.")],
+    routes: [["Shiloh", "Ebenezer", "Ashdod", "Gath", "Ekron", "Beth-shemesh", "Kiriath-jearim", "Jerusalem"]] },
+  { id: "jesus", group: "Stories", title: "The life of Jesus", small: "Galilee to Jerusalem", icon: Crown, href: "/study/atlas/gospels",
+    intro: "Twelve places in the Gospels, from his birth in Bethlehem to the road to Emmaus.",
+    places: [at("Bethlehem", "Born in the town of David. Luke 2:4–7."), at("Nazareth"), at("Cana"), at("Capernaum"), at("Bethsaida"), at("Caesarea Philippi"), at("Nain"), at("Sychar"), at("Jericho", "Zacchaeus received him, and blind Bartimaeus saw. Luke 19:1–10; Mark 10:46–52."), at("Bethany"), at("Jerusalem", "Crucified, buried and risen on the third day. Luke 23–24."), at("Emmaus")] },
+  { id: "churches", group: "Stories", title: "The seven churches", small: "Letters to Asia", icon: Church, href: "/study/atlas/map",
+    intro: "From Patmos, the risen Christ's words to seven churches of Asia, in the order Revelation gives them. Revelation 2–3.",
+    places: [at("Patmos"), at("Ephesus", "Hard-working and enduring, yet it had left its first love. Revelation 2:1–7."), at("Smyrna"), at("Pergamum"), at("Thyatira"), at("Sardis"), at("Philadelphia"), at("Laodicea")],
+    order: ["Ephesus", "Smyrna", "Pergamum", "Thyatira", "Sardis", "Philadelphia", "Laodicea"] },
+  { id: "exile", group: "Stories", title: "Exile & return", small: "Assyria, Babylon, Persia", icon: Castle, href: "/study/atlas/map",
+    intro: "Israel carried to Assyria, Judah to Babylon, and the decree that let the exiles rebuild.",
+    places: [at("Samaria", "Fell to Assyria; Israel was carried away and settled in Halah, in Gozan by the Habor River, and in the cities of the Medes. 2 Kings 17:5–6."), at("Gozan"), at("Nineveh", "Capital of Assyria, whose judgment Nahum announced. Nahum 1:1; 3:7."), at("Jerusalem", "Burned by Nebuchadnezzar's army; the people taken to Babylon. 2 Kings 25:8–11."), at("Riblah"), at("Babylon", "By the rivers of Babylon the exiles wept for Zion. Psalm 137:1; Daniel 1:1–6."), at("Susa"), at("Ecbatana")],
+    routes: [["Samaria", "Gozan"], ["Jerusalem", "Riblah", "Babylon"]] },
+];
+
+export const GROUPS = ["Places", "Journeys", "Stories"] as const;
+export const placeHref = (p: AtlasPlace) => `/study/atlas/map?place=${p.id}`;

@@ -1,4 +1,4 @@
-import { lazy, Suspense } from "react";
+import { lazy, Suspense, type ComponentType } from "react";
 import { Icon, StudyLink } from "./shared";
 import { HubSearch } from "./HubSearch";
 import { PeopleCards } from "./PeopleCards";
@@ -7,8 +7,11 @@ import "./hub.css";
 // "release it to the actual study page"); it replaces the closing "Begin with a question". Its files stay in
 // pages/mockup/, as the homepage's sections do.
 import { QuizDoor } from "@/pages/home/QuizDoor";
-const AtlasWindow = lazy(() => import("./AtlasWindow"));
-export default function StudyHub() {
+const AtlasStage = lazy(() => import("./atlas-stage/AtlasStage"));
+/** `Atlas`: a mock-up page can show the study page with a different Atlas window (/study/atlas_mockup/1-4).
+ *  `titled`: the mock-up /study/sections_mockup (owner, 2026-11-06): each section under its own numbered title (the
+ *  two doors, the Atlas, the questions) and no people cards. */
+export default function StudyHub({ Atlas, titled = false }: { Atlas?: ComponentType; titled?: boolean }) {
     return <div className="study-experience study-hub-page">
   <div className="hub">
     <header className="hub-intro">
@@ -18,7 +21,9 @@ export default function StudyHub() {
         <p className="intro-lead">Begin with Scripture and its teaching, or explore the history,<br className="wide-break"/> texts and people that illuminate it.</p>
       </div>
     <HubSearch /></header>
-    <div className="section-rule"><span>Choose your way in</span></div>
+    {titled
+      ? <div className="section-heading study-ways-heading"><div><p className="eyebrow">01 / Two ways in</p><h2>The faith, <em>and its foundations.</em></h2></div><p>Learn what Scripture teaches, and trace the history behind it.</p></div>
+      : <div className="section-rule"><span>Choose your way in</span></div>}
     <section className="study-doors" aria-label="Study collections">
       <StudyLink className="study-door scripture-door" to="/study/theology/" aria-labelledby="scripture-title">
         <div className="door-top"><span>01 / Begin with the passage</span><Icon name="book"/></div>
@@ -42,8 +47,8 @@ export default function StudyHub() {
           </svg>
         </div>
         <div className="door-copy"><p className="door-question">What does Scripture teach?</p><h2 id="scripture-title">Scripture <span>&amp; Theology</span></h2><p>Read the passages. Follow their connections. Explore what the Bible teaches about God, his people and the life of faith.</p></div>
-        <ul className="door-subjects"><li>Passages &amp; books</li><li>Doctrine &amp; themes</li><li>Prayer &amp; Christian life</li></ul>
-        <div className="door-action"><span className="hub-go-icon"><Icon name="book"/></span><span>Explore Scripture &amp; Theology</span><span className="door-arrow"><Icon name="arrow"/></span></div>
+        <div className="door-foot"><ul className="door-subjects"><li>Passages &amp; books</li><li>Doctrine &amp; themes</li><li>Prayer &amp; Christian life</li></ul>
+        <div className="door-action"><span className="hub-go-icon"><Icon name="book"/></span><span>Explore Scripture &amp; Theology</span><span className="door-arrow"><Icon name="arrow"/></span></div></div>
       </StudyLink>
 
       <StudyLink className="study-door academic" to="/study/academic/" aria-labelledby="academic-title">
@@ -77,11 +82,13 @@ export default function StudyHub() {
           </svg>
         </div>
         <div className="door-copy"><p className="door-question">What can the sources tell us?</p><h2 id="academic-title">Academic <span>Studies</span></h2><p>Examine the historical world, the surviving texts and the work of scholars. See the evidence, its interpretation and its limits.</p></div>
-        <ul className="door-subjects"><li>History &amp; archaeology</li><li>Manuscripts &amp; languages</li><li>Theologians &amp; their works</li></ul>
-        <div className="door-action"><span className="hub-go-icon"><Icon name="graduation"/></span><span>Explore Academic Studies</span><span className="door-arrow"><Icon name="arrow"/></span></div>
+        <div className="door-foot"><ul className="door-subjects"><li>History &amp; archaeology</li><li>Manuscripts &amp; languages</li><li>Theologians &amp; their works</li></ul>
+        <div className="door-action"><span className="hub-go-icon"><Icon name="graduation"/></span><span>Explore Academic Studies</span><span className="door-arrow"><Icon name="arrow"/></span></div></div>
       </StudyLink>
     </section>
+    {/* The Atlas sits under the two doors as part of "Choose your way in" (owner, 2026-11-06), so the questions become 02. */}
+    {Atlas ? <Atlas /> : <Suspense fallback={<p className="atlas-loading">Loading the Atlas…</p>}><AtlasStage titled={titled} /></Suspense>}
 
-    <PeopleCards /><Suspense fallback={<p className="atlas-loading">Loading the Atlas…</p>}><AtlasWindow /></Suspense><QuizDoor />
+    {titled ? <QuizDoor number="03" /> : <><PeopleCards /><QuizDoor number="02" /></>}
     </div></div>;
 }
