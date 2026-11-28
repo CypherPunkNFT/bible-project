@@ -89,8 +89,10 @@ function renderThemes(){const box=$('theme-list');box.replaceChildren();
 function setThemes(list){const before=theme;themes=list||[];if(!themes.some(t=>t.id===theme))theme=themes[0]?themes[0].id:'';renderThemes();
  if(theme!==before&&mode==='scenes'&&view==='gallery')loadGallery()}
 function setTheme(id){if(!themes.some(t=>t.id===id)||id===theme)return;theme=id;try{localStorage.setItem('studio-theme',id)}catch(e){}renderThemes();
- if(mode==='scenes'){if(view==='gallery')loadGallery();else renderScenes()}}
-async function refreshSummary(){const d=await api('/api/scenes');sceneKeys=d.keys;setThemes(d.themes);counts();renderTiles()}
+ if(mode==='scenes'){counts();renderTiles();if(view==='gallery')loadGallery();else renderScenes()}}
+async function refreshSummary(){const d=await api('/api/scenes');sceneKeys=d.keys;progress=d.progress||{};setThemes(d.themes);counts();renderTiles();if(mode==='scenes'&&view==='scenes'&&cache[key()])renderScenes()}
+// A verdict changes the chapter's and book's Finished state at once, without another request.
+function bumpProgress(k,from,to){const p=(progress[theme]||{})[k];if(!p)return;const at=v=>v==='ok'?2:v==='flagged'?3:0;if(at(from))p[at(from)]--;if(at(to))p[at(to)]++;counts();renderTiles();if(k===key()&&mode==='scenes'&&view==='scenes')$('scenes-status').textContent=pictureStatus(k)}
 const largeItem=i=>({row:i,full:i[6],key:i[0],writer:i[1],scene:i[2],vs:i[4],ve:i[5],title:i[3],caption:chapterLabel(i[0])+':'+versesLabel(i[4],i[5])+' · '+themeName(theme)});
 async function galleryItems(){return (await api('/api/gallery?theme='+encodeURIComponent(theme))).items}  // fresh: runs keep importing
 function framePicture(frame,s,n){const pics=s.pictures||{},cur=pics[theme];if(!cur)return;
@@ -151,9 +153,9 @@ function showReview(it){const row=it.row,v=row&&it.full?row[8]:undefined,flag=$(
  $('lb-review-state').textContent=v==='ok'?'✓ Approved':v==='flagged'?'✗ Flagged · the red X again undoes it':'Not looked at · moving on approves it';if(document.activeElement!==note)note.value=row[9]||''}
 async function review(it,verdict,note){const row=it.row,before=[row[8],row[9]];row[8]=verdict;row[9]=verdict==='flagged'?note:'';
  const b=galleryButtons[row[0]+'|'+row[1]+'|'+row[2]];if(b){b.classList.remove('ok','flagged');b.classList.add(verdict);b.title=row[3]+(row[9]?' · flagged: '+row[9]:'')}
- if(lbItems[lbIndex]===it)showReview(it);galleryCount();
+ if(lbItems[lbIndex]===it)showReview(it);galleryCount();bumpProgress(row[0],before[0],verdict);
  try{await api('/api/pictures/review',{theme,key:row[0],writer:row[1],scene:row[2],verdict,note:row[9]})}
- catch(e){row[8]=before[0];row[9]=before[1];if(b){b.classList.remove('ok','flagged');if(before[0])b.classList.add(before[0])}if(lbItems[lbIndex]===it)showReview(it);galleryCount();notify('Could not save the review: '+e.message)}}
+ catch(e){row[8]=before[0];row[9]=before[1];if(b){b.classList.remove('ok','flagged');if(before[0])b.classList.add(before[0])}if(lbItems[lbIndex]===it)showReview(it);galleryCount();bumpProgress(row[0],verdict,before[0]);notify('Could not save the review: '+e.message)}}
 function toggleFlag(){const it=lbItems[lbIndex];if(!it?.row||!it.full)return;if(it.row[8]==='flagged')review(it,'ok','');else{review(it,'flagged',$('lb-note').value.trim());$('lb-note').hidden=false;$('lb-note').focus()}}
 function approveOnLeave(){const it=lbItems[lbIndex];if(it?.row&&it.full&&!it.row[8])review(it,'ok','')}
 $('lb-flag').onclick=e=>{e.stopPropagation();toggleFlag()};

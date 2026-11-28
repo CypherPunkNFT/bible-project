@@ -16,7 +16,7 @@ export function dataAnalysisPlugin(siteRoot: string): Plugin {
   const types: Record<string,string> = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.md':'text/plain; charset=utf-8'};
   const handle: Connect.NextHandleFunction = (req,res,next) => {
     const url = (req.url ?? '').split('?')[0];
-    if (!['/data','/data/','/data/index.html','/data_analysis'].includes(url) && !url.startsWith('/data_analysis/')) return next();
+    if (!['/office','/office/','/office/index.html','/data','/data/','/data/index.html','/data_analysis'].includes(url) && !url.startsWith('/data_analysis/')) return next();
     res.setHeader('Cache-Control','no-store');
     res.setHeader('X-Content-Type-Options','nosniff');
     res.setHeader('Cross-Origin-Resource-Policy','same-origin');
@@ -66,14 +66,19 @@ export function dataAnalysisPlugin(siteRoot: string): Plugin {
       res.on('close',()=>{if(!ended){child.kill();finish(499,'');}});
       return;
     }
-    if (url==='/data' || url==='/data_analysis' || url==='/data_analysis/candidates' || url==='/data_analysis/reading' || url==='/data_analysis/reading/ephesians' || /^\/data_analysis\/kr(?:110|120|140)$/.test(url)) {
+    // The hub moved from /data/ to /office/ (owner, 2026-11-11): the old address and /office without its slash both redirect.
+    if (url==='/data' || url==='/data/' || url==='/data/index.html') {
+      const query=(req.url??'').slice(url.length);
+      res.statusCode=302;res.setHeader('Location','/office/'+query);res.end();return;
+    }
+    if (url==='/office' || url==='/data_analysis' || url==='/data_analysis/candidates' || url==='/data_analysis/reading' || url==='/data_analysis/reading/ephesians' || /^\/data_analysis\/kr(?:110|120|140)$/.test(url)) {
       const query=(req.url??'').slice(url.length);
       res.statusCode=302;res.setHeader('Location',url+'/'+query);res.end();return;
     }
     let file: string|undefined;
     if(url==='/data_analysis/api/source-review.md')file=path.join(reviewRoot,'SOURCE-REVIEW.md');
     else if(url==='/data_analysis/api/integration-queue.json')file=path.join(reviewRoot,'integration-queue.json');
-    else if (url==='/data/' || url==='/data/index.html') file=path.join(pages,'hub.html');
+    else if (url==='/office/' || url==='/office/index.html') file=path.join(pages,'hub.html');
     else if (url==='/data_analysis/' || url==='/data_analysis/index.html') file=path.join(pages,'index.html');
     else if (url==='/data_analysis/reading/' || url==='/data_analysis/reading/ephesians/') file=path.join(pages,'reading.html');
     else if (url==='/data_analysis/candidates/' || url==='/data_analysis/candidates/index.html') file=path.join(pages,'candidates.html');

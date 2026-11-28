@@ -19,9 +19,12 @@ import scene_pictures
 CSS = r"""
 [hidden]{display:none!important}
 .app{max-width:none;margin:0;grid-template-columns:212px 292px minmax(0,1fr)}
-.primary,.app>aside{position:sticky;top:0;align-self:start;height:100vh;overflow-y:auto}
+header{position:sticky;top:0;z-index:20}
+.primary,.app>aside{position:sticky;top:82px;align-self:start;height:calc(100vh - 82px);overflow-y:auto;scrollbar-width:none}  /* under the pinned header, so the panel's foot is always in view */
+.primary::-webkit-scrollbar,.app>aside::-webkit-scrollbar{display:none}  /* the panels scroll, but show no bar */
 .primary{background:var(--green);color:#fff;padding:30px 16px;display:flex;flex-direction:column;gap:4px}
 .primary .eyebrow{color:#a9c0b2;margin:0 12px 12px}
+.primary .office-home{display:block;color:#dfe8e1;text-decoration:none;font-size:12.5px;padding:0 12px 22px;outline:none}.primary .office-home:hover{color:#fff}
 .primary button{border:0;background:transparent;color:#dfe8e1;text-align:left;font:inherit;font-size:13.5px;padding:12px 14px;border-radius:8px;display:flex;gap:12px;align-items:center;transition:background .15s}
 .primary button:hover{background:#33604f}.primary button.on{background:#fff;color:var(--green);font-weight:600;box-shadow:0 1px 3px rgba(0,0,0,.18)}
 .app>aside{padding:30px 26px}
@@ -31,8 +34,11 @@ main{width:100%;max-width:1760px;margin:0}
 @media(max-width:1000px){.app{grid-template-columns:168px 220px minmax(0,1fr)}}
 @media(max-width:650px){.primary,.app>aside{position:static;height:auto}.primary{flex-direction:row;flex-wrap:wrap;align-items:center;padding:10px 16px}.primary .eyebrow{margin:0 6px 0 0}.primary button{padding:8px 12px}}
 .scene-frame.has-picture{padding:0;border-style:solid;overflow:hidden}.scene-frame.has-picture>b,.scene-frame.has-picture>span{display:none}.scene-frame img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
-.tile.has-scenes{position:relative;border-bottom:3px solid var(--gold)}
-.tile.selected:not(.draft):not(.approved):not(.has-scenes){border-bottom-color:#b4493c}
+.tile.pics-done{position:relative;border-bottom:3px solid var(--gold)}.tile.pics-wait{border-bottom:3px solid #4f7fb0}
+.book-tile.pics-wait::after{background:#4f7fb0}.legend .blue{background:#4f7fb0}#scenes-top .stats{grid-template-columns:repeat(4,1fr)}
+.book-tile{position:relative}.book-tile.pics-done::after,.book-tile.pics-wait::after,.book-tile.pics-todo::after{content:"";position:absolute;top:4px;right:4px;width:7px;height:7px;border-radius:50%}
+.book-tile.pics-done::after{background:var(--gold)}.book-tile.pics-todo::after{background:#b4493c}
+.tile.selected:not(.draft):not(.approved):not(.pics-done):not(.pics-wait){border-bottom-color:#b4493c}
 #scenes-panel{padding:22px 24px}
 .writer-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 20px}
 .writer-tabs button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:20px;padding:6px 13px;font-size:11px}
@@ -60,7 +66,8 @@ main{width:100%;max-width:1760px;margin:0}
 """
 
 APP_OLD = '<div class="app"><aside>'
-APP_NEW = ('<div class="app"><nav class="primary" aria-label="Pipelines"><div class="eyebrow">Pipelines</div>'
+APP_NEW = ('<div class="app"><nav class="primary" aria-label="Pipelines">'
+           '<a class="office-home" href="http://127.0.0.1:8931/office/">← Bible Project Office</a><div class="eyebrow">Pipelines</div>'
            '<button class="on" data-pipeline="summaries" aria-current="page">▦ <span>Summaries</span></button>'
            '<button data-pipeline="scenes">◩ <span>Scenes</span></button></nav><aside><div id="summaries-side">')
 
@@ -77,12 +84,15 @@ SCENES_TOP = (
     'then draw it.</p></div><span class="badge">WIDE FRAMES · 16:9</span></div>'
     '<div class="stats"><div class="stat"><strong>1,189</strong><span>Chapters</span></div>'
     '<div class="stat"><strong id="scenes-finished">0</strong><span>Finished</span></div>'
+    '<div class="stat"><strong id="scenes-waiting">0</strong><span>Waiting on pictures</span></div>'
     '<div class="stat"><strong id="scenes-unfinished">1,189</strong><span>Unfinished</span></div></div>'
     + themes_ui.TOP + '</div>')
 
 LEGEND_END = '<span class="saving">Select a chapter to preview below</span></div>'
 SCENES_LEGEND = ('<div class="legend" id="scenes-legend" hidden><span><i class="gold"></i>Finished</span>'
-                 '<span><i class="red"></i>Unfinished</span><span class="saving">Select a chapter to see its scenes</span></div>')
+                 '<span><i class="blue"></i>Waiting on pictures</span>'
+                 '<span><i class="red"></i>Unfinished</span>'
+                 '<span class="saving">Select a chapter to see its scenes</span></div>')
 
 WORKSPACE_OLD = '<div class="workspace"><section class="card">'
 WORKSPACE_NEW = (
@@ -92,12 +102,20 @@ WORKSPACE_NEW = (
     '<span id="scenes-foot">—</span></div></section><section class="card" id="summary-card">')
 
 JS = r"""
-(()=>{let mode='summaries',sceneKeys={},cache={};
+(()=>{let mode='summaries',sceneKeys={},cache={},progress={};  // progress: {theme: {key: [scenes, drawn, approved, flagged]}}
 try{mode=localStorage.getItem('studio-pipeline')||'summaries'}catch(e){}
 if(location.hash==='#scenes'||location.hash==='#summaries')mode=location.hash.slice(1);
 const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
 function showVerses(a,b){let first=null;document.querySelectorAll('#scripture p').forEach(p=>{const nums=p.dataset.verse.split(/[-–]/).map(Number);const hit=nums[0]<=b&&nums.at(-1)>=a;p.classList.toggle('evidence',hit);if(hit&&!first)first=p});first?.scrollIntoView({block:'nearest'})}
 function chip(a,b){const c=el('button','verse-link',a===b?'v. '+a:'vv. '+a+'–'+b);c.title='Show these verses in the chapter';c.onclick=()=>showVerses(a,b);return c}
+// Three states, about the pictures (owner, 2026-11-11): 'done' (gold) = every picture drawn and looked at, approved or
+// flagged alike; 'wait' (blue) = every drawn picture looked at but some still to draw (or none drawn yet); 'todo' (red) =
+// a drawn picture not yet looked at. A book is gold when all its chapters are, red when any chapter is, blue otherwise.
+function chapterState(k){const p=(progress[theme]||{})[k];if(!p)return 'wait';if(p[2]+p[3]<p[1])return 'todo';return p[1]===p[0]?'done':'wait'}
+function bookState(b){let s='done';for(let n=1;n<=b.chapters;n++){const c=chapterState(b.code+':'+n);if(c==='todo')return 'todo';if(c==='wait')s='wait'}return s}
+function pictureStatus(k){const p=(progress[theme]||{})[k],s=chapterState(k),plural=n=>n+(n===1?' picture':' pictures');
+ if(s==='done')return 'Finished · all '+plural(p[0])+' looked at';const waiting=p?p[0]-p[1]:0;if(s==='wait')return 'Waiting on '+plural(waiting);
+ return 'Unfinished · '+(p[1]-p[2]-p[3])+' of '+plural(p[1])+' to look at'+(waiting?' · waiting on '+waiting+' more':'')}
 function list(items,cls,fill){const ul=el('ul',cls);items.forEach(x=>{const li=el('li');fill(li,x);ul.append(li)});return ul}
 """ + themes_ui.JS + r"""function sceneCard(s,i){const card=el('article','scene');
  const frame=el('div','scene-frame');framePicture(frame,s,i);
@@ -116,11 +134,12 @@ function list(items,cls,fill){const ul=el('ul',cls);items.forEach(x=>{const li=e
 function renderScenes(){const panel=$('scenes-panel');panel.replaceChildren();const data=cache[key()];$('scenes-status').textContent='—';$('scenes-foot').textContent='—';
  if(!data){panel.append(el('p','scenes-empty','Loading scenes…'));return}
  const d=data.haiku;if(!d){$('scenes-status').textContent='Unfinished';panel.append(el('p','scenes-empty','No scenes for this chapter yet.'));return}
- $('scenes-status').textContent='Finished';if(d.notes?.length)panel.append(el('div','scene-notes',d.notes.join('; ')));
+ $('scenes-status').textContent=pictureStatus(key());if(d.notes?.length)panel.append(el('div','scene-notes',d.notes.join('; ')));
  d.scenes.forEach((s,i)=>panel.append(sceneCard(s,i)));
  $('scenes-foot').textContent=d.scenes.length+(d.scenes.length===1?' scene':' scenes')}
 async function loadScenes(){const k=key();if(!cache[k]){try{cache[k]=(await api('/api/scenes?key='+encodeURIComponent(k))).writers}catch(e){cache[k]={}}}if(k===key()&&mode==='scenes')renderScenes()}
-function counts(){const done=Object.keys(sceneKeys).length;$('scenes-finished').textContent=done.toLocaleString();$('scenes-unfinished').textContent=(BOOT.books.reduce((a,b)=>a+b.chapters,0)-done).toLocaleString()}
+function counts(){const n={done:0,wait:0,todo:0};BOOT.books.forEach(b=>{for(let c=1;c<=b.chapters;c++)n[chapterState(b.code+':'+c)]++});$('scenes-finished').textContent=n.done.toLocaleString();$('scenes-waiting').textContent=n.wait.toLocaleString();$('scenes-unfinished').textContent=n.todo.toLocaleString()}
+function paintBooks(){document.querySelectorAll('.book-tile').forEach(t=>{const b=mode==='scenes'&&BOOT.books.find(x=>x.code===t.dataset.code),s=b?bookState(b):'';['done','wait','todo'].forEach(x=>t.classList.toggle('pics-'+x,s===x))})}
 function applyMode(){const scenes=mode==='scenes',gal=scenes&&view==='gallery';
  document.querySelectorAll('.primary [data-pipeline]').forEach(b=>{const on=b.dataset.pipeline===mode;b.classList.toggle('on',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
  $('summaries-side').hidden=scenes;$('scenes-side').hidden=!scenes;$('scenes-top').hidden=!scenes;
@@ -129,12 +148,12 @@ function applyMode(){const scenes=mode==='scenes',gal=scenes&&view==='gallery';
  document.querySelector('.workspace').hidden=gal;
  document.querySelectorAll('.view-tabs [data-view]').forEach(b=>b.classList.toggle('on',b.dataset.view===view));
 $('source-title').textContent=scenes?'The chapter behind the scenes':'The chapter behind the summary';
- document.title=(scenes?'Scenes':'Chapter Summary Studio')+' · Bible Project';if(gal)loadGallery();else if(scenes)loadScenes()}
+ document.title=(scenes?'Scenes':'Summaries')+' · Bible Studio';if(gal)loadGallery();else if(scenes)loadScenes()}
 function setMode(m){mode=m;if(m!=='scenes')closeLightbox();if(m==='scenes'){cache={};refreshSummary().catch(()=>{})}try{localStorage.setItem('studio-pipeline',m)}catch(e){}history.replaceState(null,'','#'+m);applyMode();renderTiles()}
 const baseRender=render,baseTiles=renderTiles;
 render=function(){baseRender();if(mode==='scenes'){loadScenes();if(view==='gallery')galleryFollow()}};
 document.querySelector('section.atlas[aria-labelledby="atlas-title"]').after($('gallery'));  // gallery sits under the book and chapter pickers
-renderTiles=function(){baseTiles();if(mode!=='scenes')return;document.querySelectorAll('#chapters .tile').forEach(t=>{t.classList.remove('draft','approved');t.classList.toggle('has-scenes',!!sceneKeys[code+':'+t.textContent.trim()])})};
+renderTiles=function(){baseTiles();paintBooks();if(mode!=='scenes')return;document.querySelectorAll('#chapters .tile').forEach(t=>{t.classList.remove('draft','approved');const s=chapterState(code+':'+t.textContent.trim());t.classList.toggle('pics-done',s==='done');t.classList.toggle('pics-wait',s==='wait')})};
 document.querySelectorAll('.primary [data-pipeline]').forEach(b=>b.onclick=()=>setMode(b.dataset.pipeline));
 refreshSummary().catch(()=>{});applyMode();renderTiles()})();
 """
@@ -160,7 +179,8 @@ def answer(query: str) -> dict:
     key = urllib.parse.parse_qs(query).get("key", [""])[0]
     store = chapter_scenes.Store()
     if not key:
-        return {"keys": store.keys(), "themes": scene_pictures.Pictures(store).summary()}
+        pictures = scene_pictures.Pictures(store)
+        return {"keys": store.keys(), "themes": pictures.summary(), "progress": pictures.progress()}
     if key not in set(chapter_scenes.all_keys()):
         raise ValueError(f"Unknown chapter {key!r}; expected a key such as GEN:1")
     writers, pictures = store.chapter(key), scene_pictures.Pictures(store).chapter(key)

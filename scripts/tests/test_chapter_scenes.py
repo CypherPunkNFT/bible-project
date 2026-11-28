@@ -61,6 +61,18 @@ def test_view_installs_once_into_the_studio_page():
         chapter_scenes_view.install(html)
 
 
+def test_dark_mode_tab_installs_once_after_the_scenes_view():
+    import studio_dark_mode
+    html = studio_dark_mode.install(chapter_scenes_view.install(chapter_summary_studio.HTML))
+    assert html.count('id="dark-tab"') == 1 and html.count("html.dark{") == 1 and html.index("studio-dark") < html.index('id="dark-tab"')
+    assert html.count("tab.onclick") == 1  # the page script, once, not inside the early script
+    assert html.index('data-pipeline="scenes"') < html.index('id="dark-tab"') < html.index("</nav>")  # foot of the Pipelines panel
+    with pytest.raises(ValueError, match="Studio page changed"):
+        studio_dark_mode.install(html)
+    assert '<html lang="en" class="dark">' in studio_dark_mode.install(chapter_scenes_view.install(chapter_summary_studio.HTML), dark=True)
+    assert studio_dark_mode.wants_dark("a=1; studio-dark=1") and not studio_dark_mode.wants_dark("studio-dark=0") and not studio_dark_mode.wants_dark(None)
+
+
 def test_scenes_route_rejects_unknown_chapter():
     with pytest.raises(ValueError, match="Unknown chapter"):
         chapter_scenes_view.answer("key=XYZ:1")
@@ -99,14 +111,21 @@ def test_a_picture_counts_only_in_its_theme_for_the_current_prompt_and_an_existi
     add_picture(pictures, scene=4)  # an orphan row (index past the scenes) is ignored
     assert [j["theme"] for j in pictures.pending()] == ["toon"]
     urls = pictures.chapter("PSA:117")["haiku"][0]["photographic"]
-    assert urls["full"].startswith("/pictures/photographic/haiku/PSA-117-0.webp?v=") and urls["thumb"] == urls["full"]
+    assert urls["full"].startswith("pictures/photographic/haiku/PSA-117-0.webp?v=") and urls["thumb"] == urls["full"]
     thumb = pictures.dir / scene_pictures.picture_name("photographic", "PSA:117", "haiku", 0, thumb=True)
     thumb.parent.mkdir(parents=True)
     thumb.write_bytes(b"webp")
     assert "/thumbs/" in pictures.chapter("PSA:117")["haiku"][0]["photographic"]["thumb"]
     assert [(t["id"], t["made"], t["total"]) for t in pictures.summary()] == [("photographic", 1, 1), ("toon", 0, 1)]
     assert [i[:3] for i in pictures.gallery("photographic")] == [["PSA:117", "haiku", 0]]
+    # Finished means drawn AND approved: [scenes, drawn, approved, flagged] per chapter and theme.
+    assert pictures.progress() == {"photographic": {"PSA:117": [1, 1, 0, 0]}, "toon": {"PSA:117": [1, 0, 0, 0]}}
+    pictures.review(theme="photographic", key="PSA:117", writer="haiku", scene=0, verdict="flagged", note="odd")
+    assert pictures.progress()["photographic"] == {"PSA:117": [1, 1, 0, 1]}
+    pictures.review(theme="photographic", key="PSA:117", writer="haiku", scene=0, verdict="ok")
+    assert pictures.progress()["photographic"] == {"PSA:117": [1, 1, 1, 0]}
     pictures.store.put("PSA:117", "haiku", {"scenes": [dict(GOOD, prompt=GOOD["prompt"] + " again")]})  # rewritten
+    assert pictures.progress()["photographic"] == {"PSA:117": [1, 0, 0, 0]}  # a redrawn picture is unreviewed again
     assert len(pictures.pending(["photographic"])) == 1 and pictures.chapter("PSA:117") == {}
     pictures.store.put("PSA:117", "haiku", {"scenes": [GOOD]})
     (pictures.dir / "photographic" / "haiku" / "PSA-117-0.webp").unlink()  # file gone, row still there

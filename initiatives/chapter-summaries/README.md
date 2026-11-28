@@ -15,6 +15,8 @@ This is the documentation entry point for the Bible Project's chapter-summary wo
 - How it was done, and how to repeat it: [HANDOFF](HANDOFF.md#how-the-full-run-was-done-to-repeat-or-extend-it).
 - Nothing is approved or published. The main site does not show these drafts.
 
+**Dark mode (owner, 2026-11-11).** A straight tab at the foot of the Pipelines panel (always in view: the header is pinned and the side panels scroll under it without a visible bar) switches the whole Studio, both pipelines, between the light look and a very dark one; the choice is remembered in the browser. Code: [studio_dark_mode.py](../../scripts/studio_dark_mode.py), installed by `page()` after the Scenes pipeline.
+
 ## Start here
 
 | Document | Contents |

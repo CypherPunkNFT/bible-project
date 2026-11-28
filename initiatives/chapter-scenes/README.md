@@ -6,6 +6,8 @@ composed, ending in a ready-to-paste prompt for an image generator. The owner re
 Each scene's picture is then drawn on this PC (see [Pictures](#pictures)) and shown in the scene's frame. Nothing
 is published.
 
+**Finished means the pictures (owner, 2026-11-11).** Every chapter has its scenes, so in the Studio's Scenes pipeline the chapter tiles, the book dots and the counts are about the pictures, in three colours (Finished, Waiting on pictures, Unfinished): **gold** when every picture is drawn and has been looked at in the large view, approved or flagged alike (the owner expects none to be fully good; finished means "I have gone through it"); **blue** when every picture drawn so far has been looked at but some are still to draw, or none is drawn yet; **red** when a drawn (or redrawn) picture has not been looked at yet. A book is gold when all its chapters are, red when any chapter is, blue otherwise. The numbers come from `Pictures.progress()` in [scene_pictures.py](../../scripts/scene_pictures.py) through `/api/scenes`, and a verdict in the large view updates the dots at once. The Summaries pipeline is unchanged.
+
 **State (2026-11-10): one writer, one style, ready for the real picture run.** The owner kept Claude Haiku and
 Painterly realism and retired the rest:
 - **Local Qwen writer removed:** its 12 trial chapters are out of the database, the `local` command is gone from

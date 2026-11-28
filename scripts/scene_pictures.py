@@ -162,12 +162,13 @@ class Pictures:
         return [s for s in self.states(theme_ids=theme_ids) if not s["fresh"]]
 
     def urls(self, state: dict) -> dict:
-        """The picture's URL and its small version's (the full one until a small one exists); ?v= changes on a redraw."""
+        """The picture's URL and its small version's (the full one until a small one exists); ?v= changes on a redraw.
+        Relative, so the page works at / on 8947 and at /office/ on the preview."""
         name = picture_name(state["theme"], state["key"], state["writer"], state["scene"])
         thumb = picture_name(state["theme"], state["key"], state["writer"], state["scene"], thumb=True)
         version = f"?v={state['sha'][:8]}"
-        full = f"/pictures/{name}{version}"
-        return {"full": full, "thumb": f"/pictures/{thumb}{version}" if (self.dir / thumb).is_file() else full}
+        full = f"pictures/{name}{version}"
+        return {"full": full, "thumb": f"pictures/{thumb}{version}" if (self.dir / thumb).is_file() else full}
 
     def chapter(self, key: str) -> dict:
         """{writer: {scene index: {theme: urls}}} for the chapter's fresh pictures."""
@@ -188,6 +189,25 @@ class Pictures:
                 count["sample"] = count["sample"] or self.urls(state)["thumb"]
         return [{"id": t["id"], "name": t["name"], "description": t["description"], **counts[t["id"]]}
                 for t in self.themes]
+
+    def progress(self) -> dict:
+        """{theme id: {chapter key: [scenes, drawn, approved, flagged]}} behind the page's Finished and Unfinished:
+        a chapter is finished when every drawn picture has been looked at, approved or flagged alike; a drawn (or
+        redrawn) picture not yet looked at leaves it unfinished, and pictures not drawn yet do not count (owner,
+        2026-11-11)."""
+        result: dict = {tid: {} for tid in self.ids}
+        reviews = {tid: self.reviews(tid) for tid in self.ids}
+        for state in self.states():
+            row = result[state["theme"]].setdefault(state["key"], [0, 0, 0, 0])
+            row[0] += 1
+            if state["fresh"]:
+                row[1] += 1
+                verdict = reviews[state["theme"]].get((state["key"], state["writer"], state["scene"]), (None,))[0]
+                if verdict == "ok":
+                    row[2] += 1
+                elif verdict == "flagged":
+                    row[3] += 1
+        return result
 
     def gallery(self, theme_id: str) -> list[list]:
         """Every scene in the theme in Bible order (chapter, then verse): [key, writer, scene, title, first verse, last verse, full, thumb,

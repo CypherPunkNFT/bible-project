@@ -37,7 +37,9 @@ test('existing editorial routes serve only the fixed private application files',
   assert.equal(r.headers['cache-control'],'no-store');assert.equal(r.headers['cross-origin-resource-policy'],'same-origin');
  }
  assert.equal((await request('/data_analysis/candidates/')).headers['content-security-policy'].includes("connect-src 'self'"),true);
- assert.equal((await request('/data/')).body,'Data hub');
+ assert.equal((await request('/office/')).body,'Data hub');
+ for(const old of ['/data','/data/','/data/index.html']){const r=await request(old+'?x=1');assert.equal(r.status,302,old);assert.equal(r.headers.location,'/office/?x=1');}
+ const slash=await request('/office');assert.equal(slash.status,302);assert.equal(slash.headers.location,'/office/');
 });
 
 test('slash redirects preserve candidate and source deep links',async t=>{

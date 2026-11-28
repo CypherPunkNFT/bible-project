@@ -1,5 +1,7 @@
 # Local Data desk
 
+**2026-11-11: the hub is now the Bible Project Office at `/office/` (`/data/` redirects there).** `hub.html` carries one Bible Studio card (Summaries and Scenes) that opens the Studio at /office/studio/, one Data card for intake and analysis together, then Questions and Grants; the Studio card opens the Studio at /office/studio/ (the preview passes it through to the Studio's server on 8947, `officeProxy` in vite.config.ts), above the four data cards. The Studio links back from its Pipelines panel. Nothing else on the desks changed.
+
 ## Reading-review companion · 20 October 2026
 
 Owner correction: the reading room now defaults to dark mode across the overview, six-chapter guide and all proposal views. The accessible header toggle stores an explicit light/dark choice in `bibleproject-reading-theme`. Dark surfaces cover source cards, Bible disclosures, notes, search and navigation. This is served directly from the existing assets; refresh the page to apply.
@@ -17,13 +19,13 @@ Organizing home: [initiative README](../initiatives/library-knowledge/README.md)
 
 The owner's 18 October planning request is captured in the [master plan](../initiatives/library-knowledge/CORPUS-DISTILLATION-MASTER-PLAN.md), [expanded pilot protocol](../initiatives/library-knowledge/distillation/PILOT-PROTOCOL.md) and single [initiative backlog](../initiatives/library-knowledge/TODO.md). The plan starts with source quality and six stronger dossiers drawn from the existing 21 candidates, then tests semantic enrichment against current lexical and hybrid retrieval. It preserves this desk's curation ledger and requires an explicit adapter for the new corpus generations and quality dependencies. Planning baseline capture did not change the live queue, analytical stores, public site or pipeline. KR-130 remains retired.
 
-Open `http://127.0.0.1:8931/data/`: Data intake and Data analysis. Analysis has KR-110, KR-120 and KR-140 desks. KR-130 remains deleted. Local only; no deployment or source-processing stage is implied.
+Open `http://127.0.0.1:8931/office/`: Data intake and Data analysis. Analysis has KR-110, KR-120 and KR-140 desks. KR-130 remains deleted. Local only; no deployment or source-processing stage is implied.
 
 The overview separates **stored output**, **what it can help you inspect**, **small quality tests**, and **known shortfalls**. The old sample-only browsing was incomplete. Large output counts are not claims of useful or verified interpretation. Recommendations are editorial conclusions based on the retained implementation-agent reviews, with no independent human review.
 
 ## Opening the owner queue
 
-Open `http://127.0.0.1:8931/data/` and choose **See the strongest candidates for the website →**. This visible browser path successfully opens the original `/data_analysis/candidates/` app with all 21 pending items, six prepared items per batch, source disclosures and working Henry/Boyce reader links. No browser protection, application namespace, host or port change is needed.
+Open `http://127.0.0.1:8931/office/` and choose **See the strongest candidates for the website →**. This visible browser path successfully opens the original `/data_analysis/candidates/` app with all 21 pending items, six prepared items per batch, source disclosures and working Henry/Boyce reader links. No browser protection, application namespace, host or port change is needed.
 
 Direct automated tab creation reports `ERR_BLOCKED_BY_CLIENT` for both the original route and an experimental neutral route. That is an unresolved direct-automation path failure; the visible links work under the unchanged browser settings. Do not describe the working app as blocked or infer a generic analytics filter. The unnecessary namespace experiment was reverted.
 

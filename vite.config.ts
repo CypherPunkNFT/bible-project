@@ -199,14 +199,33 @@ const dataPlugin: Plugin = {
 // The live quiz's room server (npm run live-quiz:dev, wrangler on 8928; docs/features/live-quiz/design.md 6.4), behind both
 // the dev server and the preview, since the owner's one preview address (8931) is vite preview from this config.
 const liveQuizProxy = { "/api/live-quiz": { target: "http://127.0.0.1:8928", ws: true }, "/api/team-room": { target: "http://127.0.0.1:8928", ws: true } };
+// The Bible Project Office (owner, 2026-11-11): the pipelines Studio (scripts/chapter_summary_studio.py, its own Python
+// server on 8947) shows at /office/studio/ on the one preview address; the Office hub itself is /office/ (hub.html, served
+// by data-analysis-vite.ts). The Studio page asks for everything by relative address, so /office/studio/api/... and
+// /office/studio/pictures/... pass through to it; changeOrigin gives it the Host it accepts.
+const officeProxy = { "/office/studio": { target: "http://127.0.0.1:8947", changeOrigin: true, rewrite: (p: string) => p.replace(/^\/office\/studio\/?/, "/") } };
+const localProxies = { ...liveQuizProxy, ...officeProxy };
+// /office/studio without the slash would make the Studio page resolve its relative addresses against /office/, so add it.
+const officeRedirect: Connect.NextHandleFunction = (req, res, next) => {
+  const [pathname, query] = String(req.url ?? "").split("?");
+  if (pathname !== "/office/studio") return next();
+  res.statusCode = 302;
+  res.setHeader("Location", "/office/studio/" + (query ? "?" + query : ""));
+  res.end();
+};
+const officeSlash: Plugin = {
+  name: "office-slash",
+  configureServer(server) { server.middlewares.use(officeRedirect); },
+  configurePreviewServer(server) { server.middlewares.use(officeRedirect); },
+};
 
 export default defineConfig({
   // The scratch folders hold millions of snapshot files (.local alone 2.46M, 2026-10-21); watching them grew each dev
   // server to ~10 GB and it never served a page. Vite adds these to its own defaults (.git, node_modules). The
   // question sources' downloads (content/questions/sources/, 1.5 GB) are never read by the site, so not watched either.
-  server: { host: "127.0.0.1", port: 8930, strictPort: true, watch: { ignored: ["**/dist/**", "**/.dist-*/**", "**/.local/**", "**/.release/**", "**/.output/**", "**/.wrangler/**", "**/content/questions/sources/**"] }, proxy: liveQuizProxy },
-  preview: { host: "127.0.0.1", port: 8931, strictPort: true, proxy: liveQuizProxy },
-  plugins: [studyContentPlugin(), react(), dataAnalysisPlugin(__dirname), dataPlugin, mockupsPlugin, dataIntakePlugin(__dirname), dataQuestionsPlugin(__dirname), dataGrantsPlugin(__dirname), atlasTilesPlugin(), designReviewPlugin(), testimonyApiPlugin(), localLibraryPlugin(__dirname), siteLanguagesPlugin(__dirname), phraseListsPlugin(), dropUnusedOrtEngine, preloadPageFonts, swapInBuild],
+  server: { host: "127.0.0.1", port: 8930, strictPort: true, watch: { ignored: ["**/dist/**", "**/.dist-*/**", "**/.local/**", "**/.release/**", "**/.output/**", "**/.wrangler/**", "**/content/questions/sources/**"] }, proxy: localProxies },
+  preview: { host: "127.0.0.1", port: 8931, strictPort: true, proxy: localProxies },
+  plugins: [officeSlash, studyContentPlugin(), react(), dataAnalysisPlugin(__dirname), dataPlugin, mockupsPlugin, dataIntakePlugin(__dirname), dataQuestionsPlugin(__dirname), dataGrantsPlugin(__dirname), atlasTilesPlugin(), designReviewPlugin(), testimonyApiPlugin(), localLibraryPlugin(__dirname), siteLanguagesPlugin(__dirname), phraseListsPlugin(), dropUnusedOrtEngine, preloadPageFonts, swapInBuild],
   resolve: {
     alias: { "@": path.resolve(__dirname, "./src") },
   },
