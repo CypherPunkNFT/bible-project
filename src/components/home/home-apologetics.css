@@ -60,3 +60,21 @@
   .ha-question-dot { opacity: 0; }
   .ha-order-marker { transform: translateX(110px); }
 }
+
+/* ---- The six fields as library cards, directly under the opening block (owner, 2026-11-27) ---- */
+.hf-intro + .home-ap-fields { margin-top: 48px; }
+.home-ap-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.home-ap-card { display: grid; grid-template-columns: 104px minmax(0, 1fr) 16px; align-items: center; gap: 18px; padding: 18px 24px 18px 6px; min-height: 124px; border: 1px solid var(--line); border-radius: 13px; background: linear-gradient(125deg, color-mix(in srgb, var(--home-color) 7%, var(--surface)), var(--surface) 75%); transition: border-color .25s, transform .25s; }
+.home-ap-card:hover { border-color: color-mix(in srgb, var(--home-color) 60%, var(--line)); transform: translateY(-3px); }
+.home-ap-card-art { display: block; height: 96px; color: var(--home-color); background: radial-gradient(ellipse, color-mix(in srgb, var(--home-color) 7%, transparent), transparent 70%); }
+.home-ap-card-art svg { display: block; width: 100%; height: 100%; opacity: .9; }
+.home-ap-card-copy { min-width: 0; }
+.home-ap-card strong { display: block; font-family: Literata, Georgia, serif; font-weight: 500; font-size: 21px; line-height: 1.25; letter-spacing: -.025em; }
+.home-ap-card small { display: block; margin-top: 8px; font-size: 11.5px; line-height: 1.7; color: var(--muted); }
+.home-ap-card em { display: block; margin-top: 9px; font-family: Literata, Georgia, serif; font-size: 12px; line-height: 1.5; color: var(--home-color); letter-spacing: -.01em; }
+.home-ap-card > svg { color: var(--home-color); }
+.home-ap-trail { margin-top: 26px; }
+.home-ap-fields + .hf-intro, .home-ap-trail + .hf-intro { margin-top: 104px; }
+@media (max-width: 1100px) { .home-ap-card { grid-template-columns: 88px minmax(0, 1fr) 15px; gap: 14px; padding-right: 18px; } .home-ap-card-art { height: 84px; } .home-ap-card strong { font-size: 19px; } }
+@media (max-width: 900px) { .home-ap-fields { grid-template-columns: 1fr; } .home-ap-fields + .hf-intro, .home-ap-trail + .hf-intro { margin-top: 64px; } }
+@media (max-width: 560px) { .home-ap-card { grid-template-columns: 70px minmax(0, 1fr) 14px; min-height: 108px; padding: 14px 16px 14px 4px; } .home-ap-card-art { height: 70px; } .home-ap-card strong { font-size: 18px; } .home-ap-card small { font-size: 11px; } }

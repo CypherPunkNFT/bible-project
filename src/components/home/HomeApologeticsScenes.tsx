@@ -105,3 +105,29 @@ export function FieldArt({ index }: { index: number }) {
   const Art = FIELD_ART[index] ?? FIELD_ART[0];
   return <svg viewBox="0 0 480 185" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><Art /></svg>;
 }
+
+/* ---------- The six fields as collection marks: one compact drawing each, in the library's hand ---------- */
+
+const FIELD_MARKS: Record<string, ReactElement> = {
+  // God & reality: a centre held by its orbits.
+  god: <><circle cx="100" cy="78" r="8" fill="currentColor" /><ellipse cx="100" cy="78" rx="30" ry="12" /><ellipse cx="100" cy="78" rx="43" ry="18" strokeDasharray="2 5" opacity=".7" /><ellipse cx="100" cy="78" rx="56" ry="24" transform="rotate(-10 100 78)" opacity=".55" /><circle cx="130" cy="78" r="3.5" fill="currentColor" /><circle cx="62" cy="70" r="4" /><circle cx="146" cy="94" r="3" fill="currentColor" /></>,
+  // Jesus & resurrection: the opened tomb at dawn, its stone rolled aside.
+  jesus: <><path d="M56 118h88" /><path d="M74 118V88a26 26 0 0 1 52 0v30" /><path d="M84 118V90a16 16 0 0 1 32 0v28" opacity=".45" /><circle cx="136" cy="104" r="13" /><circle cx="136" cy="104" r="7" opacity=".4" />{[-44, -22, 0, 22, 44].map((a) => <path key={a} transform={`rotate(${a} 100 62)`} d="M100 50V36" opacity=".55" />)}</>,
+  // Bible & reliability: one text carried copy to copy, and checked.
+  bible: <><path d="M74 34h56v60" opacity=".4" /><path d="M64 42h56v76H64Z" />{[0, 1, 2, 3, 4].map((r) => <path key={r} d={`M74 ${56 + r * 12}h${36 - (r % 3) * 7}`} opacity=".5" />)}<circle cx="134" cy="110" r="13" /><path d="m128 110 4 5 10-11" /></>,
+  // Suffering & doubt: rain, and light still breaking through.
+  doubt: <><circle cx="134" cy="52" r="10" opacity=".8" />{[20, 55, 90].map((a) => <path key={a} transform={`rotate(${a} 134 52)`} d="M146 52h7" opacity=".6" />)}<path fill="var(--surface)" d="M64 92a18 18 0 0 1 15-27 24 24 0 0 1 44 4 15 15 0 0 1 2 23Z" />{[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${78 + i * 12} 100l-5 14`} opacity=".55" />)}<path d="M60 124h80" opacity=".5" /></>,
+  // Religions & worldviews: four roads meeting at one place.
+  worldviews: <>{[[60, 40], [140, 40], [60, 116], [140, 116]].map(([x, y]) => <g key={`${x}-${y}`}><path d={`M${x} ${y}Q${(x + 100) / 2} ${y < 78 ? y + 32 : y - 32} 100 78`} strokeDasharray="3 5" opacity=".75" /><circle cx={x} cy={y} r="4.5" fill="currentColor" /></g>)}<circle cx="100" cy="78" r="15" fill="var(--surface)" /><path d="M100 70v16M93 76h14" /></>,
+  // Faith & witness: two people in conversation over an open book.
+  faith: <>{[74, 126].map((x) => <g key={x}><circle cx={x} cy="52" r="11" /><path d={`M${x - 20} 110q0-28 20-28t20 28`} /></g>)}<path d="M88 44q12-9 24 0" strokeDasharray="2 5" opacity=".7" /><path fill="var(--surface)" d="M78 128q11-5 22 0 11-5 22 0v-16q-11-5-22 0-11-5-22 0Z" /><path d="M100 112v16" /></>,
+};
+
+/** The library's collection mark: a faint disc, four ticks, and one drawing inside. */
+export function FieldMark({ id }: { id: string }) {
+  return <svg viewBox="0 0 200 155" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <circle cx="100" cy="78" r="65" fill="currentColor" fillOpacity=".035" strokeOpacity=".14" />
+    <path d="M15 78H26M174 78H185M100 4V12M100 144V151" opacity=".3" />
+    {FIELD_MARKS[id] ?? FIELD_MARKS.god}
+  </svg>;
+}
