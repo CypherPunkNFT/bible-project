@@ -1,7 +1,8 @@
 // MOCK-UP COPY of HomePage.tsx, opened at /home_mockup6 on this computer's preview only (see mockup-routes.tsx); never on the
 // live site. Differs from HomePage.tsx only in its first screen: four symmetrical openings on a floating pill (?v=a to d), from
-// home-openings/HomeOpenings6.tsx (owner, 2026-10-30).
-import { ArrowRight, ArrowUpRight, BookMarked, BookOpen, GitBranch, Globe, Headphones, Landmark, LayoutGrid, LifeBuoy, Map, MessageCircle, NotebookPen, Users } from "lucide-react";
+// home-openings/HomeOpenings6.tsx (owner, 2026-10-30). Part 03 (Apologetics) is copied line for line from HomePage.tsx's
+// one-section shape (approved 2026-11-27), brought across on 2026-11-29; the other mock-ups keep the old block on purpose.
+import { ArrowRight, ArrowUpRight, BookMarked, BookOpen, GitBranch, Globe, Headphones, Landmark, LayoutGrid, LifeBuoy, Map, MessageCircle, NotebookPen, Scale, Users } from "lucide-react";
 import { useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useCatalog } from "@/lib/catalog";
@@ -16,7 +17,7 @@ import { FellowshipScene } from "@/components/home/HomeResourceScenes";
 import { LancetsScene } from "@/components/home/mockups/OverviewMockupsMore";
 import { DeskScene } from "@/components/home/mockups/LearningMockups";
 import { WayfinderScene } from "@/components/home/mockups/LifeMockups";
-import { DebateScene, FieldArt, WorldviewsScene } from "@/components/home/HomeApologeticsScenes";
+import { DebateScene, FieldMark, WorldviewsScene } from "@/components/home/HomeApologeticsScenes";
 import { HOME_FIELDS, HOME_PREVIEWS, HOME_STUDIES, HOME_TOPICS } from "@/components/home/collection-data";
 import "@/components/home/home-hub.css";
 import "@/components/home/home-landing-options.css";
@@ -232,28 +233,32 @@ export default function HomePageMockup6() {
 
     <div className="home-collapse" data-open={open[2] || undefined}><div>
     <div className="home-wrap">
-      <section className="home-section home-apologetics" aria-label="Apologetics preview" style={tint("accent")}>
-        <div><p className="home-eyebrow"><span>03</span>Apologetics</p><h2>Bring your<br /><em>hardest questions.</em></h2><p>Faith invites careful thought. Explore the reasons for Christian hope, read historic voices, and learn to speak with conviction and gentleness.</p><Link className="home-button" to="/apologetics">A reason for the hope<ArrowUpRight size={17} /></Link><div className="home-question-links"><Link to="/apologetics/topics/jesus">Who is Jesus?<ArrowUpRight size={14} /></Link><Link to="/apologetics/topics/bible">Can I trust Scripture?<ArrowUpRight size={14} /></Link><Link to="/apologetics/topics/doubt">What do I do with doubt?<ArrowUpRight size={14} /></Link></div></div>
-        <div className="home-apologetics-visual"><QuestionOrbit /><div className="home-apologetics-paths"><Link to="/apologetics/paths">Learning paths<ArrowRight size={14} /></Link><Link to="/apologetics/texts">Historic texts<ArrowRight size={14} /></Link><Link to="/apologetics/practice">Practice & conversation<ArrowRight size={14} /></Link></div></div>
-      </section>
-      <div className="home-ap-more" style={tint("accent")}>
-        <SectionHeading level="h3" label="Connected fields · A shared foundation" title={<>There is more <em>to explore.</em></>} to="/apologetics/questions" action="The question library">Six fields of questions, each with its studies, its sources and a question to begin with.</SectionHeading>
-        <div className="home-study-grid home-field-grid">{HOME_FIELDS.map((field, i) => <Link key={field.to} to={field.to} className="home-study-card" style={tint(field.color)}><div className="home-card-meta"><span>0{i + 1} / Connected field</span><ArrowUpRight size={17} /></div><div className="home-study-art"><FieldArt index={i} /></div><h3>{field.title}</h3><p>{field.text}</p><div className="home-card-bottom"><em>{field.question}</em><ArrowRight size={16} /></div></Link>)}</div>
-        <FeatureBlock reverse tone="prophets" level="h3" kicker="Across beliefs" title={<>Understand deeply. <em>Witness clearly.</em></>}
+      <section className="home-section home-ap" aria-label="Apologetics preview" style={tint("prophets")}>
+        <FeatureBlock kicker={<><span>03</span>Apologetics</>} title={<>Bring your<br /><em>hardest questions.</em></>}
+          art={<QuestionOrbit />} artTo="/apologetics" artLabel="Explore apologetics"
+          facts={["Worldviews", "Debates", "Evidence", "Historic texts"]}
+          cta={{ to: "/apologetics", label: "A reason for the hope", note: "Six connected fields", icon: <Scale size={22} strokeWidth={1.4} aria-hidden />, bookmark: true }}>
+          <p>Faith invites careful thought. Explore the reasons for Christian hope, read historic voices, and learn to speak with conviction and gentleness.</p>
+          <p>Six connected fields divide the ground, each with its studies, its sources and a question to begin with: the existence of God, the life and resurrection of Jesus, the text we are reading, the weight of suffering, what other traditions actually teach, and the conversations that follow.</p>
+          <p className="hf-why"><strong>Why it matters.</strong> A question left unasked rarely goes away. Here each one is met in the open: what the evidence shows, how the church has answered it before, and what is still held with humility.</p>
+        </FeatureBlock>
+        <div className="home-ap-fields">{HOME_FIELDS.map((field) => <Link key={field.to} to={field.to} className="home-ap-card" style={tint(field.color)}><span className="home-ap-card-art"><FieldMark id={field.art} /></span><span className="home-ap-card-copy"><strong>{field.title}</strong><small>{field.text}</small><em>{field.question}</em></span><ArrowRight size={16} aria-hidden /></Link>)}</div>
+        <nav className="home-topic-trail home-ap-trail" aria-label="More ways into Apologetics"><span>Or start another way</span>{[["Learning paths", "/apologetics/paths"], ["Historic texts", "/apologetics/texts"], ["Practice & conversation", "/apologetics/practice"], ["The question library", "/apologetics/questions"]].map(([name, to]) => <Link key={to} to={to}>{name}<ArrowUpRight size={12} /></Link>)}</nav>
+        <FeatureBlock reverse tone="gospels" level="h3" kicker="Across beliefs" title={<>Understand deeply. <em>Witness clearly.</em></>}
           art={<WorldviewsScene />} artTo="/apologetics/worldviews" artLabel="Explore the worldviews"
           facts={["Christianity & Islam", "Secular thought", "Buddhism", "Hinduism"]}
           cta={{ to: "/apologetics/worldviews", label: "Explore worldviews", note: "Four starting points", icon: <Globe size={22} strokeWidth={1.4} aria-hidden />, bookmark: true }}>
           <p>Start with a person, not a label. Four collections set the Christian faith beside Islam, secular thought, Buddhism and Hinduism, with each tradition’s own texts open beside Scripture: the Qur’an, early Buddhist discourses, the Bhagavad Gita, and the positive claims people make for a life without religious belief.</p>
           <p>Each one works through the questions that matter, such as who Jesus is and how we are forgiven, and lets the real differences stand clearly. They are focused introductions: ask your neighbour which texts and teachers they trust, and let them tell you what they believe.</p>
         </FeatureBlock>
-        <FeatureBlock tone="history" level="h3" kicker="The debate room" title={<>Ideas meet <em>in the open.</em></>}
+        <FeatureBlock tone="poetry" level="h3" kicker="The debate room" title={<>Ideas meet <em>in the open.</em></>}
           art={<DebateScene />} artTo="/apologetics/debates" artLabel="Enter the debate room"
           facts={["Recorded exchanges", "Transcript sources", "Questions to follow the reasoning"]}
           cta={{ to: "/apologetics/debates", label: "Enter the debate room", note: "Listen closely. Think carefully.", icon: <MessageCircle size={22} strokeWidth={1.4} aria-hidden />, bookmark: true }}>
           <p>Great questions deserve a careful hearing. The debate room gathers recorded exchanges between Christian thinkers and their critics, among them “Does God exist?”, “Hoax or history?” and “The God Delusion debate”, each with its sources and questions that help you follow the reasoning.</p>
           <p>Watch a claim take shape, hear the strongest challenge to it, and slow down enough to tell a persuasive performance from a sound argument.</p>
         </FeatureBlock>
-      </div>
+      </section>
     </div>
     </div></div>
 
