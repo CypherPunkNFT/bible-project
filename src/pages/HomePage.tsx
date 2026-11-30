@@ -32,7 +32,7 @@ import { useCatalog } from "@/lib/catalog";
 import { lastReadPath } from "@/lib/last-read";
 import { formatNumber } from "@/lib/site-format";
 import { useMediaQuery } from "@/lib/useMediaQuery";
-import { ArrowRight, ArrowUpRight, BookMarked, BookOpen, GitBranch, Globe, Headphones, Landmark, LayoutGrid, LifeBuoy, Map, MessageCircle, NotebookPen, Scale, Telescope, Users } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookMarked, BookOpen, GitBranch, Globe, Headphones, Landmark, LayoutGrid, LifeBuoy, Map, MessageCircle, NotebookPen, Scale, Signpost, Telescope, Users } from "lucide-react";
 import { useContext, useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent as ReactMouseEvent, type ReactNode, type PointerEvent as ReactPointerEvent } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import "./home/home-mockup.css";
@@ -285,7 +285,8 @@ export default function HomePage({ phoneLayout = "e" }: { phoneLayout?: string }
       <section className="home-section" aria-label="Resources preview" style={tint("resource-life")}>
         <FeatureBlock kicker={<><span>04</span>Resources</>} title={<>Help for the road, <em>close at hand.</em></>}
           art={<LancetsScene />} artTo="/resources" artLabel="Explore the resources"
-          facts={["Learning materials", "Fellowships", "Help for life"]}>
+          facts={["Learning materials", "Fellowships", "Help for life"]}
+          cta={{ to: "/resources", label: "Explore the resources", note: "Three kinds of help", icon: <Signpost size={22} strokeWidth={1.4} aria-hidden />, bookmark: true }}>
           <p>Some help is meant to be held. Resources gathers what the site offers beyond the page: workbooks, lessons and activity pages to study with, for every reader from little ones to leaders; free national fellowships that gather believers to pray and study the word together; and help for the hardest moments of life.</p>
           <p className="hf-why"><strong>Why it matters.</strong> Scripture is meant to be lived among others. A workbook gives a group somewhere to begin, a fellowship gives it company, and in a hard season a hotline, food, pregnancy care or grief care close by can be the first step toward help.</p>
           <p><Link to="/life-events" className="underline underline-offset-4">Verses and printable cards for life's big days</Link></p>

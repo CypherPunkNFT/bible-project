@@ -2,7 +2,7 @@
 // live site. Differs from HomePage.tsx only in its first screen: four symmetrical openings on a floating pill (?v=a to d), from
 // home-openings/HomeOpenings6.tsx (owner, 2026-10-30). Part 03 (Apologetics) is copied line for line from HomePage.tsx's
 // one-section shape (approved 2026-11-27), brought across on 2026-11-29; the other mock-ups keep the old block on purpose.
-import { ArrowRight, ArrowUpRight, BookMarked, BookOpen, GitBranch, Globe, Headphones, Landmark, LayoutGrid, LifeBuoy, Map, MessageCircle, NotebookPen, Scale, Users } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookMarked, BookOpen, GitBranch, Globe, Headphones, Landmark, LayoutGrid, LifeBuoy, Map, MessageCircle, NotebookPen, Scale, Signpost, Users } from "lucide-react";
 import { useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useCatalog } from "@/lib/catalog";
@@ -269,7 +269,8 @@ export default function HomePageMockup6() {
       <section className="home-section" aria-label="Resources preview" style={tint("resource-life")}>
         <FeatureBlock kicker={<><span>04</span>Resources</>} title={<>Help for the road, <em>close at hand.</em></>}
           art={<LancetsScene />} artTo="/resources" artLabel="Explore the resources"
-          facts={["Learning materials", "Fellowships", "Help for life"]}>
+          facts={["Learning materials", "Fellowships", "Help for life"]}
+          cta={{ to: "/resources", label: "Explore the resources", note: "Three kinds of help", icon: <Signpost size={22} strokeWidth={1.4} aria-hidden />, bookmark: true }}>
           <p>Some help is meant to be held. Resources gathers what the site offers beyond the page: workbooks, lessons and activity pages to study with, for every reader from little ones to leaders; free national fellowships that gather believers to pray and study the word together; and help for the hardest moments of life.</p>
           <p className="hf-why"><strong>Why it matters.</strong> Scripture is meant to be lived among others. A workbook gives a group somewhere to begin, a fellowship gives it company, and in a hard season a hotline, food, pregnancy care or grief care close by can be the first step toward help.</p>
         </FeatureBlock>
