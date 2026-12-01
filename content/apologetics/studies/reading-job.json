@@ -1,0 +1,247 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "reading-job",
+  "order": 86,
+  "publication": "published",
+  "content": {
+    "title": "Reading Job",
+    "topic": "doubt",
+    "summary": "What the book of Job teaches about suffering, and what it does not, read with Pope Gregory the Great's sixth-century commentary.",
+    "format": "reading",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Job is the Bible's longest treatment of innocent suffering. In the opening chapters, a blameless man loses his children, his wealth and his health; most of the book is his argument with three friends who insist he must have sinned; at the end God answers him out of the whirlwind. Job never learns why he suffered. Gregory the Great, bishop of Rome from 590 to 604, wrote the longest early commentary on the book, the Morals on Job. His reading is often allegorical and is that of a Catholic bishop, but on several points he reads the plain text well, and on one he arguably does not.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "gregory-moralia",
+          "locator": "Preface"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Job 1:1"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Job 38:1"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "story",
+        "text": "In the opening chapters, God allows the adversary to test Job, first through his goods and children, then through his body. Job worships and does not charge God with wrong. Then he sits with his friends for seven days, and in chapter 3 curses the day he was born. The friends' speeches rest on one rule: God blesses the righteous and punishes the wicked, so great suffering means great sin. Job insists that he is innocent and demands a hearing. At the end God says to Eliphaz that the friends have not spoken accurately about him, as his servant Job has.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Job 1:20-22"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 2:10"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 3:1-3"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 4:7-8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 42:7"
+          }
+        ],
+        "title": "The opening and the friends"
+      },
+      {
+        "id": "whirlwind",
+        "text": "God's speeches do not explain the test of the opening chapters, of which Job knows nothing. They ask Job where he was when the earth was founded, and lead him through the wild creatures that God feeds and rules without human help. Job answers that he spoke of things too wonderful for him, and that now his eye has seen God. His fortunes are restored; the book does not claim that restoration always follows suffering in this life.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Job 38:4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 38:39-41"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 42:1-6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 42:10-17"
+          }
+        ],
+        "title": "The whirlwind"
+      }
+    ],
+    "extracts": [
+      {
+        "id": "fragrance",
+        "source": "gregory-moralia",
+        "locator": "Preface, §6, pp. 18–19",
+        "edition": "Morals on the Book of Job, vol. I (Oxford: John Henry Parker, 1844; Internet Archive moralsonbookofjo01greguoft)",
+        "translator": "members of the English Church (the Oxford Library of the Fathers; the translator is not named)",
+        "text": "This man then, with all the surpassing powers whereby he was sustained, was known to his own conscience and to God; but had he not been stricken he would never have been the least known to us. For his virtue had its exercise indeed even in peaceful times, but it was by strokes that the report of his virtue was stirred up to fragrance: and he, who in repose kept within himself all that he was, when disturbed did scatter abroad the odour of his fortitude, for all to know. For as unguents, unless they be stirred, are never smelt far off, and as aromatic scents spread not their fragrance except they be burned, so the Saints in their tribulations make known all the sweetness that they have of their virtues.",
+        "note": {
+          "id": "fragrance-note",
+          "text": "Gregory's first point is one Scripture makes too: Job's faith became known to others through his suffering, and his story has strengthened sufferers ever since. James holds him up as the example of endurance. Gregory does not say that this was the reason Job suffered; the book itself never tells Job the reason.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "James 5:10-11"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Peter 1:6-7"
+            }
+          ]
+        }
+      },
+      {
+        "id": "loan",
+        "source": "gregory-moralia",
+        "locator": "Book II, §31, pp. 89–90",
+        "edition": "Morals on the Book of Job, vol. I (Oxford: John Henry Parker, 1844; Internet Archive moralsonbookofjo01greguoft)",
+        "translator": "members of the English Church (the Oxford Library of the Fathers; the translator is not named)",
+        "text": "For perchance it would have been a thing to grieve for, if what his Creator had given him, his enemy had taken from him: but when no other hath taken it away, saving He Who Himself gave it, He hath only recalled what was His own, and hath not taken away what was ours. For if we have from Him all that we make use of in our present life, what cause for grief that by His own decree we are made to surrender, of Whose bounty we have a loan?",
+        "note": {
+          "id": "loan-note",
+          "text": "On Job 1:21, Gregory notices that Job does not say the devil took his goods, but the Lord, though the adversary did the harm: Job looks past the means to God's rule over them. That fits the Baptist confession of a God who is sovereign over all things. Readers should not take from it that grief is wrong; Job tore his robe and shaved his head before he worshipped.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Job 1:20-21"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article II"
+            }
+          ]
+        }
+      },
+      {
+        "id": "eternal",
+        "source": "gregory-moralia",
+        "locator": "Book III, §41, pp. 159–160",
+        "edition": "Morals on the Book of Job, vol. I (Oxford: John Henry Parker, 1844; Internet Archive moralsonbookofjo01greguoft)",
+        "translator": "members of the English Church (the Oxford Library of the Fathers; the translator is not named)",
+        "text": "If we are bent upon eternal blessings, what wonder if we meet with temporal evils? Now these blessings Paul had his eye fixed on with earnest interest, when he submitted with a composed mind to the ills that fell upon him.",
+        "note": {
+          "id": "eternal-note",
+          "text": "On Job 2:10, Gregory reads Job's answer to his wife in the light of Paul's: present sufferings are not worth comparing with the glory to come. The New Testament does read suffering this way. Gregory's surrounding comments on Job's wife, whom he treats as a figure of carnal minds, are allegory that the text does not require.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Job 2:9-10"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 8:18"
+            }
+          ]
+        }
+      },
+      {
+        "id": "curse",
+        "source": "gregory-moralia",
+        "locator": "Book IV, §1, pp. 183–184",
+        "edition": "Morals on the Book of Job, vol. I (Oxford: John Henry Parker, 1844; Internet Archive moralsonbookofjo01greguoft)",
+        "translator": "members of the English Church (the Oxford Library of the Fathers; the translator is not named)",
+        "text": "It is, then, too great an inconsistency to imagine that it was from impatience that he broke out into a voice of cursing, no man setting him on, no man driving him thereto, when we know that amidst the loss of all his goods, and the death of his children, amidst bodily afflictions, the evil counsels of his wife, he only gave great acknowledgments to his Creator with a humble mind.",
+        "note": {
+          "id": "curse-note",
+          "text": "Here Gregory and the plain text part company. Wanting to protect Job's holiness, Gregory argues that his curse on his birthday in chapter 3 cannot be real anguish, and reads it as a just and figurative curse. Most readers today, Baptists among them, take chapter 3 as what it looks like: a believer's raw lament, which God later says was nearer the truth than the friends' tidy theology. Scripture leaves room for that kind of prayer.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Job 3:1-11"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Job 42:7"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Psalms 88:1-18"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "What Job teaches, and what it does not. It teaches that suffering is not always punishment, that God is sovereign and good when no reason is given, and that honest lament is not sin. It does not tell sufferers why they suffer, and it gives no promise that every loss will be repaid in this life. Gregory's Morals runs to thirty-five books; these four extracts are from the first volume of the English translation.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Job 42:7"
+        },
+        {
+          "kind": "source",
+          "source": "gregory-moralia",
+          "locator": "Preface"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "prompt",
+      "text": "Read Job 42:1-6. What did Job receive from God, if not an explanation?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Job 42:1-6"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Job 1:1-2:13",
+        "note": "The test"
+      },
+      {
+        "reference": "Job 38:1-41",
+        "note": "God answers from the whirlwind"
+      },
+      {
+        "reference": "Job 42:1-17",
+        "note": "Job's reply and restoration"
+      }
+    ],
+    "related": [
+      "suffering",
+      "problem-of-evil",
+      "providence-views",
+      "ivan-karamazov",
+      "scripture"
+    ],
+    "keywords": [
+      "Job",
+      "Gregory the Great",
+      "Moralia",
+      "suffering",
+      "lament",
+      "whirlwind",
+      "retribution"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'Reading Job', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "0901e099a411ed6ffef22d1c3120ce6fab32542c22eac7ebfabd60bef28b1530",
+      "basisHash": "3e7e8288ab14928911fba184e9893f328aa90a81ed8d233553c491fadf2829ac"
+    }
+  ]
+}

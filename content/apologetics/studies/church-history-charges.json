@@ -1,0 +1,375 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "church-history-charges",
+  "order": 80,
+  "publication": "published",
+  "content": {
+    "title": "Crusades, Inquisition, witch trials: what is true",
+    "topic": "doubt",
+    "summary": "The charges against Christian history, the historians' corrections, and the Christian critics of Christian cruelty, side by side.",
+    "format": "debate-guide",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Christians did terrible things: holy wars, burnings for heresy, trials of supposed witches, the conquest of the Americas and slavery defended from pulpits. Popular retellings often inflate the numbers and strip away the context, and historians have corrected them. Both of those statements are true. This article sets out three ways of reading the record: as proof that religion breeds violence, as a history exaggerated by its enemies, and as real sins judged by Christ's own standard. It does not use the history as a weapon in either direction.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "hitchens-god-not-great",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "hart-atheist-delusions",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "holland-dominion",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article XVII"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "What careful historians on all sides accept. The First Crusade was preached by Pope Urban II at Clermont in 1095 and ended with the capture of Jerusalem in 1099, with a massacre of its inhabitants. The Spanish Inquisition, founded in 1478 and abolished in 1834, tried many thousands and sent a few thousand to their deaths over three and a half centuries, far fewer than legend claims but each one a person killed for belief. The European witch trials, mostly between about 1450 and 1750, ended in tens of thousands of executions, by secular and church courts in Catholic and Protestant lands alike. Christians also led protests against such cruelty from within. Baptists, whose forebears in conviction were themselves imprisoned and killed by state churches, confess that God alone is Lord of the conscience and that the church should not resort to the civil power to carry on its work (Baptist Faith and Message, article XVII).",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "kamen-spanish-inquisition",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "levack-witch-hunt",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "stark-gods-battalions",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article XVII"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "charge",
+        "label": "The record shows that religion breeds cruelty",
+        "heldBy": [
+          "Christopher Hitchens (God Is Not Great, 2007)",
+          "the 'new atheist' writers of the 2000s"
+        ],
+        "texts": [
+          {
+            "reference": "Luke 14:23",
+            "note": "'Compel them to come in', used by Augustine in the early fifth century to justify coercing dissenters"
+          },
+          {
+            "reference": "Deuteronomy 13:6-10",
+            "note": "Old Testament penalties cited by later persecutors"
+          }
+        ],
+        "case": {
+          "id": "charge-case",
+          "text": "On this reading, crusade, inquisition and witch-hunt are not accidents but what happens when people believe they hold absolute truth from God. Religious certainty licenses cruelty, sacred texts supply the warrants, and churches have used state power whenever they had it. Hitchens argued that religion poisons everything it touches, and offered these episodes as evidence; he set religious violence alongside the courage of secular critics who opposed it.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "hitchens-god-not-great",
+              "locator": "whole work"
+            }
+          ]
+        },
+        "reply": {
+          "id": "charge-reply",
+          "text": "Critics of this reading answer that it needs a comparison it seldom makes: the twentieth century's officially atheist regimes killed on a scale the Inquisition never approached, so certainty and power, not belief in God as such, seem to be the danger. They add that Jesus forbade his followers to spread his kingdom by the sword, so the persecutors acted against their founder's words, not in line with them.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "hart-atheist-delusions",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 26:52"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 18:36"
+            }
+          ]
+        }
+      },
+      {
+        "id": "corrected",
+        "label": "The charges are exaggerated and lack context",
+        "heldBy": [
+          "Rodney Stark (God's Battalions, 2009)",
+          "David Bentley Hart (Atheist Delusions, 2009)"
+        ],
+        "texts": [
+          {
+            "reference": "Proverbs 18:17",
+            "note": "The first to state his case seems right until another examines him"
+          },
+          {
+            "reference": "Exodus 23:1",
+            "note": "Do not spread a false report"
+          }
+        ],
+        "case": {
+          "id": "corrected-case",
+          "text": "Historians have revised many popular claims. Stark argues that the Crusades answered four centuries of Muslim conquest of once-Christian lands and were not unprovoked colonial aggression. Kamen's history of the Spanish Inquisition, drawn from its own records, shows far fewer executions than legend, and secular courts of the time were often harsher. Levack shows that most witch trials were run by local and secular courts, and that they declined where central churches and courts demanded proof. Hart argues that much of the popular picture of a cruel, backward Christian past comes from later polemic. Some of it was polemic from the start: the 1689 English translation of Las Casas's account of Spanish cruelty was titled 'Popery Truly Display'd in its Bloody Colours', a Protestant weapon against Catholics.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "stark-gods-battalions",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "hart-atheist-delusions",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "kamen-spanish-inquisition",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "levack-witch-hunt",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "las-casas-destruction",
+              "locator": "title page (London, 1689)"
+            }
+          ]
+        },
+        "reply": {
+          "id": "corrected-reply",
+          "text": "Critics answer that context explains but does not excuse: the massacre at Jerusalem in 1099, the burning of heretics and the conquest of the Americas were real, and some revisionist accounts, Stark's among them, are disputed by specialists. Lowering a number does not make the remaining deaths acceptable, and an argument that sounds like defending the Inquisition persuades no one who has been hurt by a church.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "kamen-spanish-inquisition",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "las-casas-destruction",
+              "locator": "Preface and 'Of the Island Hispaniola'"
+            }
+          ]
+        }
+      },
+      {
+        "id": "judged",
+        "label": "Real sins, judged by Christ's own standard",
+        "heldBy": [
+          "Bartolomé de las Casas (A Brief Account of the Destruction of the Indies, 1552)",
+          "Frederick Douglass (Narrative, 1845, Appendix)",
+          "Tom Holland (Dominion, 2019)"
+        ],
+        "texts": [
+          {
+            "reference": "Matthew 5:43-45",
+            "note": "Love your enemies"
+          },
+          {
+            "reference": "Romans 12:17-21",
+            "note": "Do not repay evil for evil"
+          },
+          {
+            "reference": "Matthew 25:40",
+            "note": "The least of these"
+          }
+        ],
+        "case": {
+          "id": "judged-case",
+          "text": "On this reading the crimes were real, and the standard that condemns them is Christ's. Many of the sharpest critics of Christian cruelty were Christians using his words: Las Casas, a Dominican friar and bishop who had seen the conquest, crossed to Spain to accuse the conquerors before the emperor, which led to the reforms of 1542; Douglass condemned the slaveholders' religion in the name of the Christianity of Christ. Tom Holland, writing as a non-believer, argues that the modern conviction that victims matter more than conquerors itself descends from the crucified Christ, so that the West judges the Church by a measure the Church gave it. Repentance, not denial or excuse, is the fitting response.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "las-casas-destruction",
+              "locator": "Preface"
+            },
+            {
+              "kind": "source",
+              "source": "douglass-narrative",
+              "locator": "Appendix, pp. 118–119"
+            },
+            {
+              "kind": "source",
+              "source": "holland-dominion",
+              "locator": "whole work"
+            }
+          ]
+        },
+        "reply": {
+          "id": "judged-reply",
+          "text": "Critics answer that the Christian protesters were often a minority, while the churches of their day sided with power, and that moral progress also owes much to the Enlightenment and to people outside the churches. Some add that claiming the critics for Christianity takes credit for reforms Christians resisted. Defenders reply that this is partly right, and that the point is not to take credit but to show where the standard came from.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "hitchens-god-not-great",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "holland-dominion",
+              "locator": "whole work"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "cases",
+        "text": "The Crusades. Urban II's call of 1095 promised penitents remission of penance for armed pilgrimage to free the eastern Christians and Jerusalem. On the way, in 1096, crusading bands massacred Jewish communities in the Rhineland towns, though some bishops tried to shelter them; at Jerusalem in 1099 the crusaders killed many of the city's Muslim and Jewish inhabitants. In 1204 the Fourth Crusade, against the pope's orders, sacked Constantinople, a Christian city. The Inquisition. The Spanish Inquisition was a tribunal of the crown, aimed first at converted Jews suspected of keeping their old faith. Kamen's study of its records puts the deaths in the low thousands over its whole history, most of them in its first fifty years; far more people were fined, shamed or imprisoned, and the fear it spread lasted for generations. The witch trials. Levack shows that the trials clustered in the century after about 1560, were most intense in the fragmented lands of the Holy Roman Empire, and fell hardest on poor and elderly women. Learned belief that witches made pacts with the devil, torture to obtain confessions, and local panic drove them more than any single church.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "stark-gods-battalions",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "kamen-spanish-inquisition",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "levack-witch-hunt",
+            "locator": "whole work"
+          }
+        ],
+        "title": "The cases in brief"
+      },
+      {
+        "id": "answering",
+        "text": "A friend who says that Christianity has a bloody history is usually right about the events and is often asking whether the faith itself is to blame. It helps to agree first about what happened, to correct an inflated figure only when it matters, and to name the standard that judges it: Jesus told Peter to put away his sword and prayed for those who crucified him. The question underneath is whether his followers can be trusted. The honest answer is that some of them could not, that the church has repented in public of some of these sins, and that Christ himself is not on trial for disobeying his own commands.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 26:52"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 23:34"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Peter 3:15-16"
+          }
+        ],
+        "title": "When a friend raises it"
+      },
+      {
+        "id": "baptist-memory",
+        "text": "Baptists have particular reasons to remember this history honestly. In the sixteenth and seventeenth centuries those who held believer's baptism and a free church were persecuted by Catholic and Protestant states alike, and the conviction that no government may coerce faith became a Baptist mark. Yet the same Baptists in the American South later defended slavery. A tradition can be right about one injustice and blind to another. That is why this site tells the Southern Baptist record in its own article.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article XVII"
+          },
+          {
+            "kind": "source",
+            "source": "sbts-slavery-report-2018",
+            "locator": "news release, 12 December 2018"
+          }
+        ],
+        "title": "A Baptist memory"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article summarises the historians cited; it is not a history of any of these episodes, and the figures given are rounded from their estimates. It sets out readings of the record rather than ruling between them, though it says plainly that the crimes were crimes.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "kamen-spanish-inquisition",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "levack-witch-hunt",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "When you hear these charges, is your first instinct to defend or to listen? What would it take to do both honestly?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "James 1:19"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Proverbs 18:17"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Matthew 26:51-53",
+        "note": "Put your sword back"
+      },
+      {
+        "reference": "John 18:36",
+        "note": "My kingdom is not of this world"
+      },
+      {
+        "reference": "Romans 12:17-21",
+        "note": "Overcome evil with good"
+      }
+    ],
+    "related": [
+      "church-harm",
+      "sbc-slavery-abuse",
+      "problem-of-evil",
+      "secular"
+    ],
+    "keywords": [
+      "Crusades",
+      "Inquisition",
+      "witch trials",
+      "Las Casas",
+      "religious liberty",
+      "Hitchens",
+      "history"
+    ],
+    "debates": [
+      "craig-hitchens"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'Crusades, Inquisition, witch trials: what is true', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "8d964712e4d296a5e8a00766523e883fa78fd9cd8bed7f605d51f7b3eccf02d0",
+      "basisHash": "65e46b150a154d137b70b9da5b2b0a7691de0fa674628865bcf619e4deb37a9c"
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "unanswered-prayer",
+  "order": 89,
+  "publication": "published",
+  "content": {
+    "title": "When prayer seems unanswered",
+    "topic": "doubt",
+    "summary": "Plain answers to the questions people ask when they have prayed and nothing seems to happen.",
+    "format": "faq",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Every Christian who prays long enough meets prayers that seem to go unanswered: a healing that did not come, a child who did not return, a door that stayed shut. Scripture does not hide this. Jesus himself prayed in Gethsemane that the cup might pass from him, and it did not. The questions below are the ones people most often ask, answered from Scripture, with help from Andrew Murray's classic With Christ in the School of Prayer.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Luke 22:42"
+        },
+        {
+          "kind": "source",
+          "source": "murray-school-of-prayer",
+          "locator": "Twenty-Eighth Lesson"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "hear",
+        "question": "Does God hear every prayer?",
+        "text": "Scripture says that the eyes of the Lord are on the righteous and his ears are open to their cry, and that if we ask anything according to his will, he hears us. Hearing is not the same as granting. A good father hears every request of his child and does not grant every one.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Psalms 34:15"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 5:14-15"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 7:9-11"
+          }
+        ]
+      },
+      {
+        "id": "why-not",
+        "question": "Why doesn't God give me what I ask for?",
+        "text": "Scripture gives several reasons, and it is rarely possible to know which applies. Some requests are not according to God's will. Some are asked with wrong motives. Sometimes God gives something better than what was asked: Paul asked three times for his thorn to be removed and was told instead that God's grace was sufficient and his power made perfect in weakness. And sometimes the answer is not yet. What Scripture does not allow is the assumption that an unanswered prayer always means hidden sin; Job's friends made that mistake.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "1 John 5:14"
+          },
+          {
+            "kind": "scripture",
+            "reference": "James 4:3"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 12:7-10"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 42:7"
+          }
+        ]
+      },
+      {
+        "id": "faith",
+        "question": "Is it because my faith is too weak?",
+        "text": "Not necessarily. Jesus' own prayer in Gethsemane was not granted, and no one had stronger faith. Andrew Murray, who taught bold and believing prayer, devoted a lesson to that prayer, arguing that the surrender of 'not what I will' is not a lack of faith but its deepest form. Paul left Trophimus sick at Miletus. A weak faith in a strong Saviour is still heard.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Mark 14:36"
+          },
+          {
+            "kind": "source",
+            "source": "murray-school-of-prayer",
+            "locator": "Twenty-Eighth Lesson"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Timothy 4:20"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 9:24"
+          }
+        ],
+        "study": "doubt-not-unbelief"
+      },
+      {
+        "id": "whatever",
+        "question": "Didn't Jesus promise to give whatever we ask in his name?",
+        "text": "He did, and the promise is real. But praying in Jesus' name is not a formula that works on its own; it means asking as his followers, for what fits his character and purposes. The same John who records the promise also writes that we are heard when we ask according to God's will. Murray says the promise belongs to those who abide in Christ and whose wishes are shaped by his words.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "John 14:13-14"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 15:7"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 5:14-15"
+          },
+          {
+            "kind": "source",
+            "source": "murray-school-of-prayer",
+            "locator": "Twenty-First and Twenty-Fourth Lessons"
+          }
+        ]
+      },
+      {
+        "id": "keep-asking",
+        "question": "Should I keep asking for the same thing?",
+        "text": "Jesus told the parable of the persistent widow so that his disciples would always pray and not lose heart. Murray calls the need for persevering prayer one of the great mysteries of prayer, and urges believers not to stop merely because the answer is delayed. There may also come a time, as for Paul with his thorn, when God's answer becomes clear and the prayer changes from asking for removal to asking for grace.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Luke 18:1-8"
+          },
+          {
+            "kind": "source",
+            "source": "murray-school-of-prayer",
+            "locator": "Sixteenth Lesson"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 12:8-9"
+          }
+        ]
+      },
+      {
+        "id": "healing",
+        "question": "Why wasn't my loved one healed when we prayed?",
+        "text": "This may be the hardest question of all, and there is no answer that takes away the grief. James tells the church to pray for the sick, and God does heal. But in the New Testament, too, people stayed sick and people died: Epaphroditus nearly died, Timothy had frequent illnesses, and every person Jesus healed or raised later died. A death after prayer is not proof that anyone failed. Christians grieve, but not as those who have no hope.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "James 5:14-15"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Philippians 2:25-27"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Timothy 5:23"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Thessalonians 4:13-14"
+          }
+        ],
+        "study": "suffering"
+      },
+      {
+        "id": "sovereign",
+        "question": "If God has already decided what will happen, does prayer change anything?",
+        "text": "Baptists answer this in two ways. Those in the Reformed tradition hold that God ordains the means as well as the ends, so that prayer is one of the means by which he brings about what he has purposed. Others hold that God freely responds to the prayers of free people, so that prayer truly changes what happens. Both pray, and both take seriously James's statement that the prayer of a righteous man has great power.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "James 5:16-18"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ezekiel 22:30"
+          },
+          {
+            "kind": "source",
+            "source": "abstract-of-principles",
+            "locator": "Article IV"
+          }
+        ],
+        "study": "providence-views"
+      },
+      {
+        "id": "silence",
+        "question": "What if God is just silent?",
+        "text": "Silence is one of the oldest experiences of prayer. The psalmist asked how long God would hide his face; Jesus on the cross prayed the words of a psalm that begins 'My God, my God, why have You forsaken Me?' The Psalms of lament are prayers for exactly this time, and they are in the Bible so that we can pray them.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Psalms 13:1-6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalms 22:1-2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 27:46"
+          }
+        ],
+        "study": "hiddenness"
+      },
+      {
+        "id": "what-to-ask",
+        "question": "What should I pray when I don't know what to ask?",
+        "text": "Paul says that the Spirit helps us in our weakness, interceding for us when we do not know how to pray as we should. The Lord's Prayer gives a shape for every prayer, beginning with God's name, kingdom and will. And the Psalms give words for every state of the soul.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:26-27"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 6:9-13"
+          }
+        ]
+      },
+      {
+        "id": "friend",
+        "question": "How can I help a friend whose prayers seem unanswered?",
+        "text": "Sit with them before you speak. Do not offer formulas, or suggest they lacked faith or are being punished; that was the error of Job's friends. Weep with those who weep, pray with them, keep praying for them when they cannot, and stay near.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Job 2:11-13"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 12:15"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Galatians 6:2"
+          }
+        ]
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "These answers are general. They cannot say why a particular prayer was not granted, which God has not told us, and they are no substitute for a pastor who knows you.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Deuteronomy 29:29"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Luke 22:39-46",
+        "note": "Not my will, but yours"
+      },
+      {
+        "reference": "2 Corinthians 12:7-10",
+        "note": "My grace is sufficient for you"
+      },
+      {
+        "reference": "Luke 18:1-8",
+        "note": "Always pray and do not lose heart"
+      }
+    ],
+    "related": [
+      "hiddenness",
+      "providence-views",
+      "doubt-not-unbelief",
+      "faith-and-depression",
+      "hiddenness-argument",
+      "religious-experience"
+    ],
+    "keywords": [
+      "prayer",
+      "unanswered prayer",
+      "healing",
+      "silence",
+      "Murray",
+      "persistence",
+      "God's will"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'When prayer seems unanswered', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "4fb580e89e0e2b840a66fdb53e6de8fd8c84aa1b86c03c05cfef75c4d88682a7",
+      "basisHash": "d25805a11abf83c56c7d46e14ead0ed9aca3d0b5f08757c193addfb6b37d024f"
+    }
+  ]
+}

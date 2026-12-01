@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "augustine-enchiridion",
+  "order": 427,
+  "publication": "published",
+  "content": {
+    "title": "The Enchiridion (Handbook on Faith, Hope and Love)",
+    "author": "Augustine of Hippo · Nicene and Post-Nicene Fathers, first series vol. 3 (1887), tr. J. F. Shaw",
+    "kind": "Historical text",
+    "url": "https://ccel.org/ccel/schaff/npnf103",
+    "role": "Historic Christian witness",
+    "note": "Augustine's short handbook of the faith, written about 421. Chapters 10-15 give his most compact account of evil as the absence of good. Public domain: may be quoted, with the translator named and an exact locator.",
+    "read": "Held in this project's corpus: CCEL's text export sources/library/source-patristic-ccel/npnf103.txt. 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0): chapters 10-15 read for augustine-on-evil and problem-of-evil.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Nicene and Post-Nicene Fathers, first series, vol. 3 (1887), tr. J. F. Shaw",
+      "basis": "Printed in 1887: public domain in the US and worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new source record, 'The Enchiridion (Handbook on Faith, Hope and Love)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "87ccaba0e4e676fa07690b4ee08faa247156f96774834d2ba03c2d5d344b9d73",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

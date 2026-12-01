@@ -12,8 +12,12 @@
     "url": "https://www.gutenberg.org/ebooks/53346",
     "role": "Historic Christian witness",
     "note": "The bishop's reply to the deists: the difficulties they find in revealed religion are found also in the natural order they accept. For probability, analogy and the limits of objection. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Held in this project's corpus: Project Gutenberg #53346 (Malcolm's edition), sources/library/bulk/gutenberg/53346.txt. Not yet read for any article.",
-    "checked": "corpus"
+    "read": "Held in this project's corpus: Project Gutenberg #53346 (Malcolm's edition), sources/library/bulk/gutenberg/53346.txt. Not yet read for any article. 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0): the held copy is Howard Malcom's edition (seventeenth edition, Philadelphia: J. B. Lippincott, 1873); Malcom was president of the Baptist-founded University at Lewisburg. Part II, chapter VI ('The Want of Universality in Revelation; and the Supposed Deficiency in the Proof of It', from p. 247) read for hiddenness-argument; described, not quoted.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "The Analogy of Religion, ed. Howard Malcom, seventeenth edition (Philadelphia: J. B. Lippincott, 1873; Project Gutenberg ebook 53346)",
+      "basis": "Butler died in 1752 and this edition was printed in 1873: public domain in the US and worldwide."
+    }
   },
   "reviews": [
     {
@@ -23,6 +27,15 @@
       "note": "AI-assisted register review of the record itself; no claim drawn from the source has been checked, and no article cites it yet. Not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "006525d9bdee15b2e74296db436d7de80259ac965084a1b4c0b960a5753f9995",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): a step-10 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "5b75e484301a6052f1e8ef5443b839b04fe55a90a7b36aadde4640600b982d00",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

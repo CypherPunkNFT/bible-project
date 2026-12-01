@@ -1,0 +1,242 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "animal-suffering",
+  "order": 84,
+  "publication": "published",
+  "content": {
+    "title": "Why do animals suffer?",
+    "topic": "doubt",
+    "summary": "Pain in the animal world is older and wider than human sin. The main Christian answers, and where Baptists differ.",
+    "format": "short-answer",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Animals suffer, and on any reading of the fossil record they suffered long before there were humans to sin. In 1860 Charles Darwin wrote to a friend that he could not persuade himself that a good God would have designed wasps that lay their eggs inside living caterpillars. Christians have given several answers, none complete; Michael Murray's study weighs them. Scripture insists that God cares for animals, and promises that creation itself will be set free.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "murray-nature-red",
+          "locator": "whole work"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Psalms 104:21"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Romans 8:21"
+        }
+      ]
+    },
+    "reasoning": [
+      {
+        "id": "reason-1",
+        "text": "God cares for animals. He feeds the young lions and the ravens, no sparrow falls without him, and he spared Nineveh partly for the sake of its cattle. Cruelty to animals is condemned, not shrugged off.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Psalms 104:21"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalms 147:9"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 10:29"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Jonah 4:11"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Proverbs 12:10"
+          }
+        ]
+      },
+      {
+        "id": "reason-2",
+        "text": "Creation is not yet what it will be. Paul says it was subjected to futility and groans as in childbirth, waiting to be set free; Isaiah sees the wolf living with the lamb. The Christian hope is for creation's renewal, not only for human souls.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:19-22"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 11:6-9"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Revelation 21:1-5"
+          }
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "answers",
+        "text": "Christians who have written on the question give answers of four kinds, and often combine them. Some argue that many animals may lack the inner awareness that makes pain suffering, though most now think the higher animals feel pain much as we do. Some trace animal death to the fall: young-earth Baptists hold that the world was created without death and that it entered through Adam's sin; C. S. Lewis, who accepted an old earth, speculated about an earlier fall of angelic powers that corrupted nature. Some argue that a world of stable natural laws, in which creatures can act and learn, must allow for pain and predation. And some stress redemption: God will not waste the creation he made.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "murray-nature-red",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "lewis-problem-of-pain",
+            "locator": "ch. 9, 'Animal Pain'"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Genesis 1:30"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 5:12"
+          }
+        ],
+        "title": "The main answers"
+      },
+      {
+        "id": "baptists",
+        "text": "The Baptist Faith and Message confesses that God created the world and that humans are his special creation; it does not settle the age of the earth. Baptists who hold a young earth read animal death as a result of the fall; those who hold an old earth must give another account of predation before humans. Both read the same Bible in good faith, and both confess that God called his finished work very good and will one day make all things new.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article III"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Genesis 1:31"
+          }
+        ],
+        "title": "Where Baptists differ"
+      }
+    ],
+    "conclusion": {
+      "id": "conclusion",
+      "text": "No single answer explains all animal suffering, and Christians should not pretend one does. What Scripture gives is a God who sees each creature, a creation that groans, and a promise that it will be set free.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Romans 8:21"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Matthew 10:29"
+        }
+      ]
+    },
+    "objection": "Predators and parasites lived and died for hundreds of millions of years before humans existed. The fall cannot explain that.",
+    "reply": {
+      "id": "reply",
+      "text": "That is why Christians who accept an old earth give other answers, such as the value of a law-governed world or a corruption of creation older than humanity, while young-earth Christians read the evidence differently. Either way, the objection shows that a simple answer fails; it does not show that God is not good.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "murray-nature-red",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "lewis-problem-of-pain",
+          "locator": "ch. 9, 'Animal Pain'"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "no-soul-making",
+        "heldBy": [
+          "critics of the 'soul-making' answer to evil"
+        ],
+        "objection": "Human suffering may build character, but a deer burning in a forest fire learns nothing. Answers that work for humans do not work for animals.",
+        "reply": {
+          "id": "no-soul-making-reply",
+          "text": "That is fair, and it is why the answers for animals differ from the answers for people. Christians do not claim that every pain has a purpose the sufferer can see. They claim that God's purposes reach further than our sight, and that the renewal of creation will answer what our explanations cannot.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Job 38:39-41"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Job 39:26-30"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 8:19-22"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This short answer summarises Murray's survey and Lewis's speculation; it does not decide the age of the earth, which Baptists hold differently, or say whether animals will be raised, which Scripture does not say.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "murray-nature-red",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Is your question about why God would make a world like this, or whether he cares about the creatures in it?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Psalms 145:9"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Psalms 104:10-30",
+        "note": "The creatures look to you"
+      },
+      {
+        "reference": "Romans 8:18-23",
+        "note": "Creation groans"
+      },
+      {
+        "reference": "Isaiah 11:6-9",
+        "note": "The wolf will live with the lamb"
+      }
+    ],
+    "related": [
+      "natural-evil",
+      "problem-of-evil",
+      "suffering",
+      "creation-views"
+    ],
+    "keywords": [
+      "animals",
+      "animal pain",
+      "predation",
+      "Darwin",
+      "creation",
+      "fall",
+      "Murray"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'Why do animals suffer?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "dc5381c78360a9609f633215f49c32b3abae33ebb0e65c3cc47173b22ec9c4c1",
+      "basisHash": "a9fd74e698f57d464077cf94c6579d6433602f55a016cf8d22d2c5d0ffe58ee3"
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "natural-evil",
+  "order": 78,
+  "publication": "published",
+  "content": {
+    "title": "Earthquakes, disease, tsunamis",
+    "topic": "doubt",
+    "summary": "Suffering no one chose: the strongest objections from natural evil, each with its reply.",
+    "format": "objections",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Natural evil is suffering that no human being chose: earthquakes, floods, disease, the fawn burning in a forest fire. It is harder to answer than moral evil, because the reply from human freedom does not reach it directly. Scripture does not trace each disaster to a particular sin; it says the creation was subjected to futility in hope, groans as in childbirth, and will be set free. Christians reply that a stable, law-governed world is a condition of free and responsible life, that our inability to see God's reasons is not proof he has none, and that God's answer to suffering is finally the cross and the new creation. The strongest objections deserve their own answers.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Romans 8:18-23"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Luke 13:1-5"
+        },
+        {
+          "kind": "source",
+          "source": "lewis-problem-of-pain",
+          "locator": "ch. 2"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "four-circumstances",
+        "heldBy": [
+          "David Hume (Dialogues Concerning Natural Religion, 1779, Part XI), speaking as Philo"
+        ],
+        "objection": "Most of the world's ills come from four circumstances: animals are moved by pain as well as pleasure; the world runs by general laws that a good being could have suspended when they caused harm; nature gives its creatures barely enough to survive; and the whole machine is roughly made, with storms and floods out of all proportion. None of these looks necessary. A world with far less suffering could easily have been made.",
+        "reply": {
+          "id": "four-circumstances-reply",
+          "text": "Hume's Philo himself grants that a good God might be consistent with these circumstances on some suppositions; his claim is that they give no ground for inferring such a God. Christians reply to the circumstances themselves. A world where laws were suspended whenever harm loomed would be one where no one could predict the results of their actions, and so where no one could be responsible for them; C. S. Lewis argued that a fixed natural order is the condition of creatures sharing a common world. Whether a world with less pain but equal goods was available to God is exactly what we are in no position to judge.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "hume-dialogues",
+              "locator": "Part XI"
+            },
+            {
+              "kind": "source",
+              "source": "lewis-problem-of-pain",
+              "locator": "ch. 2"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Genesis 8:22"
+            }
+          ]
+        }
+      },
+      {
+        "id": "fawn",
+        "heldBy": [
+          "William L. Rowe (The Problem of Evil and Some Varieties of Atheism, 1979)"
+        ],
+        "objection": "A fawn is trapped in a forest fire caused by lightning, horribly burned, and lies in agony for days before it dies, seen by no one. Its suffering teaches no one, tests no one's character, and results from no one's free choice. So far as we can see, it serves no good at all, and what we can see is our best evidence about what there is.",
+        "reply": {
+          "id": "fawn-reply",
+          "text": "The reply comes in two parts. First, Stephen Wykstra pointed out that the step from 'we see no purpose' to 'there is no purpose' works only if, were there a purpose, we would expect to see it; and if God exists, we would not expect to see most of his purposes. Second, the argument shows that such suffering counts against God, not that it outweighs everything else. Someone with strong reasons to believe God exists may reasonably conclude that the fawn's suffering serves a purpose they cannot see. The essay on the problem of evil sets out both replies.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "rowe-problem-of-evil",
+              "locator": "whole article"
+            },
+            {
+              "kind": "source",
+              "source": "wykstra-humean-obstacle",
+              "locator": "whole article"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 10:29"
+            }
+          ]
+        }
+      },
+      {
+        "id": "tsunami",
+        "heldBy": [
+          "A. C. Grayling (Craig–Grayling debate, Oxford Union, 2005)",
+          "critics writing after the Indian Ocean tsunami of 26 December 2004"
+        ],
+        "objection": "The tsunami of December 2004 killed well over two hundred thousand people in a few hours, a great many of them children. No purpose could justify it. Either God could not stop it, or he chose not to; neither is the God Christians describe.",
+        "reply": {
+          "id": "tsunami-reply",
+          "text": "The site's page on the Oxford debate names the hinge: does the objection claim that God and such suffering are logically incompatible, or that such suffering makes God unlikely? If the first, it must show that God could have no reason at all, which no one has shown. If the second, it must be weighed with all the other evidence. Neither answer makes the loss small. Jesus' own reply to the news of a disaster that killed eighteen people was to deny that they were worse sinners than anyone else, and to call his hearers to repentance.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "craig-grayling",
+              "locator": "whole transcript"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 13:4-5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 12:15"
+            }
+          ]
+        }
+      },
+      {
+        "id": "before-the-fall",
+        "heldBy": [
+          "critics of fall-based answers",
+          "many scientists, given the age of the earth and the fossil record"
+        ],
+        "objection": "Christians blame natural evil on the fall of Adam. But earthquakes, disease and the death of animals were part of the world for millions of years before human beings existed. The fall cannot explain what came first.",
+        "reply": {
+          "id": "before-the-fall-reply",
+          "text": "Southern Baptists differ on the age of the earth, and the Baptist Faith and Message does not settle it, so this answer shows the views without choosing. Young-earth Baptists hold that animal death and disease entered with Adam's sin, and read the fossil record as mostly the work of the flood. Old-earth Baptists hold that the creation God called very good was not yet a finished garden everywhere, that predation and earthquakes belong to a world God made dynamic, and some add that a fall of spiritual powers preceded humanity's. All read Romans 8 as saying that the creation's bondage to decay is not permanent. The article on creation views sets out each position.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Romans 8:20-21"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Genesis 1:31"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Genesis 3:17-19"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article III"
+            },
+            {
+              "kind": "source",
+              "source": "lewis-problem-of-pain",
+              "locator": "ch. 9"
+            }
+          ]
+        }
+      },
+      {
+        "id": "judgement",
+        "heldBy": [
+          "some preachers after disasters",
+          "critics who take such sermons as the Christian answer"
+        ],
+        "objection": "If, as some preachers say, God sends disasters as judgement on wicked cities, then the people who died in them deserved it. That is monstrous.",
+        "reply": {
+          "id": "judgement-reply",
+          "text": "It would be, and Scripture forbids reading disasters that way. Job's friends insisted that suffering must be punishment, and God said they had not spoken rightly about him. Jesus denied that the Galileans killed by Pilate or the eighteen under the tower of Siloam were worse sinners than others, and he said of a man born blind that neither he nor his parents had sinned to cause it. Scripture does record particular judgements that God himself announced, but no one today has his word on why a particular disaster struck a particular place.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Job 42:7"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 13:1-5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 9:1-3"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Deuteronomy 29:29"
+            }
+          ]
+        }
+      },
+      {
+        "id": "intervene",
+        "heldBy": [
+          "a common question after disasters"
+        ],
+        "objection": "Even granting a stable world, a good God could intervene each time: deflect this earthquake, stop that cancer. He is said to work miracles, so why not more of them?",
+        "reply": {
+          "id": "intervene-reply",
+          "text": "A world in which God prevented every harm would be a world in which nothing we did could harm anyone, and so one in which nothing we did could help them either; courage, rescue, medicine and sacrifice would have no place. Christians believe God does sometimes act beyond the ordinary course of things, and pray that he will. They do not claim to know why he heals one and not another. They do hold that the present order is not the last: the creation will be set free from its bondage to decay, and death itself will be destroyed.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "lewis-problem-of-pain",
+              "locator": "ch. 2"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 12:7-10"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 15:26"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Revelation 21:4"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "These replies show that natural evil does not prove there is no God, and they offer partial reasons why a good God might permit it. They do not explain any particular disaster, and they are not offered as comfort to someone in the first days of grief, when listening and practical help come first.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Romans 12:15"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Job 2:11-13"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Romans 8:18-25",
+        "note": "The creation waits in eager expectation"
+      },
+      {
+        "reference": "Luke 13:1-5",
+        "note": "The tower of Siloam"
+      },
+      {
+        "reference": "John 9:1-7",
+        "note": "Neither this man nor his parents sinned"
+      }
+    ],
+    "related": [
+      "suffering",
+      "problem-of-evil",
+      "animal-suffering",
+      "creation-views",
+      "providence-views"
+    ],
+    "keywords": [
+      "natural evil",
+      "earthquake",
+      "tsunami",
+      "disease",
+      "Hume",
+      "Rowe",
+      "fawn",
+      "Siloam"
+    ],
+    "debates": [
+      "craig-grayling"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'Earthquakes, disease, tsunamis', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "a2382f44f61476eb67988d8b4879ffd16749aec1a2d298d4849c4d488ce92e32",
+      "basisHash": "67da2f9bf5e414326b6db736fc4ac9c3f769353a18c2765b95940a5b39706f8c"
+    }
+  ]
+}

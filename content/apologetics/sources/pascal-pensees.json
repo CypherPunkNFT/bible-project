@@ -12,7 +12,7 @@
     "url": "https://www.gutenberg.org/ebooks/18269",
     "role": "Catholic contribution · limited scope",
     "note": "The Catholic mathematician's notes for an apology for Christianity, including the wager and the hiddenness of God. Cited for these arguments, labelled as a Catholic writer's. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Downloaded 2026-11-27 to sources/gutenberg/ (Project Gutenberg #18269) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article.",
+    "read": "Downloaded 2026-11-27 to sources/gutenberg/ (Project Gutenberg #18269) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article. 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0): Pensées 194, 242, 430, 555-556 and 584 (Trotter's numbering) read in the held Gutenberg text for hiddenness, hiddenness-argument and doubt-glossary; paraphrased, not quoted. The held text is the 1958 Dutton printing with T. S. Eliot's introduction, so no public-domain edition is recorded here.",
     "checked": "corpus"
   },
   "reviews": [
@@ -23,6 +23,15 @@
       "note": "AI-assisted register review of the record itself; no claim drawn from the source has been checked, and no article cites it yet. Not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "b1d1dd3aad1bcf65c92168632e94d52bbf58d444a357c09358f2a0557c19b9f8",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): a step-10 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "ea18ab303672fa010e802721f416d40e90020f2b68b06213d9f83b4446654e95",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

@@ -10,7 +10,12 @@
     "short": "Doubt",
     "color": "poetry",
     "description": "Honest questions about pain, silence and the failures of Christians.",
-    "question": "Where is God in the difficult chapters?"
+    "question": "Where is God in the difficult chapters?",
+    "start": [
+      "suffering",
+      "problem-of-evil",
+      "doubt-not-unbelief"
+    ]
   },
   "reviews": [
     {
@@ -29,6 +34,15 @@
       "note": "No claim in this document presents Westminster or the Reformed tradition as the site's own standard; no text change needed. AI-assisted editorial review; not independent human theological approval.",
       "date": "2026-11-06",
       "contentHash": "202f50fc29a63931a0e504fea8b2a7e85f66f2c3006ce700e8afd990aee3f0af",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): the doubt topic's start list set to suffering, problem-of-evil and doubt-not-unbelief. Other fields unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "c461691ed0d4ae9052a7c54d3507e3c9ad058380f76481ffa6a912d754e82648",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

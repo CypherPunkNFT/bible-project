@@ -221,6 +221,14 @@ DOWNLOADS = [
      "gutenberg/darwin-life-letters-v1-2087.txt", None),
     ("paley-natural-theology", "https://archive.org/download/naturaltheologyo00pale/naturaltheologyo00pale_djvu.txt",
      "archive-org/paley-natural-theology-ware-1879.txt", None),
+    # Apologetics step 10 (Suffering & doubt): Gutenberg was down for maintenance, so Las Casas is its #20321 as mirrored
+    # on the Internet Archive; all three files match the held copies byte for byte.
+    ("gregory-moralia", "https://archive.org/download/moralsonbookofjo01greguoft/moralsonbookofjo01greguoft_djvu.txt",
+     "archive-org/gregory-moralia-v1-1844.txt", None),
+    ("douglass-narrative", "https://archive.org/download/narrativeoflife1845doug/narrativeoflife1845doug_djvu.txt",
+     "archive-org/douglass-narrative-1845.txt", None),
+    ("las-casas-destruction", "https://archive.org/download/abriefaccountoft20321gut/20321.txt",
+     "gutenberg/las-casas-destruction-20321.txt", None),
 ]
 BUNDLED = [("faith-names", "cypherpunk-faith/faith-names.json"), ("faith-names-approved", "cypherpunk-faith/faith-names-approved.json")]
 

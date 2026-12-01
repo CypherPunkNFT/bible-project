@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "sbc-annual-2019",
+  "order": 432,
+  "publication": "published",
+  "content": {
+    "title": "Annual of the Southern Baptist Convention 2019",
+    "author": "Southern Baptist Convention",
+    "kind": "Convention record",
+    "url": "https://www.sbc.net/wp-content/uploads/2020/07/2019SBCAnnual.pdf",
+    "role": "Primary record · not a teaching authority",
+    "note": "The official record of the Birmingham meeting of 11-12 June 2019, including the first vote to amend Article III of the Constitution on sexual abuse and racial discrimination and the bylaw change that made the committee reviewing churches' standing a standing committee.",
+    "read": "Located 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0). The actions used (the amendment's first approval on 11 June 2019; its second approval at Nashville in June 2021, the 2020 meeting having been cancelled) were checked in contemporary reports (Religion News Service, 11 June 2019; Christianity Today, June 2019; reports of the 2021 meeting); the Annual itself was not read.",
+    "checked": "none"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new source record, 'Annual of the Southern Baptist Convention 2019'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "23164a7f23c8268c8e8e0da179d2f9d1d0b0f51f27133fa238ce5bd8013542ba",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

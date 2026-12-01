@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "gregory-moralia",
+  "order": 425,
+  "publication": "published",
+  "content": {
+    "title": "Morals on the Book of Job, vol. I (Library of the Fathers 18, 1844)",
+    "author": "Gregory the Great · translated in the Library of the Fathers (Oxford: Parker, 1844)",
+    "kind": "Commentary",
+    "url": "https://archive.org/details/moralsonbookofjo01greguoft",
+    "role": "Catholic contribution · limited scope",
+    "note": "Gregory's sixth-century exposition of Job, read historically, allegorically and morally; volume I covers Job 1-11. Cited as the classic Christian reading of Job, labelled as a Western catholic writer's before the Reformation; its allegories are not Baptist teaching. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0) to sources/archive-org/gregory-moralia-v1-1844.txt (Internet Archive moralsonbookofjo01greguoft, OCR text; checksum in Website/SOURCES.md). Read: the Preface (§§1-6), Book II §§31-32 on Job 1:21, Book III §§22 and 41 on Job 2:10-13, and Book IV's opening on Job 3, for reading-job.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Morals on the Book of Job, vol. I (Oxford: John Henry Parker, 1844; Internet Archive moralsonbookofjo01greguoft)",
+      "basis": "Gregory died in 604; this English translation was printed in 1844: public domain in the US and worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new source record, 'Morals on the Book of Job, vol. I (Library of the Fathers 18, 1844)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "c075e74be68d9be6cc13e7d9ffb8f33447ba34695214164219ccf106cc4fdd5d",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

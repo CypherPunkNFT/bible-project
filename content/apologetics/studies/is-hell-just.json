@@ -1,0 +1,323 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "is-hell-just",
+  "order": 83,
+  "publication": "published",
+  "content": {
+    "title": "Is hell just?",
+    "topic": "doubt",
+    "summary": "The hardest objections to everlasting punishment, answered from the Baptist confession, with the other views Christians hold shown as theirs.",
+    "format": "objections",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "The Baptist Faith and Message confesses that at the end the unrighteous will be consigned to hell, the place of everlasting punishment, and the righteous will dwell for ever with the Lord. This site holds that confession. Many people, Christians among them, find it the hardest thing in the faith to accept, and some evangelicals hold other views. Below, the main objections are answered from the confession, and the views of those who disagree are given as theirs, with the texts they read.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article X"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Matthew 25:46"
+        },
+        {
+          "kind": "source",
+          "source": "sprinkle-four-views-hell",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "finite-sins",
+        "heldBy": [
+          "a common objection, made by sceptics and believers alike"
+        ],
+        "objection": "No one commits infinite sins. A finite life of wrongdoing cannot justly earn infinite punishment.",
+        "reply": {
+          "id": "finite-sins-reply",
+          "text": "The classic Christian answer is Jonathan Edwards's, in a sermon preached during the Northampton revival. He argued that the guilt of a wrong depends not only on the act but on the one wronged, and that sin against a God of infinite worth and authority breaks infinite obligations; he was not saying that God is cruel, but that sin is far worse than we think. Many defenders today add a second point: those who reject God do not stop doing so, so their punishment answers a rebellion that goes on. Jesus set eternal punishment beside eternal life in the same sentence.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "edwards-justice-of-god",
+              "locator": "pp. 9–11"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Revelation 22:11"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 25:46"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 2:5-8"
+            }
+          ]
+        }
+      },
+      {
+        "id": "loving-god",
+        "heldBy": [
+          "many who leave the faith; universalists"
+        ],
+        "objection": "A loving God would never send anyone to hell. A father who punished his children for ever would be a monster.",
+        "reply": {
+          "id": "loving-god-reply",
+          "text": "Scripture does not set God's love against his justice. God takes no pleasure in the death of the wicked and is patient, not wanting anyone to perish; and at the cross he was both just and the one who justifies those who believe, bearing the penalty himself. C. S. Lewis argued that the doors of hell are in a sense locked from the inside: in the end God gives people what they have insisted on, his absence. The comparison with a father fails at one point: hell is not a parent's rage at a child but the judgement of the Judge of all the earth, who will do what is right.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Ezekiel 33:11"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Peter 3:9"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 3:25-26"
+            },
+            {
+              "kind": "source",
+              "source": "lewis-problem-of-pain",
+              "locator": "ch. 8, 'Hell'"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Genesis 18:25"
+            }
+          ]
+        }
+      },
+      {
+        "id": "annihilation",
+        "heldBy": [
+          "John Stott (Essentials, 1988), tentatively",
+          "Edward Fudge",
+          "John Stackhouse (Four Views on Hell, 2016)"
+        ],
+        "objection": "Scripture says the wicked will perish and be destroyed. Everlasting torment reads Greek ideas of an immortal soul into the Bible. The lost will be punished and then cease to exist.",
+        "reply": {
+          "id": "annihilation-reply",
+          "text": "This view, called conditional immortality or annihilationism, is held by some evangelicals, and John Stott, who held it tentatively, never treated it as a test of fellowship. Its readers point to texts that speak of destruction and of perishing. This site holds, with the Baptist Faith and Message, that the punishment is everlasting, reading those texts alongside Jesus' parallel of eternal punishment and eternal life and Revelation's smoke that rises for ever and ever. Readers who weigh the question will find both cases set out side by side in Four Views on Hell.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "stott-edwards-essentials",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "sprinkle-four-views-hell",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 10:28"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Thessalonians 1:9"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Revelation 14:11"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article X"
+            }
+          ]
+        }
+      },
+      {
+        "id": "universalism",
+        "heldBy": [
+          "Robin Parry (Four Views on Hell, 2016)",
+          "George MacDonald (nineteenth century)"
+        ],
+        "objection": "In the end God will win every person over. Scripture says that in Christ all will be made alive and that God will reconcile all things to himself.",
+        "reply": {
+          "id": "universalism-reply",
+          "text": "Christian universalists read those texts as a promise about every person; most Christians, and the Baptist confession, read them in context as the scope of Christ's victory and the destiny of those who are in him. Jesus' own warnings, and his statement that whoever rejects the Son will not see life, would mean little if every one of them were finally reversed. The call to believe now is urgent because the Bible does not offer a second chance after death.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 15:22-23"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Colossians 1:19-20"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 3:36"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 9:27"
+            },
+            {
+              "kind": "source",
+              "source": "sprinkle-four-views-hell",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "never-heard",
+        "heldBy": [
+          "a common objection"
+        ],
+        "objection": "What about people who never heard of Jesus, or children who die young? Are they punished for not believing something they never knew?",
+        "reply": {
+          "id": "never-heard-reply",
+          "text": "Scripture says that people are judged by the light they had, that those who knew less will receive less, and that the Judge of all the earth will do right. Baptists confess that there is no salvation apart from personal faith in Christ, which is why they send missionaries. Many Baptists also hold that those who die before they are capable of moral action, as infants do, are saved by God's grace in Christ, since the confession says people become transgressors when they are capable of moral action; David expected to go to his dead son.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Romans 2:12-16"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 12:47-48"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Samuel 12:23"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article III"
+            }
+          ]
+        }
+      },
+      {
+        "id": "torture",
+        "heldBy": [
+          "critics of hellfire preaching"
+        ],
+        "objection": "Hell as the church has preached it is an eternal torture chamber, and a God who runs one is a sadist.",
+        "reply": {
+          "id": "torture-reply",
+          "text": "Scripture describes hell in several images: fire, outer darkness, a worm that does not die, exclusion from the presence of the Lord. Some Baptists read the images literally; many read them as real but figurative, since fire and darkness cannot both be literal in the same way, and see the heart of hell as separation from God. The Bible speaks of degrees of punishment, not uniform torment, and of a God who weeps over the lost, not one who enjoys their suffering. The fit response is the one Jesus showed: to warn with tears.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 8:12"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Mark 9:48"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Thessalonians 1:9"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 12:47-48"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 19:41-44"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "sorrow",
+        "text": "Hell is not the centre of the gospel, but it gives the gospel its weight: Christ came to save people from something real. That is why the apostles held the doctrine with grief rather than satisfaction. Paul wrote that he had great sorrow and unceasing anguish for his own people who had not believed, and that knowing the fear of the Lord, he tried to persuade others, pleading with them to be reconciled to God. A Christian who believes in hell and speaks of it without tears has not yet understood it.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 9:1-3"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 5:11"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 5:20"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 19:41"
+          }
+        ],
+        "title": "Held with sorrow"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article states the site's view and answers objections to it; it does not try to give the other views the full case their defenders make, for which Four Views on Hell is the place to start. Nothing here claims to know who will be lost; that belongs to God.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "sprinkle-four-views-hell",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article X"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Matthew 25:31-46",
+        "note": "Eternal punishment and eternal life"
+      },
+      {
+        "reference": "Romans 2:5-11",
+        "note": "God will repay each one"
+      },
+      {
+        "reference": "Revelation 20:11-15",
+        "note": "The great white throne"
+      }
+    ],
+    "related": [
+      "problem-of-evil",
+      "hiddenness-argument",
+      "suffering",
+      "cross",
+      "penal-substitution-objections"
+    ],
+    "keywords": [
+      "hell",
+      "judgement",
+      "annihilationism",
+      "universalism",
+      "Edwards",
+      "everlasting punishment",
+      "justice"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'Is hell just?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "1d095b1051aca4a2b3df9748481e6731b1e80aa47a0ebebb067439cc32db7eba",
+      "basisHash": "9ad1234bc54e269620449cd18c78a7333db284d502b1c7b5df2ee019da9d036a"
+    }
+  ]
+}

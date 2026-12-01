@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "las-casas-destruction",
+  "order": 429,
+  "publication": "published",
+  "content": {
+    "title": "A Brief Account of the Destruction of the Indies (1552; English translation of 1689)",
+    "author": "Bartolomé de las Casas · anonymous English translation (London, 1689)",
+    "kind": "Historical text",
+    "url": "https://archive.org/details/abriefaccountoft20321gut",
+    "role": "Primary record · not a teaching authority",
+    "note": "The Dominican friar's report to the Spanish crown on the conquest's cruelties against the peoples of the Americas. The 1689 English translation carried the anti-Catholic title 'Popery Truly Display'd in its Bloody Colours'; the article says so, as an instance of history used as a weapon. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0) to sources/gutenberg/las-casas-destruction-20321.txt (Project Gutenberg #20321, fetched from its Internet Archive mirror because gutenberg.org was down; checksum in Website/SOURCES.md). The title page, the preparer's note and the opening account of Hispaniola read for church-history-charges.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "A Brief Account of the Destruction of the Indies (London, 1689; Project Gutenberg ebook 20321)",
+      "basis": "Las Casas died in 1566; this translation was printed in 1689: public domain in the US and worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new source record, 'A Brief Account of the Destruction of the Indies (1552; English translation of 1689)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "ec574e7ea64cb78a37fba24241662fbd1eb30ccc09e954a81d34d3549d222a37",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

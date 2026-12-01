@@ -2726,3 +2726,91 @@ online were saved only in the job's own workspace, as reading copies, with these
 | Berean Translation Process (`bsb-about`) | bereanbibles.com | 9723ae4427675ea4451fcc253a43c55f34bdb493536451980f000ffd60f3f919 |
 | The Chicago Statement on Biblical Inerrancy, ETS PDF (`chicago-statement`) | etsjets.org | 32cbc376cd769a26d108ae31678f975b863b7066e110c59d9a212c7281bd8c81 |
 | Report of the SBC Peace Committee, 1987, NOBTS PDF (`sbc-peace-committee-1987`) | nobts.edu | 34870d17a717fc26dc5e9dc573eade53c3a18777017ebab2d90ec3696569a76d |
+
+## Apologetics fields: Suffering & doubt — registered 1 December 2026 (nothing released)
+
+Step 10 of [Plans/APOLOGETICS-FIELDS.md](../Plans/APOLOGETICS-FIELDS.md) (sequence 60, Fortress job 39b461e0) finished the
+Suffering & doubt list: three articles deepened (`church-harm`, `hiddenness`, `suffering`) and sixteen written
+(`problem-of-evil`, `providence-views`, `natural-evil`, `sbc-slavery-abuse`, `church-history-charges`,
+`faith-and-depression`, `hiddenness-argument`, `is-hell-just`, `animal-suffering`, `doubt-not-unbelief`, `reading-job`,
+`ivan-karamazov`, `augustine-on-evil`, `unanswered-prayer`, `deconstruction`, `doubt-glossary`). They cite the
+40 new source records below. 16 existing records now say in their `read` field what step 10 read or cited
+(`abstract-of-principles`, `augustine-city-of-god`, `baggett-walls-good-god`, `boyce-abstract`, `butler-analogy`, `craig-grayling`, `dostoevsky-karamazov`, `guidepost-report-2022`, `hume-dialogues`, `mackie-miracle-theism`, `manly-inspiration`, `murray-school-of-prayer`, `pascal-pensees`, `sbc-racial-reconciliation-1995`, `traditional-statement-2012`, `wielenberg-robust-ethics`);
+`dostoevsky-karamazov`, `butler-analogy` and `augustine-city-of-god` gained a `publicDomain` edition. `pascal-pensees` did
+not: the held text is the 1958 Dutton printing with T. S. Eliot's introduction, and the articles only paraphrase Pascal.
+
+**Quotations.** Only from held public-domain texts, each compared with the held file: Gregory the Great's *Morals on
+Job* (Oxford, 1844) in `reading-job` and Garnett's Dostoevsky in `ivan-karamazov`, as extracts naming the edition
+their source's `publicDomain` record gives; Augustine (Pilkington's *Confessions*, Shaw's *Enchiridion*) in
+`augustine-on-evil`. Public Southern Baptist documents (the 1995 resolution, the 2018 seminary report, the 2019 and
+2022 Convention actions, the Guidepost report) are summarised and linked, never quoted at length; the timeline names
+no accused person and no survivor. `faith-and-depression` says plainly when to seek medical help (988 in the United
+States). Every verse was read in the Berean Standard Bible and no verse's wording is stored whole (checked by script).
+`is-hell-just` states Article X of the Baptist Faith and Message and shows annihilationism and universalism as their
+holders' views; `providence-views` and `animal-suffering` show where Baptists differ without choosing.
+
+**In copyright, cite only, not held** (`checked: none`; described in our own words, never quoted, no page numbers
+invented; book addresses are library catalogue searches, not copies):
+
+| Record | Work | Role | Used by |
+|---|---|---|---|
+| `aritf-report-2024` | SBC Abuse Reform Implementation Task Force, *The Future of Abuse Reform in the SBC: the Abuse Reform Implementation Task Force's 2024 report* | Primary record · not a teaching authority | `church-harm`, `sbc-slavery-abuse` |
+| `childers-another-gospel` | Alisa Childers (Carol Stream: Tyndale, 2020), *Another Gospel? A Lifelong Christian Seeks Truth in Response to Progressive Christianity (2020)* | Scholarship · described, not quoted | `deconstruction` |
+| `davis-graham-dechurching` | Jim Davis and Michael Graham, with Ryan P. Burge (Grand Rapids: Zondervan, 2023), *The Great Dechurching (2023)* | Scholarship · described, not quoted | `deconstruction`, `doubt-glossary` |
+| `eswine-spurgeons-sorrows` | Zack Eswine (Fearn: Christian Focus, 2014), *Spurgeon's Sorrows: Realistic Hope for Those Who Suffer from Depression (2014)* | Scholarship · described, not quoted | `faith-and-depression` |
+| `guinness-god-in-dark` | Os Guinness (Wheaton: Crossway, 1996), *God in the Dark: The Assurance of Faith Beyond a Shadow of Doubt (1996; first published as In Two Minds, 1976)* | Scholarship · described, not quoted | `doubt-glossary`, `doubt-not-unbelief` |
+| `habermas-dealing-doubt` | Gary R. Habermas (Chicago: Moody Press, 1990), *Dealing with Doubt (1990)* | Scholarship · described, not quoted | `deconstruction`, `doubt-not-unbelief` |
+| `hart-atheist-delusions` | David Bentley Hart (New Haven: Yale University Press, 2009), *Atheist Delusions: The Christian Revolution and Its Fashionable Enemies (2009)* | Scholarship · described, not quoted | `church-history-charges` |
+| `hick-evil-love` | John Hick, *Evil and the God of Love (1966)* | Scholarship · described, not quoted | `doubt-glossary`, `problem-of-evil` |
+| `hitchens-god-not-great` | Christopher Hitchens (New York: Twelve, 2007), *God Is Not Great: How Religion Poisons Everything (2007)* | Scholarship · described, not quoted | `church-harm`, `church-history-charges` |
+| `holland-dominion` | Tom Holland (London: Little, Brown, 2019), *Dominion: How the Christian Revolution Remade the World (2019)* | Scholarship · described, not quoted | `church-harm`, `church-history-charges` |
+| `houston-chronicle-2019` | Houston Chronicle and San Antonio Express-News, *Abuse of Faith (2019)* | Primary record · not a teaching authority | `sbc-slavery-abuse` |
+| `kamen-spanish-inquisition` | Henry Kamen (New Haven: Yale University Press, 2014), *The Spanish Inquisition: A Historical Revision (4th ed., 2014)* | Scholarship · described, not quoted | `church-harm`, `church-history-charges` |
+| `keathley-salvation-sovereignty` | Kenneth Keathley (Nashville: B&H Academic, 2010), *Salvation and Sovereignty: A Molinist Approach (2010)* | Scholarship · described, not quoted | `doubt-glossary`, `providence-views` |
+| `levack-witch-hunt` | Brian P. Levack (London: Routledge, 2016), *The Witch-Hunt in Early Modern Europe (4th ed., 2016)* | Scholarship · described, not quoted | `church-harm`, `church-history-charges` |
+| `lewis-problem-of-pain` | C. S. Lewis, *The Problem of Pain (1940)* | Scholarship · described, not quoted | `animal-suffering`, `is-hell-just`, `natural-evil`, `problem-of-evil` |
+| `luter-election-2012` | Baptist Press, *Historic: Fred Luter elected SBC president (19 June 2012)* | Primary record · not a teaching authority | `sbc-slavery-abuse` |
+| `mackie-evil-omnipotence` | J. L. Mackie, *Evil and Omnipotence (Mind 64, 1955)* | Scholarship · described, not quoted | `doubt-glossary`, `problem-of-evil`, `suffering` |
+| `moser-elusive-god` | Paul K. Moser (Cambridge: Cambridge University Press, 2008), *The Elusive God: Reorienting Religious Epistemology (2008)* | Scholarship · described, not quoted | `hiddenness`, `hiddenness-argument` |
+| `murray-nature-red` | Michael J. Murray (Oxford: Oxford University Press, 2008), *Nature Red in Tooth and Claw: Theism and the Problem of Animal Suffering (2008)* | Scholarship · described, not quoted | `animal-suffering`, `doubt-glossary` |
+| `plantinga-god-freedom-evil` | Alvin Plantinga (New York: Harper & Row, 1974; Grand Rapids: Eerdmans, 1977), *God, Freedom, and Evil (1974)* | Scholarship · described, not quoted | `doubt-glossary`, `problem-of-evil`, `providence-views`, `suffering` |
+| `rea-hiddenness` | Michael C. Rea (Oxford: Oxford University Press, 2018), *The Hiddenness of God (2018)* | Scholarship · described, not quoted | `hiddenness`, `hiddenness-argument` |
+| `rowe-problem-of-evil` | William L. Rowe, *The Problem of Evil and Some Varieties of Atheism (American Philosophical Quarterly 16, 1979)* | Scholarship · described, not quoted | `doubt-glossary`, `natural-evil`, `problem-of-evil`, `suffering` |
+| `satf-report-2022` | SBC Sexual Abuse Task Force, *Report of the Sexual Abuse Task Force to the Southern Baptist Convention (2022)* | Primary record · not a teaching authority | `church-harm`, `sbc-slavery-abuse` |
+| `sbc-annual-2019` | Southern Baptist Convention, *Annual of the Southern Baptist Convention 2019* | Primary record · not a teaching authority | `church-harm`, `sbc-slavery-abuse` |
+| `schellenberg-hiddenness` | J. L. Schellenberg (Ithaca: Cornell University Press, 1993), *Divine Hiddenness and Human Reason (1993)* | Scholarship · described, not quoted | `doubt-glossary`, `hiddenness`, `hiddenness-argument` |
+| `sprinkle-four-views-hell` | Preston Sprinkle, ed.; Denny Burk, John G. Stackhouse Jr., Robin A. Parry, Jerry L. Walls (Grand Rapids: Zondervan, 2016), *Four Views on Hell, 2nd ed. (2016)* | Scholarship · described, not quoted | `doubt-glossary`, `is-hell-just` |
+| `stark-gods-battalions` | Rodney Stark (New York: HarperOne, 2009), *God's Battalions: The Case for the Crusades (2009)* | Scholarship · described, not quoted | `church-history-charges` |
+| `stott-edwards-essentials` | David L. Edwards with John Stott (London: Hodder & Stoughton, 1988), *Essentials: A Liberal-Evangelical Dialogue (1988)* | Scholarship · described, not quoted | `is-hell-just` |
+| `ware-greater-glory` | Bruce A. Ware (Wheaton: Crossway, 2004), *God's Greater Glory: The Exalted God of Scripture and the Christian Faith (2004)* | Scholarship · described, not quoted | `doubt-glossary`, `providence-views` |
+| `wykstra-humean-obstacle` | Stephen J. Wykstra, *The Humean Obstacle to Evidential Arguments from Suffering (International Journal for Philosophy of Religion 16, 1984)* | Scholarship · described, not quoted | `doubt-glossary`, `natural-evil`, `problem-of-evil` |
+
+**Read: held texts, official pages and reports:**
+
+| Record | Work | Checked | Used by |
+|---|---|---|---|
+| `augustine-confessions` | Augustine of Hippo · Nicene and Post-Nicene Fathers, first series vol. 1 (1886), tr. J. G. Pilkington, *The Confessions* | corpus | `augustine-on-evil`, `doubt-glossary` |
+| `augustine-enchiridion` | Augustine of Hippo · Nicene and Post-Nicene Fathers, first series vol. 3 (1887), tr. J. F. Shaw, *The Enchiridion (Handbook on Faith, Hope and Love)* | corpus | `augustine-on-evil`, `doubt-glossary`, `problem-of-evil` |
+| `douglass-narrative` | Frederick Douglass, *Narrative of the Life of Frederick Douglass, an American Slave (1845)* | corpus | `church-harm`, `church-history-charges`, `sbc-slavery-abuse` |
+| `edwards-justice-of-god` | Jonathan Edwards, *The Justice of God in the Damnation of Sinners (sermon on Romans 3:19, first published 1738)* | corpus | `is-hell-just` |
+| `gregory-moralia` | Gregory the Great · translated in the Library of the Fathers (Oxford: Parker, 1844), *Morals on the Book of Job, vol. I (Library of the Fathers 18, 1844)* | corpus | `reading-job`, `suffering` |
+| `las-casas-destruction` | Bartolomé de las Casas · anonymous English translation (London, 1689), *A Brief Account of the Destruction of the Indies (1552; English translation of 1689)* | corpus | `church-history-charges` |
+| `nimh-depression` | National Institute of Mental Health (US), *Depression (health topic page)* | edition | `doubt-glossary`, `faith-and-depression`, `hiddenness` |
+| `sbts-slavery-report-2018` | The Southern Baptist Theological Seminary (committee chaired by Gregory A. Wills; commissioned by R. Albert Mohler Jr.), *Report on Slavery and Racism in the History of the Southern Baptist Theological Seminary (2018)* | edition | `church-harm`, `church-history-charges`, `sbc-slavery-abuse` |
+| `spurgeon-autobiography` | C. H. Spurgeon, compiled by his wife and his private secretary, *C. H. Spurgeon's Autobiography, vol. II: 1854-1860 (1899)* | corpus | `faith-and-depression` |
+| `spurgeon-lectures` | C. H. Spurgeon, *Lectures to My Students, first series (1875)* | corpus | `doubt-glossary`, `faith-and-depression`, `hiddenness` |
+
+**Downloaded 1 December 2026** into `sources/` and re-fetched by `scripts/fetch-sources.py`. gutenberg.org was down
+for maintenance (its pages came back as maintenance notices, which were deleted), so all three came from the Internet
+Archive; each address was re-checked to reproduce the held file byte for byte:
+
+| File | What | Licence | SHA-256 |
+|---|---|---|---|
+| [gregory-moralia](sources/archive-org/gregory-moralia-v1-1844.txt) | Gregory the Great, *Morals on the Book of Job*, vol. I (Library of the Fathers 18, Oxford: Parker, 1844), Internet Archive OCR, item `moralsonbookofjo01greguoft` · Preface §6, II §31, III §41, IV §1 (`reading-job`) | Public domain (1844) | 6953e0b1ab6da7eb |
+| [douglass-narrative](sources/archive-org/douglass-narrative-1845.txt) | Frederick Douglass, *Narrative of the Life of Frederick Douglass* (Boston, 1845), Internet Archive OCR, item `narrativeoflife1845doug` · the Appendix (`church-harm`, `sbc-slavery-abuse`) | Public domain (1845; Douglass d. 1895) | 44e335a738cf8847 |
+| [las-casas-destruction](sources/gutenberg/las-casas-destruction-20321.txt) | Bartolomé de las Casas, *A Brief Account of the Destruction of the Indies*, the London translation of 1689 ('Popery Truly Display'd'), Project Gutenberg #20321 as mirrored on the Internet Archive (`abriefaccountoft20321gut/20321.txt`) · Preface and Hispaniola (`church-history-charges`) | Public domain (1689) | 989da65583e4c9f6 |
+
+Held already and read for step 10 (no new download): Spurgeon's *Lectures to My Students* and *Autobiography* vol. II,
+Edwards's *Justice of God* (1773 Boston reprint), Butler's *Analogy* (Malcom's 1873 edition), Pascal (Trotter), Hume's
+*Dialogues*, Dostoevsky (Garnett), Murray's *With Christ in the School of Prayer* and the Nicene and Post-Nicene Fathers
+volumes for Augustine.

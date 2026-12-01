@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "spurgeon-autobiography",
+  "order": 461,
+  "publication": "published",
+  "content": {
+    "title": "C. H. Spurgeon's Autobiography, vol. II: 1854-1860 (1899)",
+    "author": "C. H. Spurgeon, compiled by his wife and his private secretary",
+    "kind": "Historical text",
+    "url": "https://archive.org/details/autobiographyofc02spur",
+    "role": "Baptist exposition",
+    "note": "Spurgeon's own recollections, diary and letters, with the church records of New Park Street, gathered after his death. Chapter L tells of the Surrey Gardens Music Hall disaster of 19 October 1856 and its effect on him. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Held in this project's corpus: sources/library/bulk/ia/autobiographyofc02spur.txt (Internet Archive OCR of the London: Passmore & Alabaster edition, 1899). 2026-12-01 (plan APOLOGETICS-FIELDS step 10, job 39b461e0): chapter L, 'The Great Catastrophe at the Surrey Gardens Music Hall', read at pp. 212-213 (the church-book entry) and p. 218, for faith-and-depression.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "C. H. Spurgeon's Autobiography, vol. II (London: Passmore & Alabaster, 1899; Internet Archive autobiographyofc02spur)",
+      "basis": "Published in 1899; Spurgeon died in 1892 and the compilers' work is over a century old: public domain in the US and worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new source record, 'C. H. Spurgeon's Autobiography, vol. II: 1854-1860 (1899)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "355c8523fabc99ec3ed559d0b709ff34af79ce9eef28a24691203fb9b0a3e3d0",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

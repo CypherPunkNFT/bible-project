@@ -12,8 +12,12 @@
     "url": "https://ccel.org/ccel/schaff/npnf102",
     "role": "Historic Christian witness",
     "note": "Augustine's reply to the charge that Christianity caused Rome's fall, including his account of evil as the lack of good (books 11 and 12). For evil, history and the two cities. Public domain: may be quoted, with the translator or edition named and an exact locator. The held copy is CCEL's electronic text of a public-domain translation; quote the printed translation, and check a long extract against a scan of the printed volume first (CCEL's terms cover its electronic edition).",
-    "read": "Held in this project's corpus: CCEL's text export sources/library/source-patristic-ccel/npnf102.txt. Not yet read for any article. 2026-11-27 (plan APOLOGETICS-FIELDS step 6, atonement and Hume articles): City of God 10.20 and 10.24 read in the held CCEL NPNF 1.2 text for atonement-timeline.",
-    "checked": "corpus"
+    "read": "Held in this project's corpus: CCEL's text export sources/library/source-patristic-ccel/npnf102.txt. Not yet read for any article. 2026-11-27 (plan APOLOGETICS-FIELDS step 6, atonement and Hume articles): City of God 10.20 and 10.24 read in the held CCEL NPNF 1.2 text for atonement-timeline. 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0): Book XII, chapters 6-7 (an evil will has no efficient cause, only a deficient one) read in the held CCEL text for problem-of-evil and augustine-on-evil; described, not quoted.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "The City of God, translated by Marcus Dods (Nicene and Post-Nicene Fathers, first series, vol. 2, 1887)",
+      "basis": "Augustine died in 430; Dods's translation dates from 1871 and this printing from 1887: public domain in the US and worldwide."
+    }
   },
   "reviews": [
     {
@@ -32,6 +36,15 @@
       "note": "AI-assisted register review of the record; not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "364153f5e065b7ccc23fc51714054e7faa52ed2f285432040f35b1dc4ad007cf",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): a step-10 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "fd37c78008f09e959c104f49c45432f89d7972e6dd934401b758e9f09cc2d838",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

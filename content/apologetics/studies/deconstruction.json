@@ -1,0 +1,279 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "deconstruction",
+  "order": 90,
+  "publication": "published",
+  "content": {
+    "title": "Deconstruction: questions and answers",
+    "topic": "doubt",
+    "summary": "What people mean by deconstructing their faith, why so many are leaving church, and what to keep hold of while asking hard questions.",
+    "format": "faq",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Many people raised in church now say that they are 'deconstructing': taking apart the faith they were taught to see what holds. Some come through it with a deeper faith, some leave, and some are still in the middle. This page answers common questions about it from the standpoint of Christians who hold the Baptist Faith and Message, and who want those asking hard questions to find Jesus Christ at the end of them, not just a tradition.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "davis-graham-dechurching",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "childers-another-gospel",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "meaning",
+        "question": "What does 'deconstruction' mean?",
+        "text": "The word comes from the philosopher Jacques Derrida, but in churches it now usually means re-examining the beliefs you grew up with: which are taught by Scripture, which came from a particular church culture, and which you still believe. The word itself does not say where the process ends.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "1 Thessalonians 5:21"
+          }
+        ]
+      },
+      {
+        "id": "wrong",
+        "question": "Is it wrong to question what I was taught?",
+        "text": "No. The Bereans were commended for checking even Paul's teaching against the Scriptures. Baptists confess that Scripture is the supreme standard by which all human creeds, conduct and opinions should be tried, and that includes what any church or parent taught. Testing teaching by Scripture is not rebellion; it is what Scripture asks.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:11"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 4:1"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          }
+        ]
+      },
+      {
+        "id": "why-leaving",
+        "question": "Why are so many people leaving church?",
+        "text": "Jim Davis and Michael Graham, drawing on large surveys with the political scientist Ryan Burge, estimate that about forty million American adults have stopped attending church in the past twenty-five years. They found that most did not leave because of arguments against the faith, but drifted away after a move, a change in life or a busy season. A smaller group left because they were hurt.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "davis-graham-dechurching",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 10:24-25"
+          }
+        ]
+      },
+      {
+        "id": "hurt",
+        "question": "What if I was hurt by a church?",
+        "text": "Then what was done to you was wrong, and God says so. Scripture's harshest words are for shepherds who use the flock for themselves. If you were abused, report it to the police. Being hurt by Christians is a reason to grieve and to seek justice, and also a reason to look again at Christ, who was himself betrayed by those closest to him.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Ezekiel 34:1-10"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 18:6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalms 55:12-14"
+          }
+        ],
+        "study": "church-harm"
+      },
+      {
+        "id": "progressive",
+        "question": "What is 'progressive Christianity'?",
+        "text": "It is a broad movement whose writers often reinterpret or set aside historic doctrines, such as Christ's death in our place, the authority of Scripture and final judgement, while keeping Christian language and practices. Alisa Childers, who went through her own crisis of faith in a progressive church, argues that it is in the end a different gospel. This site holds the historic faith as the Baptist Faith and Message states it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "childers-another-gospel",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Galatians 1:6-9"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article IV"
+          }
+        ]
+      },
+      {
+        "id": "doubt",
+        "question": "Can I doubt and still be a Christian?",
+        "text": "Yes. Doubt is being in two minds, not refusing to trust; Scripture is full of believers who doubted and were met with mercy.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Jude 1:22"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 9:24"
+          }
+        ],
+        "study": "doubt-not-unbelief"
+      },
+      {
+        "id": "keep",
+        "question": "What should I hold on to while I'm asking questions?",
+        "text": "Start with Jesus himself, and with the event the faith stands or falls on: his resurrection. Paul wrote that if Christ has not been raised, faith is futile; that is a question history can examine. When many disciples left, Peter said, 'Lord, to whom would we go? You have the words of eternal life.' A faith rebuilt on Christ can lose a great deal of church culture and lose nothing essential.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 15:14-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 6:66-69"
+          }
+        ]
+      },
+      {
+        "id": "culture",
+        "question": "How can I tell the gospel from the culture I grew up in?",
+        "text": "Ask of each belief or rule: where does Scripture teach this, and how central is it? Jesus rebuked people who set aside God's commands to keep human traditions. Some things you were taught may be good customs, some may be a political or regional culture, and some may be the gospel itself. The Baptist Faith and Message is one summary of what Baptists hold to be biblical; it is not a list of every custom of Baptist churches.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Mark 7:6-8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 15:3-4"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          }
+        ]
+      },
+      {
+        "id": "left",
+        "question": "What if I've already left?",
+        "text": "The door is open. In Jesus' parable the father runs to meet the son who left, while he is still a long way off. Many people who leave a church return to Christ later, sometimes in a different church. You do not need to have every question answered before you come back.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Luke 15:11-24"
+          }
+        ]
+      },
+      {
+        "id": "help",
+        "question": "How can I help a friend who is deconstructing?",
+        "text": "Listen more than you speak, and do not panic. Ask what hurt them or what question they cannot answer; take it seriously and find out what you do not know. Give your reasons with gentleness and respect, show mercy, and stay their friend whatever they decide.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "James 1:19"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Peter 3:15-16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Jude 1:22-23"
+          }
+        ]
+      },
+      {
+        "id": "reconstruction",
+        "question": "Is there such a thing as reconstruction?",
+        "text": "Many Christians describe their faith coming back stronger after a season of taking it apart: simpler, more centred on Christ and more honest about what they do not know. That is what this site hopes for anyone working through these questions. Habermas, who went through years of doubt himself, wrote his book on doubt for people in that season.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "habermas-dealing-doubt",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalms 73:16-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalms 73:26"
+          }
+        ]
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "These answers are general and written from one tradition; they summarise the books cited without quoting them. Someone in the middle of a crisis of faith needs people who know them, not only a page of answers.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "davis-graham-dechurching",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "John 6:60-69",
+        "note": "To whom would we go?"
+      },
+      {
+        "reference": "Acts 17:10-12",
+        "note": "The Bereans examined the Scriptures"
+      },
+      {
+        "reference": "Luke 15:11-32",
+        "note": "The father runs to meet his son"
+      }
+    ],
+    "related": [
+      "doubt-not-unbelief",
+      "church-harm",
+      "hiddenness",
+      "sbc-slavery-abuse",
+      "resurrection-case",
+      "scripture"
+    ],
+    "keywords": [
+      "deconstruction",
+      "dechurching",
+      "doubt",
+      "progressive Christianity",
+      "leaving church",
+      "faith crisis"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'Deconstruction: questions and answers', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "7a8b2d531652666f176f9ce6e817f1f1a125d4e38c68931e9556c1b485059a25",
+      "basisHash": "a232adf5ca4a724833c8d4509859c9909a9a9132704821cf54cb062c7c737ea5"
+    }
+  ]
+}

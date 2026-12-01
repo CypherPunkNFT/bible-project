@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "nimh-depression",
+  "order": 460,
+  "publication": "published",
+  "content": {
+    "title": "Depression (health topic page)",
+    "author": "National Institute of Mental Health (US)",
+    "kind": "Reference article",
+    "url": "https://www.nimh.nih.gov/health/topics/depression",
+    "role": "Primary record · not a teaching authority",
+    "note": "The US government's public page on depression: what it is, its symptoms, its treatments and where to turn in a crisis. Cited for the plain medical facts and the crisis line, not for any view of faith. A US government work: in the public domain, but cited, not quoted at length.",
+    "read": "Read 2026-12-01 (plan APOLOGETICS-FIELDS step 10, job 39b461e0): the page's description of depression (severe symptoms affecting how a person feels, thinks and handles sleeping, eating or working), its treatments (medication, talk therapy, brain stimulation) and its crisis advice (call or text 988; in a life-threatening situation, call 911).",
+    "checked": "edition"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new source record, 'Depression (health topic page)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "e598c1a9f381429429d783fb0f83443c5ac1b5084a17b358592416d802f8cf56",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "spurgeon-lectures",
+  "order": 424,
+  "publication": "published",
+  "content": {
+    "title": "Lectures to My Students, first series (1875)",
+    "author": "C. H. Spurgeon",
+    "kind": "Theological lectures",
+    "url": "https://archive.org/details/lecturestomystud00spurrich",
+    "role": "Baptist exposition",
+    "note": "Spurgeon's addresses to the students of the Pastors' College. Lecture XI, 'The Minister's Fainting Fits', is his frank account of depression in ministry and its causes, written by a Baptist pastor who suffered it. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Held in this project's corpus: sources/library/source-internet-archive/asset-l12-spurgeon-lectures-text/lecturestomystud00spurrich_djvu.txt (Internet Archive OCR of the New York, Sheldon & Company printing). 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0): Lecture XI, 'The Minister's Fainting Fits', pp. 249-266, read in full for faith-and-depression and hiddenness.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Lectures to My Students, first series (New York: Sheldon & Company; Internet Archive lecturestomystud00spurrich)",
+      "basis": "Spurgeon died in 1892 and the lectures were first published in 1875: public domain in the US and worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new source record, 'Lectures to My Students, first series (1875)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "6106725a4af3887155799436f5e8d28e339df16d87b64a9f50f1d043cbb30597",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

@@ -12,8 +12,12 @@
     "url": "https://www.gutenberg.org/ebooks/28054",
     "role": "Primary record · not a teaching authority",
     "note": "Ivan's 'Rebellion' and 'The Grand Inquisitor', the most searching statement of the protest against suffering, with Alyosha's and Zosima's answer in the story. A novel: cite book and chapter. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Downloaded 2026-11-27 to sources/gutenberg/ (Project Gutenberg #28054) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article.",
-    "checked": "corpus"
+    "read": "Downloaded 2026-11-27 to sources/gutenberg/ (Project Gutenberg #28054) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article. 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0): Book V, chapters III ('The Brothers Make Friends') and IV ('Rebellion'), and Book VI, chapter I (the elder's brother Markel), read in the held Gutenberg text for ivan-karamazov (five extracts quoted from this edition), suffering and doubt-glossary.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "The Brothers Karamazov, translated by Constance Garnett (New York: The Lowell Press; Project Gutenberg ebook 28054)",
+      "basis": "Dostoevsky died in 1881; Garnett's translation was first published in 1912 and she died in 1946: public domain in the US and in countries with a life-plus-70 term."
+    }
   },
   "reviews": [
     {
@@ -23,6 +27,15 @@
       "note": "AI-assisted register review of the record itself; no claim drawn from the source has been checked, and no article cites it yet. Not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "54d4a98231f93cab0b08b2784f75cbf9687af3994c51753325e87479cb3a9b36",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): a step-10 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "48b7b62a26e8763e8a50673680c3bd39e5318bd1ee330ee007892a828b555e4f",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

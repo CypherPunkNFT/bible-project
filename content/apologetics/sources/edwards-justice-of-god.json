@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "edwards-justice-of-god",
+  "order": 463,
+  "publication": "published",
+  "content": {
+    "title": "The Justice of God in the Damnation of Sinners (sermon on Romans 3:19, first published 1738)",
+    "author": "Jonathan Edwards",
+    "kind": "Historical text",
+    "url": "https://archive.org/details/bim_eighteenth-century_the-justice-of-god-in-th_edwards-jonathan_1773",
+    "role": "Historic Christian witness",
+    "note": "A discourse preached at Northampton, Massachusetts, during the revival of 1734-35, and published among his Discourses in 1738. Edwards argues that God may justly cast off sinners for ever, from the infinite guilt of sin against an infinitely worthy God and from God's sovereignty. Cited as history: the classic statement of the argument that sin against God deserves endless punishment. Public domain.",
+    "read": "Held in this project's corpus: sources/library/bulk/ia/bim_eighteenth-century_the-justice-of-god-in-th_edwards-jonathan_1773.txt (Internet Archive OCR of a 1773 reprint, 'Re-printed and Sold by J. Kneeland ... in Milk-Street', i.e. Boston). 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0): the statement of the doctrine (p. 9) and the argument from infinite obligation (pp. 10-11) read for is-hell-just.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "The Justice of God in the Damnation of Sinners (reprinted by J. Kneeland, Milk Street, Boston, 1773; Internet Archive bim_eighteenth-century_the-justice-of-god-in-th_edwards-jonathan_1773)",
+      "basis": "Edwards died in 1758 and this printing is from 1773: public domain in the US and worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new source record, 'The Justice of God in the Damnation of Sinners (sermon on Romans 3:19, first published 1738)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "2ee72685867806d42af0334ea271f0a3425b5a15fafab0b3a62aaf82e8f62974",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

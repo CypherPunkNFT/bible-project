@@ -1,0 +1,250 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "doubt-not-unbelief",
+  "order": 85,
+  "publication": "published",
+  "content": {
+    "title": "Doubt is not unbelief",
+    "topic": "doubt",
+    "summary": "Scripture's doubters were met with mercy. How doubt differs from unbelief, and what to do with it.",
+    "format": "short-answer",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Doubt and unbelief are not the same. Unbelief refuses to trust God; doubt is being in two minds, believing and struggling at once. Os Guinness made this distinction the centre of his book on doubt, and it runs through Scripture. A father whose son was tormented cried out to Jesus, 'I do believe; help my unbelief!', and Jesus healed the boy. Jude tells the church to have mercy on those who doubt.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "guinness-god-in-dark",
+          "locator": "whole work"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Mark 9:24"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Jude 1:22"
+        }
+      ]
+    },
+    "reasoning": [
+      {
+        "id": "reason-1",
+        "text": "Jesus met doubters with patience. He sent John the Baptist, doubting in prison, an answer from Isaiah rather than a rebuke; he showed Thomas his hands and side; and when some of the eleven doubted on the mountain, he gave them the Great Commission all the same.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 11:2-6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 20:24-29"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 28:16-20"
+          }
+        ]
+      },
+      {
+        "id": "reason-2",
+        "text": "The Psalms give doubt words to pray. Asaph nearly lost his footing when he saw the wicked prosper, until he went into God's sanctuary; the writer of Psalm 88 ends in darkness, and it is still Scripture.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Psalms 73:1-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalms 88:1-18"
+          }
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "id": "kinds",
+        "text": "Gary Habermas, who went through years of doubt himself, distinguishes three kinds. Factual doubt asks whether the faith is true and is helped by evidence. Emotional doubt comes from fear, grief, depression or exhaustion, and feels like a question of evidence when it is not; it is helped by care, rest and honest prayer more than by arguments. Volitional doubt is a weakened will to believe, and is helped by acting on what one still believes. Knowing which kind you are facing saves a great deal of misdirected effort.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "habermas-dealing-doubt",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Kings 19:4-8"
+          }
+        ],
+        "title": "Kinds of doubt"
+      },
+      {
+        "id": "assurance",
+        "text": "The Baptist Faith and Message confesses that those God has accepted in Christ will never fall away from the state of grace, though they may fall into sin and lose their comfort for a time. A Christian's security rests on Christ's work, not on the steadiness of their feelings. Not all Baptists agree: Free Will Baptists hold that a believer can fall away. Both would tell a doubting Christian to look to Christ rather than inward.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article V"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 10:27-29"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 5:13"
+          }
+        ],
+        "title": "Doubt and assurance"
+      },
+      {
+        "id": "practice",
+        "text": "Name the question honestly, to God and to a Christian you trust; doubt kept secret tends to grow. Find out what kind it is. Keep gathering with the church, praying and reading Scripture while the question is open, as the disciples kept company with Jesus while they struggled to understand him. And give it time: many believers look back on a season of doubt as the place where their faith became their own.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 10:24-25"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 6:66-69"
+          }
+        ],
+        "title": "What to do with doubt"
+      }
+    ],
+    "conclusion": {
+      "id": "conclusion",
+      "text": "Doubt is a place many believers pass through, not proof that faith was never real. Bring it into the open, to God and to other Christians, and keep doing what faith does while the questions are worked through.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Mark 9:24"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Jude 1:22"
+        }
+      ]
+    },
+    "objection": "James says that the one who doubts is like a wave of the sea, double-minded and unstable, and should not expect to receive anything from the Lord. Doubt is sin.",
+    "reply": {
+      "id": "reply",
+      "text": "James is speaking of someone who asks God for wisdom while not trusting God to give it, praying with one eye on other help. He is not condemning honest questions. The same Scripture tells the church to show mercy to doubters, and Jesus himself answered them.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "James 1:5-8"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Jude 1:22"
+        },
+        {
+          "kind": "scripture",
+          "reference": "John 20:27"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "never-saved",
+        "heldBy": [
+          "a fear many doubting believers have"
+        ],
+        "objection": "If I really believed, I would not doubt like this. Maybe I was never a Christian at all.",
+        "reply": {
+          "id": "never-saved-reply",
+          "text": "Feelings of doubt are not the test of whether faith is real. The father who said 'help my unbelief' was heard. The test Scripture gives is where you look: to Christ, his death and resurrection, and his promise that whoever comes to him he will never drive away. Talk with your pastor; this fear is common, and you are not alone in it.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 6:37"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 John 3:19-20"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Mark 9:24"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This short answer is not a full guide to doubt; Habermas's and Guinness's books are fuller. If doubt comes with a low mood that will not lift, see the article on faith and depression and consider seeing a doctor.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "habermas-dealing-doubt",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "guinness-god-in-dark",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Read Mark 9:14-29 again. Which words of the father could you pray today?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Mark 9:14-29"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Mark 9:14-29",
+        "note": "Help my unbelief"
+      },
+      {
+        "reference": "John 20:24-29",
+        "note": "Thomas"
+      },
+      {
+        "reference": "Matthew 11:2-6",
+        "note": "John the Baptist in prison"
+      }
+    ],
+    "related": [
+      "hiddenness",
+      "faith-and-depression",
+      "deconstruction",
+      "hiddenness-argument",
+      "doubt-glossary",
+      "assurance",
+      "unanswered-prayer"
+    ],
+    "keywords": [
+      "doubt",
+      "unbelief",
+      "Thomas",
+      "assurance",
+      "Habermas",
+      "Guinness",
+      "faith"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'Doubt is not unbelief', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "98bf903a7d742d4c6ed1e5d8e021a32f6bc442250a84fc32b572889bb8e3a6f3",
+      "basisHash": "97c7d8ce43934698988d18fe85a3e295ed5ac68882bb8a8a7037c6110a7f4b64"
+    }
+  ]
+}

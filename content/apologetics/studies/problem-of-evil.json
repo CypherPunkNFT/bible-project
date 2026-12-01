@@ -1,0 +1,641 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "problem-of-evil",
+  "order": 76,
+  "publication": "published",
+  "content": {
+    "title": "The problem of evil: two arguments",
+    "topic": "doubt",
+    "summary": "The logical and the evidential arguments from evil, what each would need to succeed, and the main replies.",
+    "format": "essay",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "The problem of evil is not one argument but two. The logical argument claims that a good, all-powerful God and evil cannot both exist; most philosophers, believers and unbelievers alike, now judge that it fails. The evidential argument claims that the amount and kind of suffering we see makes God unlikely; it is the live debate. This essay sets out each argument in its strongest form, what it would need to succeed, and the main Christian replies, and says where the evidence stops.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "mackie-evil-omnipotence",
+          "locator": "whole article"
+        },
+        {
+          "kind": "source",
+          "source": "rowe-problem-of-evil",
+          "locator": "whole article"
+        },
+        {
+          "kind": "source",
+          "source": "plantinga-god-freedom-evil",
+          "locator": "Part I"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II"
+        }
+      ]
+    },
+    "parts": [
+      {
+        "id": "oldest",
+        "title": "The oldest question",
+        "blocks": [
+          {
+            "id": "oldest-1",
+            "text": "Believers asked the question before philosophers did. Job demands to know why he suffers; Habakkuk asks how long he must cry for help while God does not seem to hear; the writer of Psalm 73 says that trying to understand the prosperity of the wicked was troublesome to him until he entered God's sanctuary. Scripture does not hide the question; it gives it some of its most memorable words.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "Job 3:20-23"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Habakkuk 1:2-4"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Psalms 73:2-17"
+              }
+            ]
+          },
+          {
+            "id": "oldest-2",
+            "text": "In 1779 David Hume put the philosopher's version into the mouth of Philo in his Dialogues Concerning Natural Religion, attributing it to Epicurus: 'Is he willing to prevent evil, but not able? then is he impotent. Is he able, but not willing? then is he malevolent. Is he both able and willing? whence then is evil?' Every later form of the argument is a refinement of those three questions.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "hume-dialogues",
+                "locator": "Part X"
+              }
+            ]
+          },
+          {
+            "id": "oldest-3",
+            "text": "Two distinctions keep the discussion clear. The first is between the logical argument, which says God and evil are incompatible, and the evidential argument, which says evil makes God improbable. Hume himself drew it: in Part XI Philo grants that the world might be consistent with a good God on certain suppositions, but denies that it can afford an inference to his existence. The second is between a theodicy, which claims to give God's actual reasons, and a defence, which claims only that God may have reasons we cannot name. A defence is enough to answer the logical argument; the evidential argument asks more.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "hume-dialogues",
+                "locator": "Part XI"
+              },
+              {
+                "kind": "source",
+                "source": "plantinga-god-freedom-evil",
+                "locator": "Part I"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Psalms 73:1-17",
+            "note": "Until I entered God's sanctuary"
+          },
+          {
+            "reference": "Habakkuk 1:2-4",
+            "note": "How long, O LORD?"
+          }
+        ]
+      },
+      {
+        "id": "logical",
+        "title": "The logical argument",
+        "blocks": [
+          {
+            "id": "logical-1",
+            "text": "J. L. Mackie, an atheist philosopher at Oxford, gave the logical argument its classic form in 1955. God is omnipotent; God is wholly good; evil exists. Mackie held that these three claims cannot all be true, once two further principles are added: that a good being eliminates evil as far as it can, and that there are no limits to what an omnipotent being can do. If both principles hold, a good and omnipotent God would eliminate evil entirely, and the existence of any evil refutes him.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mackie-evil-omnipotence",
+                "locator": "whole article"
+              }
+            ]
+          },
+          {
+            "id": "logical-2",
+            "text": "Mackie considered the usual replies and found them wanting. That good cannot exist without evil, he said, limits God's power. That evil is a necessary means to good does the same. The strongest reply, that evil comes from the misuse of freedom which God gave because freedom is good, he answered with a question: if God could make people who sometimes freely choose good, why could he not have made people who always freely choose it? A world where everyone always freely did right was, he argued, logically possible, so God could have made it.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mackie-evil-omnipotence",
+                "locator": "whole article"
+              }
+            ]
+          },
+          {
+            "id": "logical-3",
+            "text": "Notice what the argument needs in order to succeed. It must show not only that we cannot see God's reason for permitting evil, but that there could be no such reason at all: that no good, however great, could justify a perfectly good being in permitting any evil, however slight. That is a very strong claim, and it is where the argument was answered.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mackie-evil-omnipotence",
+                "locator": "whole article"
+              },
+              {
+                "kind": "source",
+                "source": "plantinga-god-freedom-evil",
+                "locator": "Part I"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Genesis 1:31",
+            "note": "Very good"
+          },
+          {
+            "reference": "Genesis 3:1-7",
+            "note": "The first misuse of freedom"
+          }
+        ]
+      },
+      {
+        "id": "defence",
+        "title": "Plantinga's free will defence",
+        "blocks": [
+          {
+            "id": "defence-1",
+            "text": "Alvin Plantinga, a Christian philosopher, replied in God, Freedom, and Evil (1974). He did not claim to know God's reasons. He offered a defence: a story that is possibly true and, if true, shows that God and evil are consistent. The story begins with a value judgement many people share: a world containing creatures who are significantly free, able to do right or wrong, is more valuable than a world of creatures who only ever do what they are made to do.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "plantinga-god-freedom-evil",
+                "locator": "Part I"
+              }
+            ]
+          },
+          {
+            "id": "defence-2",
+            "text": "Plantinga's answer to Mackie's question turns on what freedom means. If a creature is free in the full sense, God cannot cause it to choose rightly without taking away its freedom; whether it chooses rightly is up to the creature. So it is possible that, whatever free creatures God might create, some of them would freely do wrong in some situation. If that is possible, then it is possible that God could not create a world containing moral good without also permitting moral evil. Omnipotence does not include the power to do what is logically impossible, such as causing someone freely to choose. Mackie's second principle, that there are no limits to what an omnipotent being can do, is therefore false as he needed it.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "plantinga-god-freedom-evil",
+                "locator": "Part I"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Deuteronomy 30:19"
+              }
+            ]
+          },
+          {
+            "id": "defence-3",
+            "text": "Plantinga extended the defence to natural evil by noting that it is at least possible that some natural evils come from the free actions of non-human persons; Christians have long believed in fallen spiritual powers. He did not claim that this is the explanation; the defence needs only that it be possible. Later, in The Miracle of Theism (1982), Mackie himself granted that the problem of evil does not after all show the central doctrines of theism to be inconsistent with one another, while denying that this solved the problem. Readers dispute exactly which defence his concession follows; we describe it from published reports, since the book is not held. Most philosophers since have treated the logical argument as answered.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "plantinga-god-freedom-evil",
+                "locator": "Part I"
+              },
+              {
+                "kind": "source",
+                "source": "mackie-miracle-theism",
+                "locator": "ch. 9"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Ephesians 6:12"
+              }
+            ]
+          },
+          {
+            "id": "defence-4",
+            "text": "Some Christian readers note that the defence leans on a particular account of freedom, the libertarian account, which not all Christians hold; Baptists themselves explain God's government of evil in more than one way. A Calvinist can make a parallel reply: God may have reasons, such as the display of his justice and mercy, which require that evil be permitted. Either way the logical argument fails, because it cannot show that God could have no reason at all. The views Baptists hold on this are compared in the article on providence.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "bfm-2000",
+                "locator": "Article II"
+              },
+              {
+                "kind": "source",
+                "source": "abstract-of-principles",
+                "locator": "Article IV"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Romans 9:22-23"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Deuteronomy 30:15-20",
+            "note": "Choose life"
+          },
+          {
+            "reference": "Ephesians 6:10-12",
+            "note": "The spiritual forces of evil"
+          }
+        ]
+      },
+      {
+        "id": "evidential",
+        "title": "The evidential argument",
+        "blocks": [
+          {
+            "id": "evidential-1",
+            "text": "In 1979 William Rowe, an atheist philosopher who wrote respectfully of theism, gave the evidential argument its best-known form. He granted that the logical argument had not been made good. His own argument has two premises. First, there exist instances of intense suffering which an all-powerful, all-knowing being could have prevented without thereby losing some greater good or permitting some evil equally bad or worse. Second, a wholly good being would prevent any such suffering it could. Therefore no such being exists.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "rowe-problem-of-evil",
+                "locator": "whole article"
+              }
+            ]
+          },
+          {
+            "id": "evidential-2",
+            "text": "Rowe's example was a fawn trapped in a forest fire caused by lightning, horribly burned and lying in agony for several days before it dies, unseen by anyone. Its suffering seems to serve no purpose at all. Rowe did not claim to prove the first premise. He argued that we are reasonable in believing it, because so far as we can see, no good is served by such suffering, and what we can see is our best evidence about what there is.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "rowe-problem-of-evil",
+                "locator": "whole article"
+              }
+            ]
+          },
+          {
+            "id": "evidential-3",
+            "text": "Hume had anticipated the shape of this argument in Part XI of the Dialogues, where Philo names four circumstances on which most of the world's ills depend: that animals are moved by pain as well as pleasure, that the world runs by general laws, that nature is frugal with its gifts, and that the great machine of nature is roughly made. None, Philo says, appears necessary, and a world without them can easily be imagined. The force of the evidential argument is just this sense that so much suffering is more than any purpose could need.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "hume-dialogues",
+                "locator": "Part XI"
+              }
+            ]
+          },
+          {
+            "id": "evidential-4",
+            "text": "The argument's strength is that it does not need to show that God could have no reason; it needs only that we have good evidence that he has none in particular cases. Its vulnerable point is the step from 'we can see no reason' to 'there is probably no reason'. The replies concentrate there.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "rowe-problem-of-evil",
+                "locator": "whole article"
+              },
+              {
+                "kind": "source",
+                "source": "wykstra-humean-obstacle",
+                "locator": "whole article"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Romans 8:19-22",
+            "note": "Creation groans"
+          },
+          {
+            "reference": "Matthew 10:29",
+            "note": "Not one sparrow falls apart from your Father"
+          }
+        ]
+      },
+      {
+        "id": "replies",
+        "title": "Three replies",
+        "blocks": [
+          {
+            "id": "replies-1",
+            "text": "The first reply concerns our limits. Stephen Wykstra argued in 1984 that the step from 'I see no reason' to 'there is no reason' is valid only if, were there a reason, we would expect to see it. If God exists, the gap between his understanding and ours is like the gap between a parent's and an infant's, or greater, so we should not expect to see many of his reasons. This position is now called sceptical theism. It does not ask anyone to stop thinking; it asks whether our not seeing is evidence of absence. God's answer to Job, a series of questions about creation that Job cannot answer, makes the same point, and Isaiah says that God's thoughts are higher than ours as the heavens are higher than the earth.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "wykstra-humean-obstacle",
+                "locator": "whole article"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Job 38:1-4"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Isaiah 55:8-9"
+              }
+            ]
+          },
+          {
+            "id": "replies-2",
+            "text": "The second reply weighs the whole of the evidence. Rowe himself called it the G. E. Moore shift: if a person has strong reasons to believe God exists, such as the arguments for a first cause, the moral law, or the evidence for Christ's resurrection, they may reasonably conclude that the first premise is false, and that the fawn's suffering does serve a purpose they cannot see. The evidential argument shows that evil counts against God; it does not settle how much it counts once everything else is weighed. The articles on the arguments for God and on the case for the resurrection set out that other evidence.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "rowe-problem-of-evil",
+                "locator": "whole article"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 Corinthians 15:3-8"
+              }
+            ]
+          },
+          {
+            "id": "replies-3",
+            "text": "The third reply offers partial theodicies: goods that suffering makes possible. Free will: love and trust are real only where they could be withheld. A stable world: C. S. Lewis argued that creatures can share a world and act in it only if it runs by fixed laws, and fixed laws that let fire warm also let it burn. Soul-making: John Hick argued that courage, compassion and patience are formed in the face of difficulty; Christians can use the insight without his later universalism. None of these explains every evil, and none is offered as if it did.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "lewis-problem-of-pain",
+                "locator": "ch. 2"
+              },
+              {
+                "kind": "source",
+                "source": "hick-evil-love",
+                "locator": "whole work"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Romans 5:3-5"
+              },
+              {
+                "kind": "scripture",
+                "reference": "James 1:2-4"
+              }
+            ]
+          },
+          {
+            "id": "replies-4",
+            "text": "Augustine adds a point about what evil is: not a thing God made, but the corruption or lack of a good that should be there, as blindness is the lack of sight. That does not make evil unreal, any more than blindness is unreal, but it means that evil is parasitic on good and cannot exist on its own. The article on Augustine sets out his account and its critics.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "augustine-enchiridion",
+                "locator": "chapter 11"
+              },
+              {
+                "kind": "source",
+                "source": "augustine-city-of-god",
+                "locator": "XII.7"
+              }
+            ]
+          },
+          {
+            "id": "replies-5",
+            "text": "Sceptical theism has its own critics. If we cannot judge whether God has reasons for permitting an evil, they ask, how can we judge that we ought to prevent it, since we cannot see whether our preventing it serves some greater purpose either? Defenders answer that our duties do not depend on calculating the whole history of the world; God has told us what he requires, to act justly and love mercy, and the point about our limits concerns his reasons, not our commands. A parent's unexplained decisions do not leave a child unsure whether to help a sibling who has fallen.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "wykstra-humean-obstacle",
+                "locator": "whole article"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Micah 6:8"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Deuteronomy 29:29"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Job 38:1-7",
+            "note": "Where were you?"
+          },
+          {
+            "reference": "Isaiah 55:8-9",
+            "note": "My thoughts are not your thoughts"
+          }
+        ]
+      },
+      {
+        "id": "needs",
+        "title": "What each argument would need",
+        "blocks": [
+          {
+            "id": "needs-1",
+            "text": "Set side by side, the two arguments make different demands. The logical argument would need to show that there is no possible reason, of any kind, for which a perfectly good and all-powerful being would permit any evil. That is a universal negative about all possible goods, and the free will defence shows at least one candidate that cannot be ruled out. For that reason Rowe himself built his case on probability instead.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "plantinga-god-freedom-evil",
+                "locator": "Part I"
+              },
+              {
+                "kind": "source",
+                "source": "rowe-problem-of-evil",
+                "locator": "whole article"
+              }
+            ]
+          },
+          {
+            "id": "needs-2",
+            "text": "The evidential argument would need two things. First, that our failure to see a reason for a particular evil is good evidence that there is none; sceptical theists deny this, and the debate over it is unsettled. Second, that the evidence from evil outweighs all the evidence for God, taken together. That second requirement means the argument cannot be judged on its own. It has to be weighed with the arguments for a cause of the universe, the moral law, the reliability of reason and the historical evidence for Jesus' resurrection, which are set out elsewhere on this site, and against any evidence that counts the other way.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "rowe-problem-of-evil",
+                "locator": "whole article"
+              },
+              {
+                "kind": "source",
+                "source": "wykstra-humean-obstacle",
+                "locator": "whole article"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Romans 1:19-20"
+              }
+            ]
+          },
+          {
+            "id": "needs-3",
+            "text": "There is also a question about what the argument assumes. To call the fawn's suffering an evil, and not merely an event, presupposes that some things ought not to be. Some atheist philosophers, such as Erik Wielenberg, hold that objective moral facts can exist without God; Christian philosophers such as David Baggett and Jerry Walls argue that such facts are far better explained if God exists. The Christian reply is not that atheists cannot recognise evil, which they plainly can, but that the outrage the argument rightly expresses fits better in a world made by a good God than in one that is indifferent. The article on the moral argument takes this further.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "wielenberg-robust-ethics",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "baggett-walls-good-god",
+                "locator": "whole work"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Romans 2:14-15"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Romans 1:18-20",
+            "note": "What may be known about God"
+          },
+          {
+            "reference": "Romans 2:14-15",
+            "note": "The law written on the heart"
+          }
+        ]
+      },
+      {
+        "id": "christian",
+        "title": "What Christianity adds",
+        "blocks": [
+          {
+            "id": "christian-1",
+            "text": "Theism in general must answer the problem of evil with a God who may have reasons. Christianity says more. It says that God did not remain at a distance from suffering, but entered it in Christ, who was afflicted, betrayed, tortured and killed. Whatever God's reasons, they are not the reasons of someone who is himself unacquainted with pain. The cross is also where the greatest evil ever done, the killing of the innocent Son of God, was turned to the greatest good, the salvation of sinners, without ceasing to be evil.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "Isaiah 53:3-5"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Hebrews 4:15"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Acts 2:23-24"
+              },
+              {
+                "kind": "source",
+                "source": "bfm-2000",
+                "locator": "Article II"
+              }
+            ]
+          },
+          {
+            "id": "christian-2",
+            "text": "Christianity also says that evil will not have the last word. The resurrection of Jesus is the first instalment of a renewed creation in which there will be no more death or mourning or pain. And it says that every wrong will be judged, so that no victim is forgotten and no oppressor escapes; Baptists confess that God will judge all people in righteousness. These are not proofs that answer the argument from evil by themselves. They change what is being weighed: not a God who permits suffering and stands apart, but one who suffers, judges and restores.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "1 Corinthians 15:20-26"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Revelation 21:3-5"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Romans 8:18"
+              },
+              {
+                "kind": "source",
+                "source": "bfm-2000",
+                "locator": "Article X"
+              }
+            ]
+          },
+          {
+            "id": "christian-3",
+            "text": "Finally, Christianity gives the sufferer somewhere to take the protest. The argument from evil is usually stated about God, in the third person; the Bible's laments are addressed to him, in the second. Habakkuk begins by asking how long God will ignore violence and ends, with the fig tree not blossoming and the stalls empty, resolving to rejoice in the God of his salvation. That resolve is not an argument, and it does not pretend the loss is not a loss. It is what trust looks like when the reasons are hidden but the one who holds them is known.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "Habakkuk 1:2-4"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Habakkuk 3:17-18"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Psalms 13:1-6"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Isaiah 53:3-5",
+            "note": "A man of sorrows"
+          },
+          {
+            "reference": "Revelation 21:1-5",
+            "note": "He will wipe away every tear"
+          }
+        ]
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Where the evidence stops: the logical argument has been answered, because it would have to show that God could have no reason at all for permitting evil, and it cannot. The evidential argument has not been refuted in the same way; it rests on a judgement about how far our inability to see God's reasons counts as evidence that he has none, and on how the rest of the evidence for God is weighed. Thoughtful people judge those differently. What this essay cannot do is say why a particular person suffered a particular loss; Scripture does not claim that knowledge for us, and we should not claim it either.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "rowe-problem-of-evil",
+          "locator": "whole article"
+        },
+        {
+          "kind": "source",
+          "source": "wykstra-humean-obstacle",
+          "locator": "whole article"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Deuteronomy 29:29"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Job 38:1-7",
+        "note": "The LORD answers Job"
+      },
+      {
+        "reference": "Romans 8:18-23",
+        "note": "Present sufferings and future glory"
+      },
+      {
+        "reference": "Revelation 21:1-5",
+        "note": "No more death or mourning"
+      }
+    ],
+    "related": [
+      "suffering",
+      "providence-views",
+      "natural-evil",
+      "augustine-on-evil",
+      "ivan-karamazov",
+      "arguments-map",
+      "resurrection-case",
+      "moral-argument",
+      "animal-suffering",
+      "church-history-charges",
+      "doubt-glossary",
+      "hiddenness-argument",
+      "is-hell-just",
+      "reading-job"
+    ],
+    "keywords": [
+      "problem of evil",
+      "theodicy",
+      "free will defence",
+      "Mackie",
+      "Plantinga",
+      "Rowe",
+      "sceptical theism",
+      "Hume"
+    ],
+    "debates": [
+      "craig-grayling",
+      "lennox-shermer"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'The problem of evil: two arguments', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "ab8d7a4c9fc9d13d6e4c17f8811b414d3a35e18306ed20dc88a30d2822f3a252",
+      "basisHash": "9ca8c2e1d6e36667011ce2b84c22de577b33e274100e1e539e5c32d0e32d3587"
+    }
+  ]
+}

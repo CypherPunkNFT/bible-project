@@ -12,7 +12,7 @@
     "url": "https://www.gutenberg.org/ebooks/4583",
     "role": "Primary record · not a teaching authority",
     "note": "Hume's critique of the design argument and his statement of the problem of evil, voiced by Philo. Read and stated in Hume's own terms before any reply. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Downloaded 2026-11-27 to sources/gutenberg/ (Project Gutenberg #4583) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article. 2026-11-27 (plan APOLOGETICS-FIELDS step 6, atonement and Hume articles): The opening read for hume-miracles, where the work is listed among Hume's writings; not cited in a block. 2026-11-27 (plan APOLOGETICS-FIELDS step 8, God & reality): Parts II, V and IX read in the held Gutenberg text for paley-hume (extracts from this edition, recorded as publicDomain), contingency-argument and why-anything.",
+    "read": "Downloaded 2026-11-27 to sources/gutenberg/ (Project Gutenberg #4583) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article. 2026-11-27 (plan APOLOGETICS-FIELDS step 6, atonement and Hume articles): The opening read for hume-miracles, where the work is listed among Hume's writings; not cited in a block. 2026-11-27 (plan APOLOGETICS-FIELDS step 8, God & reality): Parts II, V and IX read in the held Gutenberg text for paley-hume (extracts from this edition, recorded as publicDomain), contingency-argument and why-anything. 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0): Parts X (Philo restating Epicurus' questions) and XI (the four circumstances; consistency against inference) read in the held Gutenberg text for problem-of-evil, natural-evil and suffering.",
     "checked": "corpus",
     "publicDomain": {
       "edition": "Dialogues Concerning Natural Religion (1779; Project Gutenberg ebook 4583)",
@@ -45,6 +45,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job 61c18296); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "4b0a3b5dc2fad2d6d029587d7f70751e68caa84d4dfcbda4dd4393e6063c227a",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): a step-10 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "f7b7d0ae54db5f93934f7e5cd3654896301731624636fa7da04cc9151753ae71",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

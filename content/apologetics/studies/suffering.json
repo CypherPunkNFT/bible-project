@@ -9,6 +9,11 @@
     "title": "How can a good God allow suffering?",
     "topic": "doubt",
     "summary": "God is sovereign and good; evil is real, and Christ is our hope.",
+    "format": "short-answer",
+    "debates": [
+      "craig-grayling",
+      "lennox-shermer"
+    ],
     "answer": {
       "id": "answer",
       "text": "God governs all things without becoming the author of sin. Scripture never asks us to call evil good. It shows him bringing good through what creatures intend for evil, supremely at Christ's cross. We know his character and promises without knowing his hidden purpose in every loss.",
@@ -172,6 +177,111 @@
           }
         ],
         "title": "Lament belongs to faith"
+      },
+      {
+        "id": "two-forms",
+        "text": "Philosophers distinguish two arguments from evil. The logical argument, put most sharply by J. L. Mackie in 1955, says a good and all-powerful God and evil cannot both exist. The evidential argument, put by William Rowe in 1979, grants that they might, but says that so much apparently pointless suffering makes God unlikely. Most philosophers, believers and unbelievers alike, now judge that the logical form has been answered: Alvin Plantinga showed that God might have good reason to permit evil, such as the value of creatures who freely love, even if we cannot name it. The evidential argument is the live debate. The essay on the problem of evil works through both.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mackie-evil-omnipotence",
+            "locator": "whole article"
+          },
+          {
+            "kind": "source",
+            "source": "rowe-problem-of-evil",
+            "locator": "whole article"
+          },
+          {
+            "kind": "source",
+            "source": "plantinga-god-freedom-evil",
+            "locator": "Part I"
+          },
+          {
+            "kind": "source",
+            "source": "hume-dialogues",
+            "locator": "Part X"
+          }
+        ],
+        "title": "Two forms of the problem"
+      },
+      {
+        "id": "natural-evil",
+        "text": "Not all suffering comes from human choices. When a tower in Siloam fell and killed eighteen people, Jesus denied that they were worse sinners than anyone else in Jerusalem, and turned the question to his hearers' own need of repentance. Paul says the whole creation was subjected to futility and groans as in childbirth, waiting to be set free from its bondage to decay. Scripture does not trace each disaster to a particular sin; it describes a creation under the curse and promises its renewal. The article on natural evil states the strongest objections and the replies.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Luke 13:1-5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:18-23"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Genesis 3:17-19"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Revelation 21:4"
+          }
+        ],
+        "title": "Earthquakes and disease"
+      },
+      {
+        "id": "job",
+        "text": "The book of Job lets the reader see what Job never sees: the heavenly scene behind his losses. His friends insist that suffering must be punishment for sin, and at the end God says they have not spoken rightly about him, as his servant Job has, though Job had protested bitterly. God answers Job not with an explanation but with himself, asking questions about creation that Job cannot answer. Job is not told why. He is shown who God is, and that is enough for him to repent of speaking beyond his knowledge. Job teaches both that lament is permitted and that our ignorance of God's reasons is not evidence that he has none.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Job 1:21-22"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 38:1-4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 42:1-8"
+          },
+          {
+            "kind": "source",
+            "source": "gregory-moralia",
+            "locator": "Preface, §6"
+          }
+        ],
+        "title": "What Job teaches"
+      },
+      {
+        "id": "hope",
+        "text": "Christianity does not claim to explain every evil. It claims something different: that God has not stood apart from suffering, but entered it in his Son, who wept at a friend's grave, was betrayed, and died forsaken on a cross. It claims that the resurrection is the first instalment of the renewal of all things, so that present sufferings are not worth comparing with the glory to be revealed. And it claims that every wrong will be judged by one who cannot be bribed or deceived. None of this makes a particular loss less painful. It does mean that a Christian can grieve without despair, and can say with Paul that light and momentary troubles are achieving an eternal glory, while still praying, as Christ taught, for God's kingdom to come.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "John 11:35"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:18"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 4:16-18"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 15:20-26"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Revelation 21:4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Thessalonians 4:13"
+          }
+        ],
+        "title": "Hope rather than explanation"
       }
     ],
     "objection": "Does a good purpose make evil acceptable?",
@@ -193,6 +303,67 @@
         }
       ]
     },
+    "objections": [
+      {
+        "id": "logical",
+        "heldBy": [
+          "J. L. Mackie (Evil and Omnipotence, 1955)",
+          "the logical argument from evil"
+        ],
+        "objection": "A wholly good being eliminates evil as far as it can, and an omnipotent being can do anything. So if God were both, there would be no evil. There is evil, so there is no such God.",
+        "reply": {
+          "id": "logical-reply",
+          "text": "The argument needs a hidden premise: that there is no good reason for which a good and powerful God would permit evil. Plantinga showed that premise is not obviously true; a world with creatures free to love may be better than one without them, even though freedom can be misused. Mackie himself later granted, in The Miracle of Theism (1982), that the problem of evil does not after all prove theism's central claims inconsistent, while still judging theism improbable. The question then becomes the evidential one.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "mackie-evil-omnipotence",
+              "locator": "whole article"
+            },
+            {
+              "kind": "source",
+              "source": "mackie-miracle-theism",
+              "locator": "ch. 9"
+            },
+            {
+              "kind": "source",
+              "source": "plantinga-god-freedom-evil",
+              "locator": "Part I"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ivan",
+        "heldBy": [
+          "Ivan Karamazov, in Dostoevsky's The Brothers Karamazov (1880)"
+        ],
+        "objection": "Even if God brings everything to a final harmony, it cannot be worth the tears of one tortured child. I accept God, but I respectfully return my ticket to his world.",
+        "reply": {
+          "id": "ivan-reply",
+          "text": "Ivan's protest is not answered by saying that the child's suffering was a price worth paying. The gospel says something else: that God himself entered suffering in the Son, that no evil goes unjudged, and that he will wipe every tear away. Alyosha's reply in the novel points to the one who gave his innocent blood for all. The reading of Ivan's chapter sets the passage out in full with a reply from Scripture.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "dostoevsky-karamazov",
+              "locator": "Book V, ch. 4"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Revelation 21:4"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Isaiah 53:4-5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 8:18"
+            }
+          ]
+        }
+      }
+    ],
     "limit": {
       "id": "limit",
       "text": "Romans 8:28 is a promise to those who love God, not a claim that every event feels good. Do not announce the secret reason for someone's loss as if God had revealed it to you.",
@@ -238,6 +409,18 @@
       {
         "reference": "Romans 8:28-39",
         "note": "Hope for those in Christ"
+      },
+      {
+        "reference": "Job 38:1-4",
+        "note": "The LORD answers Job from the whirlwind"
+      },
+      {
+        "reference": "Luke 13:1-5",
+        "note": "The tower of Siloam"
+      },
+      {
+        "reference": "Romans 8:18-23",
+        "note": "Creation groans"
       }
     ],
     "related": [
@@ -245,7 +428,16 @@
       "cross",
       "resurrection",
       "arguments-map",
-      "morality"
+      "morality",
+      "problem-of-evil",
+      "providence-views",
+      "natural-evil",
+      "reading-job",
+      "ivan-karamazov",
+      "animal-suffering",
+      "church-harm",
+      "faith-and-depression",
+      "is-hell-just"
     ],
     "keywords": [
       "evil",
@@ -253,7 +445,12 @@
       "grief",
       "loss",
       "providence",
-      "theodicy"
+      "theodicy",
+      "natural evil",
+      "Job",
+      "lament",
+      "Mackie",
+      "Rowe"
     ]
   },
   "reviews": [
@@ -292,6 +489,15 @@
       "date": "2026-11-28",
       "contentHash": "33633f7c09c217e194ed97b01e74096ce0f8a7d25348fd62e69d12e922b98348",
       "basisHash": "aab3f08107c3c4e64dbc7a5192101a73a0dba121e14914fafa3ba626fd9b4c6d"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): study deepened to its format's depth target, 'How can a good God allow suffering?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "aa085269f2fa20db972fff1a688e789ca3d00ac2b63f41e0ab4bfd1b082cd94e",
+      "basisHash": "523bbc124ac8b516c2ff6904ae67e7b16113e23e11f4b6fe78bc5c1c7a05dd2d"
     }
   ]
 }

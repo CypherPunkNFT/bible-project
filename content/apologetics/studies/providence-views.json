@@ -1,0 +1,345 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "providence-views",
+  "order": 77,
+  "publication": "published",
+  "content": {
+    "title": "Free will, providence and suffering: how Baptists read it",
+    "topic": "doubt",
+    "summary": "How God governs a world with evil in it: three accounts Southern Baptists hold, what all of them affirm, and why the site does not choose.",
+    "format": "debate-guide",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Southern Baptists agree that God reigns with providential care over his universe and over human history, that he knows the future decisions of his free creatures, and that he is never the author of sin. They differ on how his government and human freedom fit together. Calvinist Baptists say God ordains all that comes to pass; Molinist Baptists say he governs through his knowledge of what free creatures would do; other Baptists say he foreknows and permits free choices without determining them. The Baptist Faith and Message does not settle the question, so this article sets the three side by side and does not choose.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II"
+        },
+        {
+          "kind": "source",
+          "source": "abstract-of-principles",
+          "locator": "Article IV"
+        },
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "3.1; 5.4"
+        },
+        {
+          "kind": "source",
+          "source": "traditional-statement-2012",
+          "locator": "Article 8"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "What all three hold together. God reigns with providential care over his universe, his creatures and the flow of human history (Baptist Faith and Message, article II). His knowledge extends to the future decisions of his free creatures, which rules out open theism, the view that God does not know what free creatures will do. God is not the author or approver of sin, and people are truly responsible for what they do; the Abstract of Principles of 1858 says God 'decrees or permits' all things that come to pass without destroying the free will and responsibility of intelligent creatures. All three read Genesis 50 and Acts 2 as showing God bringing good out of evil that human beings fully intended. And all three agree that in suffering a Christian may lament, trust and wait for the day when God will make all things new.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II"
+        },
+        {
+          "kind": "source",
+          "source": "abstract-of-principles",
+          "locator": "Article IV"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Genesis 50:20"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Acts 2:23-24"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Revelation 21:5"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "ordains",
+        "label": "God ordains whatever comes to pass",
+        "heldBy": [
+          "the Second London Baptist Confession (1689), chapters 3 and 5",
+          "James P. Boyce (Abstract of Systematic Theology, 1887)",
+          "Bruce A. Ware (God's Greater Glory, 2004)"
+        ],
+        "texts": [
+          {
+            "reference": "Ephesians 1:11",
+            "note": "He works out everything by the counsel of his will"
+          },
+          {
+            "reference": "Genesis 50:20",
+            "note": "You meant evil; God meant it for good"
+          },
+          {
+            "reference": "Acts 4:27-28",
+            "note": "What your hand and purpose had decided beforehand"
+          }
+        ],
+        "case": {
+          "id": "ordains-case",
+          "text": "God's eternal decree includes every event, the evil ones included, while the sin belongs wholly to the creature who commits it. The 1689 confession says God decreed whatever comes to pass, yet so that he is not the author of sin and the liberty of second causes is not taken away. Human beings are free in the sense that they do what they most want to do, without compulsion, and so are responsible; God governs what they want without forcing them. James P. Boyce, first president of the Southern Baptist Theological Seminary, taught that sin exists only in accordance with God's purpose and never without his permission, though he does not actively originate it, and confessed that we cannot tell why God judged it better to admit evil than to exclude it. Bruce Ware argues that God's relation to good and to evil is not symmetrical: he brings about good directly, while he governs evil by permitting it within limits he sets, so that he is sovereign over it without doing it. On this view a sufferer can know that nothing touching them is outside God's purpose, which is the comfort Joseph offered his brothers.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "3.1; 5.4"
+            },
+            {
+              "kind": "source",
+              "source": "boyce-abstract",
+              "locator": "ch. XXI, 'Providence', pp. 244–245"
+            },
+            {
+              "kind": "source",
+              "source": "ware-greater-glory",
+              "locator": "whole work"
+            }
+          ]
+        },
+        "reply": {
+          "id": "ordains-reply",
+          "text": "Critics, including many Southern Baptists, answer that if God determines every choice, it is hard to see how he is not the author of the evil chosen, or how anyone could have done otherwise; and they read texts such as Matthew 23:37 and 2 Peter 3:9 as showing that God genuinely wills things that people refuse. Calvinists reply that Scripture itself holds both truths together, as Acts 4 does, without explaining how.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "Article 8"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 23:37"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Peter 3:9"
+            }
+          ]
+        }
+      },
+      {
+        "id": "middle-knowledge",
+        "label": "God governs through what free creatures would do",
+        "heldBy": [
+          "Kenneth Keathley (Salvation and Sovereignty: A Molinist Approach, 2010)",
+          "Molinists among Southern Baptist theologians"
+        ],
+        "texts": [
+          {
+            "reference": "1 Samuel 23:10-13",
+            "note": "Would the citizens of Keilah hand David over?"
+          },
+          {
+            "reference": "Matthew 11:21-23",
+            "note": "If the miracles had been done in Tyre and Sidon"
+          },
+          {
+            "reference": "1 Corinthians 10:13",
+            "note": "God will not let you be tempted beyond what you can bear"
+          }
+        ],
+        "case": {
+          "id": "middle-knowledge-case",
+          "text": "God knows not only what will happen but what any free creature would freely do in any situation he might place it in; this is called middle knowledge, after the sixteenth-century Jesuit Luis de Molina, though Baptists who hold it argue it from Scripture. When David asked whether the men of Keilah would surrender him, God told him what they would do if he stayed, and he left. Knowing every such possibility, God chose to create the world in which his purposes are fulfilled through creatures' free choices. Kenneth Keathley of Southeastern Baptist Theological Seminary argues that this keeps both God's full sovereignty and genuine human freedom, and that God permits evil he does not cause, governing it toward good.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "keathley-salvation-sovereignty",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "abstract-of-principles",
+              "locator": "Article IV"
+            }
+          ]
+        },
+        "reply": {
+          "id": "middle-knowledge-reply",
+          "text": "Calvinists answer that God still chose which world to create, knowing every evil in it, so the view does not lessen the difficulty it was meant to ease. Philosophers press the grounding objection: what makes it true, before anyone exists, what a creature would freely do? Molinists reply that such truths are grounded in the creatures' possible natures as God knows them, and that the texts cited show God knowing exactly such things.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "ware-greater-glory",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "plantinga-god-freedom-evil",
+              "locator": "Part I"
+            }
+          ]
+        }
+      },
+      {
+        "id": "permits",
+        "label": "God foreknows and permits free choices",
+        "heldBy": [
+          "the Statement of the Traditional Southern Baptist Understanding of God's Plan of Salvation (2012)",
+          "Baptists of the General Baptist and Free Will Baptist traditions"
+        ],
+        "texts": [
+          {
+            "reference": "Deuteronomy 30:19",
+            "note": "Choose life"
+          },
+          {
+            "reference": "Matthew 23:37",
+            "note": "How often I have longed to gather your children"
+          },
+          {
+            "reference": "1 Timothy 2:3-4",
+            "note": "God wants everyone to be saved"
+          }
+        ],
+        "case": {
+          "id": "permits-case",
+          "text": "God has given human beings real freedom, the ability to choose between alternatives, and he does not determine their choices, though he knows them perfectly in advance. He permits evil, which he hates, because a world of genuine moral choice and love freely given is good, and he overrules evil for good without being its cause. The Traditional Statement of 2012, signed by many Southern Baptist pastors and theologians, affirms that God endows each person with actual free will, and denies that the decision of faith is God's act rather than the person's own response. On this view God's sorrow over sin, in texts such as Matthew 23:37, is exactly what it appears to be, and suffering that springs from human wickedness is not something God has willed in the way he wills good.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "Article 8"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article III"
+            }
+          ]
+        },
+        "reply": {
+          "id": "permits-reply",
+          "text": "Calvinists answer that a God who merely permits and foreknows seems less in control than Ephesians 1:11 and Acts 4:28 say, and that knowing an evil will happen and creating anyway is still choosing it. Defenders reply that permitting and causing are morally different, as every court knows, and that Scripture uses both kinds of language.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "3.1; 5.4"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Ephesians 1:11"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 4:27-28"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "in-suffering",
+        "text": "These are not only puzzles for theologians; each account shapes what a suffering Christian hears. The Calvinist account offers the comfort that nothing touching a believer lies outside God's purpose, the promise of Romans 8:28; its danger is a hasty explanation, announcing God's reasons for someone's loss as if they had been revealed. The free-will account offers the comfort that God does not will the cruelty done to someone in the way he wills good, and grieves over it; its danger is a God who seems a spectator. The Molinist account seeks both comforts; its danger is turning grief into speculation about other possible worlds. All three can pray with Jesus, who told Peter that Satan had asked to sift the disciples like wheat and that he had prayed for Peter's faith not to fail: the evil was real, permitted and limited, and Christ was praying through it. Whatever account a Christian finds most faithful to Scripture, the first response to someone in pain is the same: weep with them, and do not claim to know more than God has said.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:28"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 22:31-32"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 12:15"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Deuteronomy 29:29"
+          }
+        ],
+        "title": "Why it matters in suffering"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article describes positions; it does not rule between them, because the Baptist Faith and Message does not. It also leaves aside open theism, which denies that God knows the future decisions of his free creatures and which article II excludes, and the older view that God is not truly sovereign over a world he has left to run on its own, which no Baptist confession holds. The philosophical details of each view are argued at length in the works cited; what is given here is their outline and their use of Scripture.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II"
+        },
+        {
+          "kind": "source",
+          "source": "keathley-salvation-sovereignty",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "ware-greater-glory",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Read Genesis 50:15-21 again. Whichever account you find most convincing, what does Joseph's answer to his brothers ask you to believe about the evil done to you, and about the evil you have done?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Genesis 50:15-21"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Genesis 50:15-21",
+        "note": "You intended evil; God intended it for good"
+      },
+      {
+        "reference": "Acts 4:23-31",
+        "note": "Herod and Pilate did what God's purpose had decided"
+      },
+      {
+        "reference": "Matthew 23:37-39",
+        "note": "You were not willing"
+      }
+    ],
+    "related": [
+      "suffering",
+      "problem-of-evil",
+      "election",
+      "natural-evil",
+      "augustine-on-evil",
+      "doubt-glossary",
+      "reading-job",
+      "unanswered-prayer"
+    ],
+    "keywords": [
+      "providence",
+      "free will",
+      "Calvinism",
+      "Molinism",
+      "middle knowledge",
+      "sovereignty",
+      "Traditional Statement"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'Free will, providence and suffering: how Baptists read it', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "19951e180bc22be8d3e1fa48a99be815ab36486494e4f0f51618f1aa417dfdef",
+      "basisHash": "2166f3cfd4cd61c10bc3c6886fb11adfa8b94cbd1709c255d1aaadaeabcbedae"
+    }
+  ]
+}

@@ -9,6 +9,7 @@
     "title": "Why does God sometimes seem absent?",
     "topic": "doubt",
     "summary": "Bring darkness to God; anchor assurance in Christ.",
+    "format": "short-answer",
     "answer": {
       "id": "answer",
       "text": "A sense of God's absence is real distress, but it is not a reliable measure of his existence or faithfulness. Scripture gives believers prayers of lament and grounds assurance in God's promises, especially his giving of the Son. We may cry to him without pretending to feel what we do not feel.",
@@ -144,6 +145,79 @@
           }
         ],
         "title": "Use the ordinary means God gives"
+      },
+      {
+        "id": "dark-psalm",
+        "text": "Some psalms end in hope; Psalm 88 does not. Its writer has cried out day and night, asks why the Lord hides his face, and closes with darkness as his closest companion. Isaiah says outright that the God of Israel, the Saviour, is a God who hides himself. On the cross Jesus prayed the first line of Psalm 22, asking why God had forsaken him. A believer who feels abandoned is therefore not outside the faith of the Bible. These prayers are given so that the dark can be spoken to God rather than only about him.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Psalms 88:1-2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalms 88:14-18"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 45:15"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 15:34"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalms 22:1"
+          }
+        ],
+        "title": "When Scripture itself speaks from the dark"
+      },
+      {
+        "id": "spurgeon",
+        "text": "Not every sense of God's absence is spiritual in origin. Charles Spurgeon, the most famous Baptist preacher of his century, suffered long periods of depression and told his students plainly that bodily illness can be a fountain of despondency and that no mind is wholly free of it. Of a gloom with no clear cause he wrote that the physician and the divine may unite their skill. Elijah under the broom tree was given sleep and food before he was given a word. If the darkness lasts for weeks, or comes with lost sleep, appetite or interest, see a doctor; that is wisdom, not unbelief. If you are thinking of harming yourself, call your local emergency number now, or in the United States call or text 988.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "spurgeon-lectures",
+            "locator": "Lecture XI, 'The Minister's Fainting Fits', pp. 251, 263"
+          },
+          {
+            "kind": "source",
+            "source": "nimh-depression",
+            "locator": "whole page"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Kings 19:4-8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalms 42:5"
+          }
+        ],
+        "title": "Darkness of the body and mind"
+      },
+      {
+        "id": "argument",
+        "text": "There is also a philosophical argument from hiddenness, set out by J. L. Schellenberg in 1993: a perfectly loving God would always make a relationship with himself possible for anyone not resisting him, and since some people sincerely do not believe, there is no such God. That is a different question from the believer's sense of absence, and it deserves its own answer. The article on the hiddenness argument gives it, with the replies of Pascal, Butler and later philosophers.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schellenberg-hiddenness",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "pascal-pensees",
+            "locator": "§430 (Trotter)"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 1:19-20"
+          }
+        ],
+        "title": "The philosophers' question"
       }
     ],
     "objection": "If God loved me, wouldn't I always sense his presence?",
@@ -162,6 +236,96 @@
         }
       ]
     },
+    "objections": [
+      {
+        "id": "nonresistant",
+        "heldBy": [
+          "J. L. Schellenberg (Divine Hiddenness and Human Reason, 1993)"
+        ],
+        "objection": "If God existed and loved everyone, no one who was open to him would lack belief in him. Yet many honest seekers do. So God does not exist, or does not love as Christians say.",
+        "reply": {
+          "id": "nonresistant-reply",
+          "text": "Scripture holds that God has made himself known in creation, in conscience and supremely in Christ, and that he is found by those who seek him with all their heart. Christian philosophers add that a loving God may want trust and transformation more than bare belief, so he may give evidence in ways that invite rather than compel. Whether every seeker is in fact nonresistant is something only God can judge. The full argument and its replies are in the article on the hiddenness argument.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Jeremiah 29:13"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 1:1-3"
+            },
+            {
+              "kind": "source",
+              "source": "rea-hiddenness",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "moser-elusive-god",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "never-saved",
+        "heldBy": [
+          "believers in long seasons of depression or spiritual dryness"
+        ],
+        "objection": "If I cannot feel God at all, perhaps I was never really saved.",
+        "reply": {
+          "id": "never-saved-reply",
+          "text": "Assurance rests on Christ and his promises, not on the strength of feelings that change with sleep, illness and grief. The Baptist Faith and Message confesses that all true believers endure to the end and that God keeps them; believers may grieve the Spirit and lose comfort for a time without being lost (article V). Spurgeon's counsel to the downcast was to put no trust in frames and feelings and to care more for a grain of faith than for a ton of excitement. Bring the feeling to God as Psalm 88 does, and keep using the means he gives.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article V"
+            },
+            {
+              "kind": "source",
+              "source": "spurgeon-lectures",
+              "locator": "Lecture XI, 'The Minister's Fainting Fits', p. 266"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 10:27-29"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 10:35"
+            }
+          ]
+        }
+      },
+      {
+        "id": "silence",
+        "heldBy": [
+          "people who have prayed for years without an answer"
+        ],
+        "objection": "I have asked God for years to show himself or to change one thing, and nothing has happened. Silence that long is an answer: there is no one listening.",
+        "reply": {
+          "id": "silence-reply",
+          "text": "Long silence is real, and Scripture records it without embarrassment: Habakkuk asks how long he must call for help while God does not seem to hear, and Paul asked three times for his thorn to be taken away and was given grace to bear it instead. Silence is not the same as absence, any more than a parent who does not answer a child's every request at once has left the house. The article on unanswered prayer takes up the common questions one by one.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Habakkuk 1:2"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 12:7-10"
+            },
+            {
+              "kind": "source",
+              "source": "murray-school-of-prayer",
+              "locator": "whole work"
+            }
+          ]
+        }
+      }
+    ],
     "limit": {
       "id": "limit",
       "text": "We should not diagnose every season of darkness as someone's specific sin or claim to know why God permits it. His revealed promises guide us; his secret purposes are not ours to declare.",
@@ -194,6 +358,14 @@
       {
         "reference": "Romans 8:31-39",
         "note": "God's love in Christ"
+      },
+      {
+        "reference": "Psalms 88:1-18",
+        "note": "A lament that ends in darkness"
+      },
+      {
+        "reference": "Mark 15:34",
+        "note": "My God, why have you forsaken me?"
       }
     ],
     "related": [
@@ -201,14 +373,25 @@
       "grace",
       "conversation",
       "arguments-map",
-      "religious-experience"
+      "religious-experience",
+      "hiddenness-argument",
+      "faith-and-depression",
+      "doubt-not-unbelief",
+      "unanswered-prayer",
+      "assurance",
+      "church-harm",
+      "deconstruction"
     ],
     "keywords": [
       "silence",
       "doubt",
       "assurance",
       "absence",
-      "prayer"
+      "prayer",
+      "Psalm 88",
+      "depression",
+      "Spurgeon",
+      "hiddenness"
     ]
   },
   "reviews": [
@@ -247,6 +430,15 @@
       "date": "2026-11-28",
       "contentHash": "c297845909f55dc97ad9898963f4b880107520b00c1ba563feff6e108a479d39",
       "basisHash": "e0a128cd8a5e0c8dd3f841bb0fb1c3d8d76203cbfd383287225dc1a622150653"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): study deepened to its format's depth target, 'Why does God sometimes seem absent?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "ee3fb230f16bfcfbfeb24d56e529fe232c3c5645f9eefca83534fc5b4e6e5911",
+      "basisHash": "05e2325ade26e5c258fdd5b96e4cd8553d23de0afa805d840d0886bdea5c1136"
     }
   ]
 }

@@ -1,0 +1,417 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "sbc-slavery-abuse",
+  "order": 79,
+  "publication": "published",
+  "content": {
+    "title": "Southern Baptists, slavery and abuse: telling the truth",
+    "topic": "doubt",
+    "summary": "From the Convention's founding over slaveholding missionaries in 1845 to the abuse reforms since 2019: the record, dated and linked.",
+    "format": "timeline",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "This site's doctrinal standard is the Baptist Faith and Message, the confession of the Southern Baptist Convention. Honesty about the Convention's own record belongs with that. It was founded in 1845 because Baptists in the South insisted that slaveholders could serve as missionaries; its first seminary's founders held slaves; it repented of that history publicly in 1995. Since 2019 it has faced, in public, the evidence that its leaders had for years failed survivors of sexual abuse. The dates below are taken from the Convention's own records and from the reporting that brought the facts to light, and each is linked so that readers can check them.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "sbc-racial-reconciliation-1995",
+          "locator": "whole page"
+        },
+        {
+          "kind": "source",
+          "source": "sbts-slavery-report-2018",
+          "locator": "news release, 12 December 2018"
+        },
+        {
+          "kind": "source",
+          "source": "guidepost-report-2022",
+          "locator": "Executive summary, pp. 3–6"
+        },
+        {
+          "kind": "scripture",
+          "reference": "1 Peter 4:17"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article XV"
+        }
+      ]
+    },
+    "events": [
+      {
+        "id": "1844-boards",
+        "text": "Georgia Baptists put forward a slaveholder, James Reeve, as a test case for appointment by the national home mission society, which declined. In December the foreign mission board, answering Alabama Baptists, said it would not appoint anyone who kept slaves. Southern Baptists took this as a refusal of fellowship.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbts-slavery-report-2018",
+            "locator": "news release, 12 December 2018"
+          },
+          {
+            "kind": "source",
+            "source": "sbc-racial-reconciliation-1995",
+            "locator": "whole page"
+          }
+        ],
+        "title": "Northern boards refuse to appoint a slaveholder",
+        "date": "1844",
+        "certainty": "exact"
+      },
+      {
+        "id": "1845-founding",
+        "text": "Delegates from the Southern states met at Augusta and formed a new convention with its own mission boards. Its own 1995 resolution acknowledges that slavery played a role in its formation.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbc-racial-reconciliation-1995",
+            "locator": "whole page"
+          },
+          {
+            "kind": "source",
+            "source": "sbts-slavery-report-2018",
+            "locator": "news release, 12 December 2018"
+          }
+        ],
+        "title": "The Southern Baptist Convention is founded at Augusta, Georgia",
+        "date": "May 1845",
+        "certainty": "exact"
+      },
+      {
+        "id": "1845-douglass",
+        "text": "In the appendix to his Narrative, Douglass, who had escaped from slavery in Maryland, wrote that between the Christianity of this land and the Christianity of Christ he recognised the widest possible difference, and that he loved the one and hated the corrupt, slaveholding religion that claimed its name. He wrote as a Christian, not against Christ.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "douglass-narrative",
+            "locator": "Appendix, pp. 118–119"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Exodus 21:16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Timothy 1:10"
+          }
+        ],
+        "title": "Frederick Douglass names the slaveholding religion",
+        "date": "1845",
+        "certainty": "exact"
+      },
+      {
+        "id": "1859-seminary",
+        "text": "The Southern Baptist Theological Seminary opened in Greenville, South Carolina. Its own 2018 report found that all four founding faculty, James P. Boyce, John A. Broadus, Basil Manly Jr. and William Williams, held slaves and publicly defended slavery as righteous. This site cites Boyce's and Manly's theology elsewhere; their teaching on God and Scripture is weighed on its merits, and their sin is not hidden.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbts-slavery-report-2018",
+            "locator": "news release, 12 December 2018"
+          },
+          {
+            "kind": "source",
+            "source": "boyce-abstract",
+            "locator": "title page"
+          },
+          {
+            "kind": "source",
+            "source": "manly-inspiration",
+            "locator": "title page"
+          }
+        ],
+        "title": "The first seminary opens; its founders hold slaves",
+        "date": "1859",
+        "certainty": "exact"
+      },
+      {
+        "id": "after-1865",
+        "text": "After emancipation, the seminary's report found, its faculty supported the restoration of white rule in the South, approved the 'Lost Cause' account of the war, and defended segregation in church and society into the twentieth century.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbts-slavery-report-2018",
+            "locator": "news release, 12 December 2018"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Galatians 3:28"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:26"
+          }
+        ],
+        "title": "Defending segregation",
+        "date": "after 1865",
+        "certainty": "circa"
+      },
+      {
+        "id": "1995-resolution",
+        "text": "Meeting in Atlanta, the Convention adopted its resolution on racial reconciliation. It acknowledged that slavery played a role in its founding, repudiated historic acts of evil such as slavery, lamented and repented of racism, and asked forgiveness of African Americans, committing itself to eradicate racism in Southern Baptist life.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbc-racial-reconciliation-1995",
+            "locator": "whole page"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 3:8"
+          }
+        ],
+        "title": "Repentance at the 150th anniversary",
+        "date": "June 1995",
+        "certainty": "exact"
+      },
+      {
+        "id": "2012-luter",
+        "text": "At New Orleans, messengers elected Fred Luter, pastor of Franklin Avenue Baptist Church, as president of the Convention by acclamation, its first African American president.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "luter-election-2012",
+            "locator": "whole report"
+          }
+        ],
+        "title": "The first African American president",
+        "date": "19 June 2012",
+        "certainty": "exact"
+      },
+      {
+        "id": "2018-report",
+        "text": "Commissioned by its president, R. Albert Mohler Jr., and drafted by a faculty committee chaired by the historian Gregory Wills, the seminary published a 71-page report on slavery and racism in its history. Its president said the school had been guilty of a sinful absence of historical curiosity, and that it must repent of its own sins though it cannot repent for the dead.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbts-slavery-report-2018",
+            "locator": "news release, 12 December 2018"
+          }
+        ],
+        "title": "The seminary reports on its own history",
+        "date": "12 December 2018",
+        "certainty": "exact"
+      },
+      {
+        "id": "2019-chronicle",
+        "text": "The Houston Chronicle and San Antonio Express-News reported that since 1998 about 380 Southern Baptist church leaders and volunteers had faced allegations of sexual misconduct, leaving more than 700 victims, and that many had returned to ministry.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "houston-chronicle-2019",
+            "locator": "first part, 10 February 2019"
+          }
+        ],
+        "title": "'Abuse of Faith' is published",
+        "date": "10 February 2019",
+        "certainty": "exact"
+      },
+      {
+        "id": "2019-amendment",
+        "text": "At Birmingham, messengers approved for the first time an amendment to Article III of the Convention's constitution, naming a church's mishandling of sexual abuse, and racial discrimination, as grounds for finding it not in friendly cooperation. They also made the committee that reviews churches' standing a standing committee able to inquire into such cases.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbc-annual-2019",
+            "locator": "Article III amendment"
+          }
+        ],
+        "title": "Abuse made a ground for disfellowship: first vote",
+        "date": "11 June 2019",
+        "certainty": "exact"
+      },
+      {
+        "id": "2021-amendment",
+        "text": "A constitutional amendment needs two-thirds approval at two consecutive annual meetings. The 2020 meeting was cancelled because of the pandemic, so the second vote came at Nashville in June 2021, where it passed.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbc-annual-2019",
+            "locator": "Article III amendment"
+          }
+        ],
+        "title": "The amendment takes effect",
+        "date": "June 2021",
+        "certainty": "exact"
+      },
+      {
+        "id": "2021-investigation",
+        "text": "Overruling the convention's handling of the motion, messengers voted that a task force appointed by the new president, not the Executive Committee, should oversee an independent review of how the Executive Committee had handled abuse claims from 2000 to 2021. In October the Executive Committee agreed to waive legal privilege so the investigators could see its records.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "satf-report-2022",
+            "locator": "recommendations"
+          },
+          {
+            "kind": "source",
+            "source": "guidepost-report-2022",
+            "locator": "Executive summary, pp. 3–6"
+          }
+        ],
+        "title": "Messengers order an independent investigation",
+        "date": "16 June 2021",
+        "certainty": "exact"
+      },
+      {
+        "id": "2022-report",
+        "text": "The investigators, Guidepost Solutions, reported that for years a few senior Executive Committee leaders and outside lawyers had focused on avoiding legal liability, so that survivors who reported abuse were often ignored, disbelieved or treated as opponents, and that a staff member had kept a private list of accused ministers since 2007, whose latest version held 703 names, with no evidence that anyone acted to keep them out of ministry.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "guidepost-report-2022",
+            "locator": "Executive summary, pp. 3–6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ezekiel 34:2-4"
+          }
+        ],
+        "title": "The Guidepost report",
+        "date": "22 May 2022",
+        "certainty": "exact"
+      },
+      {
+        "id": "2022-list",
+        "text": "The Executive Committee published the list of accused ministers, with survivors' names and identifying details removed, calling it a first step toward reform.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "guidepost-report-2022",
+            "locator": "Executive summary, pp. 3–6"
+          }
+        ],
+        "title": "The list is published",
+        "date": "26 May 2022",
+        "certainty": "exact"
+      },
+      {
+        "id": "2022-reforms",
+        "text": "Messengers adopted the task force's recommendations: an Abuse Reform Implementation Task Force to help churches prevent and respond to abuse, and a 'Ministry Check' website listing people credibly accused of abuse, so that churches could check a candidate before hiring.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "satf-report-2022",
+            "locator": "recommendations"
+          }
+        ],
+        "title": "Reforms adopted at Anaheim",
+        "date": "14 June 2022",
+        "certainty": "exact"
+      },
+      {
+        "id": "2023-ministry-check",
+        "text": "The implementation task force chose Guidepost to build the Ministry Check list in February; after objections from some state conventions, it said in April that it would consider other ways forward.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "aritf-report-2024",
+            "locator": "whole report"
+          }
+        ],
+        "title": "Ministry Check stalls",
+        "date": "2023",
+        "certainty": "exact"
+      },
+      {
+        "id": "2024-report",
+        "text": "Before the Indianapolis meeting the task force reported that it had released training resources for churches, but that no names had been published on Ministry Check. Because of concerns about legal liability, a separate nonprofit led partly by task force members had vetted nearly a hundred names; a lack of funding, concerns about insurance and objections from Convention leaders had held the list back. The task force recommended that the Executive Committee take on the work.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "aritf-report-2024",
+            "locator": "whole report"
+          }
+        ],
+        "title": "Training released, no names published",
+        "date": "June 2024",
+        "certainty": "exact"
+      }
+    ],
+    "sections": [
+      {
+        "id": "survives",
+        "text": "The facts above are not disputed by the Convention; most of them come from its own resolutions, its own seminary's report and the investigation its messengers ordered. What follows from them is a matter of judgement. They do not show that the gospel Southern Baptists preach is false; they show that Southern Baptists have repeatedly failed to live by it, and that the people who paid for that failure were the enslaved and the abused. Repentance, Scripture says, bears fruit. In the case of abuse, that fruit is still being tested: survivors and their advocates have said publicly that reform has been too slow. Readers can follow the links and judge for themselves. Anyone who has been abused in a church should report it to the police, and is welcome to read this site's article on the harm Christians have done.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 3:8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ezekiel 34:10"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 17:1-2"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article XV"
+          }
+        ],
+        "title": "What survives, and what it asks of us"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This timeline names no accused person and no survivor; it summarises public documents and links them. It records events to June 2024; later steps in the Convention's response are not covered. Some details, such as the dates of 1844, are given at the level of the year because the sources consulted give them that way.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "guidepost-report-2022",
+          "locator": "Executive summary, pp. 3–6"
+        },
+        {
+          "kind": "source",
+          "source": "aritf-report-2024",
+          "locator": "whole report"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Ezekiel 34:1-10",
+        "note": "Shepherds who feed themselves"
+      },
+      {
+        "reference": "1 Peter 4:17",
+        "note": "Judgement begins with the household of God"
+      },
+      {
+        "reference": "Matthew 3:8",
+        "note": "Fruit in keeping with repentance"
+      }
+    ],
+    "related": [
+      "church-harm",
+      "church-history-charges",
+      "inerrancy-sbc-timeline",
+      "deconstruction"
+    ],
+    "keywords": [
+      "Southern Baptist Convention",
+      "slavery",
+      "1845",
+      "racial reconciliation",
+      "abuse",
+      "Guidepost",
+      "Ministry Check",
+      "Douglass"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'Southern Baptists, slavery and abuse: telling the truth', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "a88c233194f82f6497cf15387bab3dd18493148ba7663a957f0fe2446a56fc34",
+      "basisHash": "5ffcacc9f03bb44ff0d3dde5df8d8743e3d3156b1b50b75c42828321f85f5ad6"
+    }
+  ]
+}

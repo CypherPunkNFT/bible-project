@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "douglass-narrative",
+  "order": 428,
+  "publication": "published",
+  "content": {
+    "title": "Narrative of the Life of Frederick Douglass, an American Slave (1845)",
+    "author": "Frederick Douglass",
+    "kind": "Historical text",
+    "url": "https://archive.org/details/narrativeoflife1845doug",
+    "role": "Primary record · not a teaching authority",
+    "note": "Douglass's account of his life in slavery. Its Appendix distinguishes 'the Christianity of this land' from 'the Christianity of Christ', the sharpest contemporary charge against slaveholding religion in the American South. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0) to sources/archive-org/douglass-narrative-1845.txt (Internet Archive narrativeoflife1845doug, the Boston Anti-Slavery Office edition of 1845; checksum in Website/SOURCES.md). The Appendix, pp. 118-125, read in full for sbc-slavery-abuse and church-harm.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Narrative of the Life of Frederick Douglass (Boston: Anti-Slavery Office, 1845; Internet Archive narrativeoflife1845doug)",
+      "basis": "Published in 1845; Douglass died in 1895: public domain in the US and worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new source record, 'Narrative of the Life of Frederick Douglass, an American Slave (1845)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "eda95563a2dc0a3a95d8836f710c562077483bde18139778baff21f0419ac2f9",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

@@ -1,0 +1,728 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "doubt-glossary",
+  "order": 91,
+  "publication": "published",
+  "content": {
+    "title": "Suffering & doubt: a glossary",
+    "topic": "doubt",
+    "summary": "The terms used in the questions of evil, hiddenness, hell and doubt, in plain words, with the Scripture and a source for each.",
+    "format": "glossary",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Questions about suffering and doubt come with a vocabulary of their own: theodicy, privation, sceptical theism, nonresistant nonbelief. This glossary explains each term in plain words, gives the Scripture that bears on it and names a source for further reading. Where Christians, or Baptists, disagree about a term, the entry says so. Terms link to related terms in the glossary.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II"
+        }
+      ]
+    },
+    "terms": [
+      {
+        "id": "problem-of-evil",
+        "term": "Problem of evil",
+        "text": "The question how a God who is all-good, all-knowing and all-powerful can allow evil. It is usually divided into a logical form and an evidential form, and it is the most common reason given for unbelief.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mackie-evil-omnipotence",
+            "locator": "whole article"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Habakkuk 1:13"
+          }
+        ],
+        "seeAlso": [
+          "logical-problem",
+          "evidential-problem",
+          "theodicy"
+        ]
+      },
+      {
+        "id": "logical-problem",
+        "term": "Logical problem of evil",
+        "text": "The claim that God and evil cannot both exist, because the beliefs contradict each other. J. L. Mackie pressed it in 1955. Many philosophers, including some atheists, judge that Alvin Plantinga's free will defence answered it, though others still dispute that.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mackie-evil-omnipotence",
+            "locator": "whole article"
+          },
+          {
+            "kind": "source",
+            "source": "plantinga-god-freedom-evil",
+            "locator": "whole work"
+          }
+        ],
+        "seeAlso": [
+          "problem-of-evil",
+          "free-will-defence"
+        ]
+      },
+      {
+        "id": "evidential-problem",
+        "term": "Evidential problem of evil",
+        "text": "The claim that, although God and evil are logically compatible, the amount and kinds of evil make it unlikely that God exists. William Rowe's 1979 example of a fawn dying slowly in a forest fire is the best known.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "rowe-problem-of-evil",
+            "locator": "whole article"
+          }
+        ],
+        "seeAlso": [
+          "gratuitous-evil",
+          "sceptical-theism"
+        ]
+      },
+      {
+        "id": "gratuitous-evil",
+        "term": "Gratuitous evil",
+        "text": "Evil that serves no greater good and prevents no worse evil. The evidential argument holds that some evil seems to be gratuitous; most Christian replies hold that seeming pointless is not the same as being pointless.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "rowe-problem-of-evil",
+            "locator": "whole article"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:28"
+          }
+        ],
+        "seeAlso": [
+          "evidential-problem",
+          "sceptical-theism"
+        ]
+      },
+      {
+        "id": "theodicy",
+        "term": "Theodicy",
+        "text": "From Greek words for God and justice: an attempt to explain why God permits evil, giving his actual or likely reasons. The philosopher Leibniz coined the word and made it famous with his book of 1710.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 11:33-36"
+          }
+        ],
+        "seeAlso": [
+          "defence",
+          "greater-good",
+          "soul-making"
+        ]
+      },
+      {
+        "id": "defence",
+        "term": "Defence",
+        "text": "In philosophy of religion, a more modest reply than a theodicy: it does not claim to know God's reasons, only to show a possible reason that would make God and evil consistent.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "plantinga-god-freedom-evil",
+            "locator": "whole work"
+          }
+        ],
+        "seeAlso": [
+          "theodicy",
+          "free-will-defence"
+        ]
+      },
+      {
+        "id": "free-will-defence",
+        "term": "Free will defence",
+        "text": "The argument that a world with creatures who are truly free to choose good or evil may be better than one without them, and that God cannot make free creatures who are guaranteed always to choose good. Its roots are in Augustine; its best-known modern form is Plantinga's.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "plantinga-god-freedom-evil",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "augustine-enchiridion",
+            "locator": "chs. 10–15"
+          }
+        ],
+        "seeAlso": [
+          "defence",
+          "moral-evil",
+          "privation"
+        ]
+      },
+      {
+        "id": "greater-good",
+        "term": "Greater-good theodicy",
+        "text": "The view that God permits each evil because it is needed for, or bound up with, a greater good he will bring about. Joseph's words to his brothers are often cited.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Genesis 50:20"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:28"
+          }
+        ],
+        "seeAlso": [
+          "theodicy",
+          "soul-making"
+        ]
+      },
+      {
+        "id": "soul-making",
+        "term": "Soul-making theodicy",
+        "text": "John Hick's view, drawing on the second-century bishop Irenaeus, that the world is a place where free people grow into mature children of God through facing real difficulty and pain. Critics say it fits some suffering better than other suffering.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "hick-evil-love",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 5:3-5"
+          }
+        ],
+        "seeAlso": [
+          "theodicy",
+          "greater-good"
+        ]
+      },
+      {
+        "id": "sceptical-theism",
+        "term": "Sceptical theism",
+        "text": "The view that, if God exists, we should expect not to see his reasons for many evils, as a child does not see a parent's reasons; so failing to see a reason is weak evidence that there is none. Stephen Wykstra's 1984 article is a classic statement.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "wykstra-humean-obstacle",
+            "locator": "whole article"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 55:8-9"
+          }
+        ],
+        "seeAlso": [
+          "evidential-problem",
+          "gratuitous-evil"
+        ]
+      },
+      {
+        "id": "moral-evil",
+        "term": "Moral evil",
+        "text": "Evil that free creatures do, such as cruelty, lying and murder, and the suffering it causes.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "James 1:13-15"
+          }
+        ],
+        "seeAlso": [
+          "natural-evil",
+          "free-will-defence"
+        ]
+      },
+      {
+        "id": "natural-evil",
+        "term": "Natural evil",
+        "text": "Suffering that does not come from any human choice, such as earthquakes, disease and the pain of animals. Christians link it in different ways to the fall, to the laws of nature, and to the hope of creation's renewal.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:19-22"
+          },
+          {
+            "kind": "source",
+            "source": "murray-nature-red",
+            "locator": "whole work"
+          }
+        ],
+        "seeAlso": [
+          "moral-evil",
+          "fall"
+        ]
+      },
+      {
+        "id": "privation",
+        "term": "Privation",
+        "text": "Augustine's account of evil as the absence or corruption of a good that ought to be there, not a thing in its own right, as blindness is the absence of sight. It answered the Manichee teaching that evil is a substance.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "augustine-enchiridion",
+            "locator": "ch. 11"
+          },
+          {
+            "kind": "source",
+            "source": "augustine-confessions",
+            "locator": "VII.12.18"
+          }
+        ],
+        "seeAlso": [
+          "manichaeism",
+          "free-will-defence"
+        ]
+      },
+      {
+        "id": "manichaeism",
+        "term": "Manichaeism",
+        "text": "A religion founded by the third-century Persian teacher Mani, which taught that the world is a battleground between two eternal powers of light and darkness. Augustine belonged to it for about nine years before his conversion.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "augustine-confessions",
+            "locator": "IV.1.1"
+          }
+        ],
+        "seeAlso": [
+          "privation"
+        ]
+      },
+      {
+        "id": "fall",
+        "term": "The fall",
+        "text": "The first human sin and its results, which Scripture describes in Genesis 3. The Baptist Faith and Message confesses that, through the temptation of Satan, man by his free choice sinned against God and brought sin into the human race. Baptists differ on whether animal death began at the fall.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Genesis 3:1-19"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 5:12"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article III"
+          }
+        ],
+        "seeAlso": [
+          "natural-evil"
+        ]
+      },
+      {
+        "id": "providence",
+        "term": "Providence",
+        "text": "God's ongoing care and rule over all he has made, so that nothing happens outside his knowledge and purpose. Baptists agree that God is sovereign; they differ on how his rule relates to human freedom.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "abstract-of-principles",
+            "locator": "Article IV"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article II"
+          }
+        ],
+        "seeAlso": [
+          "compatibilism",
+          "molinism",
+          "open-theism"
+        ]
+      },
+      {
+        "id": "compatibilism",
+        "term": "Compatibilism",
+        "text": "The view that God's ordaining of all things and genuine human choice are compatible: people freely do what they most want, and God governs what they want. Many Reformed Baptists, such as Bruce Ware, hold it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "ware-greater-glory",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Genesis 50:20"
+          }
+        ],
+        "seeAlso": [
+          "providence",
+          "molinism"
+        ]
+      },
+      {
+        "id": "molinism",
+        "term": "Molinism",
+        "text": "The view, named after the sixteenth-century Jesuit Luis de Molina, that God knows what every free creature would do in any situation (his 'middle knowledge') and uses that knowledge to order the world. Some Southern Baptists, such as Kenneth Keathley, hold it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "keathley-salvation-sovereignty",
+            "locator": "whole work"
+          }
+        ],
+        "seeAlso": [
+          "providence",
+          "compatibilism"
+        ]
+      },
+      {
+        "id": "open-theism",
+        "term": "Open theism",
+        "text": "The view that God does not know the future free choices of his creatures, because they are not yet settled. The Baptist Faith and Message (2000) rejects it, confessing that God's perfect knowledge extends to all things, past, present and future, including the future decisions of his free creatures.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article II"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 46:9-10"
+          }
+        ],
+        "seeAlso": [
+          "providence"
+        ]
+      },
+      {
+        "id": "hiddenness",
+        "term": "Divine hiddenness",
+        "text": "The experience or fact that God's existence and presence are not obvious to everyone, or not always to believers. It is both a pastoral question, about the believer's sense of God's absence, and a philosophical argument against God.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 45:15"
+          },
+          {
+            "kind": "source",
+            "source": "schellenberg-hiddenness",
+            "locator": "whole work"
+          }
+        ],
+        "seeAlso": [
+          "deus-absconditus",
+          "nonresistant-nonbelief"
+        ]
+      },
+      {
+        "id": "nonresistant-nonbelief",
+        "term": "Nonresistant nonbelief",
+        "text": "J. L. Schellenberg's term for unbelief in someone who is not resisting God and would welcome a relationship with him. His hiddenness argument claims that a perfectly loving God would not allow it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schellenberg-hiddenness",
+            "locator": "whole work"
+          }
+        ],
+        "seeAlso": [
+          "hiddenness"
+        ]
+      },
+      {
+        "id": "deus-absconditus",
+        "term": "Deus absconditus",
+        "text": "Latin for 'hidden God', from the Vulgate of Isaiah 45:15. Pascal and Luther both made it central: God is known where he chooses to reveal himself, above all in Christ.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 45:15"
+          },
+          {
+            "kind": "source",
+            "source": "pascal-pensees",
+            "locator": "Pensées 194, 242"
+          }
+        ],
+        "seeAlso": [
+          "hiddenness"
+        ]
+      },
+      {
+        "id": "lament",
+        "term": "Lament",
+        "text": "A prayer of complaint and grief addressed to God, which questions or protests but does not stop speaking to him. Laments are the largest group among the Psalms, and Jesus prayed the opening of one from the cross.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Psalms 13:1-6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 27:46"
+          }
+        ],
+        "seeAlso": [
+          "doubt"
+        ]
+      },
+      {
+        "id": "retribution",
+        "term": "Retribution theology",
+        "text": "The belief that suffering is always punishment for one's own sin and prosperity always a reward. Job's friends held it; God rebuked them, and Jesus rejected it when asked about a man born blind.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Job 4:7-8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Job 42:7"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 9:1-3"
+          }
+        ],
+        "seeAlso": [
+          "lament"
+        ]
+      },
+      {
+        "id": "protest-atheism",
+        "term": "Protest atheism",
+        "text": "Rejection of God on moral grounds, as a protest against suffering rather than a conclusion of argument. Ivan Karamazov's 'returning the ticket' is the classic picture of it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "dostoevsky-karamazov",
+            "locator": "Book V, ch. IV"
+          }
+        ],
+        "seeAlso": [
+          "problem-of-evil"
+        ]
+      },
+      {
+        "id": "doubt",
+        "term": "Doubt",
+        "text": "Being in two minds: believing and questioning at once. Os Guinness argues that doubt is not the opposite of faith but a state between faith and unbelief, and Scripture treats doubters with mercy.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "guinness-god-in-dark",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Jude 1:22"
+          }
+        ],
+        "seeAlso": [
+          "unbelief",
+          "assurance"
+        ]
+      },
+      {
+        "id": "unbelief",
+        "term": "Unbelief",
+        "text": "Refusal to trust God or to believe what he has said. Scripture treats it as sin, as distinct from the doubt of someone who wants to believe.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 3:12"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 9:24"
+          }
+        ],
+        "seeAlso": [
+          "doubt"
+        ]
+      },
+      {
+        "id": "assurance",
+        "term": "Assurance",
+        "text": "A believer's confidence that they truly belong to Christ. It rests on God's promises and Christ's work, not on feelings, and can be shaken for a time without faith being lost.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "1 John 5:13"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article V"
+          }
+        ],
+        "seeAlso": [
+          "perseverance",
+          "doubt"
+        ]
+      },
+      {
+        "id": "perseverance",
+        "term": "Perseverance of the saints",
+        "text": "The teaching, confessed in the Baptist Faith and Message, that all true believers endure to the end and will never fall away from the state of grace, though they may fall into sin. Free Will Baptists hold that a believer can fall away.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article V"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 10:27-29"
+          }
+        ],
+        "seeAlso": [
+          "assurance"
+        ]
+      },
+      {
+        "id": "deconstruction",
+        "term": "Deconstruction",
+        "text": "In church use, the process of re-examining the faith one was raised in, which may end in a deeper faith, a changed faith or leaving.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "1 Thessalonians 5:21"
+          }
+        ],
+        "seeAlso": [
+          "dechurching",
+          "doubt"
+        ]
+      },
+      {
+        "id": "dechurching",
+        "term": "Dechurching",
+        "text": "The term used by Jim Davis and Michael Graham for adults who once attended church regularly and now do not; they estimate about forty million in the United States over twenty-five years.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "davis-graham-dechurching",
+            "locator": "whole work"
+          }
+        ],
+        "seeAlso": [
+          "deconstruction"
+        ]
+      },
+      {
+        "id": "everlasting-punishment",
+        "term": "Everlasting punishment",
+        "text": "The view, confessed in the Baptist Faith and Message, that the lost will be consigned to hell, the place of everlasting punishment. It is often called eternal conscious punishment.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article X"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 25:46"
+          }
+        ],
+        "seeAlso": [
+          "annihilationism",
+          "universalism"
+        ]
+      },
+      {
+        "id": "annihilationism",
+        "term": "Annihilationism",
+        "text": "Also called conditional immortality: the view that the lost are finally destroyed and cease to exist, rather than punished for ever. Some evangelicals hold it; the Baptist Faith and Message does not.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sprinkle-four-views-hell",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 10:28"
+          }
+        ],
+        "seeAlso": [
+          "everlasting-punishment",
+          "universalism"
+        ]
+      },
+      {
+        "id": "universalism",
+        "term": "Universalism",
+        "text": "The view that in the end every person will be saved. Christian universalists appeal to texts about God reconciling all things; most Christians, and the Baptist confession, reject it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sprinkle-four-views-hell",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Colossians 1:19-20"
+          }
+        ],
+        "seeAlso": [
+          "everlasting-punishment",
+          "annihilationism"
+        ]
+      },
+      {
+        "id": "depression",
+        "term": "Depression",
+        "text": "A common and serious illness that affects how a person feels, thinks and handles daily life, treated with talking therapy, medication or both. It is not in itself a sign of weak faith; Spurgeon suffered it for most of his ministry.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "nimh-depression",
+            "locator": "whole page"
+          },
+          {
+            "kind": "source",
+            "source": "spurgeon-lectures",
+            "locator": "Lecture XI"
+          }
+        ],
+        "seeAlso": [
+          "doubt",
+          "lament"
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "reference": "Romans 8:18-39",
+        "note": "Nothing can separate us from God's love"
+      },
+      {
+        "reference": "Psalms 13:1-6",
+        "note": "How long, O LORD?"
+      },
+      {
+        "reference": "Job 42:1-6",
+        "note": "Things too wonderful for me"
+      }
+    ],
+    "related": [
+      "problem-of-evil",
+      "hiddenness-argument",
+      "providence-views",
+      "doubt-not-unbelief",
+      "god-reality-glossary"
+    ],
+    "keywords": [
+      "glossary",
+      "theodicy",
+      "problem of evil",
+      "hiddenness",
+      "doubt",
+      "hell",
+      "providence"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 10 (Suffering & doubt): new study, 'Suffering & doubt: a glossary', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "c87cd25838daab1142b612a98e6b23ca504cccdcb6448a1712a2fc44c36de106",
+      "basisHash": "cdcf088f66e0be2d76bb741b24eb31eb36279bed0b2670aa90fa0158dab9a754"
+    }
+  ]
+}
