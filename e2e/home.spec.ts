@@ -1,10 +1,17 @@
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
+
+// The opening's doorway squares (HomeOpenings6Squares.tsx): three down each side of the city, Bible to Sources, in two
+// navs. They replaced the row of five collections under the opening (owner, 2026-10-31). The squares sit beside the city
+// within the first screen only on the desktop; on tablets and phones the opening runs taller than the screen by design.
+const squares = (page: Page) => page.locator(".hm6-squares");
+const SQUARES = [["Bible", "/bible"], ["Study", "/study"], ["Apologetics", "/apologetics"], ["Atlas", "/study/atlas"], ["Resources", "/resources"], ["Sources", "/sources"]];
+const squaresBottom = (page: Page) => squares(page).locator("a").evaluateAll((links) => Math.max(...links.map((link) => link.getBoundingClientRect().bottom)));
 
 test("home: landing designs switch in place and keep flat illustrated shortcuts", async ({ page }) => {
   await page.goto("/?landing=outline");
   const options = page.getByRole("navigation", { name: "Landing designs" });
-  const shortcuts = page.getByRole("navigation", { name: "Explore the five collections" });
+  const shortcuts = squares(page);
   for (const theme of ["dark", "light"] as const) {
     await page.emulateMedia({ colorScheme: theme });
     const themeSwitch = page.getByRole("switch", { name: "Dark mode" });
@@ -14,17 +21,16 @@ test("home: landing designs switch in place and keep flat illustrated shortcuts"
       await options.getByRole("button", { name: new RegExp(name) }).click();
       await expect(page.locator(".home-hub")).toHaveAttribute("data-landing", id);
       await expect(options.getByRole("button", { name: new RegExp(name) })).toHaveAttribute("aria-pressed", "true");
-      await expect(shortcuts.getByRole("link")).toHaveCount(5);
-      await expect(shortcuts.locator(".home-doorway-art > svg")).toHaveCount(5);
+      await expect(shortcuts.getByRole("link")).toHaveCount(6);
+      await expect(shortcuts.locator(".home-doorway-art > svg")).toHaveCount(6);
       await expect(page.getByRole("link", { name: "Explore the collections", exact: true })).toHaveCount(0);
       expect(await shortcuts.getByRole("link").first().evaluate((el) => getComputedStyle(el).backgroundImage)).toBe("none");
       expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(1);
-      const box = await shortcuts.boundingBox();
-      expect(box!.y + box!.height).toBeLessThanOrEqual(page.viewportSize()!.height + 1);
+      if (test.info().project.name === "desktop") expect(await squaresBottom(page)).toBeLessThanOrEqual(page.viewportSize()!.height + 1);
       await page.screenshot({ path: `front-end capture/2026-10-07/landing-${id}-${theme}-${test.info().project.name}.png` });
     }
   }
-  await shortcuts.getByRole("link", { name: /^Bible/ }).click();
+  await shortcuts.locator('a[href="/bible"]').click();
   await expect(page).toHaveURL(/\/bible$/);
   await page.goto("/");
   await expect(options).toHaveCount(0);
@@ -38,20 +44,19 @@ test("home: illustrated collections fit both themes and all destinations exist",
     await page.emulateMedia({ colorScheme: theme });
     await page.goto("/");
     await page.evaluate(() => document.fonts.ready);
-    await expect(page.getByRole("heading", { level: 1 })).toHaveText("One Word.A world to discover.");
-    const paths = page.getByRole("navigation", { name: "Explore the five collections" });
-    await expect(paths.getByRole("link")).toHaveCount(5);
-    await expect(paths.locator(".home-doorway-art > svg")).toHaveCount(5);
-    const opening = await page.locator(".home-opening").boundingBox();
-    const cards = await paths.boundingBox();
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("God’s WordStands Forever.");
+    const paths = squares(page);
+    await expect(paths.getByRole("link")).toHaveCount(6);
+    await expect(paths.locator(".home-doorway-art > svg")).toHaveCount(6);
+    // The closing blessing is a .home-opening too (hm6-last).
+    const opening = await page.locator(".home-opening.hm6-first").boundingBox();
     const marquee = await page.locator(".home-preview-strip").boundingBox();
     const viewportHeight = page.viewportSize()!.height;
     expect(opening!.y + opening!.height).toBeGreaterThanOrEqual(viewportHeight - 1);
-    expect(cards!.y + cards!.height).toBeLessThanOrEqual(viewportHeight + 1);
+    if (test.info().project.name === "desktop") expect(await squaresBottom(page)).toBeLessThanOrEqual(viewportHeight + 1);
     expect(marquee!.y).toBeGreaterThanOrEqual(viewportHeight);
-    for (const [name, url] of [["Bible", "/bible"], ["Study", "/study"], ["Apologetics", "/apologetics"], ["Topics", "/topics"], ["Atlas", "/study/atlas"]]) {
-      await expect(paths.getByRole("link", { name: new RegExp(`^${name}`) })).toHaveAttribute("href", url);
-    }
+    // The drawings carry words of their own, so each square is found by its address and its title read from its caption.
+    for (const [name, url] of SQUARES) await expect(paths.locator(`a[href="${url}"] .home-doorway-copy`)).toHaveText(name);
     const links = await page.locator('.home-hub a[href^="/topics/"]').evaluateAll((elements) => elements.map((el) => el.getAttribute("href")!));
     for (const href of links) {
       const id = href.split("/").at(-1);
@@ -64,38 +69,50 @@ test("home: illustrated collections fit both themes and all destinations exist",
   expect(errors).toEqual([]);
 });
 
+// The four parts open collapsed (home-banner.css: a closed .home-collapse hides its contents), so a test opens a part's
+// banner before it can reach anything inside it.
+const openPart = (page: Page, name: string) => page.getByRole("button", { name: `Open ${name}`, exact: true }).click();
+
 test("home: reading memory and preview navigation open the intended pages", async ({ page }) => {
   await page.goto("/");
-  await expect(page.locator(".home-hero-actions").getByRole("link", { name: "Begin with John 1" })).toHaveAttribute("href", "/read/kjv/JHN/1");
+  // The opening starts on a chapter of the city picked at random on each visit (owner, 2026-10-31), not on the reader's place.
+  await expect(page.locator(".home-hero-actions").getByRole("link", { name: /^Continue: / })).toHaveAttribute("href", /^\/read\/bsb\/[1-3A-Z]{3}\/\d+$/);
+  // The reader's place is kept by part 01's "Read the Bible" bookmark.
+  await openPart(page, "The Bible");
+  const read = page.getByRole("link", { name: /Read the Bible/ });
+  await expect(read).toHaveAttribute("href", "/read/kjv/JHN/1");
+  await expect(read).toContainText("Begin with John 1");
   await page.evaluate(() => localStorage.setItem("bp-last-read", "/read/kjv/ROM/8"));
   await page.reload();
-  const resume = page.locator(".home-hero-actions").getByRole("link", { name: "Continue: Romans 8" });
-  await expect(resume).toHaveAttribute("href", "/read/kjv/ROM/8");
-  await resume.click();
-  await expect(page).toHaveURL(/\/read\/kjv\/ROM\/8$/);
+  await openPart(page, "The Bible");
+  await expect(read).toContainText("Continue: Romans 8");
+  await expect(read).toHaveAttribute("href", "/read/kjv/ROM/8");
+  await read.click();
+  // A link from elsewhere on the site opens the chapter in the language's Bible, the Berean in English (ReaderPage.tsx).
+  await expect(page).toHaveURL(/\/read\/bsb\/ROM\/8$/);
   await page.goBack();
+  await openPart(page, "Study");
   await page.locator(".home-study-card").filter({ hasText: "His names" }).click();
   await expect(page).toHaveURL(/\/study\/names$/);
   await expect(page.getByRole("button", { name: "Expand JESUS CHRIST names" })).toBeVisible();
-  for (const [name, heading] of [["Who is Jesus?", "Jesus"], ["Can I trust Scripture?", "Bible"], ["What do I do with doubt?", "Doubt"]]) {
+  // Apologetics' field cards: each card's name runs on into its description and question, so it is matched by its start.
+  for (const [name, heading] of [["Jesus & resurrection", "Jesus"], ["Bible & reliability", "Bible"], ["Suffering & doubt", "Doubt"]]) {
     await page.goto("/");
-    await page.getByRole("link", { name, exact: true }).click();
+    await openPart(page, "Apologetics");
+    await page.getByRole("link", { name: new RegExp(`^${name}`) }).click();
     await expect(page.getByRole("heading", { level: 1 })).toContainText(new RegExp(heading, "i"));
   }
   await page.goto("/");
   await expect(page.getByRole("link", { name: "Explore the collections", exact: true })).toHaveCount(0);
 });
 
-test("home: marquee keeps moving on hover, supports deliberate pause and respects reduced motion", async ({ page }) => {
+test("home: marquee keeps moving on hover, pauses for keyboard focus and respects reduced motion", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await page.goto("/");
   const track = page.locator(".home-marquee-track");
   await expect.poll(() => track.evaluate((el) => getComputedStyle(el).animationName)).toBe("home-marquee");
   await page.locator(".home-marquee").hover();
   await expect.poll(() => track.evaluate((el) => getComputedStyle(el).animationPlayState)).toBe("running");
-  await page.getByRole("button", { name: "Pause collection previews" }).click();
-  await expect.poll(() => track.evaluate((el) => getComputedStyle(el).animationPlayState)).toBe("paused");
-  await page.getByRole("button", { name: "Play collection previews" }).click();
   await page.mouse.move(0, 0);
   await expect.poll(() => track.evaluate((el) => getComputedStyle(el).animationPlayState)).toBe("running");
   const first = page.locator(".home-marquee-group").first().getByRole("link").first();
