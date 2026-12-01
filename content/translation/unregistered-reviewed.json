@@ -25005,5 +25005,10 @@
   "check": "files",
   "item": "content/apologetics/editorial/library.json",
   "why": "collected as page text: the content build compiles this published editorial document into src/generated/apologetics.ts, which the pages show it from and the collector reads (the same reason as the apologetics documents' fields rulings, stage 5 job 11)"
+ },
+ {
+  "check": "files",
+  "item": "content/apologetics/scripture-index.json",
+  "why": "never shown to a reader: the book names and chapter and verse counts the content build checks Scripture references against (scripts/content/repository.ts, validate-library.mjs)"
  }
 ]
