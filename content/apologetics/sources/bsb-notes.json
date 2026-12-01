@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "bsb-notes",
+  "order": 394,
+  "publication": "published",
+  "content": {
+    "title": "Berean Standard Bible: the translators' footnotes",
+    "author": "Berean Standard Bible (public domain since 2023) · eBible.org USFM text with notes",
+    "kind": "Commentary",
+    "url": "https://ebible.org/find/details.php?id=engbsb",
+    "role": "Primary record · not a teaching authority",
+    "note": "The Berean's own notes on manuscript differences, alternative renderings and cross-references. Reported in our own words at each variant, never copied verbatim. Public domain.",
+    "read": "Held in this project's corpus: sources/ebible/engbsb/ (USFM with footnotes). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): the notes at Mark 16:8, John 7:53–8:11, 1 John 5:7, 2 Chronicles 22:2 and Isaiah 7:14 read for three-variants, six-contradictions, manuscripts and prophecy-fair.",
+    "checked": "corpus"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Primary record · not a teaching authority' and kind 'Commentary' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Described in our own words and cited by chapter or whole work; never quoted.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "9ec8bbec44492c583b73ee0ec7dd46738fa22e49cd7ca4ac94c139c252fe3d0f",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

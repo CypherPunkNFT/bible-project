@@ -1,0 +1,299 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "apocrypha",
+  "order": 62,
+  "publication": "published",
+  "content": {
+    "title": "Why Baptists don't read the Apocrypha as Scripture",
+    "topic": "bible",
+    "summary": "Tobit, Judith, Maccabees and the rest: valued books, not inspired ones, and the strongest case on the other side.",
+    "format": "objections",
+    "answer": {
+      "id": "answer",
+      "text": "The Apocrypha are Jewish books written between the Old and New Testaments: Tobit, Judith, Wisdom, Sirach, Baruch, 1 and 2 Maccabees, and additions to Esther and Daniel. Roman Catholic and Orthodox churches count them as Scripture; Baptists, with other Protestants, do not. The 1689 Baptist confession says they are not of divine inspiration and no part of the canon, though they may be read as other human writings. The reasons are historical as well as theological: the Jewish canon of Jesus' day, Jesus' own usage, and the judgement of Jerome and others in the early church. The strongest objections deserve their own answers.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "1.3"
+        },
+        {
+          "kind": "source",
+          "source": "josephus-apion",
+          "locator": "I.8"
+        },
+        {
+          "kind": "source",
+          "source": "jerome-prefaces",
+          "locator": "Preface to Samuel and Kings"
+        },
+        {
+          "kind": "source",
+          "source": "trent-session-4",
+          "locator": "Fourth Session"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "septuagint",
+        "heldBy": [
+          "Roman Catholic and Eastern Orthodox apologists"
+        ],
+        "objection": "The apostles' Bible was the Greek Septuagint, and the Septuagint included these books. The great early Greek Bibles, Sinaiticus, Vaticanus and Alexandrinus, all contain them. When Protestants cut them out, they abandoned the Old Testament the early church actually used.",
+        "reply": {
+          "id": "septuagint-reply",
+          "text": "The Greek codices we have were copied by Christians in the fourth and fifth centuries, and they do not agree with one another about which extra books they include; they show what churches read, not a fixed Jewish canon. There is no first-century evidence that Alexandrian Jews had a larger canon than Jerusalem. Josephus, writing in Greek for Greek readers about 95, counts twenty-two books, the Hebrew Bible. The New Testament quotes the Law, the Prophets and the Writings as Scripture again and again, and never once introduces a passage from the Apocrypha with 'it is written'.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "josephus-apion",
+              "locator": "I.8"
+            },
+            {
+              "kind": "source",
+              "source": "site-canon-took-shape",
+              "locator": "the Greek codices on the chart"
+            },
+            {
+              "kind": "source",
+              "source": "beckwith-ot-canon",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 24:44"
+            }
+          ]
+        }
+      },
+      {
+        "id": "councils",
+        "heldBy": [
+          "Roman Catholic apologists, following the councils of Hippo (393) and Carthage (397) and the Council of Trent (1546)"
+        ],
+        "objection": "The church settled the canon at Hippo and Carthage, and those councils listed the deuterocanonical books. Trent only confirmed what the church had always held. A Christian who accepts the councils' New Testament has no grounds for rejecting their Old.",
+        "reply": {
+          "id": "councils-reply",
+          "text": "The African councils were regional, and their list was not the only one: Athanasius in 367 and Jerome about 390 set these books apart from the canon while commending them for reading, and Jerome said the church reads Judith, Tobit and Maccabees but does not admit them among the canonical Scriptures. The Western church carried both views for a thousand years. Trent's decree of 1546, under anathema, ended the debate for Rome; it did not end it for everyone. Agreeing with a council where it agrees with earlier evidence is not the same as granting councils authority to make a book Scripture.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "carthage-419",
+              "locator": "canon 24"
+            },
+            {
+              "kind": "source",
+              "source": "athanasius",
+              "locator": "Festal Letter 39, sections 4–7"
+            },
+            {
+              "kind": "source",
+              "source": "jerome-prefaces",
+              "locator": "Preface to the Books of Solomon"
+            },
+            {
+              "kind": "source",
+              "source": "trent-session-4",
+              "locator": "Fourth Session"
+            }
+          ]
+        }
+      },
+      {
+        "id": "removed",
+        "heldBy": [
+          "popular Roman Catholic apologetics"
+        ],
+        "objection": "Martin Luther removed seven books from the Bible because they contradicted his theology, and Protestants have followed him ever since.",
+        "reply": {
+          "id": "removed-reply",
+          "text": "Luther did not remove them; his German Bible of 1534 printed them in a section of their own between the Testaments, as useful and good to read but not equal to Scripture. The King James Version of 1611 also printed them, in a separate section, and the Church of England's Thirty-Nine Articles say the church reads them for example of life and instruction of manners, but not to establish doctrine, quoting Jerome. The question was always their status, not their presence. Many Baptists today read 1 Maccabees for the history of the Maccabean revolt behind the Feast of Dedication in John 10.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "thirty-nine-articles",
+              "locator": "Article VI"
+            },
+            {
+              "kind": "source",
+              "source": "jerome-prefaces",
+              "locator": "Preface to the Books of Solomon"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 10:22"
+            }
+          ]
+        }
+      },
+      {
+        "id": "new-testament-use",
+        "heldBy": [
+          "defenders of the deuterocanon, citing allusions in the New Testament"
+        ],
+        "objection": "The New Testament alludes to these books. Hebrews 11:35 recalls the martyrs of 2 Maccabees, and Jude quotes 1 Enoch. If the apostles used them, Christians should receive them.",
+        "reply": {
+          "id": "new-testament-use-reply",
+          "text": "Alluding to a book is not calling it Scripture. Paul quotes Greek poets in Athens and in his letter to Titus without making them Scripture. Jude's quotation from Enoch proves too much for the objector, since Enoch is not in the Catholic canon either. What marks a book as Scripture in the New Testament is the way it is cited, 'it is written', 'Scripture says', 'God says', and that is never used of the Apocrypha.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 11:35"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Jude 1:14-15"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 17:28"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Titus 1:12"
+            },
+            {
+              "kind": "source",
+              "source": "warfield-inspiration",
+              "locator": "ch. VIII, 'It Says: Scripture Says: God Says' (1899)"
+            }
+          ]
+        }
+      },
+      {
+        "id": "doctrine",
+        "heldBy": [
+          "Roman Catholic apologists on 2 Maccabees 12"
+        ],
+        "objection": "Protestants reject these books for doctrinal reasons: 2 Maccabees teaches prayer for the dead, which supports purgatory. That is choosing the canon to suit a theology.",
+        "reply": {
+          "id": "doctrine-reply",
+          "text": "The order of argument runs the other way. Jerome and others set these books apart centuries before purgatory was a Reformation dispute. The books do not claim to be prophecy: 1 Maccabees remarks that no prophet had appeared in Israel for a long time, and the writer of 2 Maccabees closes by saying that if his work is poorly done, it was the best he could do, which is the voice of an honest historian, not of one who says thus says the Lord. Baptists test doctrine by Scripture, and they find no prayer for the dead in the books Jesus received.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "jerome-prefaces",
+              "locator": "Preface to Samuel and Kings"
+            },
+            {
+              "kind": "source",
+              "source": "beckwith-ot-canon",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "1.3"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 9:27"
+            }
+          ]
+        }
+      },
+      {
+        "id": "jamnia",
+        "heldBy": [
+          "some Roman Catholic writers and older critical scholars"
+        ],
+        "objection": "The Jewish canon was only closed by the rabbis at Jamnia about AD 90, after Christ and in reaction to Christians. The church was never bound by a decision of the synagogue against it.",
+        "reply": {
+          "id": "jamnia-reply",
+          "text": "The idea of a council at Jamnia that closed the canon is now widely doubted. The rabbinic texts record discussions about whether particular books, such as Ecclesiastes and Song of Songs, defile the hands, not a council choosing a list; the site's study How the canon took shape makes that point from the Mishnah. More important, Josephus, writing at about the same time, already speaks of twenty-two books long fixed, and Jesus speaks of the Law, the Prophets and the Psalms as a known whole.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "site-canon-took-shape",
+              "locator": "the Mishnah's dispute over Song of Songs and Ecclesiastes"
+            },
+            {
+              "kind": "source",
+              "source": "josephus-apion",
+              "locator": "I.8"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 24:44"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Christians have disagreed about these books for many centuries, and sincere believers stand on both sides. This article gives the Baptist reasons and states the other side in its own terms; it does not claim the early church spoke with one voice.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "1.3"
+        },
+        {
+          "kind": "source",
+          "source": "trent-session-4",
+          "locator": "Fourth Session"
+        },
+        {
+          "kind": "source",
+          "source": "site-canon-took-shape",
+          "locator": "whole study"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Is your question whether these books are worth reading, or whether they carry God's authority? The answers differ.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "thirty-nine-articles",
+          "locator": "Article VI"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Luke 24:44",
+        "note": "The Law, the Prophets and the Psalms"
+      },
+      {
+        "reference": "Romans 3:1-2",
+        "note": "Entrusted with the very words of God"
+      },
+      {
+        "reference": "John 10:22",
+        "note": "The Feast of Dedication"
+      }
+    ],
+    "related": [
+      "canon",
+      "nt-canon-timeline",
+      "ot-transmission",
+      "lost-gospels"
+    ],
+    "keywords": [
+      "Apocrypha",
+      "deuterocanonical",
+      "Maccabees",
+      "Tobit",
+      "Septuagint",
+      "Jerome",
+      "Trent"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new objections written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "101078510a7c6b57466cddd0b779ae9b40cf29796ce95cb0a89332ab0468ccce",
+      "basisHash": "cd4fee93c762321a2a1e500b0929469372c87c61885b27059f94303ab51cf18b"
+    }
+  ]
+}

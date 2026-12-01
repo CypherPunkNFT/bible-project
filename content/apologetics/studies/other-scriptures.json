@@ -1,0 +1,292 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "other-scriptures",
+  "order": 65,
+  "publication": "published",
+  "content": {
+    "title": "The Bible, the Qur'an and other scriptures",
+    "topic": "bible",
+    "summary": "How different scriptures claim authority, and the charge that the Bible was corrupted, answered with the evidence.",
+    "format": "short-answer",
+    "answer": {
+      "id": "answer",
+      "text": "Many faiths have sacred books, and they claim authority in different ways. The Bible's claim rests on God speaking through many writers across centuries, in history that can be examined, and supremely in Jesus Christ. The Qur'an presents itself as God's word sent down to one prophet, and it also speaks of the Torah and the Gospel as revealed before it. Many Muslims hold that the Bible has since been corrupted. That claim can be tested, and the manuscripts from before Muhammad tell against it.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "q54647",
+          "locator": "Qur'an 5:46–47"
+        },
+        {
+          "kind": "source",
+          "source": "q548",
+          "locator": "Qur'an 5:48"
+        },
+        {
+          "kind": "source",
+          "source": "site-surviving-witnesses",
+          "locator": "whole study"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Hebrews 1:1-2"
+        }
+      ]
+    },
+    "reasoning": [
+      {
+        "id": "reason-1",
+        "text": "God spoke in many ways through the prophets and finally in his Son.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 1:1-2"
+          }
+        ]
+      },
+      {
+        "id": "reason-2",
+        "text": "The Qur'an tells the people of the Gospel to judge by what God revealed in it, which assumes they had it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "q54647",
+            "locator": "Qur'an 5:46–47"
+          }
+        ]
+      },
+      {
+        "id": "reason-3",
+        "text": "Copies of the Gospels made centuries before the Qur'an read as ours do in substance.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sinaiticus",
+            "locator": "whole page"
+          },
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "whole study"
+          }
+        ]
+      }
+    ],
+    "conclusion": {
+      "id": "conclusion",
+      "text": "Respect for our neighbours' scriptures includes taking their claims seriously enough to test them, and inviting them to test ours.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "1 Peter 3:15"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Acts 17:11"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "section-1",
+        "text": "The Qur'an presents itself as revelation sent down to Muhammad and recited, and it names earlier books, the Torah given to Moses and the Gospel given to Jesus. The Hindu Bhagavad Gita presents Krishna's teaching to Arjuna on a battlefield; the Buddhist scriptures preserve the teaching of the Buddha on the end of suffering. The Bible is different in shape: sixty-six books by many writers over more than a thousand years, much of it history, all of it, Christians say, pointing to Christ. Its authority does not rest on one person's private experience but on God acting and speaking in public history.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "q54647",
+            "locator": "Qur'an 5:46–47"
+          },
+          {
+            "kind": "source",
+            "source": "gita-refuge",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "buddhist-truths",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 24:27"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Peter 1:16"
+          }
+        ],
+        "title": "How scriptures claim authority"
+      },
+      {
+        "id": "section-2",
+        "text": "Muslim scholars have long debated what corruption, in Arabic tahrif, means. Some early writers held that Jews and Christians twisted the meaning of their books while the text survived; later writers, such as the Andalusian Ibn Hazm in the eleventh century, argued that the text itself had been changed. The Qur'an says God sent down the Reminder and will guard it, and many Muslims hold that the Torah and Gospel lacked that protection.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "q159",
+            "locator": "Qur'an 15:9"
+          },
+          {
+            "kind": "source",
+            "source": "q548",
+            "locator": "Qur'an 5:48"
+          }
+        ],
+        "title": "The charge of corruption"
+      },
+      {
+        "id": "section-3",
+        "text": "The question can be checked. Codex Sinaiticus and Codex Vaticanus were copied in the fourth century, some three hundred years before Muhammad, and papyri of the Gospels are older still. They contain the same Gospels, with the same Jesus who died on a cross and rose, that Christians read today; the differences between copies are of the kind every hand-copied book has, and they are known. If the Gospel was intact when the Qur'an told its people to judge by it, there is no later moment at which it could have been changed in every copy across three continents.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sinaiticus",
+            "locator": "whole page"
+          },
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "whole study"
+          },
+          {
+            "kind": "source",
+            "source": "q54647",
+            "locator": "Qur'an 5:46–47"
+          },
+          {
+            "kind": "source",
+            "source": "q4157",
+            "locator": "Qur'an 4:157–158"
+          }
+        ],
+        "title": "What the manuscripts show"
+      }
+    ],
+    "objection": "Christians themselves admit their manuscripts differ. Isn't that the corruption the Qur'an speaks of?",
+    "reply": {
+      "id": "reply",
+      "text": "Differences between copies are open to inspection, and they are mostly spelling and small words; the few larger ones, such as the ending of Mark, are printed with notes in Christian Bibles. None of them introduces or removes the crucifixion, the resurrection or Jesus' divine sonship. Corruption in that sense would leave traces in the manuscripts, and the traces are not there.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bsb-notes",
+          "locator": "Mark 16:8; John 7:53–8:11"
+        },
+        {
+          "kind": "source",
+          "source": "westcott-hort-introduction",
+          "locator": "Introduction, §2, p. 2"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Mark 15:37"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Mark 16:6"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "lost-injil",
+        "heldBy": [
+          "Muslim scholars who hold that the original Gospel (Injil) given to Jesus was lost"
+        ],
+        "objection": "The Gospel the Qur'an speaks of is the revelation given to Jesus himself, not the four books written by his followers. That original Injil was lost, so what Christians have is not what the Qur'an confirms.",
+        "reply": {
+          "id": "lost-injil-reply",
+          "text": "No manuscript, quotation or early report of such a book exists. The Gospel Christians had in Muhammad's day, the one the Qur'an addresses its readers to, was the fourfold Gospel already copied for centuries. The early church used the word 'gospel' for the message about Jesus, and then for the books that told it. To posit a lost book with no trace is to leave the historical question for an assumption.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "q54647",
+              "locator": "Qur'an 5:46–47"
+            },
+            {
+              "kind": "source",
+              "source": "irenaeus-against-heresies",
+              "locator": "III.11.8"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Mark 1:1"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This short answer cannot do justice to any other faith's scripture or to Muslim scholarship on the subject. It sets out the Christian case and the main objection fairly, and points to the evidence.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "q548",
+          "locator": "Qur'an 5:48"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "If you are talking with a Muslim friend, have you asked what they believe the original Gospel said?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "1 Peter 3:15"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Hebrews 1:1-2",
+        "note": "God has spoken in his Son"
+      },
+      {
+        "reference": "Luke 24:27",
+        "note": "Moses and all the Prophets"
+      },
+      {
+        "reference": "1 Peter 3:15",
+        "note": "Ready to give a reason, with gentleness"
+      }
+    ],
+    "related": [
+      "manuscripts",
+      "manuscript-numbers",
+      "canon",
+      "lost-gospels"
+    ],
+    "keywords": [
+      "Qur'an",
+      "Islam",
+      "tahrif",
+      "corruption",
+      "Injil",
+      "other religions"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new short answer written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "b5a4cbe6259e65cbea9c9de20fdb26dd4e60bb1af0a70af0fe58d8a190666a71",
+      "basisHash": "8c8e85a7b77f6970edcb1d67e9f1331679dfef702d83515f881e553f4b4eed42"
+    }
+  ]
+}

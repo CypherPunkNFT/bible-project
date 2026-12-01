@@ -9,6 +9,7 @@
     "title": "Has the Bible been changed beyond recognition?",
     "topic": "bible",
     "summary": "Trust God's preservation and examine the actual manuscript witnesses.",
+    "format": "short-answer",
     "answer": {
       "id": "answer",
       "text": "Westminster and the Baptist confession of 1689 both affirm God's providential preservation of Scripture. That does not mean that every surviving copy is identical. Manuscripts contain differences and corrections that can be inspected. An allegation of corruption should identify the passage and the evidence rather than assume an untraceable chain of changes.",
@@ -134,6 +135,101 @@
           }
         ],
         "title": "A practical reading method"
+      },
+      {
+        "id": "section-3",
+        "text": "Every Greek New Testament manuscript gets a number in the official list kept at Münster. By that rule, one catalogue number counts as one manuscript, whether it is a whole Bible or a scrap the size of a credit card, and the total is a little under 6,000; the site's own study gives roughly 5,700. Some numbers turned out to be parts of the same manuscript, and lectionaries, books of readings for worship, are included, so careful counts differ by a few hundred. Most of these copies come from the second millennium. Behind them stand thousands of early translations into Latin, Syriac and Coptic, and quotations in the church fathers.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "introduction"
+          },
+          {
+            "kind": "source",
+            "source": "gurry-hixson-myths",
+            "locator": "whole work"
+          }
+        ],
+        "title": "Counting the witnesses, and how they are counted"
+      },
+      {
+        "id": "section-4",
+        "text": "No original survives of any New Testament book. The earliest fragment is usually said to be P52, a scrap of John 18 in Manchester. Its date rests on handwriting alone, so it is best given as second century, by handwriting, not as a precise year such as AD 125. Larger papyri from around 200 carry most of John and Luke. The first complete New Testaments, Codex Sinaiticus and Codex Vaticanus, are fourth-century. For the Old Testament, the Great Isaiah Scroll from Qumran is about a thousand years older than the Leningrad Codex of 1008, on which most modern Hebrew Bibles rest.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "P52 ('Date debated')"
+          },
+          {
+            "kind": "source",
+            "source": "site-dead-sea-scrolls",
+            "locator": "whole study"
+          },
+          {
+            "kind": "source",
+            "source": "sinaiticus",
+            "locator": "whole page"
+          }
+        ],
+        "title": "The earliest witnesses, with honest dates"
+      },
+      {
+        "id": "section-5",
+        "text": "Most differences between copies are spelling, word order or a slip of the eye that changes nothing. In 1882 the editors Westcott and Hort estimated that about seven eighths of the words were beyond doubt, and that substantial variation could hardly form more than a thousandth part of the entire text. Their figures are old and textual critics now count differently, but the shape of the result has held. A few passages are larger: the ending of Mark, the woman caught in adultery and the extra words in 1 John 5:7. The Berean flags all three in its notes. The case study on three famous variants walks through each.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "westcott-hort-introduction",
+            "locator": "Introduction, §2, p. 2"
+          },
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "Mark 16:8; John 7:53–8:11; 1 John 5:7"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 16:8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 7:53"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 5:7"
+          }
+        ],
+        "title": "What the differences are, and how much they matter"
+      },
+      {
+        "id": "section-6",
+        "text": "The site's Academic studies let you inspect the evidence directly instead of taking anyone's word for it. The surviving witnesses lays out the manuscripts and their dates. A passage through the manuscripts follows single passages through the copies that carry them. The Dead Sea Scrolls tells the story of the Hebrew evidence from Qumran, and From manuscript to printed Bible follows the text into print. Start with the passage that is said to have changed, and see what the witnesses actually read.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "whole study"
+          },
+          {
+            "kind": "source",
+            "source": "site-passage-manuscripts",
+            "locator": "whole study"
+          },
+          {
+            "kind": "source",
+            "source": "site-dead-sea-scrolls",
+            "locator": "whole study"
+          },
+          {
+            "kind": "source",
+            "source": "site-manuscript-to-print",
+            "locator": "whole study"
+          }
+        ],
+        "title": "Where to see the evidence"
       }
     ],
     "objection": "Does the existence of variants disprove inspiration?",
@@ -152,6 +248,74 @@
         }
       ]
     },
+    "objections": [
+      {
+        "id": "no-originals",
+        "heldBy": [
+          "Bart D. Ehrman (Misquoting Jesus, 2005)"
+        ],
+        "objection": "We do not have the originals, only copies of copies, mostly made centuries later, and the copies differ in more places than there are words in the New Testament. If God inspired the words, why did he not preserve them? It makes little sense to call the originals inerrant when we cannot say for sure what they said.",
+        "reply": {
+          "id": "no-originals-reply",
+          "text": "The number of differences is large because the number of copies is large; more copies mean more variants and also more ways to check them. Most variants are spelling and word order. Where a passage is genuinely uncertain, modern editions and the Berean's own notes say so openly. The Chicago Statement draws the line Baptists have long drawn: inspiration strictly applies to the original writings, which can be recovered from the copies with great accuracy, and copies are God's Word to the extent that they faithfully represent the original. The 1689 confession speaks of God's providential care of the text, not of flawless scribes.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "ehrman-misquoting",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "westcott-hort-introduction",
+              "locator": "Introduction, §2, p. 2"
+            },
+            {
+              "kind": "source",
+              "source": "chicago-statement",
+              "locator": "Article X"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "1.8"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Isaiah 40:8"
+            }
+          ]
+        }
+      },
+      {
+        "id": "later-additions",
+        "heldBy": [
+          "critics of the Bible's reliability, popularly",
+          "textual critics of every persuasion, on the facts"
+        ],
+        "objection": "The longer ending of Mark and the story of the woman caught in adultery were added to the Gospels later. If those passages slipped in, how do we know others did not?",
+        "reply": {
+          "id": "later-additions-reply",
+          "text": "We know these passages are later because the manuscript evidence shows it, and the same evidence shows no such gaps elsewhere: there are no early copies with whole chapters missing that the later copies supply. That is what checkable evidence looks like. The Berean prints both passages and says in its notes that early manuscripts lack them; nothing is hidden. Readers can weigh the evidence passage by passage, which is the opposite of a text changed beyond recognition.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "bsb-notes",
+              "locator": "Mark 16:8; John 7:53–8:11"
+            },
+            {
+              "kind": "source",
+              "source": "metzger-textual-commentary",
+              "locator": "on Mark 16:9–20 and John 7:53–8:11"
+            },
+            {
+              "kind": "source",
+              "source": "site-passage-manuscripts",
+              "locator": "whole study"
+            }
+          ]
+        }
+      }
+    ],
     "limit": {
       "id": "limit",
       "text": "A manuscript establishes a witness to wording. By itself it does not demonstrate every event narrated or establish divine inspiration.",
@@ -191,6 +355,10 @@
       {
         "reference": "2 Peter 1:20-21",
         "note": "The Spirit's work in Scripture"
+      },
+      {
+        "reference": "Isaiah 40:8",
+        "note": "The word of our God stands forever"
       }
     ],
     "related": [
@@ -199,14 +367,30 @@
       "contradictions",
       "gospels-as-history",
       "jesus-outside-nt",
-      "resurrection-case"
+      "resurrection-case",
+      "manuscript-numbers",
+      "three-variants",
+      "ot-transmission",
+      "inerrancy-defined",
+      "nt-canon-timeline",
+      "other-scriptures",
+      "translations",
+      "islam-cross"
     ],
     "keywords": [
       "corruption",
       "variants",
       "telephone",
       "translation",
-      "textual criticism"
+      "textual criticism",
+      "P52",
+      "Sinaiticus",
+      "Vaticanus",
+      "Dead Sea Scrolls",
+      "5,700"
+    ],
+    "debates": [
+      "craig-ehrman"
     ]
   },
   "reviews": [
@@ -245,6 +429,15 @@
       "date": "2026-11-28",
       "contentHash": "7d69451fc8058cc5485216e6412fb271987e2b4b74b8bbb0874161ad826881ca",
       "basisHash": "819dea358d335451cd0dfc7ccb749ca5a465aee6168e76fdd7dfa307f89848b1"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): existing article deepened as a declared short answer (job 9.1), every earlier block kept, then linked both ways with the field's new articles. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "a0173e976d9d581a4ea23332562f36635303448f689a2736e2779298c052effd",
+      "basisHash": "3a4f9a30b2283fff43ee703279562c932072aeb748bfcfc6c82708ca2b197830"
     }
   ]
 }

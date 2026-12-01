@@ -12,7 +12,7 @@
     "url": "https://archive.org/details/newtestamentinor82west",
     "role": "Historic Christian witness",
     "note": "The classic statement of the method of textual criticism, including the often quoted estimate of how little of the text is in doubt. For the history of the method; current counts come from modern scholarship. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Downloaded 2026-11-27 to sources/archive-org/ (New York: Harper, 1882) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article.",
+    "read": "Downloaded 2026-11-27 to sources/archive-org/ (New York: Harper, 1882) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article. 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): Introduction section 2, p. 2 (the share of the text not in doubt: seven eighths; substantial variation hardly more than a thousandth) and sections 387-388, pp. 298-300, with the Appendix note on Mark 16:9-20, read in the held 1882 Harper edition for manuscripts, manuscript-numbers, three-variants, ot-transmission, inerrancy-defined and other-scriptures. Described in our own words; not quoted.",
     "checked": "corpus"
   },
   "reviews": [
@@ -23,6 +23,15 @@
       "note": "AI-assisted register review of the record itself; no claim drawn from the source has been checked, and no article cites it yet. Not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "4e3891eb9e5548000177ce7cf603be10191fc18f423a036f5765b2f734b731fa",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): a step-9 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "3f429c27717b928859dec03c1ed186eb7f71887bec93a276ea264ef580fefc10",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

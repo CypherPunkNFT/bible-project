@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "augustine-letters",
+  "order": 390,
+  "publication": "published",
+  "content": {
+    "title": "Letters (Letter 82, to Jerome)",
+    "author": "Augustine of Hippo · Nicene and Post-Nicene Fathers, first series vol. 1 (1886), tr. J. G. Cunningham",
+    "kind": "Historical text",
+    "url": "https://ccel.org/ccel/schaff/npnf101",
+    "role": "Historic Christian witness",
+    "note": "Augustine's correspondence; in Letter 82 he tells Jerome that he believes only the canonical writers wholly free from error, and that where they seem to err he blames the copy, the translator or his own understanding. Public domain: may be quoted, with the translator or edition named and an exact locator.",
+    "read": "Held in this project's corpus: sources/library/source-patristic-ccel/npnf101.txt (CCEL text of the 1886 printing). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): Letter 82, section 3 read for contradictions and six-contradictions; one sentence quoted.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Nicene and Post-Nicene Fathers, first series, vol. 1 (New York: Christian Literature Publishing Co., 1886), tr. J. G. Cunningham",
+      "basis": "Printed 1886 in New York; Augustine died 430; the held copy is CCEL's text of that printing, which CCEL marks public domain."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Historic Christian witness' and kind 'Historical text' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Public domain: quoted only from the edition its publicDomain record names.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "53630034d97178cc656712a38804573f9536eea53ded05b9fef55ddba233986d",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

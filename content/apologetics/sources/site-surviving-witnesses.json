@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "site-surviving-witnesses",
+  "order": 380,
+  "publication": "published",
+  "content": {
+    "title": "The surviving witnesses (Bible Guide Academic study)",
+    "author": "Bible Guide · the site's own Academic studies",
+    "kind": "Historical study",
+    "url": "https://bibleguide.io/study/surviving-witnesses",
+    "role": "Scholarship · described, not quoted",
+    "note": "One of the site's own Academic studies. Walks through the surviving New Testament manuscripts: the earliest papyri, the fourth-century codices, and how dates are given. Cited so that an article can send the reader to the fuller treatment on the site instead of repeating it; it is the site's own work, so nothing in it is quoted as an outside authority.",
+    "read": "2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): the study's evidence data read in the site code (src/pages/study/witnesses/Evidence.shared.ts): no autograph survives; earliest papyri second century; Sinaiticus and Vaticanus fourth century; 'roughly 5,700' manuscripts, most from the second millennium; P52's date marked 'Date debated'.",
+    "checked": "edition"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Scholarship · described, not quoted' and kind 'Historical study' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Described in our own words and cited by chapter or whole work; never quoted.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "f28e0ff0f09e804135967efa140eac87ae74bae773b18878e43f550dc9d0e629",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

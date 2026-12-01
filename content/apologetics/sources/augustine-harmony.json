@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "augustine-harmony",
+  "order": 391,
+  "publication": "published",
+  "content": {
+    "title": "The Harmony of the Gospels",
+    "author": "Augustine of Hippo · Nicene and Post-Nicene Fathers, first series vol. 6 (1888), tr. S. D. F. Salmond",
+    "kind": "Historical text",
+    "url": "https://ccel.org/ccel/schaff/npnf106",
+    "role": "Historic Christian witness",
+    "note": "The first full treatment of the differences between the Gospels, written about 400, with a reasoned account of each. Public domain: may be quoted, with the translator or edition named and an exact locator.",
+    "read": "Held in this project's corpus: sources/library/source-patristic-ccel/npnf106.txt (CCEL text). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): book II, chapter 20 (section 49, the centurion) read for six-contradictions; one phrase quoted.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Nicene and Post-Nicene Fathers, first series, vol. 6 (New York: Christian Literature Publishing Co., 1888), tr. S. D. F. Salmond",
+      "basis": "Printed in New York in the 1880s; Augustine died 430 and Salmond 1905; the held copy is CCEL's text of that printing, which CCEL marks public domain."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Historic Christian witness' and kind 'Historical text' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Public domain: quoted only from the edition its publicDomain record names.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "ec220f64d380352c835089f8781fd7f9a09d5a75188835b63c170b71c3e5f24f",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

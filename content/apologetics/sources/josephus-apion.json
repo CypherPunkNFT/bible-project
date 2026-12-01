@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "josephus-apion",
+  "order": 389,
+  "publication": "published",
+  "content": {
+    "title": "Against Apion",
+    "author": "Flavius Josephus · translated by William Whiston (1737)",
+    "kind": "Historical text",
+    "url": "https://www.gutenberg.org/ebooks/2849",
+    "role": "Primary record · not a teaching authority",
+    "note": "Josephus's defence of the Jews, written in the 90s, whose first book counts the Jews' sacred books as twenty-two. A Jewish witness to the shape of the Hebrew Bible, not a teaching authority. Public domain: may be quoted, with the translator or edition named and an exact locator.",
+    "read": "Held in this project's corpus: sources/gutenberg/josephus-apion-2849.txt. 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): book I, section 8 read for apocrypha and nt-canon-timeline; one phrase quoted.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Against Apion, translated by William Whiston (1737), Project Gutenberg eBook #2849",
+      "basis": "Whiston's translation was published 1737; he died 1752."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Primary record · not a teaching authority' and kind 'Historical text' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Public domain: quoted only from the edition its publicDomain record names.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "c8b370946a45ce2ada99057671c5a9d4a7c909763a83dfdebe1004096a7a91a1",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

@@ -10,7 +10,12 @@
     "short": "Scripture",
     "color": "history",
     "description": "Manuscripts, canon and the patient work of reading in context.",
-    "question": "Can we trust what we are reading?"
+    "question": "Can we trust what we are reading?",
+    "start": [
+      "scripture",
+      "manuscripts",
+      "gospels-reliable"
+    ]
   },
   "reviews": [
     {
@@ -29,6 +34,15 @@
       "note": "No claim in this document presents Westminster or the Reformed tradition as the site's own standard; no text change needed. AI-assisted editorial review; not independent human theological approval.",
       "date": "2026-11-06",
       "contentHash": "2cf3116dbe458fa65ab23c191cea0e185f4950ad6cf9b41fa09744e293badd5f",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): the topic's start[] set to scripture, manuscripts and gospels-reliable, the three doors into the field. Title, description and question unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "b63d51d8f88445fb930f12b831a4a0616faac26b4a9aeca0be40146536c1c05d",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

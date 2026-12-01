@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "jerome-prefaces",
+  "order": 388,
+  "publication": "published",
+  "content": {
+    "title": "Prefaces to the Vulgate: Samuel and Kings (the 'Helmeted Preface') and the Books of Solomon",
+    "author": "Jerome · Nicene and Post-Nicene Fathers, second series vol. 6 (1892), tr. W. H. Fremantle",
+    "kind": "Historical text",
+    "url": "https://ccel.org/ccel/schaff/npnf206",
+    "role": "Historic Christian witness",
+    "note": "Jerome's own account of the Hebrew canon as he translated it, and of the books the church read without admitting them as canonical. Public domain: may be quoted, with the translator or edition named and an exact locator.",
+    "read": "Held in this project's corpus: sources/library/source-patristic-ccel/npnf206.txt (CCEL text of the 1892 printing). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): the Preface to Samuel and Kings and the Preface to the Books of Solomon read for apocrypha and nt-canon-timeline; two short phrases quoted.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Nicene and Post-Nicene Fathers, second series, vol. 6 (New York: Christian Literature Publishing Co., 1892), tr. W. H. Fremantle",
+      "basis": "Printed 1892 in New York; Jerome died 420 and Fremantle 1916; the held copy is CCEL's text of that printing, which CCEL marks public domain."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Historic Christian witness' and kind 'Historical text' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Public domain: quoted only from the edition its publicDomain record names.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "f6ea1c4e608eaf12c1d25e21ad0370d0486f5b9238c0f17d6feb7ca0d5b66732",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

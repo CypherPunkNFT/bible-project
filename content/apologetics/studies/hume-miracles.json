@@ -210,7 +210,8 @@
       "reading-craig-ehrman",
       "resurrection-case",
       "arguments-map",
-      "paley-hume"
+      "paley-hume",
+      "gospels-reliable"
     ],
     "debates": [
       "craig-ehrman"
@@ -252,6 +253,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job 61c18296); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "37a7765731a5ff1bc99465de106128ca1a588a1dc30b810c6fda5ad97ccd69b7",
+      "basisHash": "fe385c465e798463ac674527f4ba6ae95f64d3a9c38d226b2165496fd07760e2"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): related list only. Added gospels-reliable so that the link from the Bible & reliability field runs both ways. Text and citations unchanged; each added link answers one the field article already makes, or (for the four links beyond the field) was chosen for the subject both articles treat.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "d0bb31439e1083cf2799a1df5b82384b3a67eaaea524e417363c7fd14485ff90",
       "basisHash": "fe385c465e798463ac674527f4ba6ae95f64d3a9c38d226b2165496fd07760e2"
     }
   ]

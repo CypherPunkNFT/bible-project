@@ -1,0 +1,310 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "three-variants",
+  "order": 70,
+  "publication": "published",
+  "content": {
+    "title": "Three famous variants: Mark's ending, the woman caught in adultery, and the heavenly witnesses",
+    "topic": "bible",
+    "summary": "The three best-known places where manuscripts differ, what the evidence is, what the Berean does with each, and what is at stake.",
+    "format": "case-study",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Most differences between New Testament manuscripts are small: spelling, word order, a missing article. Three are not, and every serious reader meets them: the last twelve verses of Mark, the story of the woman caught in adultery in John 8, and the words about the Father, the Word and the Spirit in 1 John 5. Each is laid out here as a case: the setting, the claims made about it, the evidence, and what survives. In none of them is any Christian teaching left without other support.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "site-passage-manuscripts",
+          "locator": "whole study"
+        },
+        {
+          "kind": "source",
+          "source": "bsb-notes",
+          "locator": "Mark 16:8; John 7:52; 1 John 5:7"
+        },
+        {
+          "kind": "source",
+          "source": "metzger-textual-commentary",
+          "locator": "on Mark 16:9–20, John 7:53–8:11 and 1 John 5:7–8"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "setting",
+        "text": "Before printing, every copy of the New Testament was made by hand, and no two long copies are identical. Textual critics compare the copies, the early translations and the quotations in early writers to recover the original wording. Most modern Bibles, the Berean among them, follow the oldest witnesses and print footnotes where later manuscripts differ. The King James Version of 1611 followed the Greek text printed in the sixteenth century from the late manuscripts then available, the text often called the Textus Receptus. That is why these three passages read differently, or are marked differently, in different Bibles.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "site-manuscript-to-print",
+            "locator": "whole study"
+          },
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "whole study"
+          },
+          {
+            "kind": "source",
+            "source": "kjv-translators-1611",
+            "locator": "'Reasons Moving Us to Set Diversity of Senses in the Margin'"
+          }
+        ],
+        "title": "Setting"
+      },
+      {
+        "id": "claim",
+        "text": "Two opposite claims are made about these passages. Bart Ehrman, in Misquoting Jesus (2005), uses them to argue that scribes changed the text in ways that matter, so that we cannot be confident what the authors wrote. From the other side, some defenders of the King James Version argue that modern translations have removed genuine Scripture. The evidence answers both, in different ways.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "ehrman-misquoting",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "gurry-hixson-myths",
+            "locator": "whole work"
+          }
+        ],
+        "title": "The claims"
+      },
+      {
+        "id": "weighing",
+        "text": "Textual critics weigh two kinds of evidence. External evidence asks which manuscripts carry a reading, how old they are, and whether they come from different regions and lines of copying. Internal evidence asks which reading best explains how the others arose: scribes tended to add rather than cut, to smooth what was hard, and to fill gaps. A passage present in late copies but absent from the oldest, from more than one region, is likely to be an addition. That is the reasoning behind each of the notes discussed here, and it is the same reasoning used for every ancient book.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "westcott-hort-introduction",
+            "locator": "Introduction, §2, p. 2"
+          },
+          {
+            "kind": "source",
+            "source": "tov-textual-criticism",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "metzger-textual-commentary",
+            "locator": "whole work"
+          }
+        ],
+        "title": "How readings are weighed"
+      },
+      {
+        "id": "evidence-mark",
+        "text": "In the oldest complete manuscripts, Sinaiticus and Vaticanus, Mark ends at 16:8 with the women fleeing the tomb in fear. Other manuscripts add a short ending of a sentence or two; most later ones have the twelve verses familiar from the King James. The Berean prints verses 9–20 with a note that early manuscripts end at verse 8, and gives the short ending in the note. Westcott and Hort in 1882 printed both endings in double brackets: they judged the longer one a very early, independent summary of the appearances and the ascension, added to supply an ending, and they doubted that Mark meant to stop at verse 8. Scholars still debate whether Mark ended there on purpose or lost his last page. What the longer ending reports, the appearances to Mary Magdalene and the disciples, the commission and the ascension, is told in the other Gospels and Acts.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "Mark 16:8"
+          },
+          {
+            "kind": "source",
+            "source": "westcott-hort-introduction",
+            "locator": "Introduction, §387, pp. 298–299"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 16:8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 16:9"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 20:14-18"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 28:18-20"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 1:9"
+          }
+        ],
+        "title": "Mark 16:9–20: the longer ending"
+      },
+      {
+        "id": "evidence-john",
+        "text": "The story in which Jesus tells the woman's accusers that whoever is without sin should cast the first stone is missing from the earliest Greek manuscripts of John and from the early Eastern translations. The Berean marks it with a note that early manuscripts do not include it. Westcott and Hort found no allusion to it in Greek theology before the twelfth century, and its earliest Greek copy is the Western Codex Bezae; it was better known in the Latin West. In some manuscripts it appears elsewhere in John, or after Luke 21:38. Many scholars, including some who doubt it belongs to John, think it preserves a true story of Jesus that circulated on its own before scribes placed it here. Nothing in it is unlike him.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "John 7:52"
+          },
+          {
+            "kind": "source",
+            "source": "westcott-hort-introduction",
+            "locator": "Introduction, §388, pp. 299–300"
+          },
+          {
+            "kind": "source",
+            "source": "metzger-textual-commentary",
+            "locator": "on John 7:53–8:11"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 8:7"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 8:11"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 21:38"
+          }
+        ],
+        "title": "John 7:53–8:11: the woman caught in adultery"
+      },
+      {
+        "id": "evidence-1john",
+        "text": "The Berean reads that there are three that testify, the Spirit, the water and the blood. A footnote reports that the Textus Receptus and the Greek Orthodox Church's text add a statement about three witnesses in heaven, the Father, the Word and the Holy Spirit, who are one, and three on earth. Those added words, often called the Johannine Comma, are not found in any Greek manuscript before the late Middle Ages; they grew up in Latin, apparently from a comment on the verse. Erasmus put them into the third edition of his printed Greek New Testament, and from there they reached the King James Version. The church confessed the Trinity at Nicaea and Constantinople long before, from passages such as the baptismal command in Matthew 28:19, without them.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "1 John 5:7"
+          },
+          {
+            "kind": "source",
+            "source": "metzger-textual-commentary",
+            "locator": "on 1 John 5:7–8"
+          },
+          {
+            "kind": "source",
+            "source": "nicene-creed-381",
+            "locator": "whole text"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 5:7-8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 28:19"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 13:14"
+          }
+        ],
+        "title": "1 John 5:7–8: the heavenly witnesses"
+      },
+      {
+        "id": "other-side",
+        "text": "Those who defend the longer readings have real arguments, and they deserve a hearing. The longer ending of Mark is very old: Irenaeus, writing about 180, quotes its words on the Lord being received up into heaven and sitting at the right hand of God as from the close of Mark's Gospel. It stands in the great majority of Greek manuscripts and was read in the churches for well over a thousand years. Some scholars, a minority, argue that it is original and that its absence from a few early copies is the accident. For the Comma the case is much weaker, because the Greek evidence for it is late and slight, and few scholars of any tradition now defend it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "irenaeus-against-heresies",
+            "locator": "III.10.5 (ANF numbering)"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 16:19"
+          },
+          {
+            "kind": "source",
+            "source": "metzger-textual-commentary",
+            "locator": "on Mark 16:9–20 and 1 John 5:7–8"
+          },
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "1 John 5:7"
+          }
+        ],
+        "title": "The case for the longer readings"
+      },
+      {
+        "id": "survives",
+        "text": "Each of these variants is known, printed and explained in the notes of ordinary Bibles; none was hidden. Against Ehrman, the evidence shows we can tell where the text is uncertain, and that the uncertain places are few and do not remove any teaching of the faith. Against the claim that modern versions remove Scripture, the evidence shows these passages are absent from the oldest witnesses; translators who print them with a note are reporting that fact, not deciding doctrine. Baptists confess that the Bible, as God gave it, is truth without any mixture of error; the Chicago Statement says the same applies to the original texts, which the copies let us recover with great accuracy.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          },
+          {
+            "kind": "source",
+            "source": "chicago-statement",
+            "locator": "Article X"
+          },
+          {
+            "kind": "source",
+            "source": "westcott-hort-introduction",
+            "locator": "Introduction, §2, p. 2"
+          }
+        ],
+        "title": "What survives"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Scholars still disagree about each of these passages, especially Mark's ending. This case sets out the main evidence and the main views; it is not a full textual commentary, and the site's Academic study of passages through the manuscripts shows the witnesses one by one.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "site-passage-manuscripts",
+          "locator": "whole study"
+        },
+        {
+          "kind": "source",
+          "source": "metzger-textual-commentary",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Mark 16:8",
+        "note": "Where the oldest manuscripts end Mark"
+      },
+      {
+        "reference": "John 8:7",
+        "note": "Let him who is without sin cast the first stone"
+      },
+      {
+        "reference": "1 John 5:7-8",
+        "note": "The Spirit, the water and the blood"
+      }
+    ],
+    "related": [
+      "manuscripts",
+      "manuscript-numbers",
+      "ot-transmission",
+      "contradictions",
+      "six-contradictions",
+      "translations"
+    ],
+    "keywords": [
+      "textual variants",
+      "longer ending of Mark",
+      "pericope adulterae",
+      "Johannine Comma",
+      "Textus Receptus",
+      "Erasmus",
+      "Westcott and Hort"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new case study written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "0b5609d5c39feec04b245ffb0b8ec6b6f1f7d50fb037f0816969d3cc562959ad",
+      "basisHash": "39d9407c6bdcddf8afc776e5d418eb589369918d43a579cc57cb729f5f414f17"
+    }
+  ]
+}

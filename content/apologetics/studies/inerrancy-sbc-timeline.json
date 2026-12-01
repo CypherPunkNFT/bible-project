@@ -1,0 +1,361 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "inerrancy-sbc-timeline",
+  "order": 68,
+  "publication": "published",
+  "content": {
+    "title": "Scripture and the Southern Baptists: a timeline",
+    "topic": "bible",
+    "summary": "From the 1689 confession to the Baptist Faith and Message 2000: how Baptists have confessed the truth of Scripture, and the controversy of the 1980s told from both sides.",
+    "format": "timeline",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "The phrase at the centre of this story is old. Since 1833 Baptist confessions have said the Bible has truth, without any mixture of error, for its matter, and the Baptist Faith and Message has kept those words in 1925, 1963 and 2000. What Southern Baptists argued about in the 1960s, 70s and 80s was what the words mean: whether truth without error covers everything the Bible affirms, history included, or only matters of faith and practice. The convention's Peace Committee found both views among Southern Baptists in 1987. The 2000 statement settled the convention's own wording. This timeline gives the dates, the documents and both readings.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "new-hampshire-1833",
+          "locator": "Article I"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        },
+        {
+          "kind": "source",
+          "source": "sbc-peace-committee-1987",
+          "locator": "II. Findings, 'On Theology'"
+        }
+      ]
+    },
+    "events": [
+      {
+        "id": "london-1677",
+        "text": "The Particular Baptists of London open their confession with the article on Scripture: the Holy Scripture is the only sufficient, certain and infallible rule of all saving knowledge, faith and obedience. The order matters; Scripture comes before God himself in the confession, because it is how we know him.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "1.1"
+          }
+        ],
+        "title": "The Second London Confession",
+        "date": "1677",
+        "certainty": "exact"
+      },
+      {
+        "id": "new-hampshire",
+        "text": "The New Hampshire Baptist Convention's short confession says the Bible was written by men divinely inspired, and has God for its author, salvation for its end, and truth without any mixture of error for its matter. This confession, widely used by Baptists in the North and South, became the base of the Baptist Faith and Message.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "new-hampshire-1833",
+            "locator": "Article I"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "whole work"
+          }
+        ],
+        "title": "The New Hampshire Confession and its famous phrase",
+        "date": "1833",
+        "certainty": "exact"
+      },
+      {
+        "id": "abstract",
+        "text": "The Southern Baptist Theological Seminary, founded in 1859, adopts the Abstract of Principles, which every professor signs. Its first article calls the Scriptures, given by inspiration of God, the only sufficient, certain and authoritative rule of all saving knowledge, faith and obedience.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "abstract-of-principles",
+            "locator": "Article I"
+          }
+        ],
+        "title": "The first Southern Baptist seminary's confession",
+        "date": "1858",
+        "certainty": "exact"
+      },
+      {
+        "id": "manly",
+        "text": "Basil Manly Jr., one of the seminary's founding professors and one of the drafters of the Abstract, publishes The Bible Doctrine of Inspiration Explained and Vindicated. He argues from the way Jesus and the apostles used the Old Testament that the whole of Scripture is inspired, and he answers the objections from alleged errors one by one. The reading on Jesus' view of Scripture gives his own words.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "manly-inspiration",
+            "locator": "Part II, ch. III, pp. 114–133"
+          }
+        ],
+        "title": "Basil Manly Jr. on inspiration",
+        "date": "1888",
+        "certainty": "exact"
+      },
+      {
+        "id": "warfield",
+        "text": "B. B. Warfield of Princeton Seminary, a Presbyterian, argues in 'The Real Problem of Inspiration' that one cannot separate Christ's view of Scripture from his apostles' view, or keep their teaching on everything but Scripture. His essays shaped the later debates among Southern Baptists as much as among Presbyterians.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "warfield-inspiration",
+            "locator": "ch. VI, 'The Real Problem of Inspiration' (1893), pp. 182–184"
+          }
+        ],
+        "title": "Princeton's argument from Christ and the apostles",
+        "date": "1893",
+        "certainty": "exact"
+      },
+      {
+        "id": "bfm-1925",
+        "text": "The Southern Baptist Convention adopts its first statement of faith, built on the New Hampshire Confession. Its article on the Scriptures keeps the words: truth, without any mixture of error, for its matter.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "new-hampshire-1833",
+            "locator": "Article I"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I, in the comparison of the 1925, 1963 and 2000 texts at bfm.sbc.net"
+          }
+        ],
+        "title": "The first Baptist Faith and Message",
+        "date": "1925",
+        "certainty": "exact"
+      },
+      {
+        "id": "elliott",
+        "text": "Ralph Elliott, professor of Old Testament at Midwestern Baptist Theological Seminary, publishes The Message of Genesis with Broadman Press, the convention's publishing house, in 1961. Many Southern Baptists object to its reading of the early chapters of Genesis as theological symbol rather than history. Midwestern's trustees dismiss him on 25 October 1962. The dispute leads directly to a revision of the confession.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbhla-elliott",
+            "locator": "collection description and finding aid"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Genesis 1:1"
+          }
+        ],
+        "title": "The Elliott controversy",
+        "date": "1961–1962",
+        "certainty": "exact"
+      },
+      {
+        "id": "bfm-1963",
+        "text": "A committee chaired by Herschel Hobbs revises the statement. Article I keeps the phrase on truth without any mixture of error, calls the Bible the record of God's revelation of himself to man, and adds a closing line: the criterion by which the Bible is to be interpreted is Jesus Christ. Both sides in the later controversy would claim this text.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I, comparison chart"
+          },
+          {
+            "kind": "source",
+            "source": "sbc-peace-committee-1987",
+            "locator": "I, the 1963 Article I as quoted"
+          }
+        ],
+        "title": "The Baptist Faith and Message revised",
+        "date": "1963",
+        "certainty": "exact"
+      },
+      {
+        "id": "chicago",
+        "text": "Evangelical scholars from many denominations meet for a three-day consultation in Chicago and sign a statement of nineteen articles affirming and denying, with an exposition. It defines inerrancy carefully: it applies to the original manuscripts, allows for ordinary ways of speaking, and its signers say it is not to be given the weight of a creed.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "chicago-statement",
+            "locator": "Preface; Articles X–XIII"
+          }
+        ],
+        "title": "The Chicago Statement",
+        "date": "1978",
+        "certainty": "exact"
+      },
+      {
+        "id": "rogers-mckim",
+        "text": "Jack Rogers and Donald McKim publish The Authority and Interpretation of the Bible, arguing that the church's central tradition held Scripture to be true in what it teaches for salvation, and that strict inerrancy was a later development, chiefly at Princeton. Ernest Sandeen had argued something similar in 1970. Defenders of inerrancy replied that the church had long confessed Scripture free from error, citing witnesses such as Augustine, who wrote that he believed the authors of the canonical books completely free from error.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "rogers-mckim",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "sandeen-roots",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "augustine-letters",
+            "locator": "Letter 82.3"
+          }
+        ],
+        "title": "The historians' challenge",
+        "date": "1979",
+        "certainty": "exact"
+      },
+      {
+        "id": "houston",
+        "text": "At the convention's annual meeting in Houston, Adrian Rogers, pastor of Bellevue Baptist Church in Memphis, is elected president on the first ballot with 51 per cent of the vote. The SBC's news service later described it as the official beginning of what supporters call the conservative resurgence. Rogers and the presidents who followed pledged to use their power of appointment to name only those who held to the Bible's inerrancy. Moderates organised a counter-effort, and the contested elections that followed are what the Peace Committee was set up to calm.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bp-rogers-2005",
+            "locator": "paragraphs on the 1979 election"
+          },
+          {
+            "kind": "source",
+            "source": "sbc-peace-committee-1987",
+            "locator": "II. Findings, 'On Politics'"
+          }
+        ],
+        "title": "Adrian Rogers elected at Houston",
+        "date": "1979",
+        "certainty": "exact"
+      },
+      {
+        "id": "hobbs-1981",
+        "text": "At the convention in Los Angeles, Herschel Hobbs, who had chaired the 1963 committee, explains truth without any mixture of error by 2 Timothy 3:16: all Scripture, every part, is God-breathed, and a God of truth does not breathe error. The Peace Committee later reported his words.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbc-peace-committee-1987",
+            "locator": "I, Hobbs at the 1981 annual meeting"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Timothy 3:16"
+          }
+        ],
+        "title": "Hobbs explains the phrase",
+        "date": "1981",
+        "certainty": "exact"
+      },
+      {
+        "id": "peace-committee",
+        "text": "At the annual meeting in Dallas, 11–13 June 1985, the convention sets up a special committee to find the sources of the controversy and propose ways to resolve it. Its members include leaders of both sides.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbc-peace-committee-1987",
+            "locator": "Introduction"
+          }
+        ],
+        "title": "The Peace Committee is formed",
+        "date": "1985",
+        "certainty": "exact"
+      },
+      {
+        "id": "glorieta",
+        "text": "In October 1986, at Glorieta, New Mexico, the presidents of the six Southern Baptist seminaries declare that the sixty-six books of the Bible are not errant in any area of reality, and commit their schools to fairness across the range of their constituency's views.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbc-peace-committee-1987",
+            "locator": "I, the Glorieta Statement"
+          }
+        ],
+        "title": "The Glorieta Statement",
+        "date": "1986",
+        "certainty": "exact"
+      },
+      {
+        "id": "report-1987",
+        "text": "The report, adopted at St Louis on 16 June 1987, finds at least two interpretations of the 1963 Article I among Southern Baptists. One holds that truth without any mixture of error covers all areas, historical, scientific, theological and philosophical; the other that it relates only to faith and practice. The majority asks the agencies to employ staff who hold the first; the report records that some members hold the second, and that the committee had learned to live together in mutual charity.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbc-peace-committee-1987",
+            "locator": "II. Findings, 'On Theology'"
+          }
+        ],
+        "title": "The Peace Committee reports: two readings",
+        "date": "1987",
+        "certainty": "exact"
+      },
+      {
+        "id": "bfm-2000",
+        "text": "The convention adopts a new revision, prepared by a committee chaired by Adrian Rogers. Article I now says the Bible is God's revelation of himself to man, keeps truth without any mixture of error, and adds that therefore all Scripture is totally true and trustworthy. The line on Jesus Christ as the criterion of interpretation is replaced by one saying that all Scripture is a testimony to Christ, who is himself the focus of divine revelation. This is the statement this site follows.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          },
+          {
+            "kind": "source",
+            "source": "bp-rogers-2005",
+            "locator": "paragraph on the 2000 committee"
+          }
+        ],
+        "title": "The Baptist Faith and Message 2000",
+        "date": "2000",
+        "certainty": "exact"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This is a short history of a long and painful controversy, and sincere Baptists remember it differently. It gives dates and documents, and the view of each side in its own terms, and leaves the full story to the historians. The site's own standard is the 2000 statement, and its account of what inerrancy means is in the article on that subject.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "sbc-peace-committee-1987",
+          "locator": "II. Findings"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "2 Timothy 3:16",
+        "note": "All Scripture is God-breathed"
+      },
+      {
+        "reference": "Psalm 119:160",
+        "note": "The entirety of Your word is truth"
+      },
+      {
+        "reference": "Matthew 5:18",
+        "note": "Not a single jot"
+      }
+    ],
+    "related": [
+      "inerrancy-defined",
+      "scripture",
+      "jesus-view-of-scripture",
+      "creation-views"
+    ],
+    "keywords": [
+      "inerrancy",
+      "Southern Baptist Convention",
+      "Baptist Faith and Message",
+      "Peace Committee",
+      "Glorieta Statement",
+      "conservative resurgence",
+      "Elliott controversy"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new timeline written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "dee1048f8d9bc7039fec78e41130f0d709b48a6eda1955bd6cecebe91d56c5c5",
+      "basisHash": "3d5f182c6b544e38519cfebc0ac7f0a4378ba443de955085065f13e78acf9551"
+    }
+  ]
+}

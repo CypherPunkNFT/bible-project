@@ -1,0 +1,426 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "translations",
+  "order": 72,
+  "publication": "published",
+  "content": {
+    "title": "Why translations differ, and the King James only question",
+    "topic": "bible",
+    "summary": "Word for word, meaning for meaning, the middle path the Berean takes, and the case for the King James alone: each view in its own terms.",
+    "format": "debate-guide",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Every English Bible is a translation, and translators must choose. Some keep as close to the Hebrew and Greek words as English allows; some render the meaning in natural English even where the words change; many work between the two. A separate question is which Greek text to translate: most modern Bibles follow the oldest manuscripts, while some Christians hold that the King James Version and the Greek text behind it should be used alone. This site quotes the Berean Standard Bible. The views are set out below in their holders' terms, with the strongest reply each faces. The site does not rule between faithful translations.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bsb-about",
+          "locator": "About the Berean Bible"
+        },
+        {
+          "kind": "source",
+          "source": "kjv-translators-1611",
+          "locator": "'An Answer to the Imputations of Our Adversaries'"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Nehemiah 8:8"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "What Christians across these views hold together. God gave his Word in Hebrew, Aramaic and Greek, and it is right to translate it, as the apostles' hearers at Pentecost heard the gospel each in their own language. A faithful translation in any of these styles is God's Word in that language; the King James translators themselves said that even the plainest English translation contains the word of God, indeed is the word of God. Every translation is to be tested against the original languages. And the main English versions agree on every teaching of the faith.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "kjv-translators-1611",
+          "locator": "'An Answer to the Imputations of Our Adversaries'"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Acts 2:6-8"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "word-for-word",
+        "label": "As close to the words as English allows",
+        "heldBy": [
+          "translators of the King James Version, the New American Standard Bible and the English Standard Version",
+          "Leland Ryken (The Word of God in English, 2002)"
+        ],
+        "texts": [
+          {
+            "reference": "Proverbs 30:5-6",
+            "note": "Every word of God is flawless; do not add to His words"
+          },
+          {
+            "reference": "Matthew 5:18",
+            "note": "Not a single jot"
+          }
+        ],
+        "case": {
+          "id": "word-for-word-case",
+          "text": "If God inspired the words, not only the ideas, a translation should keep the words wherever English allows. Leland Ryken argues that a translation should preserve the original's images, its repeated key terms and even its ambiguities, so that the reader, not the translator, does the interpreting. A reader without Greek or Hebrew can then see what the text actually says, study a word across passages and follow an argument as the author built it.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "ryken-word-of-god-english",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Timothy 3:16"
+            }
+          ]
+        },
+        "reply": {
+          "id": "word-for-word-reply",
+          "text": "No translation is word for word all the way: idioms and grammar force changes in every verse, and a strictly literal rendering can mislead by sounding odd or meaning something else in English. The King James translators themselves refused to tie themselves to an identity of words, rendering the same Greek word in different ways where the sense required it. The choice is about degree, not principle.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "kjv-translators-1611",
+              "locator": "'Reasons Inducing Us Not to Stand Curiously upon an Identity of Phrasing'"
+            },
+            {
+              "kind": "source",
+              "source": "nida-taber-translation",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "meaning-for-meaning",
+        "label": "Meaning for meaning, in natural English",
+        "heldBy": [
+          "Eugene Nida and Charles Taber (The Theory and Practice of Translation, 1969)",
+          "translators of the New Living Translation and the Good News Bible",
+          "many translators working in new languages"
+        ],
+        "texts": [
+          {
+            "reference": "Nehemiah 8:8",
+            "note": "Explaining it and giving insight, so that the people could understand"
+          },
+          {
+            "reference": "1 Corinthians 14:9",
+            "note": "Unless you speak intelligible words"
+          }
+        ],
+        "case": {
+          "id": "meaning-for-meaning-case",
+          "text": "Meaning lives in sentences, not in single words, and languages express the same meaning in different forms. Eugene Nida, who shaped the Bible Societies' work around the world, argued that a good translation produces in its readers the response the original produced in its first readers. Ezra's Levites read the Law and gave the sense so the people understood. A translation in natural language reaches readers the old versions do not, including children and new believers.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "nida-taber-translation",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Nehemiah 8:8"
+            }
+          ]
+        },
+        "reply": {
+          "id": "meaning-for-meaning-reply",
+          "text": "Rendering the meaning means deciding what the meaning is, and the reader cannot see where the translator has interpreted. Where a passage is disputed, a meaning-based version may settle in the text what should be left open, or lose a word the author repeated on purpose. Its defenders reply that footnotes and comparison with a more literal version meet the problem.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "ryken-word-of-god-english",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "middle-path",
+        "label": "Accurate and readable: the middle path",
+        "heldBy": [
+          "the translators of the Berean Standard Bible",
+          "translators of the New International Version and the Christian Standard Bible"
+        ],
+        "texts": [
+          {
+            "reference": "Acts 17:11",
+            "note": "Examining the Scriptures every day"
+          },
+          {
+            "reference": "Nehemiah 8:8",
+            "note": "So that the people could understand what was being read"
+          }
+        ],
+        "case": {
+          "id": "middle-path-case",
+          "text": "Many modern translations aim between the two poles. The Berean's translators describe theirs as a new translation from the best available manuscripts, in which every English word can be traced back to the Greek or Hebrew through published tables, styled for reading aloud and memorising. Where the text or its sense is uncertain, its footnotes give the other reading, much as the King James translators set alternatives in the margin because, as they said with Augustine, variety of translations helps in finding out the sense of Scripture.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "bsb-about",
+              "locator": "About the Berean Bible; Translation Process"
+            },
+            {
+              "kind": "source",
+              "source": "kjv-translators-1611",
+              "locator": "'Reasons Moving Us to Set Diversity of Senses in the Margin'"
+            },
+            {
+              "kind": "source",
+              "source": "bsb-notes",
+              "locator": "whole work"
+            }
+          ]
+        },
+        "reply": {
+          "id": "middle-path-reply",
+          "text": "Readers who prefer a literal version say a middle-path translation still interprets more than it should; readers who prefer a meaning-based version say it is still stiffer than ordinary English. Both criticisms are matters of degree, and both camps use such versions alongside their own.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "ryken-word-of-god-english",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "nida-taber-translation",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "kjv-only",
+        "label": "The King James Version alone",
+        "heldBy": [
+          "Edward F. Hills (The King James Version Defended, 1956)",
+          "many independent Baptist churches and some others"
+        ],
+        "texts": [
+          {
+            "reference": "Psalm 12:6-7",
+            "note": "The words of the LORD are flawless"
+          },
+          {
+            "reference": "Matthew 24:35",
+            "note": "My words will never pass away"
+          },
+          {
+            "reference": "Isaiah 40:8",
+            "note": "The word of our God stands forever"
+          }
+        ],
+        "case": {
+          "id": "kjv-only-case",
+          "text": "God promised to preserve his words, and he did so in the text the churches received and used for centuries: the traditional Greek text printed in the Reformation, the Textus Receptus, and the King James Version made from it. Edward Hills argued that modern critical texts rest too heavily on a few early manuscripts such as Sinaiticus and Vaticanus, and that their editors treat the Bible like any other book. On this view, modern versions have removed passages God preserved, such as the end of Mark and the heavenly witnesses in 1 John 5.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "hills-kjv-defended",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Psalm 12:6-7"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 24:35"
+            }
+          ]
+        },
+        "reply": {
+          "id": "kjv-only-reply",
+          "text": "Most evangelical scholars answer that preservation is shown in the whole mass of manuscripts, versions and quotations, from which the original wording can be recovered, not in one printed edition; the Textus Receptus rests on a few late manuscripts that Erasmus had to hand. In the Berean, Psalm 12:7 is a promise to keep God's people, rendered 'keep us'. And the King James translators did not claim finality: they set out to make a good translation better, put alternative renderings in the margin, and called even the plainest English translation the word of God. D. A. Carson's reply sets out the evidence in full.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "carson-kjv-debate",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "kjv-translators-1611",
+              "locator": "'The Purpose of the Translators'"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Psalm 12:7"
+            },
+            {
+              "kind": "source",
+              "source": "metzger-textual-commentary",
+              "locator": "whole work"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This guide compares approaches to translation; it does not grade particular versions, and readers who want to see a variant in its manuscripts can use the site's Academic studies. Where a verse matters, compare several faithful translations and their footnotes.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "site-passage-manuscripts",
+          "locator": "whole study"
+        },
+        {
+          "kind": "source",
+          "source": "site-versions",
+          "locator": "whole study"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Which translation does your church read aloud, and do you know how it was made?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Nehemiah 8:8"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Nehemiah 8:8",
+        "note": "Giving the sense"
+      },
+      {
+        "reference": "Acts 2:6-8",
+        "note": "Each heard in his own language"
+      },
+      {
+        "reference": "Psalm 12:6",
+        "note": "The words of the LORD are flawless"
+      }
+    ],
+    "related": [
+      "three-variants",
+      "manuscripts",
+      "scripture",
+      "manuscript-numbers"
+    ],
+    "keywords": [
+      "Bible translation",
+      "King James Version",
+      "KJV only",
+      "Textus Receptus",
+      "formal equivalence",
+      "dynamic equivalence",
+      "Berean Standard Bible"
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "text": "Romans 3:25 shows the choices. A word-for-word version keeps Paul's temple word, propitiation, and leaves the reader to learn what it means. A meaning-based version may write 'sacrifice of atonement' or explain the idea in a phrase. The Berean renders it 'the atoning sacrifice', keeping the sense of a sacrifice that turns away God's wrath in words a reader can follow. None of these changes the doctrine, but each puts the burden of explanation in a different place: on the reader, on the translator, or shared between them.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 3:25"
+          },
+          {
+            "kind": "source",
+            "source": "ryken-word-of-god-english",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "nida-taber-translation",
+            "locator": "whole work"
+          }
+        ],
+        "title": "One verse, four ways"
+      },
+      {
+        "id": "section-2",
+        "text": "Translation style is one question; the text being translated is another. The King James translators used the printed Greek text of their day, which Erasmus and later editors had prepared from the few, mostly late, manuscripts they could reach. Since then thousands of manuscripts have been catalogued, many far older. Most modern versions translate a text built from all of them, weighted toward the oldest, and the Berean's footnotes name the printed Greek texts where they differ: the Byzantine majority text and the Textus Receptus among them. Readers can see the choice being made.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "site-manuscript-to-print",
+            "locator": "whole study"
+          },
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "Mark 15:27; 1 John 5:7"
+          },
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "whole study"
+          }
+        ],
+        "title": "Which Greek and Hebrew text?"
+      },
+      {
+        "id": "section-3",
+        "text": "Christians who cannot read Hebrew and Greek are not at the mercy of one translation. Reading a literal version beside a meaning-based one shows where the translators faced a choice. Footnotes marked 'Or' give another possible rendering; notes naming manuscripts show a difference in the text. Where all faithful versions agree, as they do in the great majority of verses, the reader can be confident of the sense. Where they differ, the difference is itself the clue to look closer, with a commentary or a pastor's help.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "kjv-translators-1611",
+            "locator": "'Reasons Moving Us to Set Diversity of Senses in the Margin'"
+          },
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:11"
+          }
+        ],
+        "title": "How to use more than one translation"
+      },
+      {
+        "id": "section-4",
+        "text": "Baptists have used many translations. Early English Baptists read the Geneva Bible and then the King James; Baptists today read many versions, from the King James to the newest translations, often in the same congregation. The Baptist Faith and Message names no translation. What it confesses is that the Bible, as God gave it, is his revelation and the supreme standard of faith and practice, which is a claim about Scripture itself, not about any English version.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "whole work"
+          }
+        ],
+        "title": "Baptists and the English Bible"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new views-compared article written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "c5e1b63ab844d1b9bf5ddb5ebcb1035bf58b5710fd9a9362aa8743cb7f843a99",
+      "basisHash": "d7c9e47fbf4e83f294f7100cf8447e7c3ba312528435072e1508a74f7a19b0a3"
+    }
+  ]
+}

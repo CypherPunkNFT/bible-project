@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "site-museum-archaeology",
+  "order": 414,
+  "publication": "published",
+  "content": {
+    "title": "Museum-Grade Archaeology (Bible Guide Academic study)",
+    "author": "Bible Guide · the site's own Academic studies",
+    "kind": "Historical study",
+    "url": "https://bibleguide.io/study/museum-archaeology",
+    "role": "Scholarship · described, not quoted",
+    "note": "One of the site's own Academic studies. Real object records from museums that publish openly, with dates, findspots and the scope of what each object supports. Cited so that an article can send the reader to the fuller treatment on the site instead of repeating it; it is the site's own work, so nothing in it is quoted as an outside authority.",
+    "read": "2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): the object records read in the site data (Website/data/museums/): the Tel Dan Stele (Israel Museum; found 1993–94; catalogue row BA-002, scope 'House of David dynasty; royal victory account differs from Kings'), the Mesha Stele (Louvre AO 5066, about 840 BC, Dhiban; BA-003), the Pilate Stone (Israel Museum, Caesarea; BA-028, 'names Pilate and his prefecture; does not narrate' the trial) and the Siloam inscription (Istanbul Archaeology Museums, Hezekiah's Tunnel; BA-041, radiocarbon and uranium-thorium support an Iron Age II date).",
+    "checked": "edition"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Scholarship · described, not quoted' and kind 'Historical study' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Described in our own words and cited by chapter or whole work; never quoted.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "e3e5d326c4737b069a1c86fa9c4e1e66a7302116f42da324e3e5bc924a99021f",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

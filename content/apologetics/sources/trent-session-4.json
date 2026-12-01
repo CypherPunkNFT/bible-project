@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "trent-session-4",
+  "order": 387,
+  "publication": "published",
+  "content": {
+    "title": "Council of Trent, Fourth Session: Decree concerning the Canonical Scriptures (8 April 1546)",
+    "author": "Council of Trent · Schaff's translation on the site's creeds page",
+    "kind": "Convention record",
+    "url": "https://bibleguide.io/study/creeds/council-of-trent-canons-and-decrees-1563",
+    "role": "Catholic contribution · limited scope",
+    "note": "The Roman Catholic decree that fixed its canon, Tobit, Judith, Wisdom, Ecclesiasticus, Baruch and 1–2 Maccabees included, under anathema. Cited as the Catholic Church's own teaching, labelled as theirs. Public domain: may be quoted, with the translator or edition named and an exact locator.",
+    "read": "Held in this project's corpus: the site's creeds data (Website/data/creeds/doc/council-of-trent-canons-and-decrees-1563.b1.json). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): the Fourth Session's decree read whole, including its list of books and its anathema.",
+    "checked": "corpus"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Catholic contribution · limited scope' and kind 'Convention record' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Described in our own words and cited by chapter or whole work; never quoted.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "5b5167c00453c6f8a92a6b4a933ee9a06a31aea43ebc4404b51ac13e69a1fee2",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

@@ -737,7 +737,11 @@
       "manuscripts",
       "canon",
       "mythicism",
-      "resurrection-case"
+      "resurrection-case",
+      "contradictions",
+      "gospels-reliable",
+      "lost-gospels",
+      "luke-acts-record"
     ],
     "keywords": [
       "Gospels",
@@ -765,6 +769,15 @@
       "note": "AI-assisted editorial review by the job that made the change; not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "7b2833f8ec03289d952ff44a57b67680ff83146309f4aa926fa0ebacc06e0993",
+      "basisHash": "d2489749253e142e0c2a0c844bce8fd73779b9d5a5b18085e9de5e8d99355629"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): related list only. Added contradictions, gospels-reliable, lost-gospels, luke-acts-record so that the link from the Bible & reliability field runs both ways. Text and citations unchanged; each added link answers one the field article already makes, or (for the four links beyond the field) was chosen for the subject both articles treat.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "c46d98ba0a084a1387988c3bab1bdcdf442a1e3f04ccb3cd43d6f2f3eea58956",
       "basisHash": "d2489749253e142e0c2a0c844bce8fd73779b9d5a5b18085e9de5e8d99355629"
     }
   ]

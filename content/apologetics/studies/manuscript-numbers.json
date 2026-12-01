@@ -1,0 +1,263 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "manuscript-numbers",
+  "order": 64,
+  "publication": "published",
+  "content": {
+    "title": "5,800 manuscripts: what the number does and doesn't prove",
+    "topic": "bible",
+    "summary": "How the Greek manuscripts are counted, why the early ones matter more than the total, and what no count can show.",
+    "format": "short-answer",
+    "answer": {
+      "id": "answer",
+      "text": "The number often quoted, about 5,800 Greek manuscripts of the New Testament, comes from counting the catalogue numbers in the official list. It is a real and impressive figure, far beyond any other ancient book. But it needs its counting rule, it is mostly made up of late copies, and it shows that the text can be recovered, not that the text is true. Used carefully, the number is a good argument; used carelessly, it invites a fair rebuttal.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "site-surviving-witnesses",
+          "locator": "introduction"
+        },
+        {
+          "kind": "source",
+          "source": "gurry-hixson-myths",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        }
+      ]
+    },
+    "reasoning": [
+      {
+        "id": "reason-1",
+        "text": "Each catalogue number counts as one, from a complete Bible to a scrap of a single page.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "gurry-hixson-myths",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "introduction"
+          }
+        ]
+      },
+      {
+        "id": "reason-2",
+        "text": "Most surviving copies are medieval; the earliest papyri are few and often fragmentary.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "whole study"
+          }
+        ]
+      },
+      {
+        "id": "reason-3",
+        "text": "Many copies, compared, let scholars recover the original wording with great accuracy, which is what the Chicago Statement claims and no more.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "chicago-statement",
+            "locator": "Article X"
+          },
+          {
+            "kind": "source",
+            "source": "westcott-hort-introduction",
+            "locator": "Introduction, §2, p. 2"
+          }
+        ]
+      }
+    ],
+    "conclusion": {
+      "id": "conclusion",
+      "text": "Quote the number with its rule, lead with the early witnesses, and claim for it what it shows: a text we can recover, not a faith it proves.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "gurry-hixson-myths",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "site-surviving-witnesses",
+          "locator": "whole study"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "section-1",
+        "text": "Since the nineteenth century, Greek New Testament manuscripts have been registered in four groups: papyri, majuscules written in capital letters, minuscules in a later running hand, and lectionaries arranged for reading in worship. The list is kept by the Institute for New Testament Textual Research at Münster. Adding up the numbers gives a little under six thousand; the site's own study gives roughly 5,700. Careful counters lower that figure, because some numbers were later found to be parts of one manuscript and a few are lost, so serious estimates vary by a few hundred.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "introduction"
+          },
+          {
+            "kind": "source",
+            "source": "gurry-hixson-myths",
+            "locator": "whole work"
+          }
+        ],
+        "title": "Where the number comes from"
+      },
+      {
+        "id": "section-2",
+        "text": "A thousand copies made in the fourteenth century tell us less about the first century than one copy made in the third. So the stronger argument is not the total but the early witnesses: second- and third-century papyri carrying large parts of the Gospels and Paul's letters, the fourth-century codices Sinaiticus and Vaticanus, early translations into Latin, Syriac and Coptic, and quotations in writers of the second and third centuries. These let scholars test the later copies, and they show that the main lines of the text were fixed early.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "whole study"
+          },
+          {
+            "kind": "source",
+            "source": "sinaiticus",
+            "locator": "whole page"
+          },
+          {
+            "kind": "source",
+            "source": "westcott-hort-introduction",
+            "locator": "Introduction, §2, p. 2"
+          }
+        ],
+        "title": "What matters more than the total"
+      },
+      {
+        "id": "section-3",
+        "text": "Apologists often set the New Testament's thousands against a handful of copies for Caesar or Tacitus. The contrast is real, but it needs care: the best-attested classical authors, Homer above all, survive in large numbers too, and the oldest copies of some classical works are closer to their authors than often claimed. The fair point is that no other ancient prose work comes near the New Testament for the number and age of its witnesses, and that historians accept classical texts on far less.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "gurry-hixson-myths",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "tacitus-annals",
+            "locator": "whole work"
+          }
+        ],
+        "title": "The comparison with other ancient books"
+      }
+    ],
+    "objection": "If there are so many manuscripts, why are there more variants than words in the New Testament?",
+    "reply": {
+      "id": "reply",
+      "text": "Because there are so many manuscripts: every copy adds its own slips, and the count records each difference in each copy. Most are spelling and word order. Westcott and Hort judged in 1882 that substantial variation could hardly form more than a thousandth part of the text; later scholars count differently but agree that very few variants affect the meaning, and those are known.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "westcott-hort-introduction",
+          "locator": "Introduction, §2, p. 2"
+        },
+        {
+          "kind": "source",
+          "source": "gurry-hixson-myths",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "ehrman-misquoting",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "late-copies",
+        "heldBy": [
+          "sceptical critics of apologetic manuscript counts"
+        ],
+        "objection": "Most of those manuscripts were copied a thousand years after the originals. A huge number of late copies tells you about the medieval church, not about what the apostles wrote.",
+        "reply": {
+          "id": "late-copies-reply",
+          "text": "That is right as far as it goes, which is why the argument should rest on the early witnesses rather than the total. The papyri of about 200, and the fourth-century codices, let us check the later copies, and on the whole the later copies descend faithfully from that earlier text. Late copies still matter: they sometimes preserve an early reading lost elsewhere. The number is a support, not the foundation.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "site-surviving-witnesses",
+              "locator": "whole study"
+            },
+            {
+              "kind": "source",
+              "source": "gurry-hixson-myths",
+              "locator": "whole work"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "No count of manuscripts can show that what the text says is true. It shows that we know what the writers wrote; whether to believe them is a further question, which the Gospels' witness and the resurrection address.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "chicago-statement",
+          "locator": "Article X"
+        },
+        {
+          "kind": "scripture",
+          "reference": "1 Corinthians 15:14"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "When you hear a big number in an argument, do you ask how it was counted?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Proverbs 18:17"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Isaiah 40:8",
+        "note": "The word of our God stands forever"
+      },
+      {
+        "reference": "Luke 1:1-4",
+        "note": "The certainty of the things you have been taught"
+      }
+    ],
+    "related": [
+      "manuscripts",
+      "three-variants",
+      "ot-transmission",
+      "gospels-reliable",
+      "other-scriptures",
+      "translations"
+    ],
+    "keywords": [
+      "manuscripts",
+      "5,800",
+      "papyri",
+      "lectionaries",
+      "variants",
+      "counting"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new short answer written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "1975249cd8edfec450e694ac7307a43f7a62e638c8dea0b77d0ea5930efac57a",
+      "basisHash": "a8f9270d776f85e91f1ee83492d28f6d2a297b358fd5ae9b0b344f7d0e0db587"
+    }
+  ]
+}

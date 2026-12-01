@@ -61,7 +61,8 @@ test("apologetics: field pages show article cards grouped by format, with a form
     await expect(filter.getByRole("button", { name: /^All/ })).toContainText(String(inField.length));
   }
   await page.goto("/apologetics/topics/jesus");
-  const jesus = STUDIES.filter((study) => study.topic === "jesus");
+  // gospels-reliable (Bible & reliability) names jesus in alsoIn, so the Jesus field lists it too (plan step 9).
+  const jesus = STUDIES.filter((study) => study.topic === "jesus" || study.alsoIn?.includes("jesus"));
   const card = page.locator(".ap-article-card").first();
   await expect(card.locator(".ap-eyebrow")).toContainText("Short answer");
   await expect(card.getByRole("link", { name: "Short answer" })).toBeVisible();

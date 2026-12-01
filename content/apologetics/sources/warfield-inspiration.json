@@ -12,8 +12,12 @@
     "url": "https://archive.org/details/revelationinspir00warf",
     "role": "Reformed exposition",
     "note": "The Princeton theologian's essays on inspiration and inerrancy, which shaped the Chicago Statement and the SBC's own debates on Scripture. Cite each essay with its first printing. Public domain: may be quoted, with the translator or edition named and an exact locator. Check before quoting that the collection printing used is public domain where it is read; the essays' first printings (1888–1915) are.",
-    "read": "Held in this project's corpus: the 1927 collection as Internet Archive text sources/library/bulk/ia/revelationinspir00warf.txt. Not yet read for any article.",
-    "checked": "corpus"
+    "read": "Held in this project's corpus: the 1927 collection as Internet Archive text sources/library/bulk/ia/revelationinspir00warf.txt. Not yet read for any article. 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): ch. IV 'The Biblical Idea of Inspiration' (first printed in the International Standard Bible Encyclopaedia, 1915), pp. 84-87, and ch. VI 'The Real Problem of Inspiration' (first printed in the Presbyterian and Reformed Review, 1893), pp. 182-184, read in the held 1927 collection for jesus-view-of-scripture and inerrancy-sbc-timeline; four extracts quoted, checked against the held text. Chapter VIII ('It Says: Scripture Says: God Says', Presbyterian and Reformed Review, 1899) located for apocrypha; cited for its argument, not quoted.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Revelation and Inspiration, by Benjamin Breckinridge Warfield (New York: Oxford University Press, 1927)",
+      "basis": "Published New York: Oxford University Press, 1927 (title page and copyright notice of the held scan, 'Copyright, 1927', printed in the United States). Public domain in the US: published 1927, before 1931. Warfield d. 1921: public domain worldwide (life + 70). The essays' first printings (1893-1915) are also public domain."
+    }
   },
   "reviews": [
     {
@@ -23,6 +27,15 @@
       "note": "AI-assisted register review of the record itself; no claim drawn from the source has been checked, and no article cites it yet. Not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "7dce3a7c944b17de656d9faabd4e7c58257814940285bc4baf374d2f6d231e63",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): a step-9 read note added, naming the passages read for the field's articles and where. The publicDomain record names the edition quoted and the basis, checked against the held scan's title page. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "7ca7e1b9cd6324853c28cad8e11e5c3fdde27b780a0811e93f21f312c888884b",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

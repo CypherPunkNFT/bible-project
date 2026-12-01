@@ -413,7 +413,9 @@
       "creation-views",
       "paley-hume",
       "fine-tuning",
-      "scripture"
+      "scripture",
+      "archaeology-limits",
+      "bible-and-science"
     ],
     "keywords": [
       "science and religion",
@@ -439,6 +441,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job 61c18296); not independent human theological approval. Twenty events dated exactly; Draper, White, Hodge, Mullins and the Baptist Faith and Message quoted from held or official texts; Numbers and Brooke described from general knowledge (not held).",
       "date": "2026-11-28",
       "contentHash": "1981246445bf8e9a11be46f5badac182299a69c4440b1fd25ed2568260d8af3e",
+      "basisHash": "4eab7dfd85220e00951584590666321ff543a4c75b1deed2154dc333803c613c"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): related list only. Added archaeology-limits, bible-and-science so that the link from the Bible & reliability field runs both ways. Text and citations unchanged; each added link answers one the field article already makes, or (for the four links beyond the field) was chosen for the subject both articles treat.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "0ad8b67a4509c7a0008c0dd2795100916c539ef3106db556c509787e8d1586bd",
       "basisHash": "4eab7dfd85220e00951584590666321ff543a4c75b1deed2154dc333803c613c"
     }
   ]

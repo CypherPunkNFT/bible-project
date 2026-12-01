@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "carthage-419",
+  "order": 392,
+  "publication": "published",
+  "content": {
+    "title": "Council of Carthage (419): the Code of Canons of the African Church",
+    "author": "African bishops · Nicene and Post-Nicene Fathers, second series vol. 14 (1900), New Advent edition",
+    "kind": "Convention record",
+    "url": "https://www.newadvent.org/fathers/3816.htm",
+    "role": "Historic Christian witness",
+    "note": "The African church's collected canons; canon 24 (Greek 27) repeats the list of canonical Scripture first set out at Hippo in 393, naming Tobit, Judith and two books of Maccabees among the Old Testament books. Public domain: may be quoted, with the translator or edition named and an exact locator.",
+    "read": "Not held; read online in the New Advent edition. 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): canon 24 read for its list of books (with Tobit, Judith and Maccabees) for apocrypha and nt-canon-timeline. Cited, not quoted.",
+    "checked": "edition"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Historic Christian witness' and kind 'Convention record' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Described in our own words and cited by chapter or whole work; never quoted.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "bb7f2a0f3a8738c4ed27d97ea66b80bdd120676f798bcad596d66c6daa7220dd",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

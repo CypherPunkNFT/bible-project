@@ -1,0 +1,419 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "bible-and-science",
+  "order": 74,
+  "publication": "published",
+  "content": {
+    "title": "The Bible and science",
+    "topic": "bible",
+    "summary": "What kind of statements the Bible makes about nature, and three ways Baptists relate them to science. The age of the earth is left open.",
+    "format": "debate-guide",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "The popular story of a long war between science and the Bible was largely the creation of two nineteenth-century books, and historians of science no longer accept it. Christians founded much of modern science in the belief that a rational Creator made an ordered world. The real questions are narrower: what kind of statements the Bible makes about nature, and what to do when a reading of Scripture and a conclusion of science seem to disagree. Baptists who share the Baptist Faith and Message answer in different ways, set out below. The age of the earth is one such question, and the site does not choose; the views on it are compared in their own article.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "draper-conflict",
+          "locator": "Preface"
+        },
+        {
+          "kind": "source",
+          "source": "white-warfare",
+          "locator": "Introduction"
+        },
+        {
+          "kind": "source",
+          "source": "numbers-galileo-jail",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "brooke-science-religion",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Articles I–III"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "What Baptists across these views confess together. God created all things, and the heavens declare his glory, so the study of nature is a way of honouring him. Scripture has truth, without any mixture of error, for its matter, and man is the special creation of God, made in his image. Truth cannot contradict truth: when a reading of Scripture and a finding of science conflict, one or the other has been misread. And the Bible's chief purpose is to make us wise for salvation through faith in Christ, not to teach physics; yet it speaks truly whenever it speaks.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Articles I–III"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Psalm 19:1-4"
+        },
+        {
+          "kind": "scripture",
+          "reference": "2 Timothy 3:15"
+        },
+        {
+          "kind": "source",
+          "source": "sproul-science",
+          "locator": "'All Truth Meets at the Top'"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "plain-sense",
+        "label": "Scripture's plain sense sets the bounds",
+        "heldBy": [
+          "Answers in Genesis and the Institute for Creation Research",
+          "many Southern Baptist pastors and members"
+        ],
+        "texts": [
+          {
+            "reference": "Exodus 20:11",
+            "note": "In six days the LORD made the heavens and the earth"
+          },
+          {
+            "reference": "Genesis 1:5",
+            "note": "Evening and morning, the first day"
+          }
+        ],
+        "case": {
+          "id": "plain-sense-case",
+          "text": "Scripture is the eyewitness account of the One who was there, and its historical narratives, Genesis included, are to be read in their plain sense. Answers in Genesis's statement of faith holds that no evidence from science, history or any other field can be valid if it contradicts the clear teaching of Scripture, because all evidence is interpreted by fallible people working from assumptions. Science done within those bounds is welcome and fruitful; what is rejected is a framework that assumes the past must be explained without God.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "aig-statement-of-faith",
+              "locator": "'Scripture'; 'Origins and History'"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Timothy 3:16"
+            }
+          ]
+        },
+        "reply": {
+          "id": "plain-sense-reply",
+          "text": "Other Baptists answer that this can make one interpretation of Genesis the measure of science, as some theologians once made a fixed earth the measure of astronomy. The Bible's language about nature, they say, is the language of appearance, and readings must be distinguished from the text.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "pusey-daniel",
+              "locator": "Preface, p. xvii"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Ecclesiastes 1:5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "language-of-appearance",
+        "label": "True in all it affirms, in the language of appearance",
+        "heldBy": [
+          "E. B. Pusey (Daniel the Prophet, 1864)",
+          "the Chicago Statement on Biblical Inerrancy (1978)",
+          "R. C. Sproul and many Baptist and Reformed scholars"
+        ],
+        "texts": [
+          {
+            "reference": "Ecclesiastes 1:5",
+            "note": "The sun rises and the sun sets"
+          },
+          {
+            "reference": "Psalm 104:5",
+            "note": "He set the earth on its foundations"
+          }
+        ],
+        "case": {
+          "id": "language-of-appearance-case",
+          "text": "The Bible describes nature as it appears to an observer, as we still say the sun rises. E. B. Pusey argued in 1864 that the mistake in Galileo's day lay not in the Bible's language but in arguing from language suited to visible things as though it were scientific statement. The Chicago Statement affirms that Scripture is true in what it says about history and science, and that observational descriptions of nature and round numbers are no errors. On this view, Scripture and the study of nature, rightly read, will agree, and an apparent conflict sends us back to both.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "pusey-daniel",
+              "locator": "Preface, p. xvii"
+            },
+            {
+              "kind": "source",
+              "source": "chicago-statement",
+              "locator": "Articles XII–XIII"
+            },
+            {
+              "kind": "source",
+              "source": "sproul-science",
+              "locator": "'Christians Need Not Fear Scientific Inquiry'"
+            }
+          ]
+        },
+        "reply": {
+          "id": "language-of-appearance-reply",
+          "text": "Those who take the first view reply that 'language of appearance' can become a way of explaining away texts that make real claims about the past, such as the days of creation or the flood. Those who take the third view reply that it still treats Genesis as if it were answering modern scientific questions.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "aig-statement-of-faith",
+              "locator": "'Origins and History'"
+            },
+            {
+              "kind": "source",
+              "source": "hagopian-genesis-debate",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "different-questions",
+        "label": "Different questions: who and why, how and when",
+        "heldBy": [
+          "holders of the framework reading of Genesis 1",
+          "some Southern Baptists, as the Peace Committee found in 1987"
+        ],
+        "texts": [
+          {
+            "reference": "Hebrews 11:3",
+            "note": "Understood by faith: the universe formed at God's command"
+          },
+          {
+            "reference": "Colossians 1:16-17",
+            "note": "In Him all things hold together"
+          }
+        ],
+        "case": {
+          "id": "different-questions-case",
+          "text": "Genesis 1 answers who made the world and why, in a form shaped for Israel's worship, and does not set out to answer how or when in modern terms. Science studies the order God made and sustains, and cannot answer whether he made it. The SBC's Peace Committee found in 1987 that some Southern Baptists who held a high view of Scripture read parts of Genesis this way. Alvin Plantinga argues that the deep conflict is not between science and Christian faith at all, but between science and the naturalism that some scientists add to it.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "sbc-peace-committee-1987",
+              "locator": "I, 'Statement on Theological Diversity'"
+            },
+            {
+              "kind": "source",
+              "source": "hagopian-genesis-debate",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "plantinga-where-conflict",
+              "locator": "whole work"
+            }
+          ]
+        },
+        "reply": {
+          "id": "different-questions-reply",
+          "text": "Many Baptists answer that this view can empty the Bible's history of its claims, and that the Baptist Faith and Message's special creation of man, and Paul's argument from Adam, require more than theology without history. The Peace Committee's majority affirmed direct creation and the historical accuracy of the narratives. Charles Hodge warned in 1874 that the real danger in Darwinism was its denial of design.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article III"
+            },
+            {
+              "kind": "source",
+              "source": "sbc-peace-committee-1987",
+              "locator": "II, 'Statement on Scripture'"
+            },
+            {
+              "kind": "source",
+              "source": "hodge-darwinism",
+              "locator": "Conclusion"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 5:12"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This guide is about how Scripture and science relate, not about any particular scientific theory, and it does not settle the age of the earth or the manner of creation; those views are compared in their own article. Christians who hold each view love Scripture and should argue with charity.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Articles II–III"
+        },
+        {
+          "kind": "source",
+          "source": "sbc-peace-committee-1987",
+          "locator": "II, 'Statement on Scripture'"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "When a scientific claim troubles you, do you ask first what the text actually says?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Acts 17:11"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Psalm 19:1-4",
+        "note": "The heavens declare the glory of God"
+      },
+      {
+        "reference": "Romans 1:20",
+        "note": "Understood from His workmanship"
+      },
+      {
+        "reference": "Hebrews 11:3",
+        "note": "Formed at God's command"
+      }
+    ],
+    "related": [
+      "creation-views",
+      "science-faith-history",
+      "inerrancy-defined",
+      "archaeology-limits"
+    ],
+    "keywords": [
+      "Bible and science",
+      "conflict thesis",
+      "Galileo",
+      "language of appearance",
+      "age of the earth",
+      "Genesis",
+      "Chicago Statement"
+    ],
+    "debates": [
+      "bahnsen-stein"
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "text": "John William Draper's History of the Conflict between Religion and Science (1874) and Andrew Dickson White's History of the Warfare of Science with Theology in Christendom (1896) told the history of science as a long battle against the church. Both were popular, and both have been heavily criticised by later historians, Christian and not, who found their evidence selective and some of their stories false: medieval scholars did not think the earth was flat, for example. Ronald Numbers and John Hedley Brooke have shown a more complicated history of conflict, cooperation and mutual influence.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "draper-conflict",
+            "locator": "Preface"
+          },
+          {
+            "kind": "source",
+            "source": "white-warfare",
+            "locator": "Introduction"
+          },
+          {
+            "kind": "source",
+            "source": "numbers-galileo-jail",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "brooke-science-religion",
+            "locator": "whole work"
+          }
+        ],
+        "title": "Where the war story came from"
+      },
+      {
+        "id": "section-2",
+        "text": "The case usually cited for the war is Galileo, condemned by the Roman Inquisition in 1633 for teaching that the earth moves around the sun. It was a real wrong. But it was also a dispute among people who all believed the Bible, entangled with the science of the day, church politics and Galileo's own combative style; many churchmen had supported him. The lesson Christians drew, as Pusey put it, was that theologians had argued wrongly from the Bible's language of appearance, not that the Bible had been wrong.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "pusey-daniel",
+            "locator": "Preface, p. xvii"
+          },
+          {
+            "kind": "source",
+            "source": "numbers-galileo-jail",
+            "locator": "whole work"
+          }
+        ],
+        "title": "The Galileo affair"
+      },
+      {
+        "id": "section-3",
+        "text": "On these questions sincere Baptists disagree, and the disagreements are about interpretation, not about whether Scripture is true. The Peace Committee in 1987 asked Southern Baptists to recognise that diversity while affirming the truth of the narratives, and the Baptist Faith and Message confesses creation without setting a date. The practical course is to know what one's own view rests on, to state other views as their holders would, and to keep the gospel, not a theory of origins, at the centre.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "sbc-peace-committee-1987",
+            "locator": "II. Findings, 'On Theology'"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Articles II–III"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 15:3-4"
+          }
+        ],
+        "title": "How Baptists can disagree well"
+      },
+      {
+        "id": "section-4",
+        "text": "Many founders of modern science were devout Christians who saw their work as reading God's second book. Johannes Kepler saw his astronomy as tracing the Creator's geometry; Robert Boyle endowed lectures to defend Christianity; Isaac Newton wrote more on theology than on physics. Historians debate how much their faith shaped their science, but the belief that the world is ordered because a rational God made it, and contingent because he made it freely, so that it must be studied rather than deduced, gave experimental science much of its footing.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "brooke-science-religion",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "numbers-galileo-jail",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalm 111:2"
+          }
+        ],
+        "title": "Christians and the beginnings of modern science"
+      },
+      {
+        "id": "section-5",
+        "text": "Scientific theories are revised, and so are readings of Scripture. A wise reader neither ties the Bible to the science of one generation nor throws out a plain reading at the first scientific challenge. Pusey noted in 1864 that the belief that creation reached back through long ages was current in the church long before geology, and other Baptists hold that Scripture teaches a young creation; both should hold their interpretations humbly, as the confession asks them to hold only Scripture as the supreme standard. Neither the church's reputation nor the gospel should be staked on a reading of Genesis that sincere believers dispute, and neither should be staked on the latest scientific consensus either.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "pusey-daniel",
+            "locator": "Preface, p. xvii"
+          },
+          {
+            "kind": "source",
+            "source": "aig-statement-of-faith",
+            "locator": "'Origins and History'"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          }
+        ],
+        "title": "When science changes"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new views-compared article written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "4911ab537b3172218c74d440084c807921d49748dc43b3a9b1fc4b0b8d264fff",
+      "basisHash": "606891d8f280dd792bd60ca0b5970d9ddeb62abde7cc89807d39556f5aba2a1a"
+    }
+  ]
+}

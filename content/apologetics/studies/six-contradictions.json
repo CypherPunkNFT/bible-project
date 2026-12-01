@@ -1,0 +1,313 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "six-contradictions",
+  "order": 71,
+  "publication": "published",
+  "content": {
+    "title": "Six apparent contradictions, worked through",
+    "topic": "bible",
+    "summary": "Six well-known cases, from the centurion's servant to Goliath's killer: what each text says, the best answer, and how sure that answer is.",
+    "format": "case-study",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Lists of Bible contradictions circulate widely. It is fairer to take a few of the best-known cases and work through them in the open than to answer a list in general terms. The six below show the main kinds of answer: a way of speaking, a fuller and a shorter report, details that fit together, and slips in copying names and numbers. Some answers are strong; two are only possible, and the case says so.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "augustine-harmony",
+          "locator": "II.20 (§49); III.2 (§§5–8); III.24 (§§61–69)"
+        },
+        {
+          "kind": "source",
+          "source": "archer-difficulties",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "augustine-letters",
+          "locator": "Letter 82.3"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "setting",
+        "text": "Christians have compared the Gospels side by side since the second century, and the first full treatment of their differences, Augustine's Harmony of the Gospels, was written about 400. Augustine also stated a rule for the whole Bible: when something in the canonical books seemed contrary to truth, he wrote, he would suppose either that the manuscript is faulty, or the translator has not caught the meaning of what was said, or he himself had failed to understand it. Each case below tests one of those three possibilities.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "augustine-harmony",
+            "locator": "II.20 (§49)"
+          },
+          {
+            "kind": "source",
+            "source": "augustine-letters",
+            "locator": "Letter 82.3"
+          }
+        ],
+        "title": "Setting"
+      },
+      {
+        "id": "claim",
+        "text": "Critics such as Bart Ehrman argue that the Gospels and the histories of Israel contradict one another, and that this shows they are human documents with errors. Baptists confess that Scripture has truth, without any mixture of error, for its matter. The question in each case is whether the two passages really affirm incompatible things.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "craig-ehrman",
+            "locator": "whole transcript"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          }
+        ],
+        "title": "The claim"
+      },
+      {
+        "id": "centurion",
+        "text": "Matthew says a centurion came to Jesus and pleaded for his servant. Luke says the centurion sent Jewish elders and then friends, and never met Jesus himself. Augustine's answer is a way of speaking: we say a person comes or approaches when he does it through others, as we say a man reached a powerful patron through a friend. Matthew, he writes, used a very familiar mode of expression and told the story briefly; Luke gives the details. We still say that a president signed a treaty his ambassador carried. This answer is strong.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 8:5-8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 7:2-7"
+          },
+          {
+            "kind": "source",
+            "source": "augustine-harmony",
+            "locator": "II.20 (§49)"
+          }
+        ],
+        "title": "1. Did the centurion come himself?"
+      },
+      {
+        "id": "rooster",
+        "text": "In Matthew, Luke and John, Jesus tells Peter that before the rooster crows he will deny him three times. In Mark, it is before the rooster crows twice, and Mark records the second crowing after the third denial. Augustine argues that Mark gives a plainer indication of the intervals between the denials, and the others the substance: Peter's denials began before the rooster first crowed, and the warning held true however the crowings fell. He adds that if we demand the very words Jesus used, we cannot recover them, and need not, because the meaning is plain in all four. This answer is strong.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Mark 14:30"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 14:72"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 26:34"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 22:34"
+          },
+          {
+            "kind": "source",
+            "source": "augustine-harmony",
+            "locator": "III.2 (§§5–8)"
+          }
+        ],
+        "title": "2. Once or twice for the rooster?"
+      },
+      {
+        "id": "judas",
+        "text": "Matthew says Judas threw the silver into the temple and hanged himself, and the chief priests bought the potter's field with the money. Acts says Judas acquired a field with his reward, fell headlong and burst open, and the field was called the Field of Blood. Both name the field the same way. A common reconstruction is that the priests bought the field with Judas's money, so it could be said to be his purchase, and that his body later fell, the rope or branch giving way. That fits both accounts, but neither text says so. The answer is possible, not proven.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 27:5-8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 1:18-19"
+          },
+          {
+            "kind": "source",
+            "source": "archer-difficulties",
+            "locator": "whole work"
+          }
+        ],
+        "title": "3. How did Judas die?"
+      },
+      {
+        "id": "ahaziah",
+        "text": "2 Kings says Ahaziah of Judah was twenty-two when he became king. The Hebrew text of 2 Chronicles says forty-two. That cannot be right: his father Jehoram became king at thirty-two and reigned eight years, so he died at forty, and a son cannot be older than his father. Some manuscripts of the Greek translation and the Syriac read twenty-two in Chronicles too. The Berean follows them, and its note says so and gives the Hebrew figure. Numbers written in letters or signs were easily miscopied. This is a slip in the copies, not an error in what the writer of Chronicles wrote.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "2 Kings 8:26"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Chronicles 22:2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Chronicles 21:20"
+          },
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "2 Chronicles 22:2"
+          },
+          {
+            "kind": "source",
+            "source": "tov-textual-criticism",
+            "locator": "whole work"
+          }
+        ],
+        "title": "4. Was Ahaziah twenty-two or forty-two?"
+      },
+      {
+        "id": "goliath",
+        "text": "1 Samuel 17 tells how David killed Goliath. The Hebrew text of 2 Samuel 21:19 says Elhanan the Bethlehemite killed Goliath the Gittite, whose spear shaft was like a weaver's beam. 1 Chronicles 20:5 says Elhanan killed Lahmi, the brother of Goliath. The Berean reads 'the brother of' in 2 Samuel, following Chronicles, and its notes say the Hebrew of Samuel lacks those words and gives Elhanan's father's name as Jaare-oregim. Many scholars think the Samuel text was damaged in copying: oregim is the Hebrew word for weavers, which also stands at the end of the verse. Others suggest Elhanan was another name for David. The copying explanation is likely, but it is a judgement, not a certainty.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "1 Samuel 17:50"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Samuel 21:19"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Chronicles 20:5"
+          },
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "2 Samuel 21:19; 1 Chronicles 20:5"
+          },
+          {
+            "kind": "source",
+            "source": "archer-difficulties",
+            "locator": "whole work"
+          }
+        ],
+        "title": "5. Who killed Goliath?"
+      },
+      {
+        "id": "tomb",
+        "text": "Matthew tells of an angel who rolled back the stone and sat on it; Mark of a young man in white sitting inside the tomb; Luke of two men in dazzling clothes; John of two angels seen by Mary Magdalene. The women's names also vary. Augustine worked through the accounts in detail and argued that they describe different moments and different groups, and that a writer who mentions one angel does not deny there were two. Simon Greenleaf, a Harvard professor of the law of evidence, argued in 1846 that honest, independent witnesses differ in such details, and quoted William Paley's phrase for what such testimony looks like: substantial truth under circumstantial variety. Every account agrees on the central facts: women came early on the first day, found the stone moved and the tomb empty, and were told he had risen. This answer is reasonable, though the exact sequence of that morning cannot be fixed.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 28:1-5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 16:1-5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 24:1-4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 20:12"
+          },
+          {
+            "kind": "source",
+            "source": "augustine-harmony",
+            "locator": "III.24 (§§61–69)"
+          },
+          {
+            "kind": "source",
+            "source": "greenleaf-testimony",
+            "locator": "Preliminary Observations, §§18–19, pp. 37–38"
+          }
+        ],
+        "title": "6. One angel or two at the tomb?"
+      },
+      {
+        "id": "survives",
+        "text": "Augustine's three possibilities cover all six. Two cases turn on how ancient writers told a story, briefly or in full. Two turn on details that fit together when all the accounts are read, one convincingly and one only possibly. Two are slips in copying a number and a name, which the oldest translations or a parallel passage let us correct. None of the six touches a teaching of the faith. Baptists confess the truth of Scripture as God gave it, and the evidence shows that apparent contradictions can be examined honestly without abandoning that confession.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "augustine-letters",
+            "locator": "Letter 82.3"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          },
+          {
+            "kind": "source",
+            "source": "chicago-statement",
+            "locator": "Articles X and XIII"
+          }
+        ],
+        "title": "What survives"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Six cases are not all cases, and some apparent contradictions remain without an answer that satisfies everyone. Where an answer is only possible, the honest course is to say so and keep reading, not to force it.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "archer-difficulties",
+          "locator": "whole work"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Proverbs 18:17"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Luke 7:2-7",
+        "note": "The centurion who sent friends"
+      },
+      {
+        "reference": "2 Chronicles 22:2",
+        "note": "Ahaziah's age"
+      },
+      {
+        "reference": "Luke 24:1-4",
+        "note": "Two men in radiant apparel"
+      }
+    ],
+    "related": [
+      "contradictions",
+      "gospels-reliable",
+      "three-variants",
+      "inerrancy-defined",
+      "resurrection-case",
+      "luke-acts-record"
+    ],
+    "keywords": [
+      "contradictions",
+      "Bible difficulties",
+      "Augustine",
+      "harmony of the Gospels",
+      "Judas",
+      "Goliath",
+      "Ahaziah"
+    ],
+    "debates": [
+      "craig-ehrman"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new case study written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "88d82731507132f85331876aaa0c4ddec0b82b601e993db4318b193446de3d50",
+      "basisHash": "a20d38b4a4d580798789f11b679f331b7e06a726b315a2c66adeb0a6ff658504"
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "ot-transmission",
+  "order": 59,
+  "publication": "published",
+  "content": {
+    "title": "How the Old Testament was handed down",
+    "topic": "bible",
+    "summary": "Scribes, scrolls, the Masoretes and the Greek translators: what the evidence shows, and where it stops.",
+    "format": "essay",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "The Old Testament was written over many centuries and copied by hand for more than two thousand years before printing. We can check that copying in a way no one could before 1947: the Dead Sea Scrolls let us compare the text with copies a thousand years older than the medieval codices most Bibles are translated from. What the evidence shows is a text handed down with remarkable care, alongside real differences that translators weigh openly, as the Berean's own notes show. This essay sets out what we know, what we infer, and where the evidence stops.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "site-dead-sea-scrolls",
+          "locator": "whole study"
+        },
+        {
+          "kind": "source",
+          "source": "tov-textual-criticism",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "bsb-notes",
+          "locator": "Deuteronomy 32:8; Isaiah 53:11; Psalm 22:16"
+        },
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "1.8"
+        }
+      ]
+    },
+    "parts": [
+      {
+        "id": "scribes",
+        "title": "Before the Masoretes: scrolls and scribes",
+        "blocks": [
+          {
+            "id": "scribes-1",
+            "text": "The Old Testament itself describes writing and copying. Moses writes the law in a book and has it placed beside the ark. A king is to write out his own copy of the law. When King Jehoiakim burns Jeremiah's scroll, Jeremiah dictates it again to Baruch. After the exile Ezra appears as a scribe skilled in the Law of Moses, and the Levites read it to the people, explaining it so that they could understand. Writing was on leather or papyrus scrolls, which wear out; copies had to be made again and again.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "Deuteronomy 31:24-26"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Deuteronomy 17:18"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Jeremiah 36:27-28"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Ezra 7:6"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Nehemiah 8:8"
+              }
+            ]
+          },
+          {
+            "id": "scribes-2",
+            "text": "By the first century Jews counted their sacred books as a fixed collection. Josephus, writing in the 90s, says the Jews had twenty-two books justly believed to be divine, and that in all the ages since no one had been so bold as to add to them, take from them, or change them. That is a claim about attitude, not a laboratory measurement, but it tells us how carefully these books were regarded. The Hebrew Bible was written in Hebrew, with a few chapters of Daniel and Ezra and one verse of Jeremiah in Aramaic.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "josephus-apion",
+                "locator": "I.8"
+              },
+              {
+                "kind": "source",
+                "source": "beckwith-ot-canon",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "scribes-3",
+            "text": "What we infer: a text copied by hand for centuries will collect slips of the eye and hand, and some deliberate updates of spelling and grammar. Before 1947, the oldest substantial Hebrew manuscripts were medieval, so there was no direct way to measure how much had changed between the last Old Testament writer and those manuscripts. Critics could suppose large changes; defenders could suppose small ones. The evidence to decide had not yet been found.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "site-dead-sea-scrolls",
+                "locator": "whole study"
+              }
+            ]
+          },
+          {
+            "id": "scribes-4",
+            "text": "Copying was a skilled trade with its own customs. Later Jewish rules for copying a Torah scroll, written down in the rabbinic tractate on scribes, required a proper source copy, set measures for columns and lines, and the correction or burial of a faulty sheet. Those rules are later than the Old Testament, and we cannot assume every earlier scribe kept them. They do show the attitude the community brought to the task, and the scrolls from Qumran show that standard already at work in some copies.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "site-dead-sea-scrolls",
+                "locator": "whole study"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Deuteronomy 31:24-26",
+            "note": "Moses writes the law in a book"
+          },
+          {
+            "reference": "Nehemiah 8:8",
+            "note": "Reading and explaining the law"
+          }
+        ]
+      },
+      {
+        "id": "qumran",
+        "title": "The caves at Qumran",
+        "blocks": [
+          {
+            "id": "qumran-1",
+            "text": "Between 1947 and 1956, eleven caves near Qumran on the Dead Sea yielded the remains of some nine hundred scrolls. Roughly a quarter are copies of books of the Hebrew Bible, from large scrolls to scraps. Every book is represented except Esther. By handwriting and by radiocarbon tests, they were copied between about the third century BC and the first century AD. For the first time, scholars could hold Old Testament manuscripts from before the time of Jesus.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-dead-sea-scrolls",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "qumran-2",
+            "text": "The scrolls do not all agree with one another. Most stand close to the consonantal text the later Masoretes preserved. Some agree with the Greek translation where it differs from the Hebrew; a Jeremiah scroll, for instance, has the shorter form of the book known from the Greek. Others agree with the Samaritan Pentateuch. Scholars debate how to describe these groups, but the plain lesson is that in the centuries before Christ, more than one form of some books was being copied, and the form that became standard was already among them.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "site-dead-sea-scrolls",
+                "locator": "whole study"
+              }
+            ]
+          },
+          {
+            "id": "qumran-3",
+            "text": "What the evidence shows: the text the Masoretes later handed on was not invented in the Middle Ages; it was already being copied, carefully, before Christ. What it does not show is that every scroll in antiquity read exactly as our printed Hebrew Bible does. Both statements are true, and an honest account keeps them together.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-dead-sea-scrolls",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "qumran-4",
+            "text": "The books of Samuel give a clear example of the variety. Samuel scrolls from Cave 4 often agree with the Greek translation against the Masoretic text, and they help explain why the Greek of Samuel differs as it does: the translators were working from a Hebrew text like the one in those scrolls. So the old suspicion that the Greek translators were careless proved, at least in Samuel, to be wrong; they had a different Hebrew manuscript in front of them.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "bsb-notes",
+                "locator": "1 Samuel 10:27; 1 Samuel 11:1"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Isaiah 40:8",
+            "note": "The word of our God stands forever"
+          }
+        ]
+      },
+      {
+        "id": "isaiah",
+        "title": "Isaiah a thousand years apart",
+        "blocks": [
+          {
+            "id": "isaiah-1",
+            "text": "The best-known test case is Isaiah. The Great Isaiah Scroll from Cave 1 contains all sixty-six chapters and was copied, on the usual estimate from its handwriting, in the second century BC. The Leningrad Codex, the oldest complete Hebrew Bible and the base of most modern editions, was copied in 1008 or 1009. That puts more than a thousand years between them, a thousand years of copying we could not previously check.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-dead-sea-scrolls",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "site-surviving-witnesses",
+                "locator": "whole study"
+              }
+            ]
+          },
+          {
+            "id": "isaiah-2",
+            "text": "Laid side by side, the two agree in the great majority of their wording. Most differences are spelling: the Qumran scribe often writes vowel letters the Masoretic text leaves out, much as English once spelled 'musick' and now 'music'. There are also small words, and a handful of readings that change the sense. The Berean's notes show how a translator uses them. At Isaiah 53:11 it reads that the Servant will see the light of life, following the Dead Sea Scrolls and the Greek, and notes that the Masoretic text does not include 'the light of life'.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "bsb-notes",
+                "locator": "Isaiah 53:11"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Isaiah 53:11"
+              },
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "isaiah-3",
+            "text": "Other places show the same openness. At Psalm 22:16 the Berean reads that they have pierced my hands and feet, with the Dead Sea Scrolls, the Greek, the Latin and the Syriac, and says most Masoretic manuscripts read like a lion at my hands and feet. At Deuteronomy 32:8 it follows the scrolls in reading the sons of God where the Masoretic text has the sons of Israel. These are real differences. They are also few, visible and openly weighed, which is the opposite of a text changed beyond recognition.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "bsb-notes",
+                "locator": "Psalm 22:16; Deuteronomy 32:8"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Psalm 22:16"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Deuteronomy 32:8"
+              }
+            ]
+          },
+          {
+            "id": "isaiah-4",
+            "text": "A second Isaiah scroll from the same cave, less complete, stands even closer to the later Masoretic text, letter for letter in long stretches. So Qumran held both a scroll with fuller, freer spelling and one almost identical to the medieval standard. The careful line of copying that the Masoretes inherited was already one of the forms in use, side by side with others, a century or more before Jesus read from Isaiah in Nazareth.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-dead-sea-scrolls",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Luke 4:16-21"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Isaiah 53:11",
+            "note": "The light of life, from the Dead Sea Scrolls"
+          },
+          {
+            "reference": "Psalm 22:16",
+            "note": "They have pierced my hands and feet"
+          }
+        ]
+      },
+      {
+        "id": "masoretes",
+        "title": "The Masoretes and the medieval codices",
+        "blocks": [
+          {
+            "id": "masoretes-1",
+            "text": "The Masoretes were Jewish scholars, working above all in Tiberias between about the seventh and tenth centuries AD. Hebrew was written with consonants only; they added signs for the vowels and for the chanting of the text, so that the received pronunciation would not be lost. In the margins they wrote notes, the Masorah, which count how often a word or form occurs, mark unusual spellings and record where the traditional reading aloud differs from the written text. Their aim was to preserve, not to improve.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "site-manuscript-to-print",
+                "locator": "whole study"
+              }
+            ]
+          },
+          {
+            "id": "masoretes-2",
+            "text": "Their work survives in great codices. The Aleppo Codex, written about 930 in the circle of the Ben Asher family, was damaged in 1947, and much of the Torah is lost. The Leningrad Codex of 1008 or 1009 is complete, which is why scholarly editions of the Hebrew Bible print it. The Berean's Old Testament follows this Masoretic text in most places, and its notes say where it departs from it.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "site-surviving-witnesses",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "bsb-notes",
+                "locator": "Deuteronomy 32:8; 2 Chronicles 22:2"
+              }
+            ]
+          },
+          {
+            "id": "masoretes-3",
+            "text": "What we infer from comparing the Masoretic text with the scrolls: the consonants the Masoretes received had been copied with great faithfulness for a thousand years. What the comparison cannot do by itself is tell us, at every point where witnesses differ, which reading the author wrote. For that, scholars weigh the Greek and other translations, the habits of scribes and the sense of the passage, and sometimes they still disagree.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 Samuel 17:4"
+              },
+              {
+                "kind": "source",
+                "source": "bsb-notes",
+                "locator": "1 Samuel 17:4"
+              }
+            ]
+          },
+          {
+            "id": "masoretes-4",
+            "text": "One small device shows their restraint. Where the written consonants seemed to them wrong or unsuitable to read aloud, they did not change the text. They left the written form, called the ketiv, and marked in the margin what was to be read, the qere. They preserved even what they thought was a mistake, and told the reader so. A tradition that would rather annotate than alter is one a historian can work with.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Psalm 119:89",
+            "note": "Your word is firmly fixed in the heavens"
+          }
+        ]
+      },
+      {
+        "id": "choosing",
+        "title": "How scholars choose between readings",
+        "blocks": [
+          {
+            "id": "choosing-1",
+            "text": "When witnesses differ, scholars ask which reading best explains how the others arose. Scribes made predictable mistakes. An eye could jump from one word to the same word further down and skip what lay between. A letter could be copied twice, or two similar Hebrew letters confused. A scribe could also smooth a hard expression into an easier one. So a reading that explains the rest as slips or smoothings is preferred, even if the manuscript carrying it is younger.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "westcott-hort-introduction",
+                "locator": "Introduction, §2, p. 2"
+              }
+            ]
+          },
+          {
+            "id": "choosing-2",
+            "text": "1 Samuel 13:1 shows a slip that every witness shares. The Masoretic text literally says Saul was a son of a year when he began to reign, and reigned two years over Israel. Numbers have plainly dropped out. The Berean supplies thirty from a few late Greek manuscripts and reads forty-two years for the reign, noting that the Hebrew has two and that Paul's sermon in Acts 13:21 gives Saul forty years. Here no witness has kept the original wording, and translators reconstruct it as best they can, openly.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "1 Samuel 13:1"
+              },
+              {
+                "kind": "source",
+                "source": "bsb-notes",
+                "locator": "1 Samuel 13:1"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Acts 13:21"
+              }
+            ]
+          },
+          {
+            "id": "choosing-3",
+            "text": "Goliath's height is a case where translators choose differently. The Masoretic text gives six cubits and a span, about nine feet nine inches; the Greek, a Dead Sea scroll and Josephus give four cubits and a span, about six feet nine inches. The Berean keeps the Hebrew and reports the other reading in its note; some other modern versions prefer the shorter figure. Either way the story, and what it teaches, is unchanged. That is the usual size of an Old Testament variant.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "1 Samuel 17:4"
+              },
+              {
+                "kind": "source",
+                "source": "bsb-notes",
+                "locator": "1 Samuel 17:4"
+              },
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "1 Samuel 13:1",
+            "note": "Saul's age, lost in every witness"
+          },
+          {
+            "reference": "1 Samuel 17:4",
+            "note": "Goliath's height in the Hebrew and the Greek"
+          }
+        ]
+      },
+      {
+        "id": "septuagint",
+        "title": "The Greek translation and other witnesses",
+        "blocks": [
+          {
+            "id": "septuagint-1",
+            "text": "Jews in Alexandria began translating their Scriptures into Greek in the third century BC, starting with the five books of Moses; the rest followed over the next two centuries. This Greek Old Testament, the Septuagint, was the Bible of most of the early church, and New Testament writers often quote it. Because it was translated from Hebrew manuscripts older than any we have from the Middle Ages, it is a witness to what those manuscripts read.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "site-manuscript-to-print",
+                "locator": "whole study"
+              }
+            ]
+          },
+          {
+            "id": "septuagint-2",
+            "text": "Hebrews 10:5 is an example. Quoting Psalm 40, it says a body you prepared for me, which is the reading of some Greek manuscripts; the Hebrew reads my ears you have opened, and the Berean translates the Psalm from the Hebrew with a note on the Greek. A New Testament writer could quote the Greek translation his readers used without endorsing every choice it made, just as preachers today quote one English version and not another. Other ancient witnesses include the Samaritan Pentateuch, the Aramaic Targums, the Syriac Peshitta and Jerome's Latin, translated from the Hebrew about 390 to 405.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "Hebrews 10:5"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Psalm 40:6"
+              },
+              {
+                "kind": "source",
+                "source": "bsb-notes",
+                "locator": "Psalm 40:6"
+              },
+              {
+                "kind": "source",
+                "source": "jerome-prefaces",
+                "locator": "Preface to Samuel and Kings"
+              }
+            ]
+          },
+          {
+            "id": "septuagint-3",
+            "text": "The Greek also preserves some readings the Hebrew lost. At Genesis 4:8 the Berean follows the Samaritan Pentateuch, the Greek, the Syriac and the Latin in giving Cain's words, let us go out to the field; the Hebrew says only that Cain spoke to Abel. In 1 Samuel one Dead Sea scroll has a whole paragraph about King Nahash that the Masoretic text and the Greek lack; the Berean does not print it but reports it in a note. Translators disagree about such cases, and readers can see them.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "Genesis 4:8"
+              },
+              {
+                "kind": "source",
+                "source": "bsb-notes",
+                "locator": "Genesis 4:8; 1 Samuel 10:27"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 Samuel 10:27"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Hebrews 10:5",
+            "note": "Quoting the Psalm in Greek"
+          },
+          {
+            "reference": "Genesis 4:8",
+            "note": "Cain's words, from the ancient versions"
+          }
+        ]
+      },
+      {
+        "id": "other-witnesses",
+        "title": "Samaritans, synagogues and Syriac",
+        "blocks": [
+          {
+            "id": "other-witnesses-1",
+            "text": "The Samaritans, who worshipped at Mount Gerizim rather than Jerusalem, kept their own copy of the five books of Moses, written in a form of the old Hebrew script. It differs from the Masoretic text in thousands of small places, most of them spelling and grammar, and in a few deliberate ones: it names Mount Gerizim as the chosen place of worship. Many of its readings agree with the Greek translation, and some with Dead Sea scrolls, so it too witnesses to forms of the text that circulated before Christ.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "scripture",
+                "reference": "John 4:19-24"
+              }
+            ]
+          },
+          {
+            "id": "other-witnesses-2",
+            "text": "In the synagogues, where many listeners no longer understood Hebrew well, the readings were followed by an Aramaic rendering, later written down as the Targums. They are often paraphrases rather than translations, but they show how a verse was read and sometimes which Hebrew words lay behind it. The Syriac Peshitta, the Bible of the churches east of Antioch, was translated from Hebrew in the early centuries after Christ. Each of these is a separate line of copying, made by different communities for different reasons.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Nehemiah 8:8"
+              }
+            ]
+          },
+          {
+            "id": "other-witnesses-3",
+            "text": "Their value lies in their independence. When the Masoretic text, the Greek, the Samaritan, the Syriac and the scrolls agree, as they do in most verses, the agreement of lines that had separated centuries earlier is strong evidence of what the common ancestor read. When they differ, the differences can be traced. The Berean's note at Genesis 4:8, which names the Samaritan, Greek, Syriac and Latin together, is this method at work.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "bsb-notes",
+                "locator": "Genesis 4:8"
+              },
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "John 4:19-24",
+            "note": "This mountain or Jerusalem"
+          },
+          {
+            "reference": "Genesis 4:8",
+            "note": "A reading kept by four ancient versions"
+          }
+        ]
+      },
+      {
+        "id": "conclusion",
+        "title": "What we may conclude, and what Baptists confess",
+        "blocks": [
+          {
+            "id": "conclusion-1",
+            "text": "Put together, the evidence supports three conclusions. The Old Testament text that Christians read today stands in a tradition copied with extraordinary care, now checked against manuscripts from before Christ. The differences between witnesses are real but mostly small, and the important ones are known and openly weighed. And no doctrine of the Christian faith depends on a reading that only one doubtful witness supports.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-dead-sea-scrolls",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "tov-textual-criticism",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "chicago-statement",
+                "locator": "Article X"
+              }
+            ]
+          },
+          {
+            "id": "conclusion-2",
+            "text": "Baptists have confessed this with care. The 1689 confession says the Hebrew Old Testament and Greek New Testament, being immediately inspired by God and by his singular care and providence kept pure in all ages, are authentic. The Baptist Faith and Message 2000 confesses the Bible as having truth, without any mixture of error, for its matter. Neither claims that every scribe was flawless; they confess that God has not let his Word be lost. Jesus himself treated the Scriptures of his day, copied by the same kind of scribes, as the word of God that cannot be broken.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "lbcf",
+                "locator": "1.8"
+              },
+              {
+                "kind": "source",
+                "source": "bfm-2000",
+                "locator": "Article I"
+              },
+              {
+                "kind": "scripture",
+                "reference": "John 10:35"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Matthew 5:18"
+              }
+            ]
+          },
+          {
+            "id": "conclusion-3",
+            "text": "To see the scrolls and the codices for yourself, the site's Academic studies The Dead Sea Scrolls and From manuscript to printed Bible tell the story in full. The companion article on the New Testament manuscripts asks the same questions of the Greek copies. The surviving witnesses and A passage through the manuscripts do the same for the New Testament, so readers can compare the two testaments' evidence for themselves.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-dead-sea-scrolls",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "site-manuscript-to-print",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "site-surviving-witnesses",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "site-passage-manuscripts",
+                "locator": "whole study"
+              }
+            ]
+          },
+          {
+            "id": "conclusion-4",
+            "text": "The scroll Jesus read in the synagogue at Nazareth was a copy of Isaiah made by such scribes, and he read it as the word being fulfilled that day. He did not wait for a perfect manuscript to treat the Scriptures as God's Word, and neither need we. The care that textual criticism takes is a way of honouring that Word, not of doubting it.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "Luke 4:16-21"
+              },
+              {
+                "kind": "source",
+                "source": "manly-inspiration",
+                "locator": "Part II, ch. III, pp. 114–117"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "John 10:34-36",
+            "note": "The Scripture cannot be broken"
+          },
+          {
+            "reference": "Isaiah 40:6-8",
+            "note": "The word of our God stands forever"
+          }
+        ]
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Where the evidence stops: the scrolls let us check the copying back to about the third century BC, not to the authors' own hands. Between the writing of the books and the oldest copies there are gaps of centuries, and scholars debate when and how some books reached their final form. Textual evidence can show a text handed down faithfully; it cannot by itself show that the text is God's Word. That conviction rests on other grounds, above all on how Jesus received these books.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "tov-textual-criticism",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "site-dead-sea-scrolls",
+          "locator": "whole study"
+        },
+        {
+          "kind": "source",
+          "source": "manly-inspiration",
+          "locator": "Part II, ch. III, pp. 114–116"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Nehemiah 8:8",
+        "note": "Reading the law with understanding"
+      },
+      {
+        "reference": "Isaiah 53:11",
+        "note": "A reading from the Dead Sea Scrolls"
+      },
+      {
+        "reference": "Matthew 5:17-18",
+        "note": "Not a jot or a stroke will disappear"
+      }
+    ],
+    "related": [
+      "manuscripts",
+      "manuscript-numbers",
+      "three-variants",
+      "canon",
+      "apocrypha",
+      "messianic-prophecy",
+      "prophecy-fair"
+    ],
+    "keywords": [
+      "Dead Sea Scrolls",
+      "Qumran",
+      "Masoretes",
+      "Septuagint",
+      "Leningrad Codex",
+      "Isaiah scroll",
+      "Old Testament text"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new essay written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "d8230db501b7b26d271fbc0b2e67553cf20805452be73da6fb2df67fa3317c62",
+      "basisHash": "f778014aff193b02ceb196765a00b96740a9b911b579052cce445f6fc6bbd13c"
+    }
+  ]
+}

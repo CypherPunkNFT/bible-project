@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "bsb-about",
+  "order": 418,
+  "publication": "published",
+  "content": {
+    "title": "About the Berean Bible; Translation Process (bereanbibles.com)",
+    "author": "The Berean Bible Translation Committee — Bible Hub / Berean Bibles",
+    "kind": "Translation statement",
+    "url": "https://bereanbibles.com/about-berean-study-bible/",
+    "role": "Primary record · not a teaching authority",
+    "note": "The Berean translators' own account of their work: a new translation from the best available manuscripts, each English word connected back to the Greek or Hebrew, with public translation tables, and styled for public reading. For where the Berean sits among translations. The Bible text itself was dedicated to the public domain on 30 April 2023 (berean.bible/terms.htm); these pages are described, not quoted.",
+    "read": "Read 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e) in copies of the two pages downloaded that day to the job's own workspace (not kept in the project; sha256 bc5cca14c31bc2b9984a2e1e40c98f24f0052d0bfbf1766dc84cc1bab8dc5f02 for the About page and 9723ae4427675ea4451fcc253a43c55f34bdb493536451980f000ffd60f3f919 for Translation Process, recorded in Website/SOURCES.md); the public-domain date read at berean.bible/terms.htm the same day. Read for translations. Not quoted.",
+    "checked": "edition"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Primary record · not a teaching authority' and kind 'Translation statement' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Described in our own words and cited by chapter or whole work; never quoted.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "e7b6fb4a2cc4ffd7da59a2b5e0e9b04a7b792a89d94babab1c07732c22e7813e",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

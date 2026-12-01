@@ -12,7 +12,7 @@
     "url": "https://ccel.org/ccel/schaff/anf01",
     "role": "Historic Christian witness",
     "note": "The earliest surviving defence of Christianity addressed to an emperor, with the first description of Sunday worship. For second-century apologetics and worship. Public domain: may be quoted, with the translator or edition named and an exact locator. The held copy is CCEL's electronic text of a public-domain translation; quote the printed translation, and check a long extract against a scan of the printed volume first (CCEL's terms cover its electronic edition).",
-    "read": "Held in this project's corpus: CCEL's text export sources/library/source-patristic-ccel/anf01.txt. Not yet read for any article.",
+    "read": "Held in this project's corpus: CCEL's text export sources/library/source-patristic-ccel/anf01.txt. Not yet read for any article. 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): ch. 67 (the memoirs of the apostles or the writings of the prophets read in Sunday worship) read in the held CCEL ANF 1 text for nt-canon-timeline. Described in our own words.",
     "checked": "corpus"
   },
   "reviews": [
@@ -23,6 +23,15 @@
       "note": "AI-assisted register review of the record itself; no claim drawn from the source has been checked, and no article cites it yet. Not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "0dcdb45b33cabe87d284cf40dc639b55d072cb253c365c73b0a83c54c8f8f635",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): a step-9 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "cfc0f66b8af2848d07f8a5194e582d4a7ea27c61275cb199274040e2773f6b21",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

@@ -1,0 +1,455 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "nt-canon-timeline",
+  "order": 67,
+  "publication": "published",
+  "content": {
+    "title": "How the New Testament canon was recognised: a timeline",
+    "topic": "bible",
+    "summary": "From Paul's letters passed between churches to the confessions of the Reformation: who named which books, when, and how sure the dates are.",
+    "format": "timeline",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "No council in the early church sat down with a pile of books and voted twenty-seven of them in. The writings were received first, read in worship and quoted as Scripture, and the lists came later, to record what the churches already used and to rule out rivals. Four Gospels and the letters of Paul were settled by the late second century. A handful of shorter books, Hebrews, James, 2 Peter, 2 and 3 John, Jude and Revelation, were questioned in some places for longer. The first list naming exactly our twenty-seven books is Athanasius's in 367. Several dates below are estimates or disputed, and each says so.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "site-canon-took-shape",
+          "locator": "whole study"
+        },
+        {
+          "kind": "source",
+          "source": "athanasius",
+          "locator": "Festal Letter 39, section 5"
+        },
+        {
+          "kind": "source",
+          "source": "eusebius-church-history",
+          "locator": "3.25"
+        },
+        {
+          "kind": "source",
+          "source": "hill-who-chose",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        }
+      ]
+    },
+    "events": [
+      {
+        "id": "letters-shared",
+        "text": "Paul tells the Colossians to have his letter read in the church at Laodicea and to read the letter coming from there in turn. His letters were written to be read aloud in the gathered church, and they were copied and carried from one church to another. A collection began with that practice, not with a decision.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Colossians 4:16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Thessalonians 5:27"
+          },
+          {
+            "kind": "source",
+            "source": "hill-who-chose",
+            "locator": "whole work"
+          }
+        ],
+        "title": "Paul's letters are read aloud and passed on",
+        "date": "c. 50–65",
+        "certainty": "estimate",
+        "dateNote": "Paul's letters are dated by their contents and by Acts; most scholars place the undisputed letters between about 50 and 60."
+      },
+      {
+        "id": "called-scripture",
+        "text": "1 Timothy quotes as Scripture a line of Deuteronomy beside a saying of Jesus found in Luke, that the worker is worthy of his wages. 2 Peter speaks of Paul's letters, some hard to understand, which the unstable twist as they do the rest of the Scriptures. Within the New Testament itself, apostolic writings are already being set beside the Old Testament.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "1 Timothy 5:18"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Deuteronomy 25:4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 10:7"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Peter 3:15-16"
+          },
+          {
+            "kind": "source",
+            "source": "blomberg-historical-reliability",
+            "locator": "whole work"
+          }
+        ],
+        "title": "New Testament writings called Scripture",
+        "date": "c. 60–68",
+        "certainty": "debated",
+        "dateNote": "The date is the traditional one, in Paul's and Peter's lifetimes. Many critical scholars date 1 Timothy and 2 Peter later, some into the second century."
+      },
+      {
+        "id": "papias",
+        "text": "Papias, bishop of Hierapolis in Asia Minor, reports what an elder told him: that Mark wrote down accurately what he remembered of Peter's teaching, and that Matthew compiled the Lord's sayings. His books are lost; Eusebius preserves these lines two centuries later.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "eusebius-church-history",
+            "locator": "3.39.15–16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 1:1"
+          }
+        ],
+        "title": "Papias on Mark and Matthew",
+        "date": "c. 110–130",
+        "certainty": "estimate",
+        "dateNote": "Papias's date is inferred from what Eusebius says of him; estimates run from about 100 to 130."
+      },
+      {
+        "id": "marcion",
+        "text": "Marcion of Pontus, teaching that the God of the Old Testament was not the Father of Jesus, accepts only a shortened Gospel of Luke and letters of Paul, cut to remove what contradicted him. Irenaeus says he mutilated Luke and dismembered Paul's letters. The church's answer was not to invent a canon but to insist on the books it already read, whole.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "irenaeus-against-heresies",
+            "locator": "I.27.2"
+          },
+          {
+            "kind": "source",
+            "source": "hill-who-chose",
+            "locator": "whole work"
+          }
+        ],
+        "title": "Marcion's shortened canon",
+        "date": "c. 144",
+        "certainty": "circa"
+      },
+      {
+        "id": "justin",
+        "text": "Justin Martyr, writing to the emperor from Rome, describes Christian worship: on the day called Sunday the memoirs of the apostles or the writings of the prophets are read for as long as time permits, and the president then teaches from them. The Gospels already stand beside the prophets in public reading.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "justin-first-apology",
+            "locator": "ch. 67"
+          },
+          {
+            "kind": "source",
+            "source": "site-canon-took-shape",
+            "locator": "Justin on the chart and its quiz"
+          }
+        ],
+        "title": "Gospels read in Sunday worship",
+        "date": "c. 150–155",
+        "certainty": "circa"
+      },
+      {
+        "id": "tatian",
+        "text": "Tatian, a pupil of Justin, combines the four Gospels into a single continuous narrative, which Eusebius says he called the Diatessaron, 'through four'. Eusebius says it was still in use in his day. A harmony of four presupposes that four, and only four, were received.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "eusebius-church-history",
+            "locator": "4.29.6"
+          }
+        ],
+        "title": "Tatian weaves four Gospels into one",
+        "date": "c. 170",
+        "certainty": "circa"
+      },
+      {
+        "id": "irenaeus",
+        "text": "Irenaeus, bishop of Lyons, argues that there are four Gospels, as there are four winds and four corners of the earth, and that heretics err by adding or subtracting. He quotes almost every New Testament book as Scripture. His symbolism is an argument for something already received, not the reason it was received.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "irenaeus-against-heresies",
+            "locator": "III.11.8"
+          },
+          {
+            "kind": "source",
+            "source": "site-canon-took-shape",
+            "locator": "Irenaeus and its quiz"
+          }
+        ],
+        "title": "Irenaeus: four Gospels, no more and no fewer",
+        "date": "c. 180",
+        "certainty": "circa"
+      },
+      {
+        "id": "muratorian",
+        "text": "A damaged Latin list, found in an eighth-century manuscript in Milan and published by L. A. Muratori in 1740, names most New Testament books and rejects others, saying the Shepherd of Hermas may be read but not in church. If it is from the late second century, it is the oldest list we have.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "site-canon-took-shape",
+            "locator": "the Muratorian fragment on the chart, 170–400, 'debated'"
+          },
+          {
+            "kind": "source",
+            "source": "gallagher-meade-canon",
+            "locator": "whole work"
+          }
+        ],
+        "title": "The Muratorian fragment",
+        "date": "170–400",
+        "certainty": "debated",
+        "dateNote": "Most scholars date it to about 200 in or near Rome, from its remark that Hermas was written recently in Rome; others argue for the fourth century in the East. The site's chart shows the whole span as debated."
+      },
+      {
+        "id": "origen",
+        "text": "Origen of Alexandria, the most learned Christian scholar of his age, writes that the four Gospels alone are undisputed in the church under heaven, that Peter left one acknowledged letter and perhaps a second, but this is doubted, and that John left a Gospel and a letter, with two more not accepted by all. He reports doubts honestly, without inventing agreement.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "eusebius-church-history",
+            "locator": "6.25.3–10"
+          }
+        ],
+        "title": "Origen: four Gospels undisputed, some letters doubted",
+        "date": "c. 230–250",
+        "certainty": "circa"
+      },
+      {
+        "id": "eusebius",
+        "text": "Eusebius of Caesarea, the first church historian, sorts the writings into those accepted everywhere, the four Gospels, Acts, Paul's letters, 1 John and 1 Peter; those disputed yet recognised by many, James, Jude, 2 Peter, 2 and 3 John; and those rejected, such as the Shepherd and the Acts of Paul. Revelation he places among the accepted or the rejected, depending on whom you ask.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "eusebius-church-history",
+            "locator": "3.25.1–5"
+          },
+          {
+            "kind": "source",
+            "source": "site-canon-took-shape",
+            "locator": "Eusebius on the chart, 300–340"
+          }
+        ],
+        "title": "Eusebius sorts the books",
+        "date": "c. 300–325",
+        "certainty": "circa"
+      },
+      {
+        "id": "sinaiticus",
+        "text": "Codex Sinaiticus, one of the two oldest near-complete Bibles in Greek, contains the whole New Testament, followed by the Shepherd of Hermas. Copying a book into a codex shows that a church read it; it does not by itself show that the church counted it as Scripture.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "site-canon-took-shape",
+            "locator": "Codex Sinaiticus on the chart, 300–400, and its quiz on Hermas"
+          },
+          {
+            "kind": "source",
+            "source": "site-surviving-witnesses",
+            "locator": "whole study"
+          }
+        ],
+        "title": "Codex Sinaiticus binds the books together",
+        "date": "4th century",
+        "certainty": "estimate",
+        "dateNote": "Dated by its handwriting to the fourth century; the site's chart gives 300 to 400."
+      },
+      {
+        "id": "athanasius",
+        "text": "In his Easter letter for 367, Athanasius, bishop of Alexandria, lists the books of the New Testament: the four Gospels, Acts, the seven general letters, fourteen letters of Paul including Hebrews, and Revelation. He calls them the springs of salvation, to which no one may add and from which no one may take. He names other books, among them the Shepherd and the Teaching of the Apostles, as useful for new believers but not canonical.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "athanasius",
+            "locator": "Festal Letter 39, sections 5–7"
+          }
+        ],
+        "title": "Athanasius lists exactly the twenty-seven",
+        "date": "367",
+        "certainty": "exact"
+      },
+      {
+        "id": "jerome",
+        "text": "Jerome revises the Latin Gospels and translates the Old Testament from Hebrew, work that grew into the Latin Vulgate. In his prefaces he distinguishes the books of the Hebrew canon from Judith, Tobit and Maccabees, which the church reads for edification but not to establish doctrine.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "jerome-prefaces",
+            "locator": "Preface to the Books of Solomon"
+          },
+          {
+            "kind": "source",
+            "source": "site-canon-took-shape",
+            "locator": "Jerome on the chart"
+          }
+        ],
+        "title": "Jerome's Latin Bible",
+        "date": "c. 390–405",
+        "certainty": "circa"
+      },
+      {
+        "id": "african-code",
+        "text": "The Code of Canons of the African Church, gathered at Carthage in 419, records in its twenty-fourth canon the list already approved at Hippo in 393 and Carthage in 397. Its New Testament is our twenty-seven books. Its Old Testament also includes Tobit, Judith and the books of Maccabees. These were regional councils, recording what the churches of the region read.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "carthage-419",
+            "locator": "canon 24"
+          },
+          {
+            "kind": "source",
+            "source": "site-canon-took-shape",
+            "locator": "the African Code on the chart, 419"
+          }
+        ],
+        "title": "The North African councils record the list",
+        "date": "419",
+        "certainty": "exact"
+      },
+      {
+        "id": "trent",
+        "text": "On 8 April 1546 the Council of Trent, in its fourth session, decrees a list of the books of Scripture, including the deuterocanonical books, and pronounces anathema on anyone who does not receive them all as sacred and canonical. Its New Testament is the same twenty-seven books Protestants receive. The disagreement is over the Old.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "trent-session-4",
+            "locator": "Fourth Session"
+          },
+          {
+            "kind": "source",
+            "source": "site-canon-took-shape",
+            "locator": "Trent on the chart, 1546"
+          }
+        ],
+        "title": "Rome closes the question",
+        "date": "1546",
+        "certainty": "exact"
+      },
+      {
+        "id": "thirty-nine-articles",
+        "text": "The sixth of the Thirty-Nine Articles receives all the books of the New Testament as they are commonly received, and counts them canonical. It lists the other books, the Apocrypha, as read for example of life and instruction of manners, but not to establish doctrine.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "thirty-nine-articles",
+            "locator": "Article VI"
+          }
+        ],
+        "title": "The Church of England receives the books as commonly received",
+        "date": "1571",
+        "certainty": "exact"
+      },
+      {
+        "id": "westminster",
+        "text": "The Westminster Assembly's confession names the sixty-six books of the Old and New Testaments one by one, as given by inspiration of God to be the rule of faith and life, and says the Apocrypha are no part of the canon.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "wcf",
+            "locator": "1.2–3"
+          },
+          {
+            "kind": "source",
+            "source": "site-canon-took-shape",
+            "locator": "Westminster on the chart, 1646–47"
+          }
+        ],
+        "title": "The Westminster Confession names each book",
+        "date": "1646",
+        "certainty": "exact"
+      },
+      {
+        "id": "baptist-confession",
+        "text": "The Second London Baptist Confession, issued in 1677 and adopted by an assembly of Particular Baptists in 1689, names the same twenty-seven New Testament books under the heading of the Holy Scriptures. It says the Apocrypha are not of divine inspiration and no part of the canon. Baptists in America took this confession as the Philadelphia Confession, and it stands behind the Baptist Faith and Message.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "1.2–3"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          }
+        ],
+        "title": "The Baptist confession follows",
+        "date": "1677",
+        "certainty": "exact"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "A timeline shows when a writer or council named a book; it cannot show every church's practice, and silence in one list is not rejection. Christians believe the books were recognised because they were God's Word, not made God's Word by being recognised. That is a conviction of faith; the history shows only that it was a long, public and careful process.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "site-canon-took-shape",
+          "locator": "whole study"
+        },
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "1.4"
+        },
+        {
+          "kind": "source",
+          "source": "hill-who-chose",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "2 Peter 3:15-16",
+        "note": "Paul's letters beside the rest of the Scriptures"
+      },
+      {
+        "reference": "Colossians 4:16",
+        "note": "Read this letter in the church of the Laodiceans too"
+      },
+      {
+        "reference": "Revelation 1:3",
+        "note": "Blessed is the one who reads aloud"
+      }
+    ],
+    "related": [
+      "canon",
+      "apocrypha",
+      "lost-gospels",
+      "manuscripts"
+    ],
+    "keywords": [
+      "canon",
+      "New Testament",
+      "Muratorian fragment",
+      "Athanasius",
+      "Eusebius",
+      "Marcion",
+      "Irenaeus",
+      "Carthage"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new timeline written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "3167e8b87f00f3ed592f0f58d8caf4b8a5af2ff0331d470f8b544a266387c16c",
+      "basisHash": "6a442a209c39b0a3011ccca74bf9baf19fbe8266174d9d19550ccd97d5ec2ad6"
+    }
+  ]
+}

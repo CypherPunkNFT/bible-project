@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "kjv-translators-1611",
+  "order": 393,
+  "publication": "published",
+  "content": {
+    "title": "The Translators to the Reader (preface to the King James Version, 1611)",
+    "author": "Miles Smith for the translators · Bible Researcher transcription of the Oxford 1833 exact reprint",
+    "kind": "Historical text",
+    "url": "https://www.bible-researcher.com/kjvpref.html",
+    "role": "Historic Christian witness",
+    "note": "The King James translators' own defence of translation, of earlier English versions and of alternative renderings in the margin. Public domain: may be quoted, with the translator or edition named and an exact locator.",
+    "read": "Not held; read online. 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): the sections 'An Answer to the Imputations of Our Adversaries', 'Reasons Moving Us to Set Diversity of Senses in the Margin' and 'Reasons Inducing Us Not to Stand Curiously upon an Identity of Phrasing' read for translations; three short phrases quoted.",
+    "checked": "edition"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Historic Christian witness' and kind 'Historical text' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Described in our own words and cited by chapter or whole work; never quoted.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "de812092b6ac90c481225658c0f8997662e05365abaf7876fc6086635ecd60ae",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

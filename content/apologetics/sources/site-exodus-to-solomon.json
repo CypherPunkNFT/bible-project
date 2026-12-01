@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "site-exodus-to-solomon",
+  "order": 415,
+  "publication": "published",
+  "content": {
+    "title": "Israel from the exodus to Solomon (Bible Guide Academic study)",
+    "author": "Bible Guide · the site's own Academic studies",
+    "kind": "Historical study",
+    "url": "https://bibleguide.io/study/israel-from-the-exodus-to-solomon",
+    "role": "Scholarship · described, not quoted",
+    "note": "One of the site's own Academic studies. Hangs the Bible's own numbers from Solomon's fourth year, lays the dated finds beneath them, and shows where the early and late exodus dates part. Cited so that an article can send the reader to the fuller treatment on the site instead of repeating it; it is the site's own work, so nothing in it is quoted as an outside authority.",
+    "read": "2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): located in the study hub (src/pages/study/hub/collections.ts) and its research notes glanced at (the count's end stated as 1450; the late date stated as 1250 and 1260); cited only as the place to weigh the two exodus dates in full.",
+    "checked": "edition"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Scholarship · described, not quoted' and kind 'Historical study' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Described in our own words and cited by chapter or whole work; never quoted.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "b71c54e153eb8259d1d13f5449f1203f8d25c1d930aa3674b2247a7ceb8e07ae",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

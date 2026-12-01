@@ -12,7 +12,7 @@
     "url": "https://www.gutenberg.org/ebooks/6400",
     "role": "Primary record · not a teaching authority",
     "note": "Claudius 25 ('Chrestus') and Nero 16 on the Christians. For the Roman sources and the debate over what 'Chrestus' refers to. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Downloaded 2026-11-27 to sources/gutenberg/ (Project Gutenberg #6400; the same file is held in the KnowledgeBase) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article. 2026-11-27 (plan APOLOGETICS-FIELDS step 6): Claudius 25 (the 'Chrestus' sentence, with Forester's note) and Nero 16 read in the held file for jesus-outside-nt; Claudius 25 quoted as an extract. The edition prints no section numbers; the locator gives the standard ones.",
+    "read": "Downloaded 2026-11-27 to sources/gutenberg/ (Project Gutenberg #6400; the same file is held in the KnowledgeBase) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article. 2026-11-27 (plan APOLOGETICS-FIELDS step 6): Claudius 25 (the 'Chrestus' sentence, with Forester's note) and Nero 16 read in the held file for jesus-outside-nt; Claudius 25 quoted as an extract. The edition prints no section numbers; the locator gives the standard ones. 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): Claudius 25 (the expulsion of the Jews 'impulsore Chresto'), read in step 6, cited again for luke-acts-record; described in our own words.",
     "checked": "corpus",
     "publicDomain": {
       "edition": "The Lives of the Twelve Caesars, translation of Alexander Thomson revised by T. Forester, Project Gutenberg eBook #6400",
@@ -36,6 +36,15 @@
       "note": "AI-assisted register review of the record; not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "41697916bce409d653a61875775f9d29c070400379dceff89d6d8317e20f72dd",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): a step-9 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "3466cb9979cfaef9deea7114a646d2f51af3530e14adbf8527e5d66fe3ebff11",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

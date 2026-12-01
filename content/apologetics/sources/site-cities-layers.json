@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "site-cities-layers",
+  "order": 413,
+  "publication": "published",
+  "content": {
+    "title": "Cities through their layers (Bible Guide Academic study)",
+    "author": "Bible Guide · the site's own Academic studies",
+    "kind": "Historical study",
+    "url": "https://bibleguide.io/study/cities-through-their-layers",
+    "role": "Scholarship · described, not quoted",
+    "note": "One of the site's own Academic studies. Jericho, Lachish, Jerusalem and Corinth through selected phases, finds and disputed interpretations, each with its sources and their limits. Cited so that an article can send the reader to the fuller treatment on the site instead of repeating it; it is the site's own work, so nothing in it is quoted as an outside authority.",
+    "read": "2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): its research file read (src/pages/study/history/cities-research.ts): for Jericho, Kenyon's excavation reports, Bruins and van der Plicht's radiocarbon study (Radiocarbon 37.2, 1995) and its limit ('argues against a destruction around 1400 BCE'), Wood's proposed date (1990) and Bienkowski's reply, with the study's own judgement that the radiocarbon evidence weighs against Wood's date.",
+    "checked": "edition"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Scholarship · described, not quoted' and kind 'Historical study' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Described in our own words and cited by chapter or whole work; never quoted.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "dd3d458021ac9350fbceea997861fd41e1728d64275954b55b5b96017826c5c1",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

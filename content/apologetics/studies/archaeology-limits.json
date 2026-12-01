@@ -1,0 +1,751 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "archaeology-limits",
+  "order": 60,
+  "publication": "published",
+  "content": {
+    "title": "Archaeology and the Bible: what it can and cannot do",
+    "topic": "bible",
+    "summary": "Stones that name kings and governors, the hard cases that remain, and why the spade neither proves nor disproves the faith.",
+    "format": "essay",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Archaeology has confirmed that many people, places and customs in the Bible were real: a dynasty called the house of David, King Mesha of Moab, Hezekiah's tunnel, Pontius Pilate. It has also produced hard cases, Jericho above all, where the evidence and the usual reading of the text are hard to fit together. Both facts matter. Archaeology can show that the Bible's world is the real ancient world; it cannot prove that God acted in it, and its silence or its puzzles do not disprove that he did. This essay sets out the method, the finds, the hard cases and the limits.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "site-museum-archaeology",
+          "locator": "object records"
+        },
+        {
+          "kind": "source",
+          "source": "site-cities-layers",
+          "locator": "Jericho"
+        },
+        {
+          "kind": "source",
+          "source": "kitchen-reliability-ot",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "mullins-why-true",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "parts": [
+      {
+        "id": "method",
+        "title": "What archaeology is, and what it can do",
+        "blocks": [
+          {
+            "id": "method-1",
+            "text": "Archaeology studies what people left behind: buildings, pottery, tools, bones and, now and then, writing. Sites are dug in layers, and each layer is dated by the pottery in it, by coins and inscriptions, and increasingly by radiocarbon and other laboratory tests. Every date comes with a margin, and every interpretation is an argument from evidence, not a reading off the ground. The site's study From discovery to history works through this method with examples.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-discovery-to-history",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "site-cities-layers",
+                "locator": "whole study"
+              }
+            ]
+          },
+          {
+            "id": "method-2",
+            "text": "Only a small part of the ancient world has been dug, and only a small part of what was dug has been published in full. Most ancient writing was on papyrus, leather or wood, which seldom survive in the damp hill country of Israel. So absence of evidence is weak evidence: a site not yet dug, or a layer eroded away, cannot speak. This cuts both ways. It warns sceptics against arguing from silence, and it warns believers against treating every find as proof.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "site-discovery-to-history",
+                "locator": "whole study"
+              }
+            ]
+          },
+          {
+            "id": "method-3",
+            "text": "What archaeology does best is to show the setting: the kings, cities, trade routes, customs and languages the Bible assumes. Where the text names a person or place that was later forgotten, and the ground later confirms it, that tells us the writers knew the world they described. It is the same test historians apply to any ancient writer.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "hemer-acts",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "method-4",
+            "text": "Even a find with writing needs interpreting. An inscription must be read, often from damaged letters; its language and script must be dated; and its claims must be weighed like those of any other witness. A royal boast is evidence of what a king wanted remembered, not automatically of what happened. Specialists can disagree at every one of these steps, which is why a careful writer reports the reading most scholars accept and notes where it is disputed.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-discovery-to-history",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "catalogue scope notes"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Luke 1:1-4",
+            "note": "An orderly account, carefully investigated"
+          },
+          {
+            "reference": "Acts 17:11",
+            "note": "Examining whether these things were so"
+          }
+        ]
+      },
+      {
+        "id": "finds",
+        "title": "Stones that name names",
+        "blocks": [
+          {
+            "id": "finds-1",
+            "text": "The Tel Dan Stele, found in pieces in 1993 and 1994 in northern Israel and now in the Israel Museum, is an Aramaic victory inscription of the ninth century BC. Its king boasts of defeating a king of Israel and a king of the house of David. Most scholars accept that reading, and it is the earliest mention of David outside the Bible. It shows that a royal house was named after David within about a century and a half of his time. It also tells the story from the enemy's side, and its account of the victory differs from the books of Kings.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "Tel Dan Stele (Israel Museum; catalogue BA-002)"
+              },
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "finds-2",
+            "text": "The Mesha Stele, set up about 840 BC at Dhiban and now in the Louvre, is King Mesha of Moab's own account of throwing off Israel's rule. It names Omri, king of Israel, and Israel's god by name. The Bible remembers the same Mesha as a sheep breeder who paid tribute to Israel and rebelled after Ahab's death. The two accounts agree on the people and the rebellion and differ in what each side chose to tell; Mesha credits his god Chemosh, and 2 Kings ends its account with Israel's withdrawal.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "Mesha Stele (Louvre AO 5066; catalogue BA-003)"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Kings 3:4-5"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Kings 3:27"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 Kings 16:23-24"
+              }
+            ]
+          },
+          {
+            "id": "finds-3",
+            "text": "The Siloam inscription, found in 1880 in the tunnel under Jerusalem and now in Istanbul, describes the moment the two teams of diggers met. The Bible says Hezekiah made the pool and the tunnel that brought water into the city; radiocarbon and uranium-thorium measurements support a date in Hezekiah's era. The Pilate Stone, found at Caesarea in 1961, names Pontius Pilate as prefect of Judea, the governor Luke names in his careful dating of John the Baptist's ministry. It confirms the man and his office; it says nothing about the trial of Jesus.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "Siloam inscription (BA-041); Pilate Stone (BA-028)"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Kings 20:20"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Luke 3:1"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "2 Kings 3:4-5",
+            "note": "Mesha king of Moab rebels"
+          },
+          {
+            "reference": "2 Kings 20:20",
+            "note": "Hezekiah's pool and tunnel"
+          },
+          {
+            "reference": "Luke 3:1",
+            "note": "When Pontius Pilate was governor"
+          }
+        ]
+      },
+      {
+        "id": "empires",
+        "title": "The empires remember Israel and Judah",
+        "blocks": [
+          {
+            "id": "empires-1",
+            "text": "The great empires that dominated Israel left records that mention its kings. The Black Obelisk of the Assyrian king Shalmaneser III, found at Nimrud and now in the British Museum, shows a figure bowing before the king, with a caption naming Jehu, or a ruler of Jehu's house, bringing tribute. It is the only surviving picture of an Israelite or Judean king, and an enemy's picture at that. The Bible does not mention this tribute; the obelisk fills in what the books of Kings pass over.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "Black Obelisk of Shalmaneser III (British Museum 1848,1104.1)"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Kings 10:31-32"
+              }
+            ]
+          },
+          {
+            "id": "empires-2",
+            "text": "In 701 BC Sennacherib of Assyria invaded Judah. His palace at Nineveh was decorated with carved reliefs of the siege of Lachish, now in the British Museum, and letters written on pottery sherds were found at Lachish itself from a later crisis. Sennacherib's annals claim he shut Hezekiah up in Jerusalem like a bird in a cage and took tribute; they do not claim he took the city. 2 Kings records the siege of Lachish, the tribute and Jerusalem's deliverance. The two sides agree on the outline and explain the ending differently.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "Lachish relief; Lachish letters (British Museum)"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Kings 18:13-16"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Kings 19:35-36"
+              },
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "empires-3",
+            "text": "The Cyrus Cylinder, found at Babylon and now in the British Museum, records the Persian king's policy after he took Babylon in 539 BC of returning displaced peoples and their gods to their homes. It does not mention the Jews. It does show the policy within which Ezra describes Cyrus's decree allowing the exiles to return and rebuild the temple. Here archaeology confirms a setting, not a sentence.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "Cyrus Cylinder (British Museum 90920)"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Ezra 1:1-4"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "2 Kings 18:13-16",
+            "note": "Sennacherib takes Lachish"
+          },
+          {
+            "reference": "Ezra 1:1-4",
+            "note": "The decree of Cyrus"
+          }
+        ]
+      },
+      {
+        "id": "reading-a-find",
+        "title": "Reading one find closely: the Mesha Stele",
+        "blocks": [
+          {
+            "id": "reading-a-find-1",
+            "text": "The Mesha Stele shows how much work lies between a stone and a sentence in a history book. A missionary was shown it at Dhiban in 1868. Before it could be removed it was broken up by local people, and its text survives whole only because a paper squeeze had been taken first; the restored stone in the Louvre combines the recovered pieces with plaster. Every reading of its thirty-four lines rests on that history of loss and repair.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "Mesha Stele (Louvre AO 5066)"
+              },
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "reading-a-find-2",
+            "text": "The stone is dated by its script, its language and its content to about 840 BC. In it Mesha says Omri humbled Moab for many days because Chemosh was angry with his land, and that Omri's son did the same, until Mesha threw Israel off. That matches the Bible's outline: Omri's dynasty ruled Moab, and Moab rebelled after Ahab died. The two accounts differ in their theology and their emphasis, as we would expect from enemies.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "Mesha Stele"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Kings 3:4-5"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 Kings 16:23-24"
+              }
+            ]
+          },
+          {
+            "id": "reading-a-find-3",
+            "text": "Some scholars read a damaged line near the end of the stone as another mention of the house of David; others doubt the reading, because letters are missing. That is how a careful reader should treat it: as a possibility, not a proof. The confirmed points, Mesha, Omri, Moab's subjection and revolt, are enough. Claiming more than the stone says only weakens what it does say.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "site-discovery-to-history",
+                "locator": "whole study"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "2 Kings 3:4-27",
+            "note": "The Moabite revolt from Israel's side"
+          }
+        ]
+      },
+      {
+        "id": "limits-of-proof",
+        "title": "What the finds do not prove",
+        "blocks": [
+          {
+            "id": "limits-of-proof-1",
+            "text": "A confirmed name is not a confirmed story. The Tel Dan Stele shows a house of David existed; it does not show that David killed Goliath or wrote the psalms. The Pilate Stone shows Pilate governed Judea; it does not show that he handed Jesus over. Archaeology confirms the frame of a narrative far more often than its details, because details seldom leave remains.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "catalogue scope notes"
+              },
+              {
+                "kind": "source",
+                "source": "site-discovery-to-history",
+                "locator": "whole study"
+              }
+            ]
+          },
+          {
+            "id": "limits-of-proof-2",
+            "text": "Inscriptions have their own point of view. Royal monuments were propaganda: kings recorded victories and passed over defeats. When Mesha's stone and 2 Kings tell the same events differently, the historian does not simply believe the stone because it is a stone. Each account is weighed for who wrote it, when and why, the same questions asked of the Bible.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "Mesha Stele"
+              },
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "limits-of-proof-3",
+            "text": "Above all, no dig can show that God acted. A burnt city layer can be dated; whether God gave it into Israel's hand is not something a trowel can find. The Baptist E. Y. Mullins argued in 1905 that the evidences for Christianity are many and of different kinds, and that historical evidence supports faith without replacing the Spirit's work. Archaeology belongs among the supporting witnesses, not in the judge's seat.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mullins-why-true",
+                "locator": "whole work"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 Corinthians 2:12-14"
+              }
+            ]
+          },
+          {
+            "id": "limits-of-proof-4",
+            "text": "Nor does a disconfirmed detail undo the faith, any more than a confirmed one proves it. The Christian claim stands or falls with the resurrection of Jesus, a public event in a known place and time, attested by named witnesses. Archaeology helps by showing that the Gospels' world is real. It cannot settle what happened at a tomb outside Jerusalem one Sunday morning; that question is argued from the testimony, which other articles on this site take up.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "1 Corinthians 15:3-8"
+              },
+              {
+                "kind": "source",
+                "source": "mullins-why-true",
+                "locator": "whole work"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "1 Corinthians 2:12-14",
+            "note": "Spiritual things are spiritually discerned"
+          }
+        ]
+      },
+      {
+        "id": "hard-cases",
+        "title": "The hard cases, told honestly",
+        "blocks": [
+          {
+            "id": "hard-cases-1",
+            "text": "Jericho is the hardest. In the 1930s John Garstang dated the destruction of the city's walls to about 1400 BC, which fitted the early date of the exodus. In the 1950s Kathleen Kenyon redated that destruction to the end of the Middle Bronze Age, about 1550 BC, and found little sign of a walled city in the period when most readings place Joshua. In 1990 Bryant Wood argued for returning to about 1400 BC from the pottery. Radiocarbon tests on material from Kenyon's dig, published in 1995, weigh against Wood's date. The site's study Cities through their layers lays out each step.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-cities-layers",
+                "locator": "Jericho: Kenyon, Bruins and van der Plicht (1995), Wood (1990)"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Joshua 6:24"
+              }
+            ]
+          },
+          {
+            "id": "hard-cases-2",
+            "text": "Christians respond to Jericho in more than one way. Some hold a later date for the exodus and conquest, in the thirteenth century. Some note that the mound has been eroded and dug for a century, so later remains may have been lost. Some question the conventional chronology itself. These responses are not equally strong, and none settles the matter. What honesty requires is to say that the evidence, as now understood, is hard to fit with the usual reading, and that the question is open.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-exodus-to-solomon",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 Kings 6:1"
+              }
+            ]
+          },
+          {
+            "id": "hard-cases-3",
+            "text": "The date of the exodus itself shows how numbers and digs interact. 1 Kings 6:1 places the exodus 480 years before Solomon began the temple, which points to the fifteenth century BC; others read the number as a round figure for twelve generations and place the exodus in the thirteenth. Both views are held by Christians who receive the text as true. The site's study Israel from the exodus to Solomon lays the Bible's numbers beside the dated finds so readers can see where the two dates part.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-exodus-to-solomon",
+                "locator": "whole study"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 Kings 6:1"
+              },
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "hard-cases-4",
+            "text": "Other hard cases are smaller but real. The city of Ai, which Joshua says Israel destroyed, is usually identified with a mound that was unoccupied for centuries before and during the likely dates; some scholars propose a different site nearby. Where the text names a place we cannot yet identify with confidence, the honest answer is that the identification is uncertain. Sometimes a later find has resolved a hard case; sometimes not. Neither outcome should be announced before the evidence is in.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "site-cities-layers",
+                "locator": "whole study"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Joshua 8:28"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Joshua 6:20-24",
+            "note": "The fall of Jericho"
+          },
+          {
+            "reference": "1 Kings 6:1",
+            "note": "Four hundred and eighty years"
+          }
+        ]
+      },
+      {
+        "id": "new-testament",
+        "title": "The New Testament world",
+        "blocks": [
+          {
+            "id": "new-testament-1",
+            "text": "The New Testament is set in a world we know well from coins, inscriptions and other writers, and it fits that world closely. Luke names local officials by their correct and changing titles, places cities on the right roads and dates events by the reigns of emperors and governors. The archaeologist William Ramsay set out to test Acts on the ground in the 1880s and 1890s and came to rank Luke among historians of the first rank. Colin Hemer's later catalogue tested Acts point by point against inscriptions. The case study Luke and Acts against the record takes this further.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "ramsay-st-paul",
+                "locator": "chapter I, §1"
+              },
+              {
+                "kind": "source",
+                "source": "hemer-acts",
+                "locator": "whole work"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Luke 3:1"
+              }
+            ]
+          },
+          {
+            "id": "new-testament-2",
+            "text": "The Gospels also fit first-century Judea: its towns, its synagogues and Temple, its coins, its burial customs and the names people actually used. None of that proves the miracles. It does show that the Gospel writers were writing about a real time and place they knew, not a mythical one, and it makes the late, legendary origin some critics propose harder to hold. Names are a good test. The personal names in the Gospels and Acts match the names that inscriptions and ossuaries show were common among Jews of Judea and Galilee at the time, a detail later writers far from Palestine would have found hard to get right.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "bauckham-eyewitnesses",
+                "locator": "whole work"
+              },
+              {
+                "kind": "source",
+                "source": "blomberg-historical-reliability",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "new-testament-3",
+            "text": "A single inscription can anchor a date. Acts says Paul was brought before Gallio when Gallio was proconsul of Achaia. A letter of the emperor Claudius inscribed at Delphi names Gallio as proconsul and places his year of office about AD 51 to 52, which gives one of the firmest dates in Paul's life and so a fixed point for the chronology of his letters. Luke did not need to know that the inscription would survive; he simply named the right man in the right office.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "hemer-acts",
+                "locator": "whole work"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Acts 18:12"
+              },
+              {
+                "kind": "source",
+                "source": "ramsay-st-paul",
+                "locator": "whole work"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Acts 13:6-7",
+            "note": "The proconsul Sergius Paulus"
+          },
+          {
+            "reference": "Acts 18:12",
+            "note": "When Gallio was proconsul of Achaia"
+          }
+        ]
+      },
+      {
+        "id": "faith",
+        "title": "How a believer should use archaeology, and claims to avoid",
+        "blocks": [
+          {
+            "id": "faith-1",
+            "text": "Use it as a historian would. Welcome real confirmations, and state them at the size they are: a name confirmed is a name confirmed. Do not repeat claims that have not survived scholarly testing, or quote a sensational find before it is published. Admit the hard cases. A faith that depends on every dig going its way is fragile; a faith that can say this is unresolved and still trust God's Word is not.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-discovery-to-history",
+                "locator": "whole study"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Proverbs 18:17"
+              }
+            ]
+          },
+          {
+            "id": "claims-to-avoid-1",
+            "text": "Christian books and videos sometimes announce finds that archaeologists, Christian ones included, do not accept: the remains of Noah's ark seen on a mountain, chariot wheels on the floor of the Red Sea, objects tied to famous biblical people whose authenticity is disputed. Some of these began in sincere enthusiasm; some were frauds. Repeating them does real harm, because a listener who later learns the truth may conclude that the whole case for the Bible was built the same way.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-discovery-to-history",
+                "locator": "whole study"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Proverbs 18:17"
+              },
+              {
+                "kind": "source",
+                "source": "kitchen-reliability-ot",
+                "locator": "whole work"
+              }
+            ]
+          },
+          {
+            "id": "claims-to-avoid-2",
+            "text": "A simple test helps. Has the find been published by the excavators in a scholarly report? Do specialists who do not share the claimant's beliefs accept the dating and the reading? Is the object's origin known, or did it appear on the antiquities market without a findspot? A find that passes these tests is worth citing at the size it is. A find that fails them should wait, however welcome its conclusion.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-discovery-to-history",
+                "locator": "whole study"
+              },
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "catalogue scope notes"
+              }
+            ]
+          },
+          {
+            "id": "claims-to-avoid-3",
+            "text": "Scripture itself asks for this kind of care. The Bereans were commended for examining the Scriptures daily to see whether what they heard was so, and the proverb warns that the first to state a case seems right until another comes to question him. Truth does not need exaggeration.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "Acts 17:11"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Proverbs 18:17"
+              }
+            ]
+          },
+          {
+            "id": "faith-2",
+            "text": "Southern Baptists confess that all sound learning is part of our Christian heritage, and that the Bible has truth, without any mixture of error, for its matter. Those two convictions belong together. Archaeology is sound learning, to be pursued freely and reported honestly. Where it seems to conflict with Scripture, the believer keeps studying both, aware that excavations, dates and interpretations change, and that Scripture is to be read for what it actually asserts.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "bfm-2000",
+                "locator": "Articles I and XII"
+              },
+              {
+                "kind": "source",
+                "source": "chicago-statement",
+                "locator": "Article XIII"
+              }
+            ]
+          },
+          {
+            "id": "faith-3",
+            "text": "For the objects themselves, the site's study Museum-Grade Archaeology opens the museum records, with their dates, findspots and the scope of what each object supports. Read them slowly. Each record says where the object was found, when it is dated and how sure the date is, and, in a line of its own, what it does and does not support. That last line is the discipline this essay has argued for: let each find say what it says, and no more.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "site-museum-archaeology",
+                "locator": "whole study"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Proverbs 25:2",
+            "note": "It is the glory of God to conceal a matter"
+          },
+          {
+            "reference": "Acts 17:11",
+            "note": "Examining every day"
+          },
+          {
+            "reference": "Proverbs 18:17",
+            "note": "The first to plead his case seems right"
+          },
+          {
+            "reference": "Ephesians 4:25",
+            "note": "Speak the truth, each one with his neighbour"
+          }
+        ]
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Where the evidence stops: archaeology can confirm names, places, customs and the frame of events, and it can raise hard questions about dates. It cannot confirm that God spoke or acted, and its silence proves little, because so little has survived and been dug. Dates come with margins and are revised. An article like this can only report the state of the evidence now; some of it will change.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "site-cities-layers",
+          "locator": "whole study"
+        },
+        {
+          "kind": "source",
+          "source": "kitchen-reliability-ot",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "mullins-why-true",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Luke 1:1-4",
+        "note": "Carefully investigated"
+      },
+      {
+        "reference": "2 Kings 3:4-5",
+        "note": "Mesha of Moab"
+      },
+      {
+        "reference": "Joshua 6:20-24",
+        "note": "Jericho"
+      }
+    ],
+    "related": [
+      "luke-acts-record",
+      "gospels-reliable",
+      "contradictions",
+      "bible-and-science",
+      "science-faith-history",
+      "crucifixion-history",
+      "prophecy-fair"
+    ],
+    "keywords": [
+      "archaeology",
+      "Tel Dan",
+      "Mesha Stele",
+      "Pilate Stone",
+      "Siloam",
+      "Jericho",
+      "exodus date"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new essay written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "93ff05c5165450fe83ad76b0b74e9ffc64d700570d30b68686751750ffbdd2e8",
+      "basisHash": "d75bd79b0655f6cb0b6bde74c169a2802b219af6da09d9dbae5c37e3bfd4571f"
+    }
+  ]
+}

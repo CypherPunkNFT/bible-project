@@ -12,7 +12,7 @@
     "url": "https://bibleguide.io/study/creeds/abstract-of-principles-1858",
     "role": "Baptist confession",
     "note": "The confession of the first Southern Baptist seminary, drawn from the Second London Confession and signed by its professors since 1859. For the historic Baptist teaching on Scripture, God, election, the new birth and the church. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Held in this project's corpus: whole on the site's creeds page, from the Creeds.json transcription (The Unlicense; registered 2026-10-17). Articles IV (Providence), V (Election) and VIII (Regeneration) read on 2026-11-27 in the site's creeds collection for the suffering, election and grace articles.",
+    "read": "Held in this project's corpus: whole on the site's creeds page, from the Creeds.json transcription (The Unlicense; registered 2026-10-17). Articles IV (Providence), V (Election) and VIII (Regeneration) read on 2026-11-27 in the site's creeds collection for the suffering, election and grace articles. 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): Article I (the Scriptures) read in the held text for inerrancy-sbc-timeline.",
     "checked": "corpus"
   },
   "reviews": [
@@ -32,6 +32,15 @@
       "note": "AI-assisted register review; it records what was read, not a theological judgement. Not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "1ce27ea3a470912c16d6a9195a4eb12c7dd232206ddcc9cc53785a4cf9785d00",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): a step-9 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "4c02d7a20f374a3254523619caf310f68e32eea1dfd4609d5ad677e356855a39",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

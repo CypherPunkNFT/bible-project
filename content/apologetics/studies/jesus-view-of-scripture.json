@@ -1,0 +1,296 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "jesus-view-of-scripture",
+  "order": 69,
+  "publication": "published",
+  "content": {
+    "title": "What did Jesus believe about Scripture?",
+    "topic": "bible",
+    "summary": "Two classic expositions, a Southern Baptist's and a Princeton Presbyterian's, read in their own words, with the passages they rest on.",
+    "format": "reading",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Christians believe the Bible because of Jesus before they believe Jesus because of the Bible. The question is what he taught about the Scriptures of his day. Basil Manly Jr., a founder of the first Southern Baptist seminary, and B. B. Warfield of Princeton answered from the Gospels themselves in books now in the public domain. Their arguments are given here in their own words, each with a note pointing to the passages. Read the passages in the Bible first: the authors would want them tested there.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "manly-inspiration",
+          "locator": "Part II, ch. III"
+        },
+        {
+          "kind": "source",
+          "source": "warfield-inspiration",
+          "locator": "ch. IV, 'The Biblical Idea of Inspiration' (1915)"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        },
+        {
+          "kind": "scripture",
+          "reference": "John 10:35"
+        }
+      ]
+    },
+    "extracts": [
+      {
+        "id": "manly-not-neutral",
+        "source": "manly-inspiration",
+        "locator": "Part II, ch. III, pp. 115–116",
+        "edition": "The Bible Doctrine of Inspiration Explained and Vindicated, by Basil Manly (New York: A. C. Armstrong and Son, 1888)",
+        "translator": "Manly's own English (not a translation)",
+        "text": "This universal belief of the Jewish people in these writings could not be overlooked by one who came, like our Saviour, as a teacher, and the Great Teacher, sent from God. It was necessary for him either to contradict that belief, if not true, or to sanction it, if true. Upon such a question he could not be neutral. The Gospel, the final embodiment of divine truth, to be presented to the world by Jesus, the only begotten Son of God himself, could not be planted in the midst of unrebuked error; least of all could it be built upon error as its basis. And that the New Testament Gospel is built upon the Old, and assumes it throughout as its basis, its forerunner, its original and foundation, is unquestioned and unquestionable. It is a significant and most important fact, therefore, that there is not only no hint anywhere dropped, either by our Lord or by his authorized Apostles, that the people have overestimated the authority of the Scriptures of the Old Testament which they had; but there is constantly an appeal to them as an infallible standard in all religious matters. The Great Teacher, the personal Son of God, newly come from the throne of his glory, might have at once set aside all previous revelations, and cast them into the shades of insignificance and neglect by his brighter communications; he might, if he chose, have supplanted, abrogated, consigned them to forgetfulness. This is precisely what he did not do.",
+        "note": {
+          "id": "manly-not-neutral-note",
+          "text": "Manly's argument is that Jesus corrected the traditions of his day freely, but never the people's belief in their Scriptures. He corrected the Sadducees for not knowing the Scriptures, not for trusting them too much, and after his resurrection he opened the disciples' minds to understand what was written of him in the Law, the Prophets and the Psalms.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 22:29"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Mark 7:8-9"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 24:44-45"
+            }
+          ]
+        }
+      },
+      {
+        "id": "manly-form",
+        "source": "manly-inspiration",
+        "locator": "Part II, ch. III, pp. 118–119",
+        "edition": "The Bible Doctrine of Inspiration Explained and Vindicated, by Basil Manly (New York: A. C. Armstrong and Son, 1888)",
+        "translator": "Manly's own English (not a translation)",
+        "text": "To us it seems that our Lord makes no such distinction; that both the contents and the form are of divine ordination; that the imperfect is not necessarily erroneous, the transitory not false, nor even fallible; that all was true and divine so far as it went; and for the time for which it was given, it was the best and most appropriate. But the time had come for additions to be made, for germs to be developed, for partial truths to be completed, for the outlines to be filled in, so as to give the more distinct picture. All this might be, without erasing a single line, or charging on it a single error.",
+        "note": {
+          "id": "manly-form-note",
+          "text": "Manly is answering the Yale scholar George T. Ladd of Yale, who read the Sermon on the Mount as dividing Scripture's lasting truth from its human, fallible form. The passage is Matthew 5:17-18, where Jesus says he came not to abolish the Law and the Prophets but to fulfil them. Manly reads 'fulfil' as completing a sketch, not correcting a mistake.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 5:17-18"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 19:8"
+            }
+          ]
+        }
+      },
+      {
+        "id": "manly-fulfilled",
+        "source": "manly-inspiration",
+        "locator": "Part II, ch. III, p. 132",
+        "edition": "The Bible Doctrine of Inspiration Explained and Vindicated, by Basil Manly (New York: A. C. Armstrong and Son, 1888)",
+        "translator": "Manly's own English (not a translation)",
+        "text": "The minute circumstances, as well as the great burden, of Christ's sufferings, are all represented as necessary in order \"that the Scriptures might be fulfilled.\" (Mark xiv. 49; xv. 28; John xix. 24, 28, 36.) This points clearly to the divine foreknowledge and authority found in those writings.",
+        "note": {
+          "id": "manly-fulfilled-note",
+          "text": "One of Manly's references needs a note. Mark 15:28 is not in the early manuscripts, and the Berean, like most modern translations, leaves it out of the text and gives it in a footnote; the same saying stands securely at Luke 22:37. The other passages make his point without it: Jesus at his arrest, and John on the soldiers dividing his clothes.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Mark 14:49"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 19:24"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 22:37"
+            },
+            {
+              "kind": "source",
+              "source": "bsb-notes",
+              "locator": "Mark 15:27"
+            }
+          ]
+        }
+      },
+      {
+        "id": "warfield-cannot-be-broken",
+        "source": "warfield-inspiration",
+        "locator": "ch. IV, 'The Biblical Idea of Inspiration' (first printed 1915), p. 86",
+        "edition": "Revelation and Inspiration, by Benjamin Breckinridge Warfield (New York: Oxford University Press, 1927)",
+        "translator": "Warfield's own English (not a translation)",
+        "text": "What we have here is, therefore, the strongest possible assertion of the indefectible authority of Scripture; precisely what is true of Scripture is that it \"cannot be broken.\" Now, what is the particular thing in Scripture, for the confirmation of which the indefectible authority of Scripture is thus invoked? It is one of its most casual clauses — more than that, the very form of its expression in one of its most casual clauses. This means, of course, that in the Saviour's view the indefectible authority of Scripture attaches to the very form of expression of its most casual clauses. It belongs to Scripture through and through, down to its most minute particulars, that it is of indefectible authority.",
+        "note": {
+          "id": "warfield-cannot-be-broken-note",
+          "text": "Warfield is reading John 10:34-36. Accused of blasphemy, Jesus answers from a single word of Psalm 82:6, which he calls 'your Law', and adds that the Scripture cannot be broken. Warfield's point is that Jesus rests his defence on one word of a psalm, and calls even a psalm 'Law'.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 10:34-36"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Psalm 82:6"
+            }
+          ]
+        }
+      },
+      {
+        "id": "warfield-common-ground",
+        "source": "warfield-inspiration",
+        "locator": "ch. IV, 'The Biblical Idea of Inspiration' (first printed 1915), p. 86",
+        "edition": "Revelation and Inspiration, by Benjamin Breckinridge Warfield (New York: Oxford University Press, 1927)",
+        "translator": "Warfield's own English (not a translation)",
+        "text": "It is sometimes suggested, it is true, that Our Lord's argument here is an argumentum ad hominem, and that his words, therefore, express not His own view of the authority of Scripture, but that of His Jewish opponents. ... But the argument from Scripture is not ad hominem but e concessu; Scripture was common ground with Jesus and His opponents. If proof were needed for so obvious a fact, it would be supplied by the circumstance that this is not an isolated but a representative passage.",
+        "note": {
+          "id": "warfield-common-ground-note",
+          "text": "The objection Warfield answers is still made: that Jesus was only arguing from his opponents' premises. Warfield's reply, that the premise was one Jesus shared, rests on how often and in how many settings he appealed to Scripture, to friends and enemies alike. The ellipsis marks a passage on the satire in Jesus' reply, left out here.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 19:4-5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Mark 12:36"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 10:35"
+            }
+          ]
+        }
+      },
+      {
+        "id": "warfield-it-is-written",
+        "source": "warfield-inspiration",
+        "locator": "ch. IV, 'The Biblical Idea of Inspiration' (first printed 1915), p. 87",
+        "edition": "Revelation and Inspiration, by Benjamin Breckinridge Warfield (New York: Oxford University Press, 1927)",
+        "translator": "Warfield's own English (not a translation)",
+        "text": "The first words He is recorded as uttering after His manifestation to Israel were an appeal to the unquestionable authority of Scripture; to Satan's temptations He opposed no other weapon than the final \"It is written\"! (Mt. iv. 4.7.10; Lk. iv. 4.8).",
+        "note": {
+          "id": "warfield-it-is-written-note",
+          "text": "In the wilderness Jesus answers each temptation from Deuteronomy, and his first answer is itself about Scripture: man lives on every word that comes from the mouth of God. Warfield pairs this with Jesus' last teaching before his ascension, that everything written about him must be fulfilled.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 4:4"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 4:4-12"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 24:44-46"
+            }
+          ]
+        }
+      },
+      {
+        "id": "warfield-rothe",
+        "source": "warfield-inspiration",
+        "locator": "ch. VI, 'The Real Problem of Inspiration' (first printed 1893), p. 182",
+        "edition": "Revelation and Inspiration, by Benjamin Breckinridge Warfield (New York: Oxford University Press, 1927)",
+        "translator": "Warfield's own English (not a translation)",
+        "text": "There is first, that, of which Richard Rothe is an example, which proceeds by attempting to establish a distinction between the teaching of Christ and the teaching of His apostles, and refusing the latter in favor of the former. As we have already remarked, this distinction cannot be made good.",
+        "note": {
+          "id": "warfield-rothe-note",
+          "text": "Here Warfield names the commonest way of keeping Jesus while setting aside the Bible's claims for itself: accept Christ's teaching, but not the apostles' doctrine of Scripture. He goes on to argue that Christ's own sayings on Scripture are as strong as anything the apostles wrote. The Gospels add that Jesus promised the apostles the Spirit, to remind them of his words and guide them into all truth.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 16:13"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 14:26"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Timothy 3:16"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "These are two Protestant theologians of a century and more ago, both defending what Baptists confess; they are not the only way to read the passages. Some scholars hold that Jesus accommodated himself to the views of his hearers. The reader can judge by reading the Gospels, which is what both writers ask.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "manly-inspiration",
+          "locator": "Part II, ch. III"
+        },
+        {
+          "kind": "source",
+          "source": "warfield-inspiration",
+          "locator": "ch. VI (1893)"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Acts 17:11"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "If Jesus is your Lord, does his view of the Scriptures settle yours?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "John 10:35"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Luke 24:27"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "John 10:34-36",
+        "note": "The Scripture cannot be broken"
+      },
+      {
+        "reference": "Matthew 5:17-18",
+        "note": "Not to abolish but to fulfil"
+      },
+      {
+        "reference": "Luke 24:44-46",
+        "note": "Everything written about Me must be fulfilled"
+      }
+    ],
+    "related": [
+      "scripture",
+      "inerrancy-defined",
+      "inerrancy-sbc-timeline",
+      "canon",
+      "jesus-claims",
+      "prophecy-fair"
+    ],
+    "keywords": [
+      "Jesus and Scripture",
+      "inspiration",
+      "Manly",
+      "Warfield",
+      "Scripture cannot be broken",
+      "It is written"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new reading written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "6dda2e6e4ca0178e55355407409b0e2c6f9b4484e6e2845669bdcd16d4bfdb3b",
+      "basisHash": "1addb530569c64f0a8a1fbc19f3c5bc7d68e5ad1d9a752a3a755200d97ca399f"
+    }
+  ]
+}

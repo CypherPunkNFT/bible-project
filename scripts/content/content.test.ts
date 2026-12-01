@@ -204,11 +204,13 @@ test("a published study of each format reaches the generated data and the Markdo
 test("the depth report counts each article against its target from part B of the plan", () => {
   const targets = loadTargets(PROJECT_ROOT), report = depthReport(documents, targets, "jesus");
   // Step 7 finished the field: the four articles that existed are declared short answers with 2 to 5 objection pairs,
-  // and all twenty are written, none below its target.
+  // and all twenty are written, none below its target. Step 9 adds a twenty-first row: gospels-reliable belongs to Bible &
+  // reliability and is listed here too (alsoIn ["jesus"], as the plan's job 9.3 says).
   const today = report.rows.filter((r) => targets[r.id]?.existing);
   assert.deepEqual(today.map((r) => r.id).sort(), ["cross", "jesus", "miracles", "resurrection"]);
   assert.ok(today.every((r) => r.format === "short-answer" && r.objections >= 2 && r.objections <= 5), depthTable(report));
-  assert.equal(report.rows.length, 20); assert.equal(report.planned.length, 0);
+  assert.equal(report.rows.length, 21); assert.equal(report.planned.length, 0);
+  assert.equal(report.rows.filter((r) => r.id !== "gospels-reliable").length, 20);
   assert.ok(report.rows.every((r) => r.status !== "below"), depthTable(report));
   assert.ok([...report.rows, ...report.planned].some((p) => p.id === "resurrection-case" && p.format === "essay"));
   // 21 articles today and 95 planned, every one in a field with a format and a word range.

@@ -1,0 +1,273 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "lost-gospels",
+  "order": 66,
+  "publication": "published",
+  "content": {
+    "title": "Thomas, Judas, Mary: the \"lost gospels\"",
+    "topic": "bible",
+    "summary": "What these books are, when they were written, and why the church received four Gospels and not them.",
+    "format": "faq",
+    "answer": {
+      "id": "answer",
+      "text": "The 'lost gospels' are writings about Jesus outside the New Testament: the Gospels of Thomas, Judas, Mary, Philip, Peter and others. Most are known from manuscripts found in Egypt, many at Nag Hammadi in 1945. Most were written in the second century or later, and most reflect forms of Gnostic teaching the early church rejected. They are worth knowing about; they were never hidden, and their story is not a conspiracy.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "irenaeus-against-heresies",
+          "locator": "I.31.1; III.11.8"
+        },
+        {
+          "kind": "source",
+          "source": "hill-who-chose",
+          "locator": "whole work"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Luke 1:1-4"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "what-are-they",
+        "question": "What are the 'lost gospels'?",
+        "text": "Writings from the second century onward that tell of Jesus, or put teaching in his mouth, outside the four Gospels. Some are collections of sayings, like Thomas; some are dialogues with disciples after the resurrection, like Mary; some retell the passion, like Peter. A large group, mostly in Coptic, was found buried near Nag Hammadi in Egypt in 1945. Calling them lost is only half true: early church writers knew and named several of them.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "irenaeus-against-heresies",
+            "locator": "I.20.1; I.31.1"
+          },
+          {
+            "kind": "source",
+            "source": "hill-who-chose",
+            "locator": "whole work"
+          }
+        ],
+        "study": "canon"
+      },
+      {
+        "id": "thomas",
+        "question": "Is the Gospel of Thomas older than the four Gospels?",
+        "text": "Thomas is a list of 114 sayings with no story of Jesus' birth, miracles, death or resurrection. A few scholars date parts of it to the first century; most date it to the second, and many of its sayings appear to depend on Matthew, Mark and Luke. Some sayings may preserve genuine words of Jesus also found in the Gospels; others teach that salvation comes through secret knowledge. The Jesus Seminar printed it as a fifth Gospel, a choice most scholars did not follow.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "funk-five-gospels",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "hill-who-chose",
+            "locator": "whole work"
+          }
+        ],
+        "study": "gospels-as-history"
+      },
+      {
+        "id": "judas",
+        "question": "What is the Gospel of Judas?",
+        "text": "A second-century text, known from a Coptic copy of the third or fourth century published in 2006, in which Judas alone understands Jesus' secret teaching and betrays him at his request. About 180 Irenaeus described a group who held Judas alone knew the truth and who produced a fictitious history they called the Gospel of Judas. So the text was known, and rejected, within a century of its writing. It tells us about that group, not about the historical Judas.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "irenaeus-against-heresies",
+            "locator": "I.31.1"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 26:14-16"
+          },
+          {
+            "kind": "source",
+            "source": "hill-who-chose",
+            "locator": "whole work"
+          }
+        ]
+      },
+      {
+        "id": "mary",
+        "question": "What does the Gospel of Mary say about Mary Magdalene?",
+        "text": "It survives in a fifth-century Coptic manuscript and two Greek fragments of the third century. After the resurrection Mary comforts the disciples and shares a vision of the soul's ascent; Peter and Andrew doubt her, and Levi defends her. It shows a second-century debate about authority and revelation. It does not say Mary was Jesus' wife. The four Gospels already honour her as the first witness of the risen Lord.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "John 20:11-18"
+          },
+          {
+            "kind": "source",
+            "source": "hill-who-chose",
+            "locator": "whole work"
+          }
+        ]
+      },
+      {
+        "id": "married",
+        "question": "Do these books say Jesus was married?",
+        "text": "No early text says so. The claim usually rests on a damaged line in the Gospel of Philip, a third-century work, which says Jesus loved Mary more than the other disciples and kissed her, with the place of the kiss missing from the manuscript. In that book's language a kiss stands for passing on spiritual teaching. A papyrus fragment announced in 2012 that mentioned Jesus' wife was later shown to be a modern forgery.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "hill-who-chose",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 5:25-27"
+          }
+        ]
+      },
+      {
+        "id": "nicaea",
+        "question": "Did the Council of Nicaea choose the Gospels?",
+        "text": "No. The council of 325 met over the Arian dispute about Christ's divinity and issued the Nicene Creed; its canons say nothing about which books belong in the Bible. Irenaeus was defending four Gospels, no more and no fewer, about 145 years earlier. The idea that Constantine chose four from eighty or so comes from popular fiction, especially Dan Brown's The Da Vinci Code (2003), not from any ancient source.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "nicene-creed-381",
+            "locator": "whole text"
+          },
+          {
+            "kind": "source",
+            "source": "irenaeus-against-heresies",
+            "locator": "III.11.8"
+          },
+          {
+            "kind": "source",
+            "source": "kruger-canon",
+            "locator": "whole page"
+          }
+        ],
+        "study": "nt-canon-timeline"
+      },
+      {
+        "id": "why-not",
+        "question": "Why did the church receive four Gospels and not these?",
+        "text": "Three questions guided the churches. Was the book connected with an apostle or his close companion? Was it read in public worship across the churches from early on? Did it agree with the faith the apostles taught? The four passed all three by the mid-second century. The others were later, local, or taught a different God and a different salvation, often that the creator was a lesser being and the body a prison.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "irenaeus-against-heresies",
+            "locator": "III.11.8"
+          },
+          {
+            "kind": "source",
+            "source": "eusebius-church-history",
+            "locator": "3.25"
+          },
+          {
+            "kind": "source",
+            "source": "hill-who-chose",
+            "locator": "whole work"
+          }
+        ],
+        "study": "canon"
+      },
+      {
+        "id": "gnostic",
+        "question": "What is Gnosticism?",
+        "text": "A family of second-century movements, not one church, that taught salvation through secret knowledge, gnosis, given to an elect few. Many held that the material world was made by a lesser or ignorant god and that the spirit must escape the body. Irenaeus described their systems at length in his Against Heresies. Their Jesus is a revealer of hidden wisdom more than a crucified and risen saviour, which is a key reason the churches did not receive their books.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "irenaeus-against-heresies",
+            "locator": "I, Preface; I.31.1"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 4:2-3"
+          }
+        ]
+      },
+      {
+        "id": "suppressed",
+        "question": "Were these books suppressed?",
+        "text": "Some were condemned by church leaders and stopped being copied, which is why many survive only in single copies buried in Egypt. But they were discussed openly: Irenaeus summarised them in order to answer them. The four Gospels won out by being read and copied in church after church, not by a decree. Nothing in the lost gospels was hidden from Christians who wanted to read them, and today anyone can.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "irenaeus-against-heresies",
+            "locator": "I.20.1"
+          },
+          {
+            "kind": "source",
+            "source": "hill-who-chose",
+            "locator": "whole work"
+          }
+        ]
+      },
+      {
+        "id": "should-read",
+        "question": "Should Christians read them?",
+        "text": "Yes, if they want to understand the early church's world. They show what the church was disagreeing with and why it held to the apostles' witness. Read them beside the four Gospels and notice the difference: the Gospels tell of a real man in a real place who died and rose; most of the others offer secret sayings floating free of history. Like the Bereans, test what you read.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:11"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 1:1-4"
+          }
+        ],
+        "study": "gospels-reliable"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Dates for these texts are scholarly estimates and some are disputed. This page summarises them; it is not a full introduction to each book.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "hill-who-chose",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Luke 1:1-4",
+        "note": "An orderly account from the eyewitnesses"
+      },
+      {
+        "reference": "1 John 1:1-3",
+        "note": "What we have seen and touched"
+      },
+      {
+        "reference": "Galatians 1:6-9",
+        "note": "A different gospel"
+      }
+    ],
+    "related": [
+      "canon",
+      "nt-canon-timeline",
+      "gospels-reliable",
+      "apocrypha",
+      "gospels-as-history",
+      "other-scriptures"
+    ],
+    "keywords": [
+      "lost gospels",
+      "Gospel of Thomas",
+      "Gospel of Judas",
+      "Gospel of Mary",
+      "Nag Hammadi",
+      "Gnosticism",
+      "Da Vinci Code"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new questions-answered article written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "fe7e6c1098be1de42a4731477892af1835d8a4184c9fd1391424daacdb357fa0",
+      "basisHash": "0e4f5aaec8d595166062affffe5575873a54b51d07fad492297a6c33e25df39b"
+    }
+  ]
+}

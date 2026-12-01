@@ -1,0 +1,358 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "luke-acts-record",
+  "order": 75,
+  "publication": "published",
+  "content": {
+    "title": "Luke and Acts against the record",
+    "topic": "bible",
+    "summary": "Officials' titles, rulers and events that Luke names, checked against inscriptions and ancient historians, with the two hardest cases left honestly open.",
+    "format": "case-study",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Luke wrote the longest part of the New Testament, a Gospel and its sequel, and he names more rulers, cities and officials than any other New Testament writer. That makes his work testable. Where outside evidence survives, it usually confirms him, often in small details a later writer would have got wrong. In two well-known places, the census under Quirinius and the rebel Theudas, the evidence is hard to reconcile, and this case says so.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "ramsay-st-paul",
+          "locator": "ch. I, §1"
+        },
+        {
+          "kind": "source",
+          "source": "hemer-acts",
+          "locator": "whole work"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Luke 1:1-4"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "setting",
+        "text": "Luke tells Theophilus that he has investigated everything carefully from the beginning and writes an orderly account. Acts follows the church from Jerusalem to Rome, much of it through places Luke seems to have seen, since parts of the story are told as 'we'. The Roman world of the first century had a patchwork of governments: provinces under the senate, ruled by proconsuls; provinces under the emperor; free Greek cities with their own magistrates; Roman colonies with Latin officers. The titles changed with time and place, and a writer working from hearsay decades later could easily confuse them.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Luke 1:3"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 16:10-12"
+          },
+          {
+            "kind": "source",
+            "source": "ramsay-st-paul",
+            "locator": "ch. I, §1"
+          },
+          {
+            "kind": "source",
+            "source": "hemer-acts",
+            "locator": "whole work"
+          }
+        ],
+        "title": "Setting"
+      },
+      {
+        "id": "claim",
+        "text": "In the nineteenth century many critics, following the Tübingen school, held that Acts was a second-century work, written to smooth over conflicts in the early church, with little historical value. William Ramsay, a classical scholar and archaeologist of Asia Minor, began by accepting that view. His travels and the inscriptions he studied changed his mind, and he came to rank Luke among historians of the first rank. The question is whether Luke's details bear that judgement out.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "ramsay-st-paul",
+            "locator": "ch. I, §1"
+          },
+          {
+            "kind": "source",
+            "source": "neill-wright-interpretation",
+            "locator": "whole work"
+          }
+        ],
+        "title": "The claim"
+      },
+      {
+        "id": "titles",
+        "text": "In Cyprus, Luke calls the governor Sergius Paulus a proconsul, the correct title for a senatorial province, and an inscription from Soloi, on the island's north coast, is dated in the proconsulship of Paulus, probably the same man. At Philippi, which he calls a Roman colony, the magistrates act with officers who carry out beatings, as the Latin magistrates of a colony did with their lictors. At Thessalonica the city officials, in Luke's Greek, are politarchs, a rare title that inscriptions show was used there. At Ephesus Paul has friends among the Asiarchs, as the Berean's footnote gives the word, high priests of the province's worship of the emperor, and the city clerk calms the riot. On Malta, the chief man is Publius, and the title 'first man of the island' is attested there in inscriptions.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 13:7"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 13:12"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 16:12"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 16:20-22"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 19:31"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 19:35"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 28:7"
+          },
+          {
+            "kind": "source",
+            "source": "ramsay-st-paul",
+            "locator": "ch. IV (Sergius Paulus); ch. X (Philippi and the politarchs); ch. XII (the Asiarchs); ch. XIV (Publius)"
+          },
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "Acts 19:31"
+          }
+        ],
+        "title": "The evidence: officials' titles"
+      },
+      {
+        "id": "rulers",
+        "text": "Luke dates John the Baptist's ministry by Tiberius's fifteenth year, Pontius Pilate, Herod the tetrarch and Philip. Pilate himself is named, with his title of prefect, on a stone found at Caesarea. Gallio was proconsul of Achaia, as Acts says, and an inscription of Claudius at Delphi places his year of office about 51 to 52. Acts says Aquila and Priscilla had left Rome because Claudius ordered all the Jews to leave; Suetonius records that Claudius banished the Jews from Rome for disturbances at the instigation of one Chrestus. Acts tells how Herod Agrippa I, hailed as a god in royal robes, was struck down; Josephus tells the same story, with a garment of silver shining in the sun and the flatterers' cry that he was a god, and his death days later.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Luke 3:1"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 18:2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 18:12"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 12:21-23"
+          },
+          {
+            "kind": "source",
+            "source": "suetonius-caesars",
+            "locator": "Claudius 25"
+          },
+          {
+            "kind": "source",
+            "source": "josephus-antiquities",
+            "locator": "19.8.2"
+          },
+          {
+            "kind": "source",
+            "source": "hemer-acts",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "site-museum-archaeology",
+            "locator": "Pilate Stone (Israel Museum, Caesarea; BA-028)"
+          }
+        ],
+        "title": "The evidence: rulers and events"
+      },
+      {
+        "id": "places",
+        "text": "Luke says that Paul and Barnabas fled from Iconium to the Lycaonian cities of Lystra and Derbe and the region around them. The phrase marks off one district from the rest of Lycaonia. Ramsay argued that it fits the Roman part of Lycaonia, as distinct from the part ruled by the client king Antiochus, and that the description was accurate only between about AD 37 and 72, the very years of Paul's journeys. A writer of the second century, describing the map of his own day, would not naturally have drawn that line.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 14:6-7"
+          },
+          {
+            "kind": "source",
+            "source": "ramsay-st-paul",
+            "locator": "ch. V, §6"
+          }
+        ],
+        "title": "The evidence: borders that moved"
+      },
+      {
+        "id": "voyage",
+        "text": "The account of the voyage and shipwreck reads like the work of someone on board. The ship works slowly west under the shelter of Crete and lies a long time at Fair Havens, near Lasea. James Smith, a Scottish yachtsman, identified Fair Havens with a small bay east of Cape Matala that still bears the name, and showed why a ship would wait there: west of the cape the coast turns north and gives no shelter from the north-west wind. Ramsay built on Smith's work, and both noted the precision of Luke's sailing terms. The miracles of the journey cannot be tested this way; the winds, harbours and coastline can.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 27:7-9"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 27:12"
+          },
+          {
+            "kind": "source",
+            "source": "ramsay-st-paul",
+            "locator": "ch. XIV (following James Smith, The Voyage and Shipwreck of St. Paul, 3rd ed., 1866)"
+          }
+        ],
+        "title": "The evidence: the voyage to Rome"
+      },
+      {
+        "id": "quirinius",
+        "text": "Luke says Jesus was born at the time of a census ordered by Augustus, the first while Quirinius was governor of Syria. Josephus describes a census of Judea by Quirinius after Archelaus was deposed, about AD 6, a decade after Herod the Great died, while Matthew and Luke both place Jesus' birth in Herod's reign. Proposed solutions include an earlier census or an earlier term of office for Quirinius, and a different reading of Luke's Greek, which the Berean gives in a footnote: this was the census before Quirinius was governor. None is proven. It remains a genuine difficulty.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Luke 2:1-2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 1:5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 2:1"
+          },
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "Luke 2:2"
+          },
+          {
+            "kind": "source",
+            "source": "josephus-antiquities",
+            "locator": "18.1.1"
+          },
+          {
+            "kind": "source",
+            "source": "brown-birth-messiah",
+            "locator": "whole work"
+          }
+        ],
+        "title": "A hard case: the census under Quirinius"
+      },
+      {
+        "id": "theudas",
+        "text": "In Acts, Gamaliel, speaking in the early 30s, mentions a rebel Theudas who was killed and his followers scattered, and then Judas the Galilean in the days of the census. Josephus tells of a Theudas who led followers to the Jordan under the procurator Fadus, about AD 44 to 46, after Gamaliel spoke. Either Luke has confused the order, or Gamaliel meant an earlier Theudas whom Josephus does not name. Josephus's translator William Whiston suggested the second in 1737, noting that Josephus speaks of thousands of disorders after Herod's death without naming every leader, and that Theudas was a common name. The answer is possible, not certain.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 5:36-37"
+          },
+          {
+            "kind": "source",
+            "source": "josephus-antiquities",
+            "locator": "20.5.1, with Whiston's note 9; 17.10.5, Whiston's note 16"
+          }
+        ],
+        "title": "A hard case: Theudas"
+      },
+      {
+        "id": "evidence-and-faith",
+        "text": "The Baptist confessions welcome evidence like this without resting faith on it. The Second London Confession of 1689 lists arguments by which Scripture shows itself to be the word of God, the agreement of all its parts among them, and then says that full persuasion of its truth comes from the inward work of the Holy Spirit, bearing witness by and with the word in the heart. The Baptist Faith and Message confesses that Scripture is wholly true, without any mixture of error. Testing Luke against the record serves that confession: it clears away stumbling blocks and shows that his history is not legend, but it does not by itself make anyone a believer.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "1.5"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 20:31"
+          }
+        ],
+        "title": "What evidence of this kind can do"
+      },
+      {
+        "id": "survives",
+        "text": "On the points that can be checked, Luke is careful. He uses the right titles in the right places at the right times, names rulers who can be dated, and tells events that other ancient writers also report. Two difficulties remain open, and honesty requires saying so; neither touches the substance of his account. A writer this exact in what can be tested has earned a hearing on what cannot, including the resurrection he reports.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "ramsay-st-paul",
+            "locator": "ch. I, §1"
+          },
+          {
+            "kind": "source",
+            "source": "hemer-acts",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 1:3"
+          }
+        ],
+        "title": "What survives"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Archaeology and ancient historians can confirm settings, titles and some events; they cannot confirm every detail or the miracles Luke reports. Many critical scholars still date Acts later and judge it more freely than this case does, and that disagreement is real.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "hemer-acts",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "site-discovery-to-history",
+          "locator": "whole study"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Luke 1:1-4",
+        "note": "An orderly account, carefully investigated"
+      },
+      {
+        "reference": "Acts 17:6",
+        "note": "The city officials of Thessalonica"
+      },
+      {
+        "reference": "Acts 28:7",
+        "note": "Publius, the chief official of the island"
+      }
+    ],
+    "related": [
+      "gospels-reliable",
+      "archaeology-limits",
+      "gospels-as-history",
+      "six-contradictions"
+    ],
+    "keywords": [
+      "Luke",
+      "Acts",
+      "Ramsay",
+      "Lycaonia",
+      "Fair Havens",
+      "politarchs",
+      "Gallio",
+      "Quirinius",
+      "Theudas",
+      "historical reliability"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new case study written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "77f4ad0efb1ed7b6a5f50fdefb0f9e29460be5e93c4c1b54a99dc16cc4d88cb6",
+      "basisHash": "464b655f5c160f07f9b3ba5d4da4c68d3772b2717eea40d92d85c29d9fc2ad57"
+    }
+  ]
+}

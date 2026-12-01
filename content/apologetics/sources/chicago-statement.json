@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "chicago-statement",
+  "order": 395,
+  "publication": "published",
+  "content": {
+    "title": "The Chicago Statement on Biblical Inerrancy (1978)",
+    "author": "International Council on Biblical Inerrancy · text hosted by the Evangelical Theological Society",
+    "kind": "Confession",
+    "url": "https://etsjets.org/wp-content/uploads/2026/01/Chicago_Statement.pdf",
+    "role": "Primary record · not a teaching authority",
+    "note": "The nineteen articles of affirmation and denial on inerrancy drawn up at an evangelical conference in Chicago in October 1978. Its licence is unclear, so it is cited, summarised in our own words and linked, never reproduced.",
+    "read": "Read online. 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): the Articles of Affirmation and Denial read in the ETS PDF; Articles VI, VIII, X–XIX summarised for inerrancy-defined, scripture and inerrancy-sbc-timeline. Not quoted.",
+    "checked": "edition"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new source record. Title, author, publisher and date checked against the held file or page where one was read, otherwise given as the read note states, which says plainly that the work is not held; role 'Primary record · not a teaching authority' and kind 'Confession' set under the Baptist Faith and Message footing; the read note says what was read and where, or that it was not held. Described in our own words and cited by chapter or whole work; never quoted.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "fc08b3856db8a904c835ec4b2071c3f16f6d3480c5e81ae999bfb2bc4ff67e87",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

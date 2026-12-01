@@ -2635,3 +2635,94 @@ job's notes, `paley-natural-theology-1802.txt`, was wrong about the edition and 
 | [darwin-origin](sources/gutenberg/darwin-origin-1859-1228.txt) | Charles Darwin, *On the Origin of Species* (1st edn, 1859), Project Gutenberg #1228 · the closing paragraph (`science-faith-history`, `paley-hume`) | Public domain (1859; Darwin d. 1882) | ff6f6f4d08831ae2 |
 | [darwin-life-letters](sources/gutenberg/darwin-life-letters-v1-2087.txt) | Francis Darwin, ed., *The Life and Letters of Charles Darwin*, vol. 1 (1887), Project Gutenberg #2087 · Darwin's letter to W. Graham, 3 July 1881, the "horrid doubt" (`argument-from-reason`) | Public domain (1887; F. Darwin d. 1925) | c795bf75dde25565 |
 | [paley-natural-theology](sources/archive-org/paley-natural-theology-ware-1879.txt) | William Paley, *Natural Theology* (1802), John Ware's New York edition (Sheldon, 1879), OCR text, item `naturaltheologyo00pale` · chapter I, the watch (`paley-hume`, `arguments-map`) | Public domain (Paley d. 1805, Ware d. 1864) | 6727abf39271ad5d |
+
+## Apologetics fields: Bible & reliability — registered 28 November 2026 (nothing released)
+
+Step 9 of [Plans/APOLOGETICS-FIELDS.md](../Plans/APOLOGETICS-FIELDS.md) (sequence 60, Fortress job eee73d5e) finished the
+Bible & reliability list: four articles deepened (`scripture`, `manuscripts`, `canon`, `contradictions`) and seventeen
+written (`ot-transmission`, `archaeology-limits`, `inerrancy-defined`, `apocrypha`, `gospels-reliable`,
+`manuscript-numbers`, `other-scriptures`, `lost-gospels`, `nt-canon-timeline`, `inerrancy-sbc-timeline`,
+`jesus-view-of-scripture`, `three-variants`, `six-contradictions`, `translations`, `prophecy-fair`, `bible-and-science`,
+`luke-acts-record`). They cite the 44 new source records below. Every existing source read for them now says in
+its `read` field what was read for step 9 (Manly, Warfield, Westcott and Hort, Irenaeus, Justin, Eusebius, Josephus,
+Suetonius, Ramsay, Pusey, the 1689 and Westminster confessions, the New Hampshire Confession, the Abstract of
+Principles and the Baptist Faith and Message).
+
+**Quotations.** Short quotations only, each from a held public-domain text or an official text: Manly (1888) and
+Warfield (1927 collection) in `jesus-view-of-scripture`, whose extracts name the edition their source's `publicDomain`
+record gives; the Translators to the Reader (1611); the Peace Committee report (1987, short phrases); and the Baptist
+Faith and Message 2000 from bfm.sbc.net (Article I's "truth, without any mixture of error, for its matter", checked
+in the comparison chart of the 1925, 1963 and 2000 texts). The Chicago Statement's licence is unclear, so it is
+summarised and linked, never reproduced. Every verse was read in the Berean Standard Bible and no verse's wording is
+stored whole; what the Berean's own footnotes say at a variant is told in our own words (`bsb-notes`). Josephus,
+Ramsay, Irenaeus, Eusebius and the other held texts are described in our own words. The age of the earth is left open
+in `bible-and-science`, and `translations` and `prophecy-fair` show the views without choosing.
+
+**In copyright, cite only, not held** (`checked: none`; described in our own words, never quoted, no page numbers
+invented; book addresses are library catalogue searches, not copies):
+
+| Record | Work | Role | Used by |
+|---|---|---|---|
+| `archer-difficulties` | Gleason L. Archer (Zondervan, 1982), *Encyclopedia of Bible Difficulties* | described, not quoted | `six-contradictions` |
+| `beckwith-ot-canon` | Roger T. Beckwith (SPCK / Eerdmans, 1985), *The Old Testament Canon of the New Testament Church* | described, not quoted | `apocrypha`, `ot-transmission` |
+| `blomberg-historical-reliability` | Craig L. Blomberg (IVP, 1987; 2nd edn 2007), *The Historical Reliability of the Gospels* | described, not quoted | `archaeology-limits`, `gospels-reliable`, `nt-canon-timeline` |
+| `carson-kjv-debate` | D. A. Carson (Grand Rapids: Baker, 1979), *The King James Version Debate: A Plea for Realism* | described, not quoted | `translations` |
+| `collins-daniel` | John J. Collins (Minneapolis: Fortress, 1993), *Daniel: A Commentary on the Book of Daniel (Hermeneia)* | described, not quoted | `prophecy-fair` |
+| `ehrman-misquoting` | Bart D. Ehrman (HarperSanFrancisco, 2005), *Misquoting Jesus: The Story Behind Who Changed the Bible and Why* | described, not quoted | `manuscript-numbers`, `manuscripts`, `three-variants` |
+| `gallagher-meade-canon` | Edmon L. Gallagher and John D. Meade (Oxford University Press, 2017), *The Biblical Canon Lists from Early Christianity: Texts and Analysis* | described, not quoted | `nt-canon-timeline` |
+| `gurry-hixson-myths` | Elijah Hixson and Peter J. Gurry, eds. (IVP Academic, 2019), *Myths and Mistakes in New Testament Textual Criticism* | described, not quoted | `manuscript-numbers`, `manuscripts`, `three-variants` |
+| `hemer-acts` | Colin J. Hemer, ed. Conrad H. Gempf (Mohr Siebeck, 1989; Eisenbrauns, 1990), *The Book of Acts in the Setting of Hellenistic History* | described, not quoted | `archaeology-limits`, `luke-acts-record` |
+| `hill-who-chose` | Charles E. Hill (Oxford University Press, 2010), *Who Chose the Gospels? Probing the Great Gospel Conspiracy* | described, not quoted | `canon`, `gospels-reliable`, `lost-gospels`, `nt-canon-timeline` |
+| `hills-kjv-defended` | Edward F. Hills (Des Moines: Christian Research Press, 1956), *The King James Version Defended* | described, not quoted | `translations` |
+| `kitchen-reliability-ot` | K. A. Kitchen (Eerdmans, 2003), *On the Reliability of the Old Testament* | described, not quoted | `archaeology-limits` |
+| `metzger-textual-commentary` | Bruce M. Metzger (United Bible Societies, 1971; 2nd edn 1994), *A Textual Commentary on the Greek New Testament* | described, not quoted | `manuscripts`, `three-variants`, `translations` |
+| `nida-taber-translation` | Eugene A. Nida and Charles R. Taber (Leiden: E. J. Brill for the United Bible Societies, 1969), *The Theory and Practice of Translation* | described, not quoted | `translations` |
+| `rogers-mckim` | Jack B. Rogers and Donald K. McKim (Harper & Row, 1979), *The Authority and Interpretation of the Bible: An Historical Approach* | described, not quoted | `inerrancy-sbc-timeline`, `scripture` |
+| `ryken-word-of-god-english` | Leland Ryken (Wheaton: Crossway, 2002), *The Word of God in English: Criteria for Excellence in Bible Translation* | described, not quoted | `translations` |
+| `sandeen-roots` | Ernest R. Sandeen (University of Chicago Press, 1970), *The Roots of Fundamentalism: British and American Millenarianism, 1800–1930* | described, not quoted | `inerrancy-sbc-timeline`, `scripture` |
+| `sbhla-elliott` | Southern Baptist Historical Library and Archives, Nashville, *Ralph Elliott Controversy Collection (AR 149)* | Primary record · not a teaching authority | `inerrancy-sbc-timeline` |
+| `tov-textual-criticism` | Emanuel Tov (Fortress Press, 1992; 3rd edn 2012), *Textual Criticism of the Hebrew Bible* | described, not quoted | `ot-transmission`, `prophecy-fair`, `six-contradictions`, `three-variants` |
+| `wenham-christ-bible` | John W. Wenham (Tyndale Press, 1972; 3rd edn 1994), *Christ and the Bible* | described, not quoted | `scripture` |
+
+**Read: held texts, official pages and the site's own studies** (the six site records point at the site's Academic
+studies so an article can send the reader to the fuller treatment; nothing in them is quoted as an outside authority):
+
+| Record | Work | Checked | Used by |
+|---|---|---|---|
+| `augustine-harmony` | Augustine of Hippo · Nicene and Post-Nicene Fathers, first series vol. 6 (1888), tr. S. D. F. Salmond, *The Harmony of the Gospels* | corpus | `contradictions`, `gospels-reliable`, `six-contradictions` |
+| `augustine-letters` | Augustine of Hippo · Nicene and Post-Nicene Fathers, first series vol. 1 (1886), tr. J. G. Cunningham, *Letters (Letter 82, to Jerome)* | corpus | `contradictions`, `inerrancy-defined`, `inerrancy-sbc-timeline`, `scripture`, `six-contradictions` |
+| `bp-rogers-2005` | Michael Foust — Baptist Press, the news service of the Southern Baptist Convention, *Adrian Rogers, longtime Bellevue pastor and leader in Conservative Resurgence, dies (Baptist Press, 15 November 2005)* | edition | `inerrancy-sbc-timeline` |
+| `bsb-about` | The Berean Bible Translation Committee — Bible Hub / Berean Bibles, *About the Berean Bible; Translation Process (bereanbibles.com)* | edition | `translations` |
+| `bsb-notes` | Berean Standard Bible (public domain since 2023) · eBible.org USFM text with notes, *Berean Standard Bible: the translators' footnotes* | corpus | `contradictions`, `inerrancy-defined`, `jesus-view-of-scripture`, `luke-acts-record`, `manuscripts`, `ot-transmission`, `other-scriptures`, `six-contradictions`, `three-variants`, `translations` |
+| `carthage-419` | African bishops · Nicene and Post-Nicene Fathers, second series vol. 14 (1900), New Advent edition, *Council of Carthage (419): the Code of Canons of the African Church* | edition | `apocrypha`, `canon`, `nt-canon-timeline` |
+| `chicago-statement` | International Council on Biblical Inerrancy · text hosted by the Evangelical Theological Society, *The Chicago Statement on Biblical Inerrancy (1978)* | edition | `archaeology-limits`, `bible-and-science`, `contradictions`, `inerrancy-defined`, `inerrancy-sbc-timeline`, `manuscript-numbers`, `manuscripts`, `ot-transmission`, `scripture`, `six-contradictions`, `three-variants` |
+| `jerome-prefaces` | Jerome · Nicene and Post-Nicene Fathers, second series vol. 6 (1892), tr. W. H. Fremantle, *Prefaces to the Vulgate: Samuel and Kings (the 'Helmeted Preface') and the Books of Solomon* | corpus | `apocrypha`, `canon`, `nt-canon-timeline`, `ot-transmission` |
+| `josephus-apion` | Flavius Josephus · translated by William Whiston (1737), *Against Apion* | corpus | `apocrypha`, `canon`, `ot-transmission` |
+| `kjv-translators-1611` | Miles Smith for the translators · Bible Researcher transcription of the Oxford 1833 exact reprint, *The Translators to the Reader (preface to the King James Version, 1611)* | edition | `three-variants`, `translations` |
+| `q54647` | Qur'an · Mustafa Khattab, The Clear Quran, *Qur'an 5:46–47* | edition | `other-scriptures` |
+| `sbc-peace-committee-1987` | SBC Peace Committee · PDF hosted by the Baptist Center for Theology and Ministry, New Orleans Baptist Theological Seminary, *Report of the Southern Baptist Convention Peace Committee (adopted St. Louis, 16 June 1987)* | edition | `bible-and-science`, `inerrancy-defined`, `inerrancy-sbc-timeline`, `scripture` |
+| `site-canon-took-shape` | Bible Guide · the site's own Academic studies, *How the canon took shape (Bible Guide Academic study)* | edition | `apocrypha`, `canon`, `nt-canon-timeline` |
+| `site-cities-layers` | Bible Guide · the site's own Academic studies, *Cities through their layers (Bible Guide Academic study)* | edition | `archaeology-limits` |
+| `site-dead-sea-scrolls` | Bible Guide · the site's own Academic studies, *The Dead Sea Scrolls (Bible Guide Academic study)* | edition | `manuscripts`, `ot-transmission`, `prophecy-fair` |
+| `site-discovery-to-history` | Bible Guide · the site's own Academic studies, *From discovery to history (Bible Guide Academic study)* | edition | `archaeology-limits`, `luke-acts-record` |
+| `site-exodus-to-solomon` | Bible Guide · the site's own Academic studies, *Israel from the exodus to Solomon (Bible Guide Academic study)* | edition | `archaeology-limits` |
+| `site-manuscript-to-print` | Bible Guide · the site's own Academic studies, *From manuscript to printed Bible (Bible Guide Academic study)* | edition | `manuscripts`, `ot-transmission`, `three-variants`, `translations` |
+| `site-museum-archaeology` | Bible Guide · the site's own Academic studies, *Museum-Grade Archaeology (Bible Guide Academic study)* | edition | `archaeology-limits`, `luke-acts-record` |
+| `site-passage-manuscripts` | Bible Guide · the site's own Academic studies, *A passage through the manuscripts (Bible Guide Academic study)* | edition | `manuscripts`, `ot-transmission`, `three-variants`, `translations` |
+| `site-surviving-witnesses` | Bible Guide · the site's own Academic studies, *The surviving witnesses (Bible Guide Academic study)* | edition | `manuscript-numbers`, `manuscripts`, `nt-canon-timeline`, `ot-transmission`, `other-scriptures`, `three-variants`, `translations` |
+| `site-versions` | Bible Guide · the site's own Academic studies, *Compare editions & choose a reading text (Bible Guide Academic study)* | edition | `translations` |
+| `thirty-nine-articles` | Church of England · English text of 1571 on the site's creeds page, *The Thirty-Nine Articles (1571)* | corpus | `apocrypha`, `canon`, `nt-canon-timeline`, `scripture` |
+| `trent-session-4` | Council of Trent · Schaff's translation on the site's creeds page, *Council of Trent, Fourth Session: Decree concerning the Canonical Scriptures (8 April 1546)* | corpus | `apocrypha`, `canon`, `nt-canon-timeline` |
+
+**No file was downloaded into `sources/` for step 9**, so [fetch-sources.py](scripts/fetch-sources.py) has nothing new
+to re-fetch: the held texts were already in the corpus (Nicene and Post-Nicene Fathers volumes, Whiston's Josephus,
+Ramsay, Westcott and Hort, Pusey, Manly, Warfield, the pinned 1689 text, the Berean's USFM with notes). The pages read
+online were saved only in the job's own workspace, as reading copies, with these checksums:
+
+| Page | Address | SHA-256 |
+|---|---|---|
+| Baptist Press obituary of Adrian Rogers, 15 November 2005 (`bp-rogers-2005`) | baptistpress.com | 7b2ae2252fc50317b0f84099ee2de19785a33d0a3cab1c51419cc626fd6f7eb3 |
+| About the Berean Bible (`bsb-about`) | bereanbibles.com/about-berean-study-bible/ | bc5cca14c31bc2b9984a2e1e40c98f24f0052d0bfbf1766dc84cc1bab8dc5f02 |
+| Berean Translation Process (`bsb-about`) | bereanbibles.com | 9723ae4427675ea4451fcc253a43c55f34bdb493536451980f000ffd60f3f919 |
+| The Chicago Statement on Biblical Inerrancy, ETS PDF (`chicago-statement`) | etsjets.org | 32cbc376cd769a26d108ae31678f975b863b7066e110c59d9a212c7281bd8c81 |
+| Report of the SBC Peace Committee, 1987, NOBTS PDF (`sbc-peace-committee-1987`) | nobts.edu | 34870d17a717fc26dc5e9dc573eade53c3a18777017ebab2d90ec3696569a76d |

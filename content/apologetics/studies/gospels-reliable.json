@@ -1,0 +1,338 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "gospels-reliable",
+  "order": 63,
+  "publication": "published",
+  "content": {
+    "title": "Are the Gospels reliable history?",
+    "topic": "bible",
+    "summary": "Who wrote them, when, from what memory, and in what genre: the strongest objections, each with its reply.",
+    "format": "objections",
+    "alsoIn": [
+      "jesus"
+    ],
+    "answer": {
+      "id": "answer",
+      "text": "The four Gospels are ancient biographies written within living memory of Jesus, two by followers of his and two by companions of apostles, according to the earliest testimony. They differ in detail as independent accounts do, and they report miracles, which some readers rule out in advance. Neither fact makes them unreliable. The case for their reliability is cumulative, and the objections against it are serious enough to answer one by one. The essay Can we trust the Gospels as history? gives the full positive case.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "eusebius-church-history",
+          "locator": "3.39.15–16"
+        },
+        {
+          "kind": "source",
+          "source": "irenaeus-against-heresies",
+          "locator": "III.1.1"
+        },
+        {
+          "kind": "source",
+          "source": "burridge-what-are-gospels",
+          "locator": "whole work"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Luke 1:1-4"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "anonymous",
+        "heldBy": [
+          "Bart D. Ehrman (Jesus Before the Gospels, 2016)",
+          "many critical scholars"
+        ],
+        "objection": "The Gospels are anonymous. None names its author in the text; the titles 'according to Matthew' and so on were added later, in the second century, to give the books authority.",
+        "reply": {
+          "id": "anonymous-reply",
+          "text": "The texts do not name their authors, as many ancient biographies did not. But the titles are uniform in every manuscript that preserves them, with no rival names, which is hard to explain if they were guesses made independently in different churches. Papias, writing early in the second century, reports what an elder told him about Mark recording Peter's preaching and about Matthew. Irenaeus, about 180, names all four. And the names chosen are odd if invented: Mark and Luke were not apostles, and Matthew was a tax collector.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "ehrman-jesus-before-gospels",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "eusebius-church-history",
+              "locator": "3.39.15–16"
+            },
+            {
+              "kind": "source",
+              "source": "irenaeus-against-heresies",
+              "locator": "III.1.1"
+            },
+            {
+              "kind": "source",
+              "source": "hill-who-chose",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "too-late",
+        "heldBy": [
+          "mainstream critical scholarship (Mark about 70; Matthew and Luke about 80–90; John about 90–100)"
+        ],
+        "objection": "Even on generous dating the Gospels were written forty to seventy years after Jesus died, by people who had not seen him. Legends grow in far less time.",
+        "reply": {
+          "id": "too-late-reply",
+          "text": "On those dates the Gospels were written while eyewitnesses were still living and could be asked; Paul says in the 50s that most of more than five hundred witnesses were still alive. The main biographies of Alexander the Great were written some four hundred years after his death and are still used by historians. Some scholars date the Gospels earlier, noting that Acts ends with Paul still awaiting trial about 62. Either way, the time is short by the standards of ancient history.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 15:6"
+            },
+            {
+              "kind": "source",
+              "source": "bauckham-eyewitnesses",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "blomberg-historical-reliability",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "memory",
+        "heldBy": [
+          "Bart D. Ehrman (Jesus Before the Gospels, 2016)"
+        ],
+        "objection": "Before they were written, the stories passed by word of mouth through many tellers, like a game of telephone. Memory studies show how freely people reshape what they remember. What reached the Gospel writers was distorted.",
+        "reply": {
+          "id": "memory-reply",
+          "text": "The telephone game is a poor model: it passes a message once, privately, down a line of strangers trying to garble it. Early Christian tradition was taught publicly, repeated in communities that included people who had been there, and guarded by leaders such as Peter, James and John. Paul uses the technical language of receiving and handing on tradition, and he checked his gospel with the Jerusalem apostles. Richard Bauckham argues that the Gospels preserve the testimony of named eyewitnesses. Memory reshapes details; it does not create a public figure's whole career.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 15:3-8"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Galatians 1:18-19"
+            },
+            {
+              "kind": "source",
+              "source": "bauckham-eyewitnesses",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "ehrman-jesus-before-gospels",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "theology-not-history",
+        "heldBy": [
+          "Rudolf Bultmann (Jesus and the Word, 1926)",
+          "form critics after him"
+        ],
+        "objection": "The Gospels are proclamation, not biography. They were shaped by the needs of early churches, which invented or reworked sayings to answer their own questions. We can know very little about the Jesus behind them.",
+        "reply": {
+          "id": "theology-not-history-reply",
+          "text": "Richard Burridge's study of Greco-Roman biography showed that the Gospels share the form of ancient lives: a focus on one person, with his words and deeds and a long account of his death. Ancient biography was meant to be about a real person. That the writers believed what they wrote and wanted readers to believe it does not make them unreliable, any more than a historian's convictions disqualify him. Luke tells us he investigated carefully from the beginning, using eyewitness sources, so that his reader might know the certainty of what he had been taught.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "bultmann-jesus-word",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "burridge-what-are-gospels",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 1:1-4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "copying",
+        "heldBy": [
+          "most critical scholars (the two-source theory)",
+          "Bart D. Ehrman"
+        ],
+        "objection": "Matthew and Luke copied much of Mark word for word. So the first three Gospels are not three witnesses but one witness repeated, and the evidence for Jesus is thinner than it looks.",
+        "reply": {
+          "id": "copying-reply",
+          "text": "Most scholars do think Matthew and Luke used Mark, and many think they shared a second source of sayings as well. But using a written source is what careful ancient historians did, and Luke says openly that he drew on earlier accounts. Each writer also has material of his own, and John is largely independent of the other three. Several sources, some written within a few decades, together with Paul's letters from the 50s, are a strong base by the standards of ancient history, not a thin one.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Luke 1:1-4"
+            },
+            {
+              "kind": "source",
+              "source": "blomberg-historical-reliability",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "bauckham-eyewitnesses",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 15:3-8"
+            }
+          ]
+        }
+      },
+      {
+        "id": "disagreements",
+        "heldBy": [
+          "Bart D. Ehrman (debate with William Lane Craig, 2006)"
+        ],
+        "objection": "The Gospels contradict one another in many details, about the resurrection morning, the order of events, and what Jesus said. Reliable witnesses would not disagree so much.",
+        "reply": {
+          "id": "disagreements-reply",
+          "text": "Independent witnesses always differ in detail, and identical accounts would suggest collusion. A historian expects the core to agree and the details to vary, which is what we find: the same Jesus, the same teaching, the same death under Pilate, the same empty tomb. The differences are worth studying, and most have reasonable explanations; the article on apparent contradictions and its six worked cases take them up honestly, including where an answer is only possible.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "craig-ehrman",
+              "locator": "whole transcript"
+            },
+            {
+              "kind": "source",
+              "source": "augustine-harmony",
+              "locator": "II.20 (§49)"
+            },
+            {
+              "kind": "source",
+              "source": "greenleaf-testimony",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "miracles",
+        "heldBy": [
+          "David Friedrich Strauss (The Life of Jesus, 1835; tr. George Eliot, 1846)",
+          "David Hume (Enquiry, 1748, section X)"
+        ],
+        "objection": "The Gospels are full of miracles. Since miracles do not happen, the stories containing them must be myth or legend, and books built on such stories cannot be reliable history.",
+        "reply": {
+          "id": "miracles-reply",
+          "text": "This objection decides the question before looking at the evidence. Whether miracles can happen is a question about God, not about the Gospels' dates or authors; if God exists, he can act. Strauss's mythical theory needed a long time for myths to form, and the time available is short. The article on Hume and miracles weighs the philosophical argument; here it is enough to say that a historian cannot rule out what the sources report merely because it is unusual.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "strauss-life-of-jesus",
+              "locator": "vol. I, Introduction"
+            },
+            {
+              "kind": "source",
+              "source": "hume-enquiry",
+              "locator": "Section X"
+            },
+            {
+              "kind": "source",
+              "source": "keener-miracles",
+              "locator": "whole work"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Historical argument can show that the Gospels are early, rooted in eyewitness testimony and careful by ancient standards. It cannot by itself establish every detail, or compel faith in the Jesus they describe. Christians receive them as Scripture on the testimony of the Spirit as well as the evidence.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "calvin-scripture",
+          "locator": "I.7.4–5"
+        },
+        {
+          "kind": "source",
+          "source": "mullins-why-true",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Which would change your mind more: evidence about when the Gospels were written, or about who stands behind them?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Luke 1:1-4"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Luke 1:1-4",
+        "note": "An orderly account from eyewitnesses"
+      },
+      {
+        "reference": "John 21:24",
+        "note": "This is the disciple who testifies"
+      },
+      {
+        "reference": "1 Corinthians 15:3-8",
+        "note": "What I received I passed on"
+      }
+    ],
+    "related": [
+      "gospels-as-history",
+      "contradictions",
+      "six-contradictions",
+      "luke-acts-record",
+      "jesus-outside-nt",
+      "hume-miracles",
+      "archaeology-limits",
+      "canon",
+      "lost-gospels",
+      "manuscript-numbers"
+    ],
+    "keywords": [
+      "Gospels",
+      "reliability",
+      "authorship",
+      "dating",
+      "eyewitnesses",
+      "oral tradition",
+      "Papias"
+    ],
+    "debates": [
+      "craig-ehrman"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new objections written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "92813eac34402c0b2049c6d09fdc404d2342581bd968d558bc206a136cd8e777",
+      "basisHash": "571b3465822d131a0e8eeb00218675ff6f6c3434ac41809a8556389d4bcb3c1c"
+    }
+  ]
+}

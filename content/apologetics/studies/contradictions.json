@@ -9,6 +9,7 @@
     "title": "What should we do with apparent Bible contradictions?",
     "topic": "bible",
     "summary": "Trust the truthful God and read his Word carefully.",
+    "format": "short-answer",
     "answer": {
       "id": "answer",
       "text": "Because God is truthful, we receive Scripture as truthful in what it affirms; Southern Baptists confess that it has “truth, without any mixture of error, for its matter” (Baptist Faith and Message 2000, article I). Apparent conflicts call for careful reading of wording, context and genre. Different details are not necessarily incompatible claims, and a suggested reconciliation must not be dressed up as a demonstrated fact.",
@@ -121,6 +122,72 @@
           }
         ],
         "title": "Be honest about what you can establish"
+      },
+      {
+        "id": "section-3",
+        "text": "Ancient writers had conventions we must read them by. They round numbers. They report the sense of a speech rather than every word, and New Testament writers often quote the Old Testament from its Greek translation. They arrange material by topic as well as by time: Matthew gathers Jesus' teaching into blocks. They describe the world as it appears, as we still say the sun rises. The Chicago Statement lists these features and says none of them is an error, because Scripture must be judged by the standards of truth its own writers used, not standards alien to them.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "chicago-statement",
+            "locator": "Article XIII"
+          },
+          {
+            "kind": "source",
+            "source": "manly-inspiration",
+            "locator": "'Objections from Alleged Discrepancies or Mistakes', pp. 195–200"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 7:28-29"
+          }
+        ],
+        "title": "How the Bible quotes and counts"
+      },
+      {
+        "id": "section-4",
+        "text": "Augustine wrote to Jerome about the year 405 that he believed only the canonical writers wholly free from error. When something in them seemed contrary to truth, he did not hesitate to suppose that either the manuscript is faulty, or the translator has not caught the meaning, or he himself had failed to understand it. Each of those three is a real possibility to be tested, not a way out. At 2 Chronicles 22:2, for example, the Hebrew gives King Ahaziah's age as forty-two, against twenty-two in 2 Kings 8:26; the Berean follows some Greek manuscripts and the Syriac in reading twenty-two, and says so in its note.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "augustine-letters",
+            "locator": "Letter 82, §3"
+          },
+          {
+            "kind": "source",
+            "source": "bsb-notes",
+            "locator": "2 Chronicles 22:2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Chronicles 22:2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Kings 8:26"
+          }
+        ],
+        "title": "An old rule for hard places"
+      },
+      {
+        "id": "section-5",
+        "text": "Principles are easier to trust when you see them work. Augustine noticed that Matthew has the centurion come to Jesus himself, while Luke says he sent elders; he explained that we speak of a man doing what he does through others. The case study Six contradictions worked through takes that and five other famous cases, from Judas's death to the women at the tomb, and is plain about where a proposed answer is only possible rather than proven. Some cases are easy, some take work, and one or two are still argued over by careful scholars who share this confidence in Scripture; saying so is part of reading honestly.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "augustine-harmony",
+            "locator": "II.20 (§49)"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 8:5-6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 7:3"
+          }
+        ],
+        "title": "Worked cases"
       }
     ],
     "objection": "Is harmonisation just making excuses?",
@@ -135,6 +202,80 @@
         }
       ]
     },
+    "objections": [
+      {
+        "id": "gospels-disagree",
+        "heldBy": [
+          "Bart D. Ehrman (debate with William Lane Craig, 2006)"
+        ],
+        "objection": "The Gospels disagree about who went to the tomb, what they saw and whom they told. Mark has the women say nothing; Matthew has them run to tell the disciples. Documents that cannot agree on the basic facts are not reliable history, still less the inspired word of God.",
+        "reply": {
+          "id": "gospels-disagree-reply",
+          "text": "Differences of detail are what independent testimony usually looks like; identical accounts would suggest copying. Mark names three women, Luke more, John focuses on Mary Magdalene: naming one does not deny the others. The core every account shares is the empty tomb found early on the first day by women, then appearances. Some details remain hard, and an honest harmony says which proposals are only possible. But difference is not contradiction: a contradiction affirms and denies the same thing in the same respect.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "craig-ehrman",
+              "locator": "whole transcript"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 28:1"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Mark 16:1-2"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 24:10"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 20:1-2"
+            },
+            {
+              "kind": "source",
+              "source": "greenleaf-testimony",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "sproul-differences",
+              "locator": "whole page"
+            }
+          ]
+        }
+      },
+      {
+        "id": "escape-hatch",
+        "heldBy": [
+          "critics of inerrancy, who call appeals to copyist error unfalsifiable"
+        ],
+        "objection": "Whenever a contradiction is found, inerrantists say a copyist made a mistake or the original said something else. That makes the doctrine impossible to test: no evidence could ever count against it.",
+        "reply": {
+          "id": "escape-hatch-reply",
+          "text": "A claim of copyist error is only honest when there is evidence for it. Sometimes there is: the Hebrew and Greek manuscripts actually differ on Ahaziah's age, and the Berean says so. Where no manuscript differs, the right answer is to study the passage, or to admit a difficulty is unresolved, not to invent a lost reading. Inerrancy is then tested the way any claim about a text is tested, case by case; the confessions add that our failure to solve a case does not overturn Scripture.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "bsb-notes",
+              "locator": "2 Chronicles 22:2"
+            },
+            {
+              "kind": "source",
+              "source": "chicago-statement",
+              "locator": "Article XIV"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article I"
+            }
+          ]
+        }
+      }
+    ],
     "limit": {
       "id": "limit",
       "text": "Our inability to answer a particular challenge is not itself proof of an error in Scripture. Nor is our confidence permission to call an unsupported reconstruction certain.",
@@ -168,19 +309,36 @@
       {
         "reference": "John 17:17",
         "note": "God's Word is truth"
+      },
+      {
+        "reference": "2 Chronicles 22:2",
+        "note": "Ahaziah's age in the Hebrew and the Greek"
       }
     ],
     "related": [
       "scripture",
       "resurrection",
       "manuscripts",
-      "gospels-as-history"
+      "gospels-as-history",
+      "six-contradictions",
+      "gospels-reliable",
+      "inerrancy-defined",
+      "archaeology-limits",
+      "three-variants"
     ],
     "keywords": [
       "errors",
       "inerrancy",
       "Gospel harmony",
-      "discrepancies"
+      "discrepancies",
+      "Augustine",
+      "round numbers",
+      "paraphrase",
+      "Ahaziah",
+      "centurion"
+    ],
+    "debates": [
+      "craig-ehrman"
     ]
   },
   "reviews": [
@@ -219,6 +377,15 @@
       "date": "2026-11-28",
       "contentHash": "8c3f3bfad16f99d2a45a17397ccc6e987765955e688041f91dc0e85ecf60baf2",
       "basisHash": "51492d10d9214c9656ace526146aeff0b32428cca0f1e9f7797cf7fe99ee48a5"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): existing article deepened as a declared short answer (job 9.1), every earlier block kept, then linked both ways with the field's new articles. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "a90e5c2e25a1503e8e5323063bf04a6f40dcb91454d397a54220520262331235",
+      "basisHash": "19a854ac3327a073deb5b0baabfb5f38ff5446c25b5b254656021d9eb9df9349"
     }
   ]
 }

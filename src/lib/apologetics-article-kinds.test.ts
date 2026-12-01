@@ -15,7 +15,8 @@ describe("field page article kinds (plan APOLOGETICS-FIELDS step 5)", () => {
     // The hub card and the field cards count with inField: a shared article is counted in both fields.
     const studies = [...STUDIES.filter((study) => study.id !== base.id), shared];
     expect(studies.filter((study) => inField(study, "doubt")).length).toBe(STUDIES.filter((study) => study.topic === "doubt").length + 1);
-    expect(studies.filter((study) => inField(study, "jesus")).length).toBe(STUDIES.filter((study) => study.topic === "jesus").length);
+    // Step 9: gospels-reliable belongs to Bible & reliability and names jesus in alsoIn, so it counts here too.
+    expect(studies.filter((study) => inField(study, "jesus")).length).toBe(STUDIES.filter((study) => study.topic === "jesus" || study.alsoIn?.includes("jesus")).length);
   });
 
   it("shows today's articles as short answers and an unknown format as an article", () => {

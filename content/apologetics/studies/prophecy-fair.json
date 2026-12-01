@@ -1,0 +1,448 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "prophecy-fair",
+  "order": 73,
+  "publication": "published",
+  "content": {
+    "title": "Fulfilled prophecy: the fair version",
+    "topic": "bible",
+    "summary": "How the argument from prophecy is made honestly: what prediction claims, the dispute over Daniel's date, fulfilment as pattern, and the Jewish reading.",
+    "format": "debate-guide",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Christians have long argued that the Old Testament foretold Christ, and Jesus himself taught from Moses and the Prophets what had to happen to him. The argument is strong when it is made fairly and weak when it is overstated. Fairness means showing the dates of the prophecies as the reconstructions they are, admitting that some fulfilments are patterns rather than predictions, and hearing the Jewish reading in its own terms. The views below disagree on these points. Particular prophecies, Isaiah 53, Psalm 22, Daniel 9 and Micah 5:2, are taken one by one in the article on messianic prophecy.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Luke 24:27"
+        },
+        {
+          "kind": "source",
+          "source": "pusey-daniel",
+          "locator": "Preface, p. xiv"
+        },
+        {
+          "kind": "source",
+          "source": "collins-daniel",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "driver-neubauer-isaiah-53",
+          "locator": "Preface"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "What all sides can agree on. Whatever date one gives the book of Isaiah, its text was copied before Jesus was born: the Great Isaiah Scroll from Qumran, one of the Dead Sea Scrolls, contains all sixty-six chapters, and the Qumran manuscripts are dated between the third century BC and the first century AD. So Isaiah 53 was not written after the crucifixion. Scripture itself gives a test for prophecy: a word that does not come to pass is not from the Lord. And the prophets' first purpose was to call God's people to faithfulness, not to supply a puzzle.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "site-dead-sea-scrolls",
+          "locator": "the study's orientation panel and the Great Isaiah Scroll"
+        },
+        {
+          "kind": "source",
+          "source": "tov-textual-criticism",
+          "locator": "whole work"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Deuteronomy 18:22"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Isaiah 53:5"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "prediction",
+        "label": "Prediction, at the traditional dates",
+        "heldBy": [
+          "E. B. Pusey (Daniel the Prophet, 1864)",
+          "conservative Baptist and Reformed scholars"
+        ],
+        "texts": [
+          {
+            "reference": "Isaiah 46:9-10",
+            "note": "I declare the end from the beginning"
+          },
+          {
+            "reference": "Daniel 9:25-26",
+            "note": "From the decree to the Messiah"
+          },
+          {
+            "reference": "Matthew 24:15",
+            "note": "Described by the prophet Daniel"
+          }
+        ],
+        "case": {
+          "id": "prediction-case",
+          "text": "God declares the end from the beginning, and he gave his prophets real knowledge of the future. Daniel was written by the prophet in the sixth century BC, as the book says, and its visions of the kingdoms to come and its seventy weeks reach to the Messiah and the destruction of the city. E. B. Pusey of Oxford answered the critics' arguments one by one in 1864 and concluded that the real objection was not linguistic but that God should reveal himself to man beyond the reach of natural reason. Jesus spoke of Daniel as a prophet.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "pusey-daniel",
+              "locator": "Preface, p. xiv; Lecture IV"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 24:15"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Isaiah 46:9-10"
+            }
+          ]
+        },
+        "reply": {
+          "id": "prediction-reply",
+          "text": "Critical scholars answer that the detail of Daniel 11 matches the wars of the Seleucid and Ptolemaic kings closely up to about 167 BC, and then does not fit the end of Antiochus IV in the way the vision describes, which suggests the vision was written just before that end. Calculations of the seventy weeks also vary with the starting date, so they cannot carry a precise proof.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "collins-daniel",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Daniel 11:40"
+            },
+            {
+              "kind": "source",
+              "source": "pusey-daniel",
+              "locator": "Lecture IV contents"
+            }
+          ]
+        }
+      },
+      {
+        "id": "after-the-event",
+        "label": "Written after the events",
+        "heldBy": [
+          "Porphyry, the third-century critic of Christianity",
+          "most critical scholars today, e.g. John J. Collins (Daniel, 1993)"
+        ],
+        "texts": [
+          {
+            "reference": "Daniel 11:40",
+            "note": "At the time of the end"
+          },
+          {
+            "reference": "Daniel 9:25-26",
+            "note": "The seventy weeks"
+          }
+        ],
+        "case": {
+          "id": "after-the-event-case",
+          "text": "Prophecy that is accurate in detail up to a point and then goes astray was most likely written at that point. John Collins and most critical scholars date Daniel's visions to the persecution under Antiochus IV, about 167–164 BC, when they were written to encourage faithful Jews; the stories of chapters 1–6 may be older. On this view the book's form, predictions given to a figure of the past, belongs to a known kind of Jewish writing, and was not meant to deceive.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "collins-daniel",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "pusey-daniel",
+              "locator": "Preface, p. xiv (on Porphyry)"
+            }
+          ]
+        },
+        "reply": {
+          "id": "after-the-event-reply",
+          "text": "Defenders of the traditional date reply that this view begins by assuming prediction is impossible, which is the question in dispute, as Pusey argued. Even on the late date, Christians note, the seventy weeks were read as pointing to the Messiah and the fall of the temple, events after 164 BC; and Jesus received the book as prophecy.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "pusey-daniel",
+              "locator": "Preface, p. xiv"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 24:15"
+            }
+          ]
+        }
+      },
+      {
+        "id": "pattern",
+        "label": "Fulfilment as a pattern",
+        "heldBy": [
+          "many evangelical and Messianic Jewish scholars, e.g. Michael L. Brown",
+          "readers across the traditions"
+        ],
+        "texts": [
+          {
+            "reference": "Hosea 11:1",
+            "note": "Out of Egypt I called My son"
+          },
+          {
+            "reference": "Matthew 2:15",
+            "note": "This fulfilled what the Lord had spoken"
+          }
+        ],
+        "case": {
+          "id": "pattern-case",
+          "text": "In the New Testament, to fulfil often means to fill out a pattern, not only to come true. Hosea speaks of Israel coming out of Egypt; Matthew sees Jesus, Israel's Messiah, retracing Israel's story. Michael Brown argues that the case for Jesus is strongest when it reads the Hebrew Bible as a whole, its priesthood, its suffering righteous ones and its promised king, rather than a list of proof texts. Most Christians who hold to prediction also accept that many fulfilments are of this kind.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "brown-jewish-objections",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 2:15"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hosea 11:1"
+            }
+          ]
+        },
+        "reply": {
+          "id": "pattern-reply",
+          "text": "Some Christians worry that this concedes too much, since some texts are read as direct predictions in the New Testament itself: the chief priests named Bethlehem from Micah. Sceptics reply from the other side that a pattern can be seen only in hindsight, and so proves nothing to one who does not already believe.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 2:4-6"
+            },
+            {
+              "kind": "source",
+              "source": "troki-faith-strengthened",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "jewish-reading",
+        "label": "The Messiah has not yet come",
+        "heldBy": [
+          "Rashi and other medieval Jewish commentators, collected by Driver and Neubauer (1877)",
+          "Isaac of Troki (Faith Strengthened, 1590s)"
+        ],
+        "texts": [
+          {
+            "reference": "Isaiah 49:3",
+            "note": "You are My Servant, Israel"
+          },
+          {
+            "reference": "Isaiah 2:4",
+            "note": "Nation will no longer take up the sword against nation"
+          }
+        ],
+        "case": {
+          "id": "jewish-reading-case",
+          "text": "Jewish interpreters since the Middle Ages have mostly read the servant of Isaiah 53 as the people of Israel, suffering among the nations, as Isaiah elsewhere names the servant Israel. Isaac of Troki argued that the messianic age the prophets describe, of universal peace and the return of the exiles, has not come, so the Messiah has not come. The Jewish readings are gathered in their own words in the collection translated by Driver and Neubauer.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "driver-neubauer-isaiah-53",
+              "locator": "Preface"
+            },
+            {
+              "kind": "source",
+              "source": "troki-faith-strengthened",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Isaiah 49:3"
+            }
+          ]
+        },
+        "reply": {
+          "id": "jewish-reading-reply",
+          "text": "Christians answer that in Isaiah 53 the servant suffers for the transgression of the prophet's own people and is distinguished from them, and that Jesus is the true Israel who does what Israel could not. The prophets' age of peace, they say, is promised at his return. The article on messianic prophecy takes these replies further.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Isaiah 53:8"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 3:20-21"
+            },
+            {
+              "kind": "source",
+              "source": "brown-jewish-objections",
+              "locator": "whole work"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Prophecy can confirm faith and raise good questions; it is not a proof that compels assent, and Christians should not claim more for a passage than it bears. Dates given here for Daniel and Isaiah are scholarly reconstructions, and specialists differ.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "collins-daniel",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "pusey-daniel",
+          "locator": "Preface"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Luke 24:25-27"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Have you read Isaiah 53 right through, before reading anyone's argument about it?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Isaiah 53:5"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Luke 24:25-27",
+        "note": "Beginning with Moses and all the Prophets"
+      },
+      {
+        "reference": "Deuteronomy 18:22",
+        "note": "The test of a prophet"
+      },
+      {
+        "reference": "Isaiah 53:5",
+        "note": "He was pierced for our transgressions"
+      }
+    ],
+    "related": [
+      "messianic-prophecy",
+      "ot-transmission",
+      "archaeology-limits",
+      "jesus-view-of-scripture"
+    ],
+    "keywords": [
+      "prophecy",
+      "Daniel",
+      "Isaiah 53",
+      "Porphyry",
+      "Pusey",
+      "typology",
+      "messianic prophecy"
+    ],
+    "sections": [
+      {
+        "id": "section-1",
+        "text": "Four questions sort strong claims from weak ones. When was the text written, and is that date secure or reconstructed? Does the prophecy in its own setting point beyond its own time, or is it fulfilled in a pattern? Could the fulfilment have been arranged by people who knew the prophecy, as a would-be messiah might ride into Jerusalem on a donkey? And does the New Testament itself treat the passage as prediction or as pattern? A claim that survives all four, such as the suffering and vindication of the servant in Isaiah 52 and 53, carries real weight.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Zechariah 9:9"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 53:5"
+          },
+          {
+            "kind": "source",
+            "source": "brown-jewish-objections",
+            "locator": "whole work"
+          }
+        ],
+        "title": "How to weigh a prophecy claim"
+      },
+      {
+        "id": "section-2",
+        "text": "Almost every date for an Old Testament prophecy is an argument, not a fact recorded on the page. Conservative scholars date Isaiah to the eighth century BC and Daniel to the sixth; many critical scholars divide Isaiah among several authors across two centuries and date Daniel to the second century BC. The fair course is to state which date an argument assumes and to show what survives on the other date. For Isaiah 53 the answer is clear: on any date, it was written and copied before Jesus. For the seventy weeks of Daniel 9, the argument depends more heavily on the date and on where the count starts.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "pusey-daniel",
+            "locator": "Lecture IV contents"
+          },
+          {
+            "kind": "source",
+            "source": "collins-daniel",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "site-dead-sea-scrolls",
+            "locator": "whole study"
+          }
+        ],
+        "title": "Dates as reconstructions"
+      },
+      {
+        "id": "section-3",
+        "text": "Jesus did not use prophecy as a debating point to win strangers. He used it to explain to his own disciples, after the resurrection, why the Messiah had to suffer and then enter his glory, and he began with Moses and all the Prophets, not with a handful of verses. The argument from prophecy is at its strongest in that form: a whole story of promise, suffering and vindication that reaches its fulfilment in him, confirmed by the resurrection. The Baptist Faith and Message confesses the same thing: all Scripture is a testimony to Christ, the focus of God's revelation. The Baptist confessions count the agreement of all Scripture's parts among the arguments by which it shows itself to be God's word, while holding that full assurance of its truth is the Holy Spirit's work in the heart.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Luke 24:25-27"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 24:44-46"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 15:3-4"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "1.5"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          }
+        ],
+        "title": "What Jesus did with prophecy"
+      },
+      {
+        "id": "section-4",
+        "text": "Some popular presentations multiply odds, claiming that one man fulfilling a list of prophecies is as unlikely as finding one marked coin in a field covered with them. Such calculations treat patterns as predictions, count events the Gospel writers could have known and recorded, and assign numbers no one can check. They persuade believers more than enquirers. A fairer case presents a few passages carefully, with their dates and the Jewish reading, and lets them speak for themselves to a reader willing to weigh them.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "brown-jewish-objections",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Proverbs 18:17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Peter 3:15"
+          }
+        ],
+        "title": "Overstatements to avoid"
+      }
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 9 (Bible & reliability): new views-compared article written by this job. Checked: every Scripture reference resolves and every verse alluded to was read in the Berean Standard Bible, with no verse's wording stored whole (a script compared every block with the Berean text); every quotation of a public-domain work was compared with the held text its source record names; in-copyright works are described in our own words and never quoted; the doctrine agrees with the Baptist Faith and Message 2000, and where Baptists differ the views are shown and not chosen; every block is cited; format rules and the depth target are met; related links run both ways.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
+      "date": "2026-11-28",
+      "contentHash": "1c42f8e8d9e86926e28b5bce4738e59ae82fee29b0c507de1985435770a48295",
+      "basisHash": "0ab8064cecf8f2fc5740914b32e1910997f665095d95e644d08d47f8e8d2f455"
+    }
+  ]
+}
