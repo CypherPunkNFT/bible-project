@@ -2528,13 +2528,13 @@
   "check": "files",
   "item": "public/content/teacher-library/pages/",
   "why": "the text of the held works themselves (old English, Greek and Latin books, page by page), shown as published; translating the books is not the site's translation",
-  "files": 1626
+  "files": 1627
  },
  {
   "check": "files",
   "item": "public/content/teacher-profiles/",
   "why": "titles of published works (books, hymnals, question collections, Bible editions), kept as published like all catalogue metadata (each teacher's list of works; the genre words are collected from them by page_data_specs.teacher_genres)",
-  "files": 52
+  "files": 69
  },
  {
   "check": "files",
@@ -24985,5 +24985,25 @@
    "id"
   ],
   "why": "211 of the chunk's 219 strings are the home page drawing mock-ups' text (src/components/home/mockups/ and the owner-only /mockups gallery, HomeMockupsPage.tsx), ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980): each language's file keeps them in English on purpose. The chunk's other 8 strings, the home page's study-card lines (src/components/home/collection-data.ts), are translated"
+ },
+ {
+  "check": "fields",
+  "item": "data/questions/bank.json .collections[].notice",
+  "why": "a licence or rights statement, kept in English as the rightsholder wrote it (the brief: credits and licences may stay English): a question collection's licence notice, such as its MIT License text"
+ },
+ {
+  "check": "fields",
+  "item": "public/content/sources/directory.json .entries[].links[].format",
+  "why": "catalogue metadata (accession numbers, edition labels, file formats, provenance, acquisition and geocoding notes), kept as recorded: a link's file format code (html, pdf, text)"
+ },
+ {
+  "check": "files",
+  "item": "content/apologetics/targets.json",
+  "why": "never shown to a reader: the apologetics fields' article depth targets, read only by the content build's depth check (scripts/content/depth.ts, scripts/content.ts)"
+ },
+ {
+  "check": "files",
+  "item": "content/apologetics/editorial/library.json",
+  "why": "collected as page text: the content build compiles this published editorial document into src/generated/apologetics.ts, which the pages show it from and the collector reads (the same reason as the apologetics documents' fields rulings, stage 5 job 11)"
  }
 ]
