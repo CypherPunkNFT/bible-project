@@ -24930,17 +24930,17 @@
  {
   "check": "code-files",
   "item": "src/components/home/mockups/",
-  "why": "the home page's drawing mock-ups (src/components/home/mockups/, shown side by side on the owner-only /mockups gallery, HomeMockupsPage.tsx): owner-only design pages, whose text is ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980). The live home page draws a few of them (The Shield, Paul's Journeys and the other part drawings), so their map and drawing labels stay in English in every language"
+  "why": "the home page's drawing mock-ups (src/components/home/mockups/, shown side by side on the owner-only /mockups gallery, HomeMockupsPage.tsx): owner-only design pages, whose text is ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980). The two drawings the live home page shows, The Shield and Paul's Journeys, moved to src/components/home/scenes/ (Website 2cf465171) and are translated like any page text; only the drawings left in mockups/, which no live page shows, stay English (owner, 2026-12-01, Fortress job 835bdf49)"
  },
  {
   "check": "pieced-files",
   "item": "src/components/home/mockups/",
-  "why": "the home page's drawing mock-ups (src/components/home/mockups/, shown side by side on the owner-only /mockups gallery, HomeMockupsPage.tsx): owner-only design pages, whose text is ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980). The live home page draws a few of them (The Shield, Paul's Journeys and the other part drawings), so their map and drawing labels stay in English in every language"
+  "why": "the home page's drawing mock-ups (src/components/home/mockups/, shown side by side on the owner-only /mockups gallery, HomeMockupsPage.tsx): owner-only design pages, whose text is ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980). The two drawings the live home page shows, The Shield and Paul's Journeys, moved to src/components/home/scenes/ (Website 2cf465171) and are translated like any page text; only the drawings left in mockups/, which no live page shows, stay English (owner, 2026-12-01, Fortress job 835bdf49)"
  },
  {
   "check": "format-files",
   "item": "src/components/home/mockups/",
-  "why": "the home page's drawing mock-ups (src/components/home/mockups/, shown side by side on the owner-only /mockups gallery, HomeMockupsPage.tsx): owner-only design pages, whose text is ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980). The live home page draws a few of them (The Shield, Paul's Journeys and the other part drawings), so their map and drawing labels stay in English in every language"
+  "why": "the home page's drawing mock-ups (src/components/home/mockups/, shown side by side on the owner-only /mockups gallery, HomeMockupsPage.tsx): owner-only design pages, whose text is ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980). The two drawings the live home page shows, The Shield and Paul's Journeys, moved to src/components/home/scenes/ (Website 2cf465171) and are translated like any page text; only the drawings left in mockups/, which no live page shows, stay English (owner, 2026-12-01, Fortress job 835bdf49)"
  },
  {
   "check": "code",
@@ -24984,7 +24984,7 @@
    "hi",
    "id"
   ],
-  "why": "211 of the chunk's 219 strings are the home page drawing mock-ups' text (src/components/home/mockups/ and the owner-only /mockups gallery, HomeMockupsPage.tsx), ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980): each language's file keeps them in English on purpose. The chunk's other 8 strings, the home page's study-card lines (src/components/home/collection-data.ts), are translated"
+  "why": "most of the chunk's 219 strings are the home page drawing mock-ups' text (src/components/home/mockups/ and the owner-only /mockups gallery, HomeMockupsPage.tsx), ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980): each language's file keeps those in English on purpose. Narrowed the same day (owner, Fortress job 835bdf49): only text no live page shows stays English. The labels of the two drawings the home page shows, The Shield and Paul's Journeys (src/components/home/scenes/, Website 2cf465171), are translated, as are the chunk's 8 home study-card lines (src/components/home/collection-data.ts)"
  },
  {
   "check": "fields",
@@ -25010,5 +25010,161 @@
   "check": "files",
   "item": "content/apologetics/scripture-index.json",
   "why": "never shown to a reader: the book names and chapter and verse counts the content build checks Scripture references against (scripts/content/repository.ts, validate-library.mjs)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Amphipolis",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Apollonia",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Assos",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Attalia",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Chios",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Coos",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Mitylene",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Neapolis",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Patara",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Ptolemais",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Rhodes",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Samos",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.geo.ts",
+  "item": "Samothracia",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Amphipolis",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Apollonia",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Assos",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Attalia",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Chios",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Coos",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Mitylene",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Neapolis",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Patara",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Ptolemais",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Rhodes",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Samos",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
+ },
+ {
+  "check": "code",
+  "file": "src/components/home/scenes/JourneysScene.tsx",
+  "item": "Samothracia",
+  "why": "a lookup key the code reads (pjPlaces: a town's place on the Paul's Journeys drawing); never shown on a page, the drawing shows the capitalised label beside it, which is translated (Fortress job 835bdf49)"
  }
 ]
