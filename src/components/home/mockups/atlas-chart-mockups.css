@@ -1,0 +1,119 @@
+/* The third round of "Atlas" mock-ups (AtlasChartMockups.tsx), on atlas-mockups.css and atlas-more-mockups.css. Loops
+   run only while on screen, layers part on hover with their pivots set at rest, everything holds still under reduced motion. */
+
+.mc-town-dot { fill: var(--surface); stroke: var(--ink); stroke-width: .9; opacity: .7; }
+.mc-town text { font-size: 5.8px; letter-spacing: .12em; }
+
+/* ---- Paul's Journeys ---- */
+.mc-journey { stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.mc-journey-1 { stroke-width: 1.7; }
+.mc-journey-2 { stroke-dasharray: 5 2.5; }
+.mc-journey-3 { stroke: var(--accent); stroke-dasharray: 1 2.6; stroke-width: 1.9; }
+.mc-legend-text { font-size: 6px; letter-spacing: .1em; }
+.mc-key-verse { font-size: 12px; }
+.hf-art:hover .mc-journeys-scene .hf-layer-rose { transform: rotate(11.25deg); }
+.hf-art:hover .mc-journeys-scene .hf-layer-route { transform: translateY(-3px); filter: drop-shadow(0 4px 4px color-mix(in srgb, var(--ink) 14%, transparent)); }
+.hf-art:hover .mc-journeys-scene .hf-layer-key { transform: translate(-3px, 3px); }
+
+/* ---- Every Nation under Heaven ---- */
+.mc-card-ring { stroke: currentColor; stroke-width: .8; }
+.mc-card-outer { stroke-width: 1.2; }
+.mc-card-band { fill: currentColor; }
+.mc-card-ticks { stroke: currentColor; stroke-width: .6; opacity: .8; }
+.mc-card-degree { fill: var(--muted); font: 600 5.5px Archivo, sans-serif; letter-spacing: .06em; }
+.mc-card-cardinal { fill: currentColor; font: 600 10px Literata, Georgia, serif; }
+.mc-bearings { stroke: currentColor; stroke-width: .5; stroke-dasharray: 1 3; opacity: .45; }
+.mc-range { stroke: currentColor; stroke-width: .7; stroke-dasharray: 3 2; opacity: .55; }
+.mc-range-label { font-size: 5.5px; }
+.mc-call { stroke: currentColor; stroke-width: 1; stroke-dasharray: 2 3; opacity: .75; animation: ma-flow 1.8s linear infinite; }
+.mc-nation-num { font-size: 6.5px; }
+.mc-nation-halo { animation: mz-reach 13.5s ease-out infinite; }
+.mc-tongue { fill: var(--accent); stroke: var(--surface); stroke-width: .8; transform-box: fill-box; transform-origin: 50% 100%; animation: hs-flicker 1.8s ease-in-out infinite; }
+.mc-nation-row { animation: mc-row 13.5s ease-out infinite; }
+.mc-row-num { fill: currentColor; }
+.mc-km { fill: var(--muted); }
+.mc-km-note { font-size: 5.5px; letter-spacing: .12em; }
+.hf-layer-card { transform-origin: 232px 208px; transition: transform 1.2s cubic-bezier(.2, .7, .2, 1); }
+.hf-art:hover .mc-nations-scene .hf-layer-card { transform: rotate(-10deg); }
+.hf-art:hover .mc-nations-scene .hf-layer-index { transform: translateX(5px); }
+
+/* ---- The Midst of the Nations ---- */
+.mc-to-border { stroke: currentColor; stroke-width: 1.3; }
+.mc-to-border-fine { stroke-width: .7; opacity: .6; }
+.mc-beads { stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; opacity: .7; }
+.mc-ocean { fill: color-mix(in srgb, currentColor 11%, var(--surface)); stroke: currentColor; stroke-width: 1; }
+.mc-tide { transform-origin: 230px 212px; animation: mc-turn 120s linear infinite; }
+.mc-wave { stroke: currentColor; stroke-width: .7; opacity: .6; }
+.mc-wind { fill: currentColor; font: italic 600 7px Literata, Georgia, serif; letter-spacing: .3em; paint-order: stroke; stroke: color-mix(in srgb, currentColor 11%, var(--surface)); stroke-width: 4px; }
+.mc-world { fill: color-mix(in srgb, currentColor 3%, var(--surface)); stroke: currentColor; stroke-width: 1.3; }
+.mc-water { fill: color-mix(in srgb, currentColor 16%, var(--surface)); }
+.mc-water-line { stroke: currentColor; stroke-width: .9; }
+.mc-ripple-line { stroke: currentColor; stroke-width: .7; stroke-dasharray: 3 3; opacity: .7; animation: ma-flow 2.6s linear infinite; }
+.mc-isle { fill: var(--surface); stroke: currentColor; stroke-width: .8; }
+.mc-river { fill: currentColor; font: italic 500 6.5px Literata, Georgia, serif; letter-spacing: .26em; paint-order: stroke; stroke: color-mix(in srgb, currentColor 3%, var(--surface)); stroke-width: 3px; }
+.mc-land-name { fill: var(--ink); font: 400 17px Literata, Georgia, serif; letter-spacing: .32em; }
+.mc-son { fill: currentColor; font: 600 6.5px Archivo, sans-serif; letter-spacing: .28em; }
+.mc-place { fill: var(--muted); font: 600 5.5px Archivo, sans-serif; letter-spacing: .2em; }
+.mc-vignette path { fill: var(--surface); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+.mc-vignette .mc-snow { fill: color-mix(in srgb, currentColor 20%, var(--surface)); stroke: none; }
+.mc-vignette .mc-ark { fill: color-mix(in srgb, var(--history) 30%, var(--surface)); }
+.mc-vignette .mc-ark-house { fill: var(--surface); }
+.mc-vignette .mc-ramp { fill: none; stroke-dasharray: 1.5 1.5; }
+.mc-vignette .mc-dome { fill: color-mix(in srgb, currentColor 20%, var(--surface)); }
+.mc-vignette .mc-gate { fill: var(--ink); stroke: none; opacity: .6; }
+.mc-garden { fill: color-mix(in srgb, currentColor 12%, var(--surface)); stroke: currentColor; stroke-width: 1.1; }
+.mc-garden-inner { stroke: currentColor; stroke-width: .6; stroke-dasharray: 1.5 1.5; }
+.mc-tree { stroke: var(--ink); stroke-width: 1.2; stroke-linecap: round; }
+.mc-crown { fill: color-mix(in srgb, currentColor 30%, var(--surface)); stroke: currentColor; stroke-width: .9; }
+.mc-fruit { fill: var(--accent); }
+.mc-rivers { stroke: currentColor; stroke-width: 1; stroke-linecap: round; stroke-dasharray: 2.5 2; animation: ma-flow 2s linear infinite reverse; }
+.mc-jer-glow { fill: var(--accent); opacity: .12; transform-box: fill-box; transform-origin: center; animation: hf-breathe 6s ease-in-out infinite; }
+.mc-jer-wall { fill: var(--surface); stroke: var(--ink); stroke-width: 1.3; }
+.mc-jer-tower { fill: var(--surface); stroke: var(--ink); stroke-width: .9; }
+.mc-jer-inner { fill: color-mix(in srgb, currentColor 14%, var(--surface)); stroke: currentColor; stroke-width: .8; }
+.mc-jer-cross { stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; }
+.mc-midst-verse { font-size: 14px; }
+.mc-continent, .mc-vignette, .mc-eden { transition: transform .9s cubic-bezier(.2, .7, .2, 1); }
+.hf-art:hover .mc-midst-scene .mc-continent, .hf-art:hover .mc-midst-scene .mc-vignette, .hf-art:hover .mc-midst-scene .mc-eden { transform: translateY(-4px); }
+.hf-art:hover .mc-midst-scene .mc-tide { animation-duration: 30s; }
+
+/* ---- Jonah's Flight ---- */
+.mc-call-verse { font-size: 13px; }
+.mc-heading { stroke: currentColor; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; }
+.mc-heading-west { stroke: var(--ink); opacity: .55; }
+.mc-heading-mark { fill: currentColor; }
+.mc-onward { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 1 3.5; opacity: .45; }
+.mc-flight { stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; opacity: .8; animation: mc-flight 16s linear infinite; }
+.mc-walk { stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: mc-walk 16s linear infinite; }
+.mc-flight-ship { offset-rotate: 0deg; transform-box: fill-box; transform-origin: 50% 100%; animation: mc-sail 16s linear infinite; }
+.mc-tempest { opacity: 0; animation: mc-tempest 16s linear infinite; }
+.mc-swirl { stroke: var(--ink); stroke-width: 1.2; stroke-linecap: round; }
+.mc-bolt { stroke: var(--accent); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.mc-fish-wrap { opacity: 0; animation: mc-fish 16s ease-in-out infinite; }
+.mc-fish-body { fill: color-mix(in srgb, currentColor 14%, var(--surface)); stroke: currentColor; stroke-width: 1.2; stroke-linejoin: round; }
+.mc-fish-line { stroke: currentColor; stroke-width: .7; opacity: .7; }
+.mc-fish-mouth { stroke: var(--ink); stroke-width: .9; }
+.mc-fish-eye { fill: var(--ink); }
+.mc-spout { stroke: currentColor; stroke-width: .8; stroke-linecap: round; opacity: .7; }
+.mc-nineveh-halo { animation: mc-nineveh 16s ease-out infinite; }
+.mc-unknown { stroke-dasharray: 2 2; }
+.hf-art:hover .mc-jonah-scene .hf-layer-rose { transform: rotate(11.25deg); }
+.hf-art:hover .mc-jonah-scene .hf-layer-verse { transform: translateY(-4px); }
+
+@keyframes mc-row { 0%, 18%, 100% { opacity: .6; } 4%, 12% { opacity: 1; } }
+@keyframes mc-turn { to { transform: rotate(360deg); } }
+@keyframes mc-flight { 0% { stroke-dashoffset: 1; opacity: .8; } 30% { stroke-dashoffset: 0; } 88% { stroke-dashoffset: 0; opacity: .8; } 96%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes mc-sail { 0% { offset-distance: 0%; opacity: 0; rotate: 0deg; } 3% { opacity: 1; } 30% { offset-distance: 100%; rotate: 0deg; } 33% { rotate: -14deg; } 36% { rotate: 12deg; } 39% { rotate: -10deg; opacity: 1; } 44%, 100% { offset-distance: 100%; rotate: 0deg; opacity: 0; } }
+@keyframes mc-tempest { 0%, 27% { opacity: 0; } 31%, 44% { opacity: 1; } 52%, 100% { opacity: 0; } }
+@keyframes mc-fish { 0%, 40% { opacity: 0; transform: translateY(6px); } 47%, 72% { opacity: 1; transform: translateY(0); } 80%, 100% { opacity: 0; transform: translateY(-3px); } }
+@keyframes mc-walk { 0%, 54% { stroke-dashoffset: 1; opacity: 1; } 78% { stroke-dashoffset: 0; } 92% { stroke-dashoffset: 0; opacity: 1; } 98%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes mc-nineveh { 0%, 77% { opacity: 0; transform: scale(.6); } 79% { opacity: .35; transform: scale(.6); } 90%, 100% { opacity: 0; transform: scale(1.7); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .mc-flight, .mc-walk { stroke-dashoffset: 0; opacity: 1; }
+  .mc-flight-ship { display: none; }
+  .mc-tempest, .mc-fish-wrap { opacity: 1; }
+  .mc-nation-row { opacity: 1; }
+  .hf-layer-card { transition: none; }
+  .hf-art:hover .mc-nations-scene .hf-layer-card { transform: none; }
+}

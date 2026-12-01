@@ -1,0 +1,92 @@
+/* The second round of "Atlas" mock-ups (AtlasMoreMockups.tsx), on top of atlas-mockups.css's map lettering. Loops run
+   only while on screen, layers part on hover with their pivots set at rest, everything holds still under reduced motion. */
+
+/* ---- Shared: land, water-lining, routes ---- */
+.mz-land { fill: color-mix(in srgb, currentColor 2%, var(--surface)); stroke: currentColor; stroke-width: 1; stroke-linejoin: round; }
+.mz-wl { fill: none; stroke: currentColor; stroke-linejoin: round; }
+.mz-wl-erase { fill: none; stroke: color-mix(in srgb, currentColor 7%, var(--surface)); stroke-linejoin: round; }
+.mz-route-faint { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 3 3; opacity: .35; }
+.mz-route { stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; animation: mz-draw 24s linear infinite; }
+.mz-halo { animation-name: mz-reach; animation-timing-function: ease-out; animation-iteration-count: infinite; }
+.mz-stop-ref { fill: currentColor; font-weight: 600; letter-spacing: .12em; font-size: 6px; }
+.mz-courier { animation-name: mz-carry; animation-timing-function: linear; }
+.mz-isle { fill: var(--ink) !important; opacity: .55; font-style: normal !important; font-family: Archivo, sans-serif !important; font-weight: 600 !important; font-size: 6px !important; letter-spacing: .2em !important; }
+.mz-sea-label { fill: currentColor !important; font-size: 7.5px !important; letter-spacing: .28em !important; }
+.mz-river { stroke: currentColor; stroke-width: 1.2; stroke-linecap: round; opacity: .85; }
+.mz-panel-title { fill: var(--ink); font: 400 19px Literata, Georgia, serif; letter-spacing: -.01em; }
+.mz-pin { fill: var(--surface); stroke: currentColor; stroke-width: 1.2; }
+
+/* ---- The Voyage to Rome ---- */
+.mz-rhumb { stroke: currentColor; stroke-width: .5; opacity: .32; }
+.mz-rhumb-faint { opacity: .14; }
+.mz-rose-ring { fill: var(--surface); stroke: currentColor; stroke-width: .9; }
+.mz-rose-ring-fine { fill: none; stroke-dasharray: 1 2; opacity: .6; }
+.mz-rose-dark { fill: currentColor; }
+.mz-rose-light { fill: var(--surface); stroke: currentColor; stroke-width: .7; }
+.mz-rose-minor .mz-rose-dark { opacity: .6; }
+.mz-rose-hub { fill: var(--surface); stroke: currentColor; }
+.mz-rose-n { fill: currentColor; font: 600 9px Literata, Georgia, serif; }
+.hf-layer-rose { transform-origin: 218px 287px; }
+.mz-gust { stroke: currentColor; stroke-width: 1.1; stroke-linecap: round; stroke-dasharray: 6 4; animation: ma-flow 1.6s linear infinite; }
+.mz-gust-head { stroke: currentColor; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; }
+.mz-cartouche-verse { font-size: 14px; }
+.mz-ship { offset-rotate: 0deg; animation: mz-carry 24s linear infinite; }
+.mz-hull { fill: var(--ink); opacity: .8; }
+.mz-mast { stroke: var(--ink); stroke-width: 1; opacity: .8; }
+.mz-sail { fill: var(--surface); stroke: var(--ink); stroke-width: .9; stroke-linejoin: round; }
+.mz-pennant { fill: currentColor; }
+.hf-art:hover .mz-voyage-scene .hf-layer-rose { transform: rotate(11.25deg); }
+.hf-art:hover .mz-voyage-scene .hf-layer-key { transform: translate(4px, -4px); }
+.hf-art:hover .mz-voyage-scene .hf-layer-route { transform: translateY(-3px); filter: drop-shadow(0 4px 4px color-mix(in srgb, var(--ink) 14%, transparent)); }
+
+/* ---- The Seven Churches ---- */
+.mz-province { fill: currentColor !important; font-size: 13px !important; letter-spacing: .7em !important; opacity: .7; }
+.mz-star { fill: var(--accent); stroke: var(--surface); stroke-width: .6; }
+.mz-row { animation-name: mx-row; animation-timing-function: ease-out; animation-iteration-count: infinite; }
+.mz-row .ma-date { letter-spacing: .1em; }
+.hf-art:hover .mz-churches-scene .hf-layer-index { transform: translateX(5px); }
+.hf-art:hover .mz-churches-scene .hf-layer-route { transform: translateY(-4px); }
+
+/* ---- Out of Ur ---- */
+.mz-crescent { stroke-width: 44; stroke-linecap: round; stroke-linejoin: round; opacity: .55; }
+.mz-dot { fill: currentColor; }
+.mz-crescent-name { fill: currentColor !important; letter-spacing: .5em !important; }
+.mz-ur-verse { font-size: 11.5px; }
+.hf-art:hover .mz-ur-scene .hf-layer-route { transform: translateY(-4px); }
+.hf-art:hover .mz-ur-scene .hf-layer-key { transform: translateY(4px); }
+
+/* ---- The Uttermost Part ---- */
+.mz-ocean { fill: color-mix(in srgb, currentColor 9%, var(--surface)); }
+.mz-grid { stroke: currentColor; stroke-width: .5; opacity: .35; }
+.mz-dots { stroke: var(--ink); stroke-width: 1.9; stroke-linecap: round; opacity: .5; }
+.mz-dots-mid { opacity: .36; }
+.mz-dots-rim { opacity: .2; }
+.mz-dots-home { stroke: currentColor; opacity: .95; stroke-width: 2.1; }
+.mz-coast { stroke: currentColor; stroke-width: .6; opacity: .55; }
+.mz-limb { stroke: currentColor; stroke-width: 1.4; }
+.mz-ripple { stroke: currentColor; stroke-width: 1.2; transform-box: fill-box; transform-origin: center; animation: mz-ripple 10s ease-out infinite; }
+.mz-meridian { stroke: currentColor; stroke-width: 1.1; opacity: .7; }
+.mz-meridian-fine { stroke-width: .6; opacity: .45; }
+.mz-ticks { stroke: currentColor; stroke-width: .7; opacity: .6; }
+.mz-stand { fill: color-mix(in srgb, currentColor 10%, var(--surface)); stroke: currentColor; stroke-width: 1.1; }
+.mz-stand-top { fill: none; stroke: currentColor; stroke-width: .7; opacity: .5; }
+.mz-rim-label { fill: currentColor; font: 600 7px Archivo, sans-serif; letter-spacing: .42em; }
+.mz-globe-town text { font-size: 6px; }
+.mz-ring-icon { stroke: currentColor; stroke-width: .9; }
+.mz-ring-row { animation: mz-ring-row 10s ease-out infinite; }
+.hf-layer-globe { transform-origin: 218px 206px; }
+.hf-art:hover .mz-globe-scene .hf-layer-globe { transform: scale(1.03); }
+.hf-art:hover .mz-globe-scene .hf-layer-index { transform: translateX(5px); }
+
+@keyframes mz-draw { 0% { stroke-dashoffset: 1; opacity: .95; } 75% { stroke-dashoffset: 0; opacity: .95; } 92%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes mz-carry { 0% { offset-distance: 0%; opacity: 0; } 3% { opacity: 1; } 75% { offset-distance: 100%; opacity: 1; } 85%, 100% { offset-distance: 100%; opacity: 0; } }
+@keyframes mz-reach { 0% { opacity: .35; transform: scale(.6); } 10%, 100% { opacity: 0; transform: scale(1.7); } }
+@keyframes mz-ripple { 0% { transform: scale(.02); opacity: .9; } 85% { opacity: .5; } 100% { transform: scale(1); opacity: 0; } }
+@keyframes mz-ring-row { 0%, 30%, 100% { opacity: .62; } 6%, 22% { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .mz-route { stroke-dashoffset: 0; }
+  .mz-ship { offset-distance: 55%; }
+  .mz-courier, .mz-halo, .mz-ripple { display: none; }
+  .mz-row, .mz-ring-row { opacity: 1; }
+}
