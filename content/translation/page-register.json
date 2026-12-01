@@ -2455,6 +2455,13 @@
    "texts": [
     "{n}, John Newton and William Cowper, London 1779, from the Christian Classics Ethereal Library"
    ]
+  },
+  {
+   "file": "src/pages/teachers/shared/AcquiredCatalogue.tsx",
+   "why": "on-screen text the build check's net found and the page rules pass by (a one-word label, a lowercase phrase or a template); each read with its code line and kept as screen text (FACET_TITLES: the acquired library's Shelf filter title, job d08f9980)",
+   "texts": [
+    "Shelf"
+   ]
   }
  ]
 }

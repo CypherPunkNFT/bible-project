@@ -24926,5 +24926,50 @@
   "check": "fields",
   "item": "public/content/apologetics/*.json .documents[].content.extracts[].translator",
   "why": "the name of the translator of a quoted edition, kept as written"
+ },
+ {
+  "check": "code-files",
+  "item": "src/components/home/mockups/",
+  "why": "the home page's drawing mock-ups (src/components/home/mockups/, shown side by side on the owner-only /mockups gallery, HomeMockupsPage.tsx): owner-only design pages, whose text is ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980). The live home page draws a few of them (The Shield, Paul's Journeys and the other part drawings), so their map and drawing labels stay in English in every language"
+ },
+ {
+  "check": "pieced-files",
+  "item": "src/components/home/mockups/",
+  "why": "the home page's drawing mock-ups (src/components/home/mockups/, shown side by side on the owner-only /mockups gallery, HomeMockupsPage.tsx): owner-only design pages, whose text is ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980). The live home page draws a few of them (The Shield, Paul's Journeys and the other part drawings), so their map and drawing labels stay in English in every language"
+ },
+ {
+  "check": "format-files",
+  "item": "src/components/home/mockups/",
+  "why": "the home page's drawing mock-ups (src/components/home/mockups/, shown side by side on the owner-only /mockups gallery, HomeMockupsPage.tsx): owner-only design pages, whose text is ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980). The live home page draws a few of them (The Shield, Paul's Journeys and the other part drawings), so their map and drawing labels stay in English in every language"
+ },
+ {
+  "check": "code",
+  "file": "src/pages/teachers/preachers/directory/regions.ts",
+  "item": "Antwerp",
+  "why": "a lookup key or code value the code compares or maps; never shown on a page (OTHER_TOWNS: a scholar's recorded town filed under its country for the Place of origin filter; the profile shows the town from the person's own record)"
+ },
+ {
+  "check": "code",
+  "file": "src/pages/teachers/preachers/directory/regions.ts",
+  "item": "Darvel",
+  "why": "a lookup key or code value the code compares or maps; never shown on a page (OTHER_TOWNS: a scholar's recorded town filed under its country for the Place of origin filter; the profile shows the town from the person's own record)"
+ },
+ {
+  "check": "code",
+  "file": "src/pages/teachers/preachers/directory/regions.ts",
+  "item": "Hippo",
+  "why": "a lookup key or code value the code compares or maps; never shown on a page (OTHER_TOWNS: a scholar's recorded town filed under its country for the Place of origin filter; the profile shows the town from the person's own record)"
+ },
+ {
+  "check": "code",
+  "file": "src/pages/teachers/preachers/directory/regions.ts",
+  "item": "Leipzig",
+  "why": "a lookup key or code value the code compares or maps; never shown on a page (OTHER_TOWNS: a scholar's recorded town filed under its country for the Place of origin filter; the profile shows the town from the person's own record)"
+ },
+ {
+  "check": "code",
+  "file": "src/pages/teachers/preachers/directory/regions.ts",
+  "item": "Luxor",
+  "why": "a lookup key or code value the code compares or maps; never shown on a page (OTHER_TOWNS: a scholar's recorded town filed under its country for the Place of origin filter; the profile shows the town from the person's own record)"
  }
 ]
