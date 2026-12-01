@@ -1,5 +1,6 @@
 // Shared data, hooks and helpers; React components stay in their own refresh boundary.
-import { JonahScene, JourneysScene, MidstScene, NationsScene } from "./AtlasChartMockups";
+import { JourneysScene } from "../scenes/JourneysScene";
+import { JonahScene, MidstScene, NationsScene } from "./AtlasChartMockups";
 import type { Mockup } from "./types";
 export const MOCKUPS: Mockup[] = [
   { name: "Paul's Journeys", note: "The classic Bible-atlas chart, drawn as The Voyage to Rome is: rhumb lines from a compass rose and water-lined coasts. The first, second and third journeys of Acts 13–21 are drawn whole, each in its own line, through thirty-five towns placed by OpenBible.info, with a key under Acts 16:9.", Scene: JourneysScene },

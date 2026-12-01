@@ -5,8 +5,8 @@
 import "./academic-mockups.css";
 import "./atlas-mockups.css";
 import * as G from "./AtlasMockups.geo";
-import { arc, delay, useUid } from "./scene-kit";
-import { Dot, Tag } from "./SceneParts";
+import { arc, delay, useUid } from "../scenes/scene-kit";
+import { Dot, Tag } from "../scenes/SceneParts";
 
 /* ---------- The Way Down: the land in section, Joppa to Mount Nebo ---------- */
 

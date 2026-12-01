@@ -27,8 +27,8 @@ import { CHAPTER_COUNT, ChaptersScene, ListenScene } from "@/components/home/Hom
 import { BibleScene, FeatureBlock, StudyScene } from "@/components/home/HomeFeatureArt";
 import { FellowshipScene } from "@/components/home/HomeResourceScenes";
 import { LongCopyScene } from "@/components/home/mockups/AcademicMockups";
-import { JourneysScene } from "@/components/home/mockups/AtlasChartMockups";
-import { ShieldScene } from "@/components/home/mockups/TheologyMockups";
+import { JourneysScene } from "@/components/home/scenes/JourneysScene";
+import { ShieldScene } from "@/components/home/scenes/ShieldScene";
 import { DeskScene } from "@/components/home/mockups/LearningMockups";
 import { WayfinderScene } from "@/components/home/mockups/LifeMockups";
 import { LancetsScene } from "@/components/home/mockups/OverviewMockupsMore";

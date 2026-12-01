@@ -1,5 +1,5 @@
-// Drawn parts shared by the homepage mock-up drawings, styled by academic-mockups.css (the ma- classes) so every
-// proposal reads in the same hand as The Long Copy; the sea-chart parts (water-lining, compass rose) by atlas-more-mockups.css.
+// Drawn parts shared by the homepage drawings (scenes/) and the /mockups proposals, styled by mockups/academic-mockups.css (the ma- classes) so every
+// proposal reads in the same hand as The Long Copy; the sea-chart parts (water-lining, compass rose) by mockups/atlas-more-mockups.css.
 
 /** Paper shading laid over every page: darker at two corners, as on the Study page's door cards. */
 export function Shade({ id }: { id: string }) {

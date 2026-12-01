@@ -1,5 +1,6 @@
 // Shared data, hooks and helpers; React components stay in their own refresh boundary.
-import { LampScene, ShieldScene, StudyPageScene, ThereforeScene } from "./TheologyMockups";
+import { ShieldScene } from "../scenes/ShieldScene";
+import { LampScene, StudyPageScene, ThereforeScene } from "./TheologyMockups";
 import type { Mockup } from "./types";
 export const MOCKUPS: Mockup[] = [
   { name: "Lamp and Path", note: "Psalm 119:105 in three steps on one thread, as in The Long Copy: read on the page under its Hebrew letter Nun, understood in the word nēr, “lamp”, beside an oil lamp, and lived as footsteps lit one at a time on the path; on hover the three lift together.", Scene: LampScene },

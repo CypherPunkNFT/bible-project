@@ -1,4 +1,4 @@
-// Small helpers shared by the homepage mock-up drawings (TheologyMockups, AtlasMockups); the drawn parts are in SceneParts.tsx.
+// Small helpers shared by the homepage drawings (scenes/) and the /mockups proposals (mockups/); the drawn parts are in SceneParts.tsx.
 import { useId, type CSSProperties } from "react";
 
 export const delay = (seconds: number) => ({ animationDelay: `${seconds}s` }) as CSSProperties;
@@ -13,3 +13,7 @@ export function arc([ax, ay]: number[], [bx, by]: number[], bend: number) {
   const mx = (ax + bx) / 2, my = (ay + by) / 2, dx = bx - ax, dy = by - ay;
   return `M${ax} ${ay}Q${(mx + dy * bend).toFixed(1)} ${(my - dx * bend).toFixed(1)} ${bx} ${by}`;
 }
+
+/** n rhumb lines radiating from (x, y), long enough to cross the whole scene, as one path. */
+export const rhumbs = (x: number, y: number, n: number) => Array.from({ length: n }, (_, i) => { const a = (i * 2 * Math.PI) / n;
+  return `M${x.toFixed(1)} ${y.toFixed(1)}l${(Math.cos(a) * 720).toFixed(1)} ${(Math.sin(a) * 720).toFixed(1)}`; }).join("");

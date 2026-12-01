@@ -8,8 +8,8 @@ import "./academic-mockups.css";
 import "./atlas-mockups.css";
 import "./atlas-more-mockups.css";
 import * as G from "./AtlasMoreMockups.geo";
-import { delay, useUid } from "./scene-kit";
-import { Dot, Rose, Tag, WaterLines } from "./SceneParts";
+import { delay, useUid } from "../scenes/scene-kit";
+import { Dot, Rose, Tag, WaterLines } from "../scenes/SceneParts";
 
 /** A light reaching a stop a fraction `t` of the way along a route drawn in `seconds` (the loop runs a little longer). */
 const at = (t: number, seconds: number, loop: number) => delay(t * seconds - loop);
