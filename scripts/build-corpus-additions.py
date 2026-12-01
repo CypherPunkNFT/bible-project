@@ -1,6 +1,6 @@
 """Add the Christian writers corpus's missing pieces to the /data_acquisition desk.
 
-Reads D:/FortressOfSolitude/christian-writers-corpus (Fortress job 727d55dd, 16 Oct 2026) and writes
+Reads D:/FortressOfSolitude/HyperVault/ReligiousTexts/christian-writers-corpus (Fortress job 727d55dd, 16 Oct 2026) and writes
 public/data_acquisition/corpus-additions.json plus reading texts in public/data_acquisition/texts/.
 Only what the desk did not already have is added: McClintock & Strong volumes 11 and 12 (the
 supplements), Catholic Encyclopedia volume 6 (the desk's own download of it failed), and the
@@ -27,7 +27,7 @@ OUT = WEBSITE / "public" / "data_acquisition"
 ADDITIONS = OUT / "corpus-additions.json"
 MCCLINTOCK_VOLUMES = {11, 12}
 CATHOLIC_VOLUMES = {6}
-DEFAULT_CORPUS = Path("D:/FortressOfSolitude/christian-writers-corpus")
+DEFAULT_CORPUS = Path("D:/FortressOfSolitude/HyperVault/ReligiousTexts/christian-writers-corpus")
 MAX_TEXT_BYTES = 24 * 1024 * 1024  # Cloudflare Pages refuses files over 25 MiB
 
 
