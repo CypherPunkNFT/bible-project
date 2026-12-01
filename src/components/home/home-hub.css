@@ -98,6 +98,12 @@
 .home-study-card > p { font-size: 12px; color: var(--muted); line-height: 1.85; margin-bottom: 28px; }
 .home-study-card .home-card-bottom { margin-top: auto; font-size: 9px; }
 .home-study-card .home-card-bottom svg { flex-shrink: 0; color: var(--home-color); }
+.home-study-card { padding-bottom: 20px; }
+.home-study-card .home-study-art { height: 104px; margin: 10px 0 12px; }
+.home-study-title { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.home-study-title h3 { margin: 0; }
+.home-study-title svg { flex-shrink: 0; color: var(--home-color); transition: transform .25s; }
+.home-study-card:hover .home-study-title svg { transform: translateX(3px); }
 .home-apologetics { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; padding: 60px 0; margin-top: 88px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .home-apologetics h2 { font-size: clamp(32px, 3.7vw, 53px); }
 .home-apologetics .home-button { margin: 26px 0 20px; }

@@ -10,11 +10,15 @@
 // facts and a bookmark tag, the six connected fields follow as library-style cards (the marks are drawn like /library's
 // collection marks), then the trail of other ways in, Across beliefs and The debate room. No separate "There is more to
 // explore" heading, no rules around the opening block, and the part is blue (prophets) like its banner.
+// Scripture & Theology's drawing is The Shield from /mockups (owner, 2026-11-29); the Atlas drawing is Paul's Journeys (owner, 2026-11-30).
+// Study (owner, 2026-11-30): the study cards carry a title and arrow only, in two rows of four; the Topics subsection is gone.
+// Apologetics' six field cards run three across.
 import { BannerVerse } from "@/components/home/BannerVerses";
-import { HOME_FIELDS, HOME_PREVIEWS, HOME_STUDIES, HOME_TOPICS } from "@/components/home/collection-data";
+import { HOME_FIELDS, HOME_PREVIEWS, HOME_STUDIES } from "@/components/home/collection-data";
 import "@/components/home/home-hub.css";
 import "@/components/home/home-landing-options.css";
 import "@/components/home/home-phone.css";
+import "@/components/home/home-study.css";
 import { DebateScene, FieldMark, WorldviewsScene } from "@/components/home/HomeApologeticsScenes";
 import { HomeArtwork, QuestionOrbit } from "@/components/home/HomeArtwork";
 import { SectionBanner } from "@/components/home/HomeBanner";
@@ -22,8 +26,9 @@ import { usePauseOffscreen } from "@/lib/pause-offscreen";
 import { CHAPTER_COUNT, ChaptersScene, ListenScene } from "@/components/home/HomeBibleScenes";
 import { BibleScene, FeatureBlock, StudyScene } from "@/components/home/HomeFeatureArt";
 import { FellowshipScene } from "@/components/home/HomeResourceScenes";
-import { AtlasScene, TheologyScene } from "@/components/home/HomeStudyScenes";
 import { LongCopyScene } from "@/components/home/mockups/AcademicMockups";
+import { JourneysScene } from "@/components/home/mockups/AtlasChartMockups";
+import { ShieldScene } from "@/components/home/mockups/TheologyMockups";
 import { DeskScene } from "@/components/home/mockups/LearningMockups";
 import { WayfinderScene } from "@/components/home/mockups/LifeMockups";
 import { LancetsScene } from "@/components/home/mockups/OverviewMockupsMore";
@@ -33,7 +38,7 @@ import { lastReadPath } from "@/lib/last-read";
 import { formatNumber } from "@/lib/site-format";
 import { useMediaQuery } from "@/lib/useMediaQuery";
 import { ArrowRight, ArrowUpRight, BookMarked, BookOpen, GitBranch, Globe, Headphones, Landmark, LayoutGrid, LifeBuoy, Map, MessageCircle, NotebookPen, Scale, Signpost, Telescope, Users } from "lucide-react";
-import { useContext, useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent as ReactMouseEvent, type ReactNode, type PointerEvent as ReactPointerEvent } from "react";
+import { useContext, useLayoutEffect, useRef, useState, type CSSProperties, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import "./home/home-mockup.css";
 import { HomeGuide } from "./home/HomeGuide";
@@ -46,11 +51,6 @@ import { ScrollBlessing } from "./mockup/home-openings/HomeOpenings6Blessing";
 import { BrickCity } from "./mockup/home-openings/HomeOpenings6Chapters.shared";
 
 const tint = (color: string) => ({ "--home-color": `var(--${color})` } as CSSProperties);
-
-function SectionHeading({ number, level = "h2", label, title, children, to, action }: { number?: string; level?: "h2" | "h3"; label: string; title: ReactNode; children: ReactNode; to: string; action: string }) {
-  const Heading = level;
-  return <header className="home-section-heading"><div><p className="home-eyebrow">{number && <span>{number}</span>}{label}</p><Heading>{title}</Heading><p>{children}</p></div><Link className="home-text-link" to={to}>{action}<ArrowUpRight size={17} aria-hidden /></Link></header>;
-}
 
 function PreviewMarquee() {
   const [paused, setPaused] = useState(false);
@@ -214,9 +214,9 @@ export default function HomePage({ phoneLayout = "e" }: { phoneLayout?: string }
           <p>A study is a guided way of looking at Scripture. Set the four Gospels side by side, trace a reference from one book to another, see the whole Bible laid out by book and kind, or follow the names by which God makes himself known.</p>
           <p className="hf-why"><strong>Why it matters.</strong> Read alone, a verse is a sentence. Read beside its parallels and echoes, it joins a conversation that runs from Genesis to Revelation, and details you have read a hundred times begin to stand out.</p>
         </FeatureBlock>
-        <div className="home-study-grid">{HOME_STUDIES.map((item) => <Link key={item.to} to={item.to} className="home-study-card" style={tint(item.color)}><div className="home-card-meta"><span>{item.note.split(" · ")[0]}</span><ArrowUpRight size={17} /></div><div className="home-study-art"><HomeArtwork kind={item.art} /></div><h3>{item.title}</h3><p>{item.text}</p><div className="home-card-bottom"><span>{item.note}</span><ArrowRight size={16} /></div></Link>)}</div>
+        <div className="home-study-grid">{HOME_STUDIES.map((item) => <Link key={item.to} to={item.to} className="home-study-card" style={tint(item.color)}><div className="home-card-meta"><span>{item.note.split(" · ")[0]}</span></div><div className="home-study-art"><HomeArtwork kind={item.art} /></div><div className="home-study-title"><h3>{item.title}</h3><ArrowRight size={17} aria-hidden /></div></Link>)}</div>
         <FeatureBlock reverse tone="epistles" level="h3" kicker="Scripture & Theology" title={<>Read it. Understand it. <em>Live it.</em></>}
-          art={<TheologyScene />} artTo="/study/theology" artLabel="Explore Scripture and theology"
+          art={<ShieldScene />} artTo="/study/theology" artLabel="Explore Scripture and theology"
           facts={["Books of the Bible", "Jesus Christ", "God & Christian faith", "The Christian life", "People of Scripture"]}
           cta={{ to: "/study/theology", label: "Explore theology", note: "Begin with the passage", icon: <BookMarked size={22} strokeWidth={1.4} aria-hidden />, bookmark: true }}>
           <p>Begin with the passage. The theological side of Study follows what Scripture itself teaches: the books of the Bible read in their context, the life and words of Jesus Christ, who God is and how he saves, and what it means to live as his people.</p>
@@ -230,17 +230,12 @@ export default function HomePage({ phoneLayout = "e" }: { phoneLayout?: string }
           <p>Every study keeps what survives apart from what is concluded about it. You see the inscription or the manuscript, who made it and when, how scholars read it, and the limits of what it can tell us.</p>
         </FeatureBlock>
         <FeatureBlock reverse tone="poetry" level="h3" kicker="Atlas" title={<>Real places. <em>An unfolding story.</em></>}
-          art={<AtlasScene />} artTo="/study/atlas/map" artLabel="Explore the map"
+          art={<JourneysScene />} artTo="/study/atlas/map" artLabel="Explore the map"
           facts={["Interactive map", "Ancient cities", "Gospel events"]}
           cta={{ to: "/study/atlas", label: "Enter the Atlas", note: "The world behind the Word", icon: <Map size={22} strokeWidth={1.4} aria-hidden />, bookmark: true }}>
           <p>Look beyond a name on the page. The Atlas sets the biblical story on the ground where it happened: the coast and the hill country, the Jordan running down to the Dead Sea, and the roads between the towns.</p>
           <p>Find a place on the map to read every passage that names it, enter the ancient cities to see what stood there, or follow the events of the Gospels across Galilee and Judea.</p>
         </FeatureBlock>
-        <div className="home-subsection" style={tint("prophets")}>
-          <SectionHeading level="h3" label="Topics" title={<>Follow a subject.<br /><em>Find its Scriptures.</em></>} to="/topics" action="Explore all topics">From the nature of God to the things of daily life. A subject leads to passages; the passages invite you to read.</SectionHeading>
-          <div className="home-topics-grid">{HOME_TOPICS.map((item) => <Link to={item.to} key={item.to} className="home-topic-card" style={tint(item.color)}><HomeArtwork kind={item.art} /><div><h3>{item.title}</h3><p>{item.text}</p><ArrowUpRight size={21} /></div></Link>)}</div>
-          <nav className="home-topic-trail" aria-label="Subjects to explore"><span>Begin with a word</span>{[["Grace", "grace"], ["Prayer", "prayer"], ["Faith", "faith"], ["Love of God", "love-of-god"], ["Hope", "hope"], ["Heaven", "heaven"]].map(([name, id]) => <Link key={id} to={`/topics/${id}`}>{name}<ArrowUpRight size={12} /></Link>)}</nav>
-        </div>
       </section>
     </div>
     </div></div>

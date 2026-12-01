@@ -4,7 +4,9 @@
 /* ---- Study sub-blocks: theology, scholarly, atlas, then topics, spaced like the Bible blocks ---- */
 .home-study-grid + .hf-intro, .hf-intro + .home-subsection { margin-top: 104px; }
 .home-subsection .home-section-heading h3 { font-size: clamp(27px, 2.7vw, 39px); line-height: 1.2; margin: 16px 0 18px; }
-@media (max-width: 900px) { .home-study-grid + .hf-intro, .hf-intro + .home-subsection { margin-top: 64px; } }
+/* The Study section's last block (the Atlas) sits a little further above the Apologetics banner (owner, 2026-11-30). */
+.home-study-grid ~ .hf-intro:last-child { margin-bottom: 28px; }
+@media (max-width: 900px) { .home-study-grid + .hf-intro, .hf-intro + .home-subsection { margin-top: 64px; } .home-study-grid ~ .hf-intro:last-child { margin-bottom: 16px; } }
 
 /* ---- Scripture & Theology ---- */
 .hs-trunk, .hs-branch { stroke: currentColor; stroke-width: 1.2; opacity: .45; }

@@ -36,6 +36,10 @@ export function HomeArtwork({ kind }: { kind: string }) {
   if (kind === "cities" || kind === "journeys" || kind === "gospels" || kind === "atlas") return <PlacesArtwork kind={kind} />;
   if (kind === "connections") return <svg viewBox="0 0 480 185" fill="none" aria-hidden="true"><path d="M30 154H450" stroke="currentColor" strokeWidth="3" />{Array.from({ length: 9 }, (_, i) => <path key={i} d={`M30 150Q${90 + i * 16} ${126 - i * 18} ${114 + i * 40} 150`} stroke="currentColor" strokeWidth="1.5" opacity={.28 + i * .08} />)}<circle cx="30" cy="151" r="4" fill="currentColor" /></svg>;
   if (kind === "structure") return <svg viewBox="0 0 480 185" aria-hidden="true">{Array.from({ length: 66 }, (_, i) => <rect key={i} x={31 + i % 22 * 19} y={55 + Math.floor(i / 22) * 26} width="14" height="19" rx="3" fill="currentColor" opacity={.25 + (i * 13 % 11) / 16} />)}</svg>;
+  if (kind === "miracles") return <MiraclesArt />;
+  if (kind === "people") return <PeopleArt />;
+  if (kind === "letters") return <LettersArt />;
+  if (kind === "versions") return <VersionsArt />;
   return <TopicsArtwork kind={kind} />;
 }
 
@@ -53,5 +57,56 @@ export function QuestionOrbit() {
     <path d="M270 41V104M137 263L206 220M402 263L334 220" stroke="currentColor" opacity=".5" />
     {([[270, 38, "SCRIPTURE"], [131, 270, "REASON"], [408, 270, "WITNESS"]] as const).map(([x, y, label]) => <g key={label}><circle cx={x} cy={y} r="5" fill="currentColor" /><text x={x} y={y + (label === "SCRIPTURE" ? -18 : 27)} textAnchor="middle" fill="currentColor" fontSize="10" letterSpacing="2">{label}</text></g>)}
     <text x="270" y="162" textAnchor="middle" fill="currentColor" fontSize="26">✦</text><text x="270" y="196" textAnchor="middle" fill="var(--ink)" fontFamily="Literata, Georgia, serif" fontSize="26">Faith seeking</text><text x="270" y="231" textAnchor="middle" fill="var(--ink)" fontFamily="Literata, Georgia, serif" fontSize="26">understanding.</text>
+  </svg>;
+}
+
+/* ---- The second row of Study cards (owner, 2026-11-30), drawn like the first: line work in the card's colour, 480 x 185 ---- */
+
+/** Five loaves and two fishes (John 6:9), with a few rays over them. */
+function MiraclesArt() {
+  const fish = "M-28 0C-17 -13 9 -13 19 0L31 -10V10L19 0C9 13 -17 13 -28 0Z";
+  return <svg viewBox="0 0 480 185" fill="none" aria-hidden="true">
+    <g stroke="currentColor" strokeLinecap="round" opacity=".45">{[-60, -30, 0, 30, 60].map((a) => { const r = (a * Math.PI) / 180;
+      return <path key={a} d={`M${240 + Math.sin(r) * 40} ${40 - Math.cos(r) * 12}L${240 + Math.sin(r) * 58} ${40 - Math.cos(r) * 26}`} />; })}</g>
+    {[128, 184, 240, 296, 352].map((x, i) => { const y = i % 2 ? 80 : 72; return <g key={x} stroke="currentColor" strokeWidth="1.3"><ellipse cx={x} cy={y} rx="26" ry="15" fill="color-mix(in srgb, currentColor 14%, transparent)" />
+      <path d={`M${x - 13} ${y - 4}q5 -6 10 0M${x + 3} ${y - 4}q5 -6 10 0`} opacity=".6" /></g>; })}
+    {[[196, 136], [284, 136]].map(([x, y], i) => <g key={x} transform={`translate(${x} ${y}) scale(${i ? -1.35 : 1.35} 1.35)`} stroke="currentColor">
+      <path d={fish} fill="color-mix(in srgb, currentColor 10%, transparent)" /><path d="M-6 -7q4 7 0 14M2 -8q4 8 0 16" opacity=".5" /><circle cx="-19" cy="-2" r="1.6" fill="currentColor" /></g>)}
+  </svg>;
+}
+
+/** Three generations of one family, joined as genealogies are drawn. */
+function PeopleArt() {
+  const nodes = [[240, 44], [160, 96], [320, 96], [110, 148], [200, 148], [280, 148], [370, 148]];
+  return <svg viewBox="0 0 480 185" fill="none" aria-hidden="true">
+    <path d="M240 56V72H160V84M240 72H320V84M160 108V124H110V136M160 124H200V136M320 108V124H280V136M320 124H370V136" stroke="currentColor" opacity=".6" />
+    {nodes.map(([x, y], i) => <g key={i} stroke="currentColor"><circle cx={x} cy={y} r="12" fill="var(--surface)" />
+      <circle cx={x} cy={y - 3.5} r="3.2" fill="currentColor" stroke="none" opacity=".8" /><path d={`M${x - 6} ${y + 7}q6 -8 12 0`} opacity=".8" /></g>)}
+    {Array.from({ length: 13 }, (_, i) => <circle key={i} cx={52 + i * 31.3} cy="176" r="1.6" fill="currentColor" opacity=".35" />)}
+  </svg>;
+}
+
+/** A letter written, folded and sealed, two more beneath it. */
+function LettersArt() {
+  const sheet = (x: number, y: number, a: number, k: number) => <g key={k} transform={`translate(${x} ${y}) rotate(${a})`} stroke="currentColor">
+    <rect x="-62" y="-46" width="124" height="92" rx="3" fill="var(--surface)" />
+    <path d={Array.from({ length: 7 }, (_, r) => `M-48 ${-30 + r * 10}h${r === 6 ? 52 : 96 - (r % 3) * 9}`).join("")} opacity=".45" />
+  </g>;
+  return <svg viewBox="0 0 480 185" fill="none" aria-hidden="true">
+    {sheet(196, 98, -8, 0)}{sheet(284, 92, 7, 1)}{sheet(240, 96, -1, 2)}
+    <circle cx="286" cy="128" r="11" fill="currentColor" opacity=".85" /><circle cx="286" cy="128" r="6.5" stroke="var(--surface)" opacity=".7" />
+  </svg>;
+}
+
+/** The first letter of five scripts on one line: Hebrew, Greek, Latin, Cyrillic and Chinese. */
+function VersionsArt() {
+  const letters = ["א", "Α", "A", "Я", "道"];
+  return <svg viewBox="0 0 480 185" fill="none" aria-hidden="true">
+    <path d="M50 128H430" stroke="currentColor" opacity=".5" /><path d="M423 124L430 128L423 132" stroke="currentColor" opacity=".5" />
+    {letters.map((ch, i) => { const x = 80 + i * 80; return <g key={ch}>
+      <circle cx={x} cy="128" r="4" fill="var(--surface)" stroke="currentColor" />
+      <rect x={x - 26} y="52" width="52" height="56" rx="6" stroke="currentColor" opacity=".35" />
+      <text x={x} y="93" textAnchor="middle" fill="currentColor" fontFamily="Literata, Georgia, serif" fontSize="34">{ch}</text>
+    </g>; })}
   </svg>;
 }

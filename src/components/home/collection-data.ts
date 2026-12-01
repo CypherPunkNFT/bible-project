@@ -19,6 +19,10 @@ export const HOME_STUDIES = [
   { title: "Connections in Scripture", text: "Follow a reference. See how one passage opens another.", to: "/study/connections", art: "connections", color: "poetry", note: "Cross-references · Book-to-book connections" },
   { title: "The shape of the Bible", text: "Explore its books, chapters and literary forms at a glance.", to: "/study/structure", art: "structure", color: "history", note: "Books · Chapters · Literary forms" },
   { title: "His names", text: "Father, Son and Holy Spirit. Explore the names and their passages.", to: "/study/names", art: "god", color: "epistles", note: "Names · Character · Scripture" },
+  { title: "Miracles & encounters", text: "The signs of Jesus, and the wonders worked through Moses, Elijah and the apostles.", to: "/study/miracles", art: "miracles", color: "acts", note: "Miracles · Signs & wonders" },
+  { title: "People & genealogies", text: "Meet the people of Scripture and follow their families.", to: "/study/people", art: "people", color: "history", note: "People · Families · Prophets" },
+  { title: "Letters & their message", text: "The 21 New Testament letters: who wrote them, who received them, what they say.", to: "/study/letters", art: "letters", color: "epistles", note: "Letters · Authors · Churches" },
+  { title: "Versions & languages", text: "Place the library's versions in time and compare their books.", to: "/study/versions", art: "versions", color: "prophets", note: "Versions · Editions · Languages" },
 ] as const;
 export const HOME_TOPICS = [
   { title: "Who God is", text: "His nature, his character, his names.", to: "/topics/c/god", art: "god", color: "epistles" },
