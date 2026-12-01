@@ -24971,5 +24971,19 @@
   "file": "src/pages/teachers/preachers/directory/regions.ts",
   "item": "Luxor",
   "why": "a lookup key or code value the code compares or maps; never shown on a page (OTHER_TOWNS: a scholar's recorded town filed under its country for the Place of origin filter; the profile shows the town from the person's own record)"
+ },
+ {
+  "check": "translation",
+  "finding": "english",
+  "item": "1929",
+  "languages": [
+   "es",
+   "pt",
+   "zh",
+   "ar",
+   "hi",
+   "id"
+  ],
+  "why": "211 of the chunk's 219 strings are the home page drawing mock-ups' text (src/components/home/mockups/ and the owner-only /mockups gallery, HomeMockupsPage.tsx), ruled out rather than translated (owner, 2026-12-01, Fortress job d08f9980): each language's file keeps them in English on purpose. The chunk's other 8 strings, the home page's study-card lines (src/components/home/collection-data.ts), are translated"
  }
 ]
