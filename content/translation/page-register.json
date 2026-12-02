@@ -2482,6 +2482,49 @@
     "ACTS 15:36–18:22",
     "ACTS 18:23–21:17"
    ]
+  },
+  {
+   "file": "src/components/home/scenes/ShieldScene.tsx",
+   "why": "the Shield's three node names, which other chunks hold only as person or study text, never as page text, so the home page showed them in English (owner, 2026-12-01: the drawings are translated; Fortress job 1ee19a69)",
+   "texts": [
+    "Father",
+    "Son",
+    "Spirit"
+   ]
+  },
+  {
+   "file": "src/components/home/scenes/JourneysScene.tsx",
+   "why": "the chart's journey names and the town and region names that no page chunk holds in capitals (place chunks hold them title-case only, which the home page never loads), so they showed in English (owner, 2026-12-01: the drawings are translated; Fortress job 1ee19a69)",
+   "texts": [
+    "FIRST",
+    "SECOND",
+    "THIRD",
+    "SELEUCIA",
+    "TARSUS",
+    "SALAMIS",
+    "PERGA",
+    "ATTALIA",
+    "DERBE",
+    "TROAS",
+    "AMPHIPOLIS",
+    "BEREA",
+    "ASSOS",
+    "MITYLENE",
+    "CHIOS",
+    "SAMOS",
+    "MILETUS",
+    "COOS",
+    "RHODES",
+    "PATARA",
+    "PTOLEMAIS",
+    "MACEDONIA",
+    "ASIA",
+    "MYSIA",
+    "BITHYNIA",
+    "LYCAONIA",
+    "CILICIA",
+    "CYPRUS"
+   ]
   }
  ]
 }
