@@ -61,7 +61,9 @@
       "god",
       "jesus-claims",
       "messianic-prophecy",
-      "virgin-birth"
+      "virgin-birth",
+      "hard-sayings-son",
+      "trinity-errors"
     ],
     "keywords": [
       "titles of Jesus",
@@ -138,7 +140,7 @@
       {
         "id": "son-of-god",
         "term": "Son of God",
-        "text": "In the Old Testament the title first belongs to Israel's king. The New Testament uses it in that royal sense and goes beyond it: John wrote so that readers would believe Jesus to be God's own Son, and Paul says the resurrection declared him so with power. Boyce argues that the title, joined to divine names, works and worship, marks Christ's divine nature, and the Baptist Faith and Message confesses him the eternal Son (article II).",
+        "text": "In the Old Testament God calls Israel his son, and the title belongs above all to Israel's king. The New Testament uses it in that royal sense and goes beyond it: John wrote so that readers would believe Jesus to be God's own Son, and Paul says the resurrection declared him so with power. Boyce argues that the title, joined to divine names, works and worship, marks Christ's divine nature, and the Baptist Faith and Message confesses him the eternal Son (article II).",
         "citations": [
           {
             "kind": "scripture",
@@ -378,7 +380,7 @@
       {
         "id": "prophet",
         "term": "Prophet",
-        "text": "Moses promised that God would raise up a prophet like him, whom Israel must hear. Crowds who saw Jesus feed the five thousand took him for that Prophet, and Peter applies Moses' promise to Jesus in Acts 3. Boyce, the first Southern Baptist seminary's founder, counts prophet as the first of Christ's three offices: he speaks for God, through the prophets of old, in person during his ministry, and through his apostles after.",
+        "text": "Moses promised that God would raise up a prophet like him, whom Israel must hear. Crowds who saw Jesus feed the five thousand took him for that Prophet, and Peter applies Moses' promise to Jesus in Acts 3. Boyce, a founder of the first Southern Baptist seminary, counts prophet as the first of Christ's three offices: he speaks for God, through the prophets of old, in person during his ministry, and through his apostles after.",
         "citations": [
           {
             "kind": "scripture",
@@ -1170,6 +1172,15 @@
       "note": "AI-assisted editorial review by the job that made the change; not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "48755f9ede8f4cae888f0f3a05318504235d659d4137b7623a18132abbd77375",
+      "basisHash": "d1dbe9235374924e72e7f122cbfe10f2eeda76d1d5ff77f2ea203ef5fdf6ee5c"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 13: independent review of the whole article on three lenses (sources, quotations and verses; fit with the Baptist Faith and Message 2000, with Baptist differences shown and not decided; fairness to other views and honest limits), and its cross-links to the other five fields. Finding: FIX (minor): \"Boyce, the first Southern Baptist seminary's founder\" → \"a founder of the first Southern Baptist seminary\". FIX (accuracy): \"In the Old Testament the title [Son of God] first belongs to Israel's king\" — Exod 4:22 (Israel my firstborn son) and Job 1:6 (sons of God) come before 2 Sam 7:14 / Ps 2:7 → \"God calls Israel his son, and the title belongs above all to Israel's king.\"",
+      "note": "Independent AI-assisted editorial review by Fortress job 1274068d (plan APOLOGETICS-FIELDS step 13), not the job that wrote the article; not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "acbb3ec07b0f5e91355eee641248cf3f4ea74f1f5e569a9ca1e6a6970ed657ec",
       "basisHash": "d1dbe9235374924e72e7f122cbfe10f2eeda76d1d5ff77f2ea203ef5fdf6ee5c"
     }
   ]

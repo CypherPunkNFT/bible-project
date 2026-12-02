@@ -284,7 +284,9 @@
       "ot-transmission",
       "contradictions",
       "six-contradictions",
-      "translations"
+      "translations",
+      "resurrection-case",
+      "trinity-errors"
     ],
     "keywords": [
       "textual variants",
@@ -304,6 +306,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "0b5609d5c39feec04b245ffb0b8ec6b6f1f7d50fb037f0816969d3cc562959ad",
+      "basisHash": "39d9407c6bdcddf8afc776e5d418eb589369918d43a579cc57cb729f5f414f17"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 13: independent review of the whole article on three lenses (sources, quotations and verses; fit with the Baptist Faith and Message 2000, with Baptist differences shown and not decided; fairness to other views and honest limits), and its cross-links to the other five fields. Finding: clean (BSB notes at Mark 16:8, John 7:52, 1 John 5:7; Westcott–Hort 1882 §§387–388 double brackets and twelfth-century remark; Bezae; Erasmus 3rd ed.; Irenaeus III.10.5 on Mark 16:19; the case for the longer readings heard; Ehrman 2005 and KJV-only claims both answered).",
+      "note": "Independent AI-assisted editorial review by Fortress job 1274068d (plan APOLOGETICS-FIELDS step 13), not the job that wrote the article; not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "511e8cf3cf8aa3743d74e6b521c3a50e0692e60706ef6bcf24896bc22e381d36",
       "basisHash": "39d9407c6bdcddf8afc776e5d418eb589369918d43a579cc57cb729f5f414f17"
     }
   ]

@@ -317,7 +317,8 @@
       "three-variants",
       "manuscripts",
       "scripture",
-      "manuscript-numbers"
+      "manuscript-numbers",
+      "learning-to-pray"
     ],
     "keywords": [
       "Bible translation",
@@ -420,6 +421,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "c5e1b63ab844d1b9bf5ddb5ebcb1035bf58b5710fd9a9362aa8743cb7f843a99",
+      "basisHash": "d7c9e47fbf4e83f294f7100cf8447e7c3ba312528435072e1508a74f7a19b0a3"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 13: independent review of the whole article on three lenses (sources, quotations and verses; fit with the Baptist Faith and Message 2000, with Baptist differences shown and not decided; fairness to other views and honest limits), and its cross-links to the other five fields. Finding: clean (four views each with holders; KJV preface \"containeth the word of God, nay, is the word of God\" and \"identity of words\"; BSB Rom 3:25 \"the atoning sacrifice\" and Ps 12:7 \"keep us\" checked; Ryken 2002, Nida–Taber 1969, Hills 1956, Carson; site does not rule between faithful translations).",
+      "note": "Independent AI-assisted editorial review by Fortress job 1274068d (plan APOLOGETICS-FIELDS step 13), not the job that wrote the article; not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "6a283e6fb51b4c862c5c1e9df8656b44cf89ce892ceef1f485d43b83e5d70577",
       "basisHash": "d7c9e47fbf4e83f294f7100cf8447e7c3ba312528435072e1508a74f7a19b0a3"
     }
   ]

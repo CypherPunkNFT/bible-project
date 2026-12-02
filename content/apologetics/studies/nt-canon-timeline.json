@@ -242,7 +242,7 @@
       },
       {
         "id": "sinaiticus",
-        "text": "Codex Sinaiticus, one of the two oldest near-complete Bibles in Greek, contains the whole New Testament, followed by the Shepherd of Hermas. Copying a book into a codex shows that a church read it; it does not by itself show that the church counted it as Scripture.",
+        "text": "Codex Sinaiticus, one of the two oldest near-complete Bibles in Greek, contains the whole New Testament, followed by the Letter of Barnabas and the Shepherd of Hermas. Copying a book into a codex shows that a church read it; it does not by itself show that the church counted it as Scripture.",
         "citations": [
           {
             "kind": "source",
@@ -428,7 +428,9 @@
       "canon",
       "apocrypha",
       "lost-gospels",
-      "manuscripts"
+      "manuscripts",
+      "gospels-as-history",
+      "reformation-ten-documents"
     ],
     "keywords": [
       "canon",
@@ -449,6 +451,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "3167e8b87f00f3ed592f0f58d8caf4b8a5af2ff0331d470f8b544a266387c16c",
+      "basisHash": "6a442a209c39b0a3011ccca74bf9baf19fbe8266174d9d19550ccd97d5ec2ad6"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 13: independent review of the whole article on three lenses (sources, quotations and verses; fit with the Baptist Faith and Message 2000, with Baptist differences shown and not decided; fairness to other views and honest limits), and its cross-links to the other five fields. Finding: FIX (completeness): Sinaiticus \"contains the whole New Testament, followed by the Shepherd of Hermas\" — the Letter of Barnabas comes first → \"followed by the Letter of Barnabas and the Shepherd of Hermas\". Rest clean (18 events: Papias via Eusebius 3.39, Marcion c. 144 / Irenaeus I.27.2, Justin Apol. 67, Diatessaron, Irenaeus III.11.8, Muratorian 1740 and 170–400 debate, Origen via Eusebius 6.25, Eusebius 3.25, Athanasius 367, Jerome, Carthage 419 canon 24, Trent 8 April 1546, Articles 1571, Westminster 1646, 1677/1689).",
+      "note": "Independent AI-assisted editorial review by Fortress job 1274068d (plan APOLOGETICS-FIELDS step 13), not the job that wrote the article; not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "519b375340931ccad20bfd5910bf689c5ac1d9bf7ec4d34833b51723f07fee5b",
       "basisHash": "6a442a209c39b0a3011ccca74bf9baf19fbe8266174d9d19550ccd97d5ec2ad6"
     }
   ]

@@ -273,7 +273,8 @@
       "canon",
       "nt-canon-timeline",
       "ot-transmission",
-      "lost-gospels"
+      "lost-gospels",
+      "reformation-ten-documents"
     ],
     "keywords": [
       "Apocrypha",
@@ -293,6 +294,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "101078510a7c6b57466cddd0b779ae9b40cf29796ce95cb0a89332ab0468ccce",
+      "basisHash": "cd4fee93c762321a2a1e500b0929469372c87c61885b27059f94303ab51cf18b"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 13: independent review of the whole article on three lenses (sources, quotations and verses; fit with the Baptist Faith and Message 2000, with Baptist differences shown and not decided; fairness to other views and honest limits), and its cross-links to the other five fields. Finding: clean (Josephus Apion I.8 twenty-two books; Hippo 393/Carthage 397/Trent 1546; Athanasius 367; Jerome's \"reads… but does not admit\" exact; Luther 1534 and KJV 1611 printed them apart; 1 Macc no prophet, 2 Macc 15:38; Jamnia doubted; Catholic and Orthodox case stated in its own terms).",
+      "note": "Independent AI-assisted editorial review by Fortress job 1274068d (plan APOLOGETICS-FIELDS step 13), not the job that wrote the article; not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "ac069ef4deccc1545fb4e27aa2e4719d22aeaba07df58d4bed00c4cb0270e6a1",
       "basisHash": "cd4fee93c762321a2a1e500b0929469372c87c61885b27059f94303ab51cf18b"
     }
   ]

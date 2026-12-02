@@ -247,7 +247,8 @@
       "gospels-reliable",
       "apocrypha",
       "gospels-as-history",
-      "other-scriptures"
+      "other-scriptures",
+      "quests-timeline"
     ],
     "keywords": [
       "lost gospels",
@@ -267,6 +268,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "fe7e6c1098be1de42a4731477892af1835d8a4184c9fd1391424daacdb357fa0",
+      "basisHash": "0e4f5aaec8d595166062affffe5575873a54b51d07fad492297a6c33e25df39b"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 13: independent review of the whole article on three lenses (sources, quotations and verses; fit with the Baptist Faith and Message 2000, with Baptist differences shown and not decided; fairness to other views and honest limits), and its cross-links to the other five fields. Finding: clean (Nag Hammadi 1945; Judas published 2006, Irenaeus I.31.1; Mary's Coptic and two Greek fragments; Philip's kiss line; 2012 \"wife\" fragment forgery; Nicaea 325 did not choose books; Da Vinci Code 2003).",
+      "note": "Independent AI-assisted editorial review by Fortress job 1274068d (plan APOLOGETICS-FIELDS step 13), not the job that wrote the article; not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "d652e133edf36d220db4ac984ce380d2f909ad32c17254aca4732ab9ab8a6749",
       "basisHash": "0e4f5aaec8d595166062affffe5575873a54b51d07fad492297a6c33e25df39b"
     }
   ]

@@ -309,7 +309,9 @@
       "archaeology-limits",
       "canon",
       "lost-gospels",
-      "manuscript-numbers"
+      "manuscript-numbers",
+      "mythicism",
+      "quests-timeline"
     ],
     "keywords": [
       "Gospels",
@@ -332,6 +334,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "92813eac34402c0b2049c6d09fdc404d2342581bd968d558bc206a136cd8e777",
+      "basisHash": "571b3465822d131a0e8eeb00218675ff6f6c3434ac41809a8556389d4bcb3c1c"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 13: independent review of the whole article on three lenses (sources, quotations and verses; fit with the Baptist Faith and Message 2000, with Baptist differences shown and not decided; fairness to other views and honest limits), and its cross-links to the other five fields. Finding: clean (seven objections with named holders and dates: Ehrman 2016, Bultmann 1926, Strauss 1835/Eliot 1846, Hume 1748; Papias, Irenaeus III.1.1; \"main biographies of Alexander… some four hundred years\" is right for Plutarch and Arrian).",
+      "note": "Independent AI-assisted editorial review by Fortress job 1274068d (plan APOLOGETICS-FIELDS step 13), not the job that wrote the article; not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "a114c4e75bb695737215e935c922ac53b8e6a72d0ec5e7ddeb89ac7137b8cae4",
       "basisHash": "571b3465822d131a0e8eeb00218675ff6f6c3434ac41809a8556389d4bcb3c1c"
     }
   ]

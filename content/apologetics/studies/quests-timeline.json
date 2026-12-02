@@ -138,7 +138,7 @@
       },
       {
         "id": "bauer",
-        "text": "Bruno Bauer moves from treating the Gospels as literary creations to concluding, by 1850–1851, that there was no historical Jesus at all and that Paul's letters are also later works. He is the first scholar of note to deny Jesus' existence; the view has been rejected by almost every historian since.",
+        "text": "Bruno Bauer moves from treating the Gospels as literary creations to concluding, by 1850–1851, that there was no historical Jesus at all and that Paul's letters are also later works. He is the first German critic of note to deny Jesus' existence, after French writers of the 1790s; the view has been rejected by almost every historian since.",
         "citations": [
           {
             "kind": "scripture",
@@ -191,24 +191,6 @@
         "certainty": "circa"
       },
       {
-        "id": "mullins",
-        "text": "E. Y. Mullins, president of the Southern Baptist Theological Seminary, answers the critical portraits in Why Is Christianity True? He notes that they contradict one another: Renan has Jesus compromise his morals, others think him deluded, others make his claims a later growth, and J. S. Mill denies he made them at all. Only the supernatural Christ of the Gospels, Mullins argues, accounts for all the facts.",
-        "citations": [
-          {
-            "kind": "scripture",
-            "reference": "Mark 2:5-10"
-          },
-          {
-            "kind": "source",
-            "source": "mullins-why-true",
-            "locator": "ch. IX, §136, p. 134"
-          }
-        ],
-        "title": "A Baptist reply to the lives of Jesus",
-        "date": "1905",
-        "certainty": "exact"
-      },
-      {
         "id": "weiss",
         "text": "Johannes Weiss argues in Jesus' Proclamation of the Kingdom of God that Jesus' kingdom was not an inner moral ideal but God's dramatic, end-of-the-world reign, expected soon. Schweitzer calls it a rehabilitation of the eschatological question. The same year, Martin Kähler argues that the real Christ is the Christ preached in the Bible, not a figure reconstructed behind it.",
         "citations": [
@@ -255,6 +237,24 @@
         ],
         "title": "Wrede: the messianic secret",
         "date": "1901",
+        "certainty": "exact"
+      },
+      {
+        "id": "mullins",
+        "text": "E. Y. Mullins, president of the Southern Baptist Theological Seminary, answers the critical portraits in Why Is Christianity True? He notes that they contradict one another: Renan has Jesus compromise his morals, others think him deluded, others make his claims a later growth, and J. S. Mill denies he made them at all. Only the supernatural Christ of the Gospels, Mullins argues, accounts for all the facts.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Mark 2:5-10"
+          },
+          {
+            "kind": "source",
+            "source": "mullins-why-true",
+            "locator": "ch. IX, §136, p. 134"
+          }
+        ],
+        "title": "A Baptist reply to the lives of Jesus",
+        "date": "1905",
         "certainty": "exact"
       },
       {
@@ -514,7 +514,9 @@
       "gospels-as-history",
       "mythicism",
       "jesus-outside-nt",
-      "trilemma"
+      "trilemma",
+      "gospels-reliable",
+      "lost-gospels"
     ],
     "keywords": [
       "quest for the historical Jesus",
@@ -549,6 +551,15 @@
       "note": "AI-assisted editorial review by the job that made the change; not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "916f7bbd8e115791d8c4347cb679286abbf1df2863a5eaaa14b8e169a1bb7ac3",
+      "basisHash": "723325e59adc901b25d017398a200d14c5e8f85fc233fcfe74ff4202c94975d7"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 13: independent review of the whole article on three lenses (sources, quotations and verses; fit with the Baptist Faith and Message 2000, with Baptist differences shown and not decided; fairness to other views and honest limits), and its cross-links to the other five fields. Finding: FIX (order): event \"A Baptist reply… (1905)\" sits before 1892/1901 events → move it after Wrede (1901), before Schweitzer (1906). FIX (consistency with mythicism): Bruno Bauer \"first scholar of note to deny Jesus' existence\" — mythicism itself says French writers (Dupuis, Volney) did in the 1790s → \"the first German critic of note…, after French writers of the 1790s\". Dates otherwise right (Strauss 27 in 1835, Weisse/Wilke 1838, Holtzmann 1863, Weiss/Kähler 1892, Wrede 1901, Käsemann 1953, Robinson 1959, Sanders 1985, Seminar 18%).",
+      "note": "Independent AI-assisted editorial review by Fortress job 1274068d (plan APOLOGETICS-FIELDS step 13), not the job that wrote the article; not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "db1634db19c03201db1d1bcc491fdda444baa3ce6beec51978f11fdf1cfe4e6a",
       "basisHash": "723325e59adc901b25d017398a200d14c5e8f85fc233fcfe74ff4202c94975d7"
     }
   ]

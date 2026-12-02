@@ -238,7 +238,8 @@
       "ot-transmission",
       "gospels-reliable",
       "other-scriptures",
-      "translations"
+      "translations",
+      "gospels-as-history"
     ],
     "keywords": [
       "manuscripts",
@@ -257,6 +258,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "1975249cd8edfec450e694ac7307a43f7a62e638c8dea0b77d0ea5930efac57a",
+      "basisHash": "a8f9270d776f85e91f1ee83492d28f6d2a297b358fd5ae9b0b344f7d0e0db587"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 13: independent review of the whole article on three lenses (sources, quotations and verses; fit with the Baptist Faith and Message 2000, with Baptist differences shown and not decided; fairness to other views and honest limits), and its cross-links to the other five fields. Finding: clean (four groups, Münster list, \"a little under six thousand\", ~5,700 on the site; early witnesses over totals; classical comparison made with care).",
+      "note": "Independent AI-assisted editorial review by Fortress job 1274068d (plan APOLOGETICS-FIELDS step 13), not the job that wrote the article; not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "df19a81426a205dd71b65c8799eb141571942726de9121f35c067edfdc094198",
       "basisHash": "a8f9270d776f85e91f1ee83492d28f6d2a297b358fd5ae9b0b344f7d0e0db587"
     }
   ]

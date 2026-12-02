@@ -178,7 +178,7 @@
           },
           {
             "id": "dates-compare",
-            "text": "For comparison: the earliest surviving lives of Alexander the Great, by Plutarch and Arrian, were written about four hundred years after his death, and historians still use them. The Gospels stand within forty to seventy years of Jesus by the critical dating, and their sources nearer still.",
+            "text": "For comparison: the fullest surviving accounts of Alexander the Great, by Plutarch and Arrian, were written more than four hundred years after his death, and even the earliest surviving narrative, by Diodorus of Sicily, almost three centuries after it; historians still use them. The Gospels stand within forty to seventy years of Jesus by the critical dating, and their sources nearer still.",
             "citations": [
               {
                 "kind": "scripture",
@@ -741,7 +741,9 @@
       "contradictions",
       "gospels-reliable",
       "lost-gospels",
-      "luke-acts-record"
+      "luke-acts-record",
+      "manuscript-numbers",
+      "nt-canon-timeline"
     ],
     "keywords": [
       "Gospels",
@@ -778,6 +780,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "c46d98ba0a084a1387988c3bab1bdcdf442a1e3f04ccb3cd43d6f2f3eea58956",
+      "basisHash": "d2489749253e142e0c2a0c844bce8fd73779b9d5a5b18085e9de5e8d99355629"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 13: independent review of the whole article on three lenses (sources, quotations and verses; fit with the Baptist Faith and Message 2000, with Baptist differences shown and not decided; fairness to other views and honest limits), and its cross-links to the other five fields. Finding: FIX (accuracy): \"the earliest surviving lives of Alexander… by Plutarch and Arrian… about four hundred years after\" — Curtius Rufus (1st c. AD) and Diodorus (1st c. BC, c. 270 yrs) are earlier; reword to \"the fullest surviving accounts… Plutarch and Arrian… more than four hundred years… even the earliest surviving narrative, Diodorus's, almost three centuries after\". Rest clean (Burridge 1992, Papias/Eusebius 3.39, Irenaeus 3.1.1, Ramsay, Keith-Le Donne 2012).",
+      "note": "Independent AI-assisted editorial review by Fortress job 1274068d (plan APOLOGETICS-FIELDS step 13), not the job that wrote the article; not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "ea0bae39db5874063700b2da73855387017bacb2a56c8cc421db2efbb4b57016",
       "basisHash": "d2489749253e142e0c2a0c844bce8fd73779b9d5a5b18085e9de5e8d99355629"
     }
   ]
