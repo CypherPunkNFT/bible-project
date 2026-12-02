@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "carey-enquiry",
+  "order": 494,
+  "publication": "published",
+  "content": {
+    "title": "An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (1792)",
+    "author": "William Carey · Leicester: Ann Ireland, 1792",
+    "kind": "Missionary treatise",
+    "url": "https://archive.org/details/bim_eighteenth-century_an-enquiry-into-the-obli_carey-william_1792",
+    "role": "Baptist exposition",
+    "note": "The pamphlet in which a Particular Baptist shoemaker-pastor argued that Christ's commission to teach all nations still binds the church, and surveyed the world's peoples. It stands behind the Baptist Missionary Society of 1792. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d) to sources/archive-org/carey-enquiry-1792.txt (Internet Archive OCR of the 1792 Leicester printing; checksum in Website/SOURCES.md). Read: title page, Introduction and Section I, 'An Enquiry whether the Commission given by our Lord to his Disciples be not still binding on us', including the view he answers, that 'if God intends the salvation of the heathen, he will some way or other bring them to the gospel'. Carey's dates (1761-1834) as given in the Internet Archive record of enquiryintooblig00care, checked 2026-12-01.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (Leicester, 1792; Internet Archive bim_eighteenth-century_an-enquiry-into-the-obli_carey-william_1792)",
+      "basis": "Printed in 1792; Carey died in 1834."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new source record, 'An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (1792)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "7ad78ca211ad79455aa09d73ee1fc352c9b36bdc9cafda1cd6912d4500ae1af9",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

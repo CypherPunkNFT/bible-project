@@ -12,7 +12,7 @@
     "url": "https://bibleguide.io/study/creeds/thirty-nine-articles-1571",
     "role": "Historic Christian witness",
     "note": "The Church of England's articles of religion. Article VI lists the canonical books and says the church reads the other books, 'as Hierome sayth', for example of life but not to establish doctrine. Another tradition's confession, labelled as such. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Held in this project's corpus: the site's creeds data (Website/data/creeds/doc/thirty-nine-articles-1571.b1.json). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): Article VI read in the 1571 English text for canon and apocrypha.",
+    "read": "Held in this project's corpus: the site's creeds data (Website/data/creeds/doc/thirty-nine-articles-1571.b1.json). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): Article VI read in the 1571 English text for canon and apocrypha. 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d): Article VI (the sufficiency of Scripture) read in the creeds collection for reformation-ten-documents; labelled as Anglican teaching.",
     "checked": "corpus"
   },
   "reviews": [
@@ -23,6 +23,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "b472149d0539bf0d3fb65f9cca2b6b8ef1df34dea2bcb5ffdebe9784f4dd931c",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): a step-12 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "0de5b77c75bd62f9819fc0fddf5ac5420a2ae8588f3e0d6a44d2f8efae797d34",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

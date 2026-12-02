@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "flavel-providence",
+  "order": 497,
+  "publication": "published",
+  "content": {
+    "title": "Divine Conduct, or The Mystery of Providence (1678; 1840 printing)",
+    "author": "John Flavel · Philadelphia: Presbyterian Board of Publication, 1840",
+    "kind": "Devotional theology",
+    "url": "https://archive.org/details/divineconductorm00flav",
+    "role": "Reformed exposition",
+    "note": "A Puritan's book-length meditation on Psalm 57:2, 'God that performeth all things for me': how providence serves believers and how to read it. An English Presbyterian; cited as a Reformed witness. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d) to sources/archive-org/flavel-mystery-providence-1840.txt (checksum in Website/SOURCES.md). Read: the title page, the opening exposition of Psalm 57:2, and the counsel to 'search backward into all the performances of Providence' (about p. 124).",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Divine Conduct, or The Mystery of Providence (Philadelphia: Presbyterian Board of Publication, 1840; Internet Archive divineconductorm00flav)",
+      "basis": "Printed in 1840; Flavel died in 1691."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new source record, 'Divine Conduct, or The Mystery of Providence (1678; 1840 printing)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "bedd3b539549305339d657c16a71aed0ce23a0947d58ad0f36d8281c4e64d8fd",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

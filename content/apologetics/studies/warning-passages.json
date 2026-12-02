@@ -1,0 +1,362 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "warning-passages",
+  "order": 115,
+  "publication": "published",
+  "content": {
+    "title": "The warning passages: can a Christian fall away?",
+    "topic": "reformed",
+    "summary": "Hebrews 6, Hebrews 10, the vine of John 15 and other warnings, pressed by those who hold a believer can be lost, and the ways Baptists who confess perseverance read them.",
+    "format": "objections",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "The New Testament warns believers seriously against falling away, and it also promises that Christ will lose none of those the Father has given him. Baptists have read the warnings in more than one way. The earliest English Baptist confession, Helwys's of 1611, held that people may fall away from the grace of God, and the Freewill Baptists' Treatise of 1834 said the final salvation of the regenerate is neither determined nor certain. Southern Baptists confess instead that all true believers endure to the end and are kept by the power of God through faith unto salvation, and even the General Baptists' Orthodox Creed of 1679 said the effectually called will certainly persevere. Among those who confess perseverance, some read the warnings as aimed at people who professed faith without being born again, some as God's appointed means of keeping true believers, and some as threats of lost reward. Each objection below is the strongest form of the case that a Christian can be lost, with the replies.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "mcglothlin-confessions",
+          "locator": "Helwys, art. 7, pp. 87-88; Orthodox Creed, art. XXXVI, p. 151; Freewill Treatise, ch. XI, p. 321"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article V"
+        },
+        {
+          "kind": "scripture",
+          "reference": "John 6:37-40"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Hebrews 3:12-14"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "hebrews-6",
+        "heldBy": [
+          "Thomas Helwys's Declaration (1611), article 7",
+          "Freewill Baptists and Arminian readers"
+        ],
+        "objection": "Hebrews 6 describes people who were enlightened, tasted the heavenly gift, shared in the Holy Spirit and tasted the goodness of God's word, and says that if they fall away it is impossible to restore them. That is a description of real Christians.",
+        "reply": {
+          "id": "hebrews-6-reply",
+          "text": "John Owen, whose reading many Particular Baptists followed, answered that every privilege in the list is one that people in the early churches shared through hearing the word and taking part in the church's life, and that the writer separates such people from his readers in verse 9: he is persuaded of better things in their case, things that accompany salvation. Thomas Schreiner and Ardel Caneday read the warning as addressed to true believers, but as the means God uses to keep them believing, not a prediction that some will fall. Arminian readers, Free Will Baptists among them, answer that 'shared in the Holy Spirit' uses the word the letter uses for sharing in Christ, that verse 9 is the writer's confidence about these readers rather than a verdict that those described were never believers, and that the impossibility of restoration shows such apostasy is final, not hypothetical. The article on assurance gives the pastoral side.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 6:4-9"
+            },
+            {
+              "kind": "source",
+              "source": "owen-hebrews",
+              "locator": "on Hebrews 6:4-6, 6:9"
+            },
+            {
+              "kind": "source",
+              "source": "schreiner-caneday-race",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "Helwys, art. 7, pp. 87-88"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 3:14"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hebrews-10",
+        "heldBy": [
+          "Arminian and Wesleyan readers",
+          "Thomas Helwys's Declaration (1611), article 7",
+          "the Freewill Baptists' Treatise (1834), chapter XI"
+        ],
+        "objection": "Hebrews 10 says that if we go on sinning deliberately after receiving the knowledge of the truth, no sacrifice for sin remains, and it speaks of someone who has treated as common the blood of the covenant by which he was sanctified. Only a believer is sanctified by Christ's blood.",
+        "reply": {
+          "id": "hebrews-10-reply",
+          "text": "Readers who confess perseverance answer that the sin in view is not a believer's fall into sin, which the confessions expect and the gospel forgives, but a settled turning away from Christ's sacrifice itself, the only sacrifice there is. Some read 'sanctified' in the outward sense the letter uses of Israel, set apart as members of the covenant people. Others hold, as with Hebrews 6, that the warning is the means by which true believers are kept from that path. The writer ends the chapter saying that he and his readers are not of those who shrink back and are destroyed, but of those who believe.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 10:26-31"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 10:39"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "17.3"
+            },
+            {
+              "kind": "source",
+              "source": "schreiner-caneday-race",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "Freewill Treatise, ch. XI, p. 321"
+            }
+          ]
+        }
+      },
+      {
+        "id": "vine",
+        "heldBy": [
+          "Arminian readers",
+          "the Freewill Baptists' Treatise (1834), chapter XI"
+        ],
+        "objection": "Jesus says every branch in him that does not bear fruit the Father takes away, and anyone who does not remain in him is thrown away and burned. A branch in the vine is a real disciple.",
+        "reply": {
+          "id": "vine-reply",
+          "text": "Many Baptist readers answer that the image describes outward attachment as well as living union: Judas had walked with Jesus and had just gone out into the night. Others read the cutting off as the Father's discipline, or the burning as the worthless life rather than the person. All agree on Jesus' point, which is the command to remain in him; those who confess perseverance hold that the same Lord who gave the command promised that his sheep will never perish.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 15:1-6"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 13:26-30"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 10:27-29"
+            },
+            {
+              "kind": "source",
+              "source": "abstract-of-principles",
+              "locator": "Article XIII"
+            },
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "Freewill Treatise, ch. XI, p. 321"
+            }
+          ]
+        }
+      },
+      {
+        "id": "if-you-continue",
+        "heldBy": [
+          "Arminian readers",
+          "the Freewill Baptists' Treatise (1834), chapter XI"
+        ],
+        "objection": "Paul says Christ will present you holy and blameless, if indeed you continue in the faith; Jesus ties final salvation to persevering to the end. Conditional promises mean that salvation can be forfeited.",
+        "reply": {
+          "id": "if-you-continue-reply",
+          "text": "Most Baptists agree that only those who continue in faith are finally saved (Charles Stanley and other free-grace teachers hold instead that a true believer remains saved even if his faith fails, though he forfeits reward). The question is whether God secures that continuing. Those who confess perseverance answer that the conditions describe the path of salvation, and that God keeps his people on it: he who began a good work will complete it, and John says of those who left the church that they went out because they were never truly of it. The Freewill Treatise of 1834 answered that the regenerate are placed in a state of trial, so that their final salvation is neither determined nor certain, and that it is their duty to be steadfast, grow in grace and make their election sure; its ninth edition (1869) added that they ought therefore to watch and pray.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Colossians 1:21-23"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 24:13"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Philippians 1:6"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 John 2:19"
+            },
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "Freewill Treatise, ch. XI, p. 321"
+            },
+            {
+              "kind": "source",
+              "source": "stanley-eternal-security",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "disqualified",
+        "heldBy": [
+          "Arminian readers",
+          "the Freewill Baptists' Treatise (1834), chapter XI"
+        ],
+        "objection": "Even Paul feared that after preaching to others he himself might be disqualified. If an apostle could be lost, so can anyone.",
+        "reply": {
+          "id": "disqualified-reply",
+          "text": "Some Baptists, including Charles Stanley, a former Southern Baptist Convention president, read the prize as reward and usefulness in Christ's service, not salvation itself, since Paul speaks in the same letter of a believer whose work is burned up but who is himself saved. Others answer that the prize is final salvation, and that Paul's discipline is one of the ordinary means by which God keeps believers to the end. On both readings Paul does not doubt Christ's faithfulness; he takes his own race seriously.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 9:24-27"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 3:12-15"
+            },
+            {
+              "kind": "source",
+              "source": "stanley-eternal-security",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "schreiner-caneday-race",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "Freewill Treatise, ch. XI, p. 321"
+            }
+          ]
+        }
+      },
+      {
+        "id": "2-peter-2",
+        "heldBy": [
+          "Thomas Helwys's Declaration (1611), article 7"
+        ],
+        "objection": "Peter speaks of people who escaped the world's corruption by knowing the Lord Jesus Christ and were then overcome by it again, ending worse off than before. Helwys cited this text for his article that people may fall from grace.",
+        "reply": {
+          "id": "2-peter-2-reply",
+          "text": "Readers who confess perseverance point to the proverb Peter closes with: the dog returns to its vomit and the washed sow to the mud. The animal was cleaned outwardly; its nature never changed. They read these false teachers as people reformed by knowing the truth but never made new. Arminian readers answer that knowing the Lord and Saviour is how Peter describes real conversion elsewhere in the letter.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "2 Peter 2:20-22"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Peter 1:3-4"
+            },
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "Helwys, art. 7, pp. 87-88"
+            }
+          ]
+        }
+      },
+      {
+        "id": "licence",
+        "heldBy": [
+          "Arminian and Wesleyan critics"
+        ],
+        "objection": "If a Christian can never be lost, nothing restrains careless living. 'Once saved, always saved' teaches people to rest on a past decision.",
+        "reply": {
+          "id": "licence-reply",
+          "text": "Baptists who confess perseverance answer that they teach the perseverance of believers, not the safety of anyone who once made a profession. The 1689 confession and the Abstract of Principles say believers may fall into grievous sins, grieve the Spirit and bring judgement on themselves, yet will be renewed to repentance; a profession that never bears fruit gives no assurance at all. Some teachers, such as Charles Stanley, hold that a true believer cannot be lost even if his life and faith fail, while warning of God's discipline and lost reward; many Calvinist and non-Calvinist Baptists answer that the Baptist Faith and Message's 'all true believers endure to the end' makes lasting faith the mark of true faith. The warnings are real, and those who heed them are the ones who are kept.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "17.1-3"
+            },
+            {
+              "kind": "source",
+              "source": "abstract-of-principles",
+              "locator": "Article XIII"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 12:14"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 John 3:9-10"
+            },
+            {
+              "kind": "source",
+              "source": "stanley-eternal-security",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article V"
+            }
+          ]
+        }
+      }
+    ],
+    "prompt": {
+      "id": "conversation",
+      "text": "Read Hebrews 6:4-12 as a whole. Which words are written to warn, and which to comfort? Who do you think the writer hoped would hear each?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Hebrews 6:4-12"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Hebrews 10:19-25"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Hebrews 6:4-12",
+        "note": "The warning and the better things"
+      },
+      {
+        "reference": "Hebrews 10:26-39",
+        "note": "No sacrifice remains; we are not of those who shrink back"
+      },
+      {
+        "reference": "John 15:1-6",
+        "note": "Remain in me"
+      },
+      {
+        "reference": "John 10:27-29",
+        "note": "No one will snatch them"
+      },
+      {
+        "reference": "Philippians 1:6",
+        "note": "He will carry it on to completion"
+      }
+    ],
+    "related": [
+      "assurance",
+      "election",
+      "new-birth-and-faith",
+      "sbc-calvinism-debate",
+      "general-particular-baptists",
+      "growing-holy",
+      "dort-remonstrance"
+    ],
+    "keywords": [
+      "warning passages",
+      "apostasy",
+      "perseverance of the saints",
+      "eternal security",
+      "once saved always saved",
+      "Hebrews 6",
+      "Hebrews 10",
+      "falling away"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'The warning passages: can a Christian fall away?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "1475baa638d480b9d124034a6657eeab8c13d33e5f48ed68da966f3022611319",
+      "basisHash": "0ad04389b4f1b17e60607a2b7a934053c7b3b3dd9912deef004fe0886e3d2310"
+    }
+  ]
+}

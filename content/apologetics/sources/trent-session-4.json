@@ -12,7 +12,7 @@
     "url": "https://bibleguide.io/study/creeds/council-of-trent-canons-and-decrees-1563",
     "role": "Catholic contribution · limited scope",
     "note": "The Roman Catholic decree that fixed its canon, Tobit, Judith, Wisdom, Ecclesiasticus, Baruch and 1–2 Maccabees included, under anathema. Cited as the Catholic Church's own teaching, labelled as theirs. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Held in this project's corpus: the site's creeds data (Website/data/creeds/doc/council-of-trent-canons-and-decrees-1563.b1.json). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): the Fourth Session's decree read whole, including its list of books and its anathema.",
+    "read": "Held in this project's corpus: the site's creeds data (Website/data/creeds/doc/council-of-trent-canons-and-decrees-1563.b1.json). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): the Fourth Session's decree read whole, including its list of books and its anathema. 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d): The whole decree on the canonical Scriptures cited for reformation-ten-documents; labelled as Catholic teaching.",
     "checked": "corpus"
   },
   "reviews": [
@@ -23,6 +23,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "5b5167c00453c6f8a92a6b4a933ee9a06a31aea43ebc4404b51ac13e69a1fee2",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): a step-12 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "80421a7eb63256f2079825576cde3d14fd338be1343272c9dd5cf334dd9871f7",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

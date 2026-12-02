@@ -1,0 +1,305 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "providence",
+  "order": 113,
+  "publication": "published",
+  "content": {
+    "title": "What is God's providence?",
+    "topic": "reformed",
+    "summary": "Providence is God's continuing care and rule over everything he made. What Baptists confess together, how the Reformed tradition has taught it, and why it is a comfort and not fatalism.",
+    "format": "short-answer",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Providence is God's continuing care and government of everything he has made. He did not create the world and leave it: he upholds it moment by moment, provides for his creatures, and directs all things, including human choices and even evil deeds, toward the ends he purposes, without ever being the author of sin. The Baptist Faith and Message confesses that God the Father reigns with providential care over his universe, his creatures and the flow of human history. Reformed Christians have prized this teaching as a comfort: the Heidelberg Catechism says that all things come not by chance, but by his fatherly hand.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II A"
+        },
+        {
+          "kind": "source",
+          "source": "abstract-of-principles",
+          "locator": "Article IV"
+        },
+        {
+          "kind": "source",
+          "source": "schaff-creeds-3",
+          "locator": "Heidelberg Catechism, Q. 27, p. 316"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Hebrews 1:3"
+        }
+      ]
+    },
+    "reasoning": [
+      {
+        "id": "reason-1",
+        "text": "Scripture shows God sustaining creation as well as making it. The Son upholds all things by his powerful word; in God we live and move and have our being; he gives food to every creature and feeds the birds, and not one sparrow falls to the ground apart from the Father.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 1:3"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:24-28"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalm 104:27-30"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 10:29-31"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 6:26"
+          }
+        ]
+      },
+      {
+        "id": "reason-2",
+        "text": "Scripture shows God ruling through human choices without excusing them. Joseph's brothers meant their deed for evil, and God meant it for good; the rulers who crucified Jesus did what God's hand and purpose had decided beforehand, and were still guilty. The Second London Confession says God decreed all things, yet so that he is not the author of sin and the liberty of second causes is not taken away; the Abstract of Principles, the founding confession of the first Southern Baptist seminary, says he decrees or permits all that comes to pass without being the author of sin or destroying human free will and responsibility.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Genesis 50:20"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 2:23"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 4:27-28"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "3.1; 5.4"
+          },
+          {
+            "kind": "source",
+            "source": "abstract-of-principles",
+            "locator": "Article IV"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article II A"
+          }
+        ]
+      },
+      {
+        "id": "reason-3",
+        "text": "Scripture gives the purpose. God works all things together for good for those who love him, and his plan is to sum up all things in Christ. Providence is not blind fate but the care of a Father whose purposes are known in his Son.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:28-30"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 1:9-11"
+          }
+        ]
+      }
+    ],
+    "conclusion": {
+      "id": "conclusion",
+      "text": "Providence means that nothing is outside the care of the God who gave his Son. It calls for trust when we cannot see his reasons, thanks when things go well, and patience when they do not.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "schaff-creeds-3",
+          "locator": "Heidelberg Catechism, Q. 28, p. 316"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Romans 8:31-32"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "reading-it",
+        "text": "The Puritan John Flavel wrote a whole book, The Mystery of Providence, on the psalmist's words about the God who performs all things for him. His chief counsel is to look back. Search backward, he says, into all the performances of providence throughout your life, as Asaph remembered the works of the Lord; there is not such a pleasant history for you to read in all the world as the history of your own lives. Flavel did not mean that every event can be explained. He meant that a believer who remembers God's past care will trust him in what is not yet understood.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "flavel-providence",
+            "locator": "pp. 9-10, 124 (1840 printing)"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalm 57:2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Psalm 77:11-12"
+          }
+        ],
+        "title": "Reading providence in a life"
+      },
+      {
+        "id": "baptists",
+        "text": "Baptists confess providence together but explain it in more than one way. Calvinist Baptists say God ordains whatever comes to pass; Molinist Baptists say he governs through his knowledge of what free creatures would do in any situation; other Baptists say he foreknows and permits free choices without determining them. All say he knows the future decisions of his free creatures, and all deny that he is the author of sin. The article on providence and free will sets the three side by side.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article II"
+          },
+          {
+            "kind": "source",
+            "source": "keathley-salvation-sovereignty",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "ware-greater-glory",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "Article 8, pp. 17-18"
+          }
+        ],
+        "title": "How Baptists differ"
+      }
+    ],
+    "objection": "If God governs everything, is this just fatalism?",
+    "reply": {
+      "id": "reply",
+      "text": "No. Fate is an impersonal necessity; providence is a person's wise and loving rule. Fatalism makes effort pointless, but Scripture says God ordains means as well as ends: Paul, told that no one on the ship would be lost, still told the soldiers that unless the sailors stayed aboard, no one could be saved. Christians pray, work and plan because God governs through such things.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Acts 27:22-31"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article V"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Philippians 2:12-13"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "evil",
+        "heldBy": [
+          "people facing suffering",
+          "critics of theism"
+        ],
+        "objection": "If God rules all things, he must be responsible for the evil in the world.",
+        "reply": {
+          "id": "evil-reply",
+          "text": "Scripture holds that God governs evil without doing it: the cross was planned by God and committed by wicked men. Christians do not claim to know God's reasons in every case. The articles on suffering and on providence and free will set out how Baptists explain it and where the explanation stops.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Acts 2:23"
+            },
+            {
+              "kind": "scripture",
+              "reference": "James 1:13"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "5.4"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Providence does not let us read God's purposes off events. Scripture warns against assuming that suffering is punishment, as Job's friends did, and against treating success as a sign of favour. We know the character of the one who governs, not the meaning of every event.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Job 42:7"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Luke 13:1-5"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Deuteronomy 29:29"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Looking back, where can you see God's care in your own story that you could not see at the time?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Genesis 50:20"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Psalm 77:11-12"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Matthew 10:29-31",
+        "note": "Not one sparrow falls apart from the Father"
+      },
+      {
+        "reference": "Genesis 50:20",
+        "note": "You meant evil; God meant it for good"
+      },
+      {
+        "reference": "Romans 8:28",
+        "note": "All things work together for good"
+      },
+      {
+        "reference": "Psalm 104:27-30",
+        "note": "All creatures look to him"
+      }
+    ],
+    "related": [
+      "providence-views",
+      "suffering",
+      "problem-of-evil",
+      "reformed",
+      "unanswered-prayer"
+    ],
+    "keywords": [
+      "providence",
+      "sovereignty",
+      "Heidelberg Catechism",
+      "Flavel",
+      "fate",
+      "fatalism",
+      "God's care"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'What is God's providence?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "87f8871f5b7d9b49f6f1c72128f51acd877d58b9d08f7252ac05c6d3287655b0",
+      "basisHash": "0a6a301ce4d2e87bbbae6cefd598c2595990e526c06791170fac23d6ae85bcf9"
+    }
+  ]
+}

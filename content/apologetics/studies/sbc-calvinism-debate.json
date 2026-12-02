@@ -1,0 +1,466 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "sbc-calvinism-debate",
+  "order": 110,
+  "publication": "published",
+  "content": {
+    "title": "Calvinist and non-Calvinist Southern Baptists",
+    "topic": "reformed",
+    "summary": "Southern Baptists confess one statement of faith but hold different views of election, the atonement and grace. The three main positions, what each rests on, and what the convention has said about living together.",
+    "format": "debate-guide",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Southern Baptists have argued about Calvinism since before the convention existed, and they still do. Calvinist Southern Baptists hold the doctrines of grace as the Second London Confession states them, and as the Abstract of Principles states election and the new birth: God chose particular people for salvation, Christ died to secure their redemption (a point some Calvinist Baptists do not hold), and the Spirit's call brings them surely to faith. Traditional, or non-Calvinist, Southern Baptists hold, with the 2012 Traditional Statement, that Christ died for every person, that the Spirit draws everyone who hears the gospel, who can freely respond, and that it can be resisted. Many stand between the two. The Baptist Faith and Message 2000 states election in words all of them confess and leaves the disputed points open, and a 2013 report written by both sides asked them to cooperate in missions without either making its view the convention's standard.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article V"
+        },
+        {
+          "kind": "source",
+          "source": "abstract-of-principles",
+          "locator": "Article V"
+        },
+        {
+          "kind": "source",
+          "source": "traditional-statement-2012",
+          "locator": "Articles 3, 4 and 6, pp. 16-17"
+        },
+        {
+          "kind": "source",
+          "source": "truth-trust-testimony-2013",
+          "locator": "Tensions; Trust"
+        },
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "3.5; 8.5; 8.8; 10.1-2"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "What all three hold together is large. Salvation is by grace alone, through faith alone, in Christ alone; no one is saved by works, and faith itself earns nothing. Christ's death in the sinner's place is sufficient for the whole world. The gospel is to be preached to every person, and every hearer is called to repent and believe. No one is saved apart from personal faith in Christ. God is sovereign over salvation and human beings are responsible for their response to the gospel. Those who truly believe are kept by God to the end. And all three confess, word for word, the Baptist Faith and Message's article on God's purpose of grace: election is the gracious purpose of God, consistent with the free agency of man, which excludes boasting and promotes humility.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Articles IV and V"
+        },
+        {
+          "kind": "source",
+          "source": "truth-trust-testimony-2013",
+          "locator": "Truth; Tensions"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Ephesians 2:8-9"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Romans 10:13-15"
+        },
+        {
+          "kind": "scripture",
+          "reference": "John 10:27-29"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "calvinist",
+        "label": "The doctrines of grace",
+        "heldBy": [
+          "the Second London Baptist Confession (1677, reissued 1689), chapters 3, 8 and 10",
+          "the Abstract of Principles (1858), articles V and VIII",
+          "James P. Boyce (Abstract of Systematic Theology, 1887)",
+          "Thomas R. Schreiner and Bruce A. Ware, eds. (Still Sovereign, 2000)"
+        ],
+        "texts": [
+          {
+            "reference": "Ephesians 1:4-6",
+            "note": "Chosen in him before the foundation of the world"
+          },
+          {
+            "reference": "John 6:37-44",
+            "note": "All the Father gives me will come; no one can come unless drawn"
+          },
+          {
+            "reference": "Romans 8:29-30",
+            "note": "Foreknown, predestined, called, justified, glorified"
+          },
+          {
+            "reference": "Acts 13:48",
+            "note": "All who were appointed to eternal life believed"
+          }
+        ],
+        "case": {
+          "id": "calvinist-case",
+          "text": "Before the world began God chose particular people for salvation, not because he foresaw anything in them but of his mercy in Christ; the Abstract of Principles, which every professor at the first Southern Baptist seminary signed, says so in its fifth article. Sin has so bound the will that no one comes to Christ unless the Father draws him, and the Father's drawing does not fail: the Spirit gives new life to those dead in sin, and they come willingly. Christ's death secures the salvation of those the Father gave him. Calvinists hold that this is what Paul means by a chain in which all who are called are also justified and glorified, and that it gives the gospel preacher confidence, because God has a people who will hear. Schreiner and Ware's collection argues these points from the New Testament, several of its writers being Southern Baptist teachers.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "abstract-of-principles",
+              "locator": "Articles V and VIII"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "3.5; 10.1-2"
+            },
+            {
+              "kind": "source",
+              "source": "boyce-abstract",
+              "locator": "Lecture XXVIII, pp. 324-329 (1882 printing)"
+            },
+            {
+              "kind": "source",
+              "source": "schreiner-ware-still-sovereign",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "8.5; 8.8"
+            }
+          ]
+        },
+        "reply": {
+          "id": "calvinist-reply",
+          "text": "Non-Calvinists answer that this reading turns God's love for the world into love for some, and makes the invitation to everyone sincere in words but not in intent. They read the drawing of John 6 beside Christ's promise to draw all people to himself, and ask how anyone can be blamed for refusing a grace never meant for him. Calvinists reply that the offer is sincere because everyone who comes will be received, and that the guilt of unbelief lies with the one who refuses.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "Articles 1 and 4, pp. 15-16"
+            },
+            {
+              "kind": "source",
+              "source": "allen-lemke-whosoever-will",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 12:32"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 3:16-18"
+            }
+          ]
+        }
+      },
+      {
+        "id": "traditional",
+        "label": "The Traditional view",
+        "heldBy": [
+          "the Traditional Statement (2012), drafted by Eric Hankins",
+          "David L. Allen and Steve W. Lemke, eds. (Whosoever Will, 2010)",
+          "David L. Allen (The Extent of the Atonement, 2016)",
+          "the General Baptists' Orthodox Creed (1679), article XVIII"
+        ],
+        "texts": [
+          {
+            "reference": "1 Timothy 2:3-6",
+            "note": "God wants all people to be saved"
+          },
+          {
+            "reference": "2 Peter 3:9",
+            "note": "Not wanting anyone to perish"
+          },
+          {
+            "reference": "Matthew 23:37",
+            "note": "How often I have longed to gather your children"
+          },
+          {
+            "reference": "Revelation 22:17",
+            "note": "Let the one who desires take the free gift"
+          }
+        ],
+        "case": {
+          "id": "traditional-case",
+          "text": "God loves every person and has made a way of salvation for anyone. The 2012 Traditional Statement, which its authors offered as what most Southern Baptists already believe, affirms that Christ's death is a penal substitution for the sins of every person, and denies that he died only for those who will be saved. The fall inclines everyone to sin but does not destroy the will's ability to answer God; the Spirit draws through the gospel, and a person may accept or reject that call. Election, on this view, is God's eternal plan to have a people in Christ who are his by repentance and faith, not his choice of some individuals for salvation and others for condemnation. Whosoever Will, papers from a 2008 conference of non-Calvinist Southern Baptists, answers each of the five points of Calvinism from Scripture.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "preamble, pp. 14-15; Articles 2, 3, 6 and 8, pp. 16-18"
+            },
+            {
+              "kind": "source",
+              "source": "allen-lemke-whosoever-will",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "orthodox-creed-1679",
+              "locator": "Article XVIII"
+            }
+          ]
+        },
+        "reply": {
+          "id": "traditional-reply",
+          "text": "Calvinists answer that if the decisive difference between a believer and an unbeliever is the believer's own choice, the believer has something to boast of, against Paul's question about what we have that we did not receive. They read Romans 9 and John 6 as teaching a choice and a drawing that do not depend on us. Traditional Baptists reply that receiving a gift is not earning it, and the Statement expressly denies that faith is a work that merits salvation.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 4:7"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 9:15-16"
+            },
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "Article 4, p. 16"
+            },
+            {
+              "kind": "source",
+              "source": "schreiner-ware-still-sovereign",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "between",
+        "label": "Positions between",
+        "heldBy": [
+          "Andrew Fuller (as described by Boyce, Abstract of Systematic Theology, 1887)",
+          "moderate Calvinists who hold an atonement for all",
+          "Kenneth Keathley (Salvation and Sovereignty, 2010)"
+        ],
+        "texts": [
+          {
+            "reference": "1 Timothy 4:10",
+            "note": "The Saviour of all, especially of believers"
+          },
+          {
+            "reference": "John 1:12-13",
+            "note": "Received him, believed, born of God"
+          },
+          {
+            "reference": "Philippians 2:12-13",
+            "note": "Work out your salvation; God works in you"
+          }
+        ],
+        "case": {
+          "id": "between-case",
+          "text": "Many Southern Baptists hold neither system whole. Some are Calvinists on election and grace but hold that Christ died for all in a real sense; Boyce, who disagreed with it, describes Andrew Fuller's view that the atonement was made for sinners as sinners and is particular only in God's design to apply it. Some accept every point but limited atonement (four-point Calvinists), and others drop more points. Many more hold the security of believers firmly while doubting unconditional election and irresistible grace, and are sometimes loosely called one-point Calvinists, a label most Traditional Baptists reject. Kenneth Keathley of Southeastern Seminary argues for Molinism: God knows what every free creature would do in any circumstance and orders the world through that knowledge, so that his sovereignty is complete and the choice of faith still real. The Traditional Statement's own preamble acknowledges that many Southern Baptists have described themselves as three-point, four-point or moderate Calvinists.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "boyce-abstract",
+              "locator": "Lecture XXVIII, pp. 324-329 (1882 printing)"
+            },
+            {
+              "kind": "source",
+              "source": "keathley-salvation-sovereignty",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "preamble, pp. 14-15"
+            }
+          ]
+        },
+        "reply": {
+          "id": "between-reply",
+          "text": "Critics on both sides doubt that the middle holds. Strict Calvinists ask whether an atonement made for all, which does not save all for whom it was made, is the substitution Scripture describes; some Traditional Baptists ask whether a God who arranges the circumstances in which people will freely refuse him is different in effect from a God who decrees it, while other Traditional Baptists embrace Molinism. Those who hold the middle answer that Scripture itself holds both sets of texts together and that a position need not be a system to be faithful.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "boyce-abstract",
+              "locator": "Lecture XXVIII, p. 324 (1882 printing)"
+            },
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "Article 7, p. 17"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Timothy 4:10"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "history",
+        "text": "The argument is older than the convention. Particular Baptists in England and the Philadelphia Association in America confessed the doctrines of grace; General Baptists and Free Will Baptists did not; and the Separate Baptists of the South joined with the Regulars on terms that let a preacher hold a general atonement. When the first Southern Baptist seminary opened in 1859 its professors signed the Abstract of Principles, drawn from the Second London Confession. The convention-wide statement of 1925, revised in 1963 and 2000, took instead the New Hampshire Confession of 1833 as its base, a statement McGlothlin called non-committal on every point of difference between the Calvinist and Arminian systems, though he also called it very moderately Calvinistic. Calvinists read that breadth as room for their view; the Traditional Statement's authors read the convention's history since 1925 as a steady move away from Calvinism. Both sides claim the founders, and both have reason to.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "p. 299"
+          },
+          {
+            "kind": "source",
+            "source": "abstract-of-principles",
+            "locator": "whole"
+          },
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "pp. 305-306, 318, 387"
+          },
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "preamble, pp. 14-15"
+          }
+        ],
+        "title": "An old argument"
+      },
+      {
+        "id": "2012-2013",
+        "text": "The recent stage began with a revival of Calvinism among younger Southern Baptists. In 2012 Eric Hankins, a Mississippi pastor, drafted the Traditional Statement in ten articles, each with an affirmation and a denial, and many pastors, professors and former convention presidents signed it; the Journal for Baptist Theology and Ministry printed it that autumn with a commentary on each article. Its preamble says the signers were not making it a test of fellowship, but that most Southern Baptists are not Calvinists and do not want Calvinism to become the convention's standard view. In August 2012 Frank Page, president of the convention's Executive Committee, gathered nineteen Calvinists and non-Calvinists under David Dockery's chairmanship. Their report, dated June 2013 and released just before that month's convention, Truth, Trust, and Testimony in a Time of Tension, set out what they agreed on, nine points on which they differ, and how they should work together.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "preamble, pp. 14-15; Articles 1-10, pp. 15-18"
+          },
+          {
+            "kind": "source",
+            "source": "truth-trust-testimony-2013",
+            "locator": "whole report"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 4:1-3"
+          }
+        ],
+        "title": "The Statement and the report"
+      },
+      {
+        "id": "tensions",
+        "text": "The report names its points of difference carefully, each beginning with what both sides agree. All agree that God loves everyone and desires their salvation, but differ on why only some are saved. All agree that Christ's death is sufficient for the whole world, but differ on whether he died as a substitute for all or for the elect. All agree the gospel must go to everyone, but differ on whether and how every hearer is enabled to respond. They differ on whether Adam's guilt as well as his fallen nature is inherited, on how far sin affects the mind and will, on how God's sovereignty relates to human freedom, on whether saving grace can be resisted, on whether faith comes before or after the new birth, and, while agreeing that those who die before they can understand the gospel are saved by God's grace, on why that is so. The articles on for whom Christ died and on the new birth and faith take two of these points in turn.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "truth-trust-testimony-2013",
+            "locator": "Tensions"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 5:12"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 3:3-8"
+          }
+        ],
+        "title": "The nine differences"
+      },
+      {
+        "id": "trust",
+        "text": "The report asks both sides for trust. It affirms the Baptist Faith and Message 2000 as a sufficient statement of faith for cooperation, and denies that any other Baptist confession should be used to interpret it. It asks Southern Baptists to be friends with all who stand within that confession, to speak truthfully and charitably, especially online, and to let neither those who want Calvinism to dominate nor those who want it eliminated set the course. It says no convention body should promote either view to the exclusion of the other, and that pastoral candidates and church search committees should be candid with each other about their convictions. It closes by saying that the gospel itself, that Christ died for sinners, is the testimony both sides share.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "truth-trust-testimony-2013",
+            "locator": "Trust; Testimony; Moving Forward"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 13:34-35"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 4:15"
+          }
+        ],
+        "title": "Living together"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article describes three positions and the convention's own attempt to hold them together. It does not say which reading of Scripture is right, because the Baptist Faith and Message does not; the articles on election, on for whom Christ died and on the new birth set out each side's texts in more detail. Labels such as Calvinist and Traditional are rough: individual pastors and teachers mix them, and some reject both.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article V"
+        },
+        {
+          "kind": "source",
+          "source": "truth-trust-testimony-2013",
+          "locator": "Trust"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Which text do you find hardest for your own view, and how does the other side read it? Can you state the other view in words its holders would accept?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Romans 9:15-16"
+        },
+        {
+          "kind": "scripture",
+          "reference": "1 Timothy 2:3-6"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Ephesians 1:4-6",
+        "note": "Chosen in him"
+      },
+      {
+        "reference": "1 Timothy 2:3-6",
+        "note": "God wants all to be saved"
+      },
+      {
+        "reference": "John 6:37-44",
+        "note": "Given, drawn and kept"
+      },
+      {
+        "reference": "Ephesians 4:1-6",
+        "note": "Keep the unity of the Spirit"
+      }
+    ],
+    "related": [
+      "election",
+      "atonement-extent",
+      "new-birth-and-faith",
+      "general-particular-baptists",
+      "reformed",
+      "providence-views",
+      "baptist-confessions-timeline",
+      "reformed-baptist-glossary",
+      "warning-passages"
+    ],
+    "keywords": [
+      "Calvinism",
+      "Southern Baptist Convention",
+      "Traditional Statement",
+      "doctrines of grace",
+      "Truth Trust and Testimony",
+      "Molinism",
+      "Founders",
+      "election"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'Calvinist and non-Calvinist Southern Baptists', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "8f0468a4887232ebec225dc160c07588c9d6a5bb08b2923f57a085ed251931ba",
+      "basisHash": "8d2fc0fb021bd0cffa4acae8bb0d2b84a1e166a3878e79f56d8d0e4cd317a5ee"
+    }
+  ]
+}

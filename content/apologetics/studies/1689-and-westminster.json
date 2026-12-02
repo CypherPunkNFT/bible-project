@@ -1,0 +1,303 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "1689-and-westminster",
+  "order": 119,
+  "publication": "published",
+  "content": {
+    "title": "Where 1689 departs from Westminster",
+    "topic": "reformed",
+    "summary": "The Particular Baptists built their 1677 confession on Westminster's. Side by side, the paragraphs on the covenant, the church, baptism and the magistrate show what they changed and why.",
+    "format": "reading",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "In 1677 the Particular Baptists of London published a confession that follows the Westminster Confession of 1646 almost line by line, to show Presbyterians and Congregationalists how much they held in common; where the Congregationalists' Savoy Declaration of 1658 had already adapted Westminster, they often followed it. An assembly of their churches approved it in 1689. Where they changed Westminster, the changes are deliberate, and they mark what makes a Baptist: who belongs to the church, who should be baptized and how, and whether the state may enforce religion. They also kept a chapter on the gospel and the extent of its grace, which Westminster does not have. The extracts below set the paragraphs side by side, Westminster from Schaff's 1877 edition and the Baptist confession from McGlothlin's of 1911. Scripture references printed in the margins are left out.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "mcglothlin-confessions",
+          "locator": "pp. 215-218"
+        },
+        {
+          "kind": "source",
+          "source": "schaff-creeds-3",
+          "locator": "Westminster Confession, from p. 600"
+        },
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "ch. 20"
+        }
+      ]
+    },
+    "extracts": [
+      {
+        "id": "wcf-7-6",
+        "source": "schaff-creeds-3",
+        "locator": "Westminster Confession, 7.6, p. 618",
+        "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+        "translator": "Written in English; Schaff prints the Assembly's text",
+        "text": "There are not, therefore, two covenants of grace differing in substance, but one and the same under various dispensations.",
+        "note": {
+          "id": "wcf-7-6-note",
+          "text": "Westminster ends its chapter on the covenant by saying that the covenant of grace was the same in substance under the law and the gospel, administered first by promises, sacrifices and circumcision, then by preaching and the sacraments. That is the basis of infant baptism: as children were in the covenant then, so they are now.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "schaff-creeds-3",
+              "locator": "Westminster Confession, 7.5-6, pp. 617-618"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Genesis 17:7-14"
+            }
+          ]
+        }
+      },
+      {
+        "id": "lbcf-7-3",
+        "source": "mcglothlin-confessions",
+        "locator": "Second London Confession, 7.3, p. 239",
+        "edition": "Baptist Confessions of Faith, by W. J. McGlothlin (Philadelphia: American Baptist Publication Society, 1911; Internet Archive baptistconfessio00mcgl)",
+        "translator": "Written in English; McGlothlin reprints the confession's own text",
+        "text": "This Covenant is revealed in the Gospel; first of all to Adam in the promise of Salvation by the seed of the woman, and afterwards by farther steps, until the full discovery thereof was compleated in the new Testament; and it is founded in that Eternal Covenant transaction, that was between the Father and the Son, about the Redemption of the Elect ...",
+        "note": {
+          "id": "lbcf-7-3-note",
+          "text": "The Baptists left out Westminster's paragraphs on one covenant under two administrations and wrote this instead. The covenant of grace is revealed by steps and fully made known in the New Testament; everyone ever saved was saved by it. Nehemiah Coxe, writing in 1681, and many Reformed Baptists since, read this to mean that the old covenants with Abraham and Moses were not themselves the covenant of grace; Reformed Baptists still discuss how strictly the confession requires that reading. The article on covenant frameworks explains the difference.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "7.3"
+            },
+            {
+              "kind": "source",
+              "source": "coxe-covenants",
+              "locator": "ch. V, pp. 89-92 (1681 printing)"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Genesis 3:15"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wcf-25-2",
+        "source": "schaff-creeds-3",
+        "locator": "Westminster Confession, 25.2, p. 657",
+        "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+        "translator": "Written in English; Schaff prints the Assembly's text",
+        "text": "The visible Church, which is also catholic or universal under the gospel (not confined to one nation as before under the law) consists of all those, throughout the world, that profess the true religion, and of their children; and is the kingdom of the Lord Jesus Christ, the house and family of God, out of which there is no ordinary possibility of salvation.",
+        "note": {
+          "id": "wcf-25-2-note",
+          "text": "The phrase that matters is 'and of their children'. For Westminster the visible church is believers and their families, as Israel was.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "schaff-creeds-3",
+              "locator": "Westminster Confession, 25.2, p. 657"
+            }
+          ]
+        }
+      },
+      {
+        "id": "lbcf-26-2",
+        "source": "mcglothlin-confessions",
+        "locator": "Second London Confession, 26.2, pp. 264-265",
+        "edition": "Baptist Confessions of Faith, by W. J. McGlothlin (Philadelphia: American Baptist Publication Society, 1911; Internet Archive baptistconfessio00mcgl)",
+        "translator": "Written in English; McGlothlin reprints the confession's own text",
+        "text": "All persons throughout the world, professing the faith of the Gospel, and obedience unto God by Christ, according unto it; not destroying their own profession by any Errors everting the foundation, or unholyness of conversation, are and may be called visible Saints; and of such ought all particular Congregations to be constituted.",
+        "note": {
+          "id": "lbcf-26-2-note",
+          "text": "The Baptists rewrote the whole chapter. The church is made up of professing believers, gathered in particular congregations, each governed under Christ by its own members and officers. Children are not members by birth. That is the gathered church Baptists still confess.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "pp. 264-265"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article VI"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 2:41-42"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wcf-28-4",
+        "source": "schaff-creeds-3",
+        "locator": "Westminster Confession, 28.3-4, pp. 662-663",
+        "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+        "translator": "Written in English; Schaff prints the Assembly's text",
+        "text": "Dipping of the person into the water is not necessary; but baptism is rightly administered by pouring or sprinkling water upon the person. Not only those that do actually profess faith in and obedience unto Christ, but also the infants of one or both believing parents are to be baptized.",
+        "note": {
+          "id": "wcf-28-4-note",
+          "text": "Westminster allows any mode and includes infants.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "schaff-creeds-3",
+              "locator": "Westminster Confession, 28.3-4, pp. 662-663"
+            }
+          ]
+        }
+      },
+      {
+        "id": "lbcf-29",
+        "source": "mcglothlin-confessions",
+        "locator": "Second London Confession, 29.2 and 29.4, p. 270",
+        "edition": "Baptist Confessions of Faith, by W. J. McGlothlin (Philadelphia: American Baptist Publication Society, 1911; Internet Archive baptistconfessio00mcgl)",
+        "translator": "Written in English; McGlothlin reprints the confession's own text",
+        "text": "Those who do actually profess repentance towards God, faith in, and obedience, to our Lord Jesus, are the only proper subjects of this ordinance. ... Immersion, or dipping of the person in water, is necessary to the due administration of this ordinance.",
+        "note": {
+          "id": "lbcf-29-note",
+          "text": "The Baptists kept Westminster's opening words, 'those that do actually profess', and cut the rest: believers are the only proper subjects. They reversed the mode as well, from 'not necessary' to 'necessary'. They also call baptism and the Supper ordinances, appointed by Christ, where Westminster calls them sacraments and seals of the covenant of grace.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "p. 270"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "28.1"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 6:3-4"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 8:38"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wcf-23-3",
+        "source": "schaff-creeds-3",
+        "locator": "Westminster Confession, 23.3, p. 653",
+        "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+        "translator": "Written in English; Schaff prints the Assembly's text",
+        "text": "The civil magistrate may not assume to himself the administration of the Word and Sacraments, or the power of the keys of the kingdom of heaven: yet he hath authority, and it is his duty to take order, that unity and peace be preserved in the Church, that the truth of God be kept pure and entire, that all blasphemies and heresies be suppressed ...",
+        "note": {
+          "id": "wcf-23-3-note",
+          "text": "The Baptists dropped this paragraph and Westminster's power for the magistrate to call synods. Their chapter on the civil magistrate keeps Westminster's teaching that God ordained magistrates and armed them with the sword, that Christians may serve as magistrates and may wage war on just and necessary occasions, and that subjects owe obedience in lawful things and prayer for rulers; what it drops is any duty of the magistrate to guard the church's doctrine and worship. Their chapter on liberty of conscience says God alone is Lord of the conscience. American Presbyterians later revised this paragraph themselves, which Schaff prints beside it.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "pp. 262-263"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "21.2; 24.1-3"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 5:29"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Timothy 2:1-2"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "These are extracts; both confessions are much longer and agree on far more than they differ, including God, Scripture, the person of Christ and salvation by grace. The Baptist chapter on the gospel and the extent of its grace, which Westminster lacks, is not extracted here. McGlothlin's text keeps the 1677 spelling, and his and Schaff's scans have OCR noise, checked against the page; marginal Scripture references are left out.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "mcglothlin-confessions",
+          "locator": "pp. 215-218"
+        },
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "ch. 20"
+        },
+        {
+          "kind": "source",
+          "source": "schaff-creeds-3",
+          "locator": "Westminster Confession, from p. 600"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Pick one change the Baptists made. What did they think the New Testament required there, and which passage would they have turned to first?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Acts 2:38-41"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Jeremiah 31:31-34"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Acts 2:38-42",
+        "note": "Repent and be baptized; those who received the word"
+      },
+      {
+        "reference": "Romans 6:3-4",
+        "note": "Buried with him through baptism"
+      },
+      {
+        "reference": "Jeremiah 31:31-34",
+        "note": "All shall know me"
+      },
+      {
+        "reference": "Acts 5:29",
+        "note": "We must obey God rather than men"
+      }
+    ],
+    "related": [
+      "covenant-frameworks",
+      "ordinances",
+      "general-particular-baptists",
+      "baptist-confessions-timeline",
+      "do-baptists-have-creeds",
+      "covenant",
+      "reformation-ten-documents"
+    ],
+    "keywords": [
+      "1689 Confession",
+      "Second London Confession",
+      "Westminster Confession",
+      "believer's baptism",
+      "infant baptism",
+      "immersion",
+      "gathered church",
+      "religious liberty",
+      "Particular Baptists"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'Where 1689 departs from Westminster', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "2a08291e93da299dac1830ad2db59de4821a8fdd742fea06371c1eceff7e3c63",
+      "basisHash": "4d7486447e3bf31ec9c6897a475db7955302c41bc9ce673fdcf566124fa368f3"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "schaff-creeds-3",
+  "order": 490,
+  "publication": "published",
+  "content": {
+    "title": "The Creeds of Christendom, vol. III: The Evangelical Protestant Creeds (1877)",
+    "author": "Philip Schaff, ed. · New York: Harper & Brothers, 1877",
+    "kind": "Confession collection",
+    "url": "https://archive.org/details/creedsofchriste03scha",
+    "role": "Historic Christian witness",
+    "note": "Schaff's collection of Protestant confessions in their original languages with English beside them. For the Remonstrance (1610), whose English Schaff made for this edition, the Canons of Dort (1619) in the English abridgment adopted by the Reformed Dutch Church in America, the Heidelberg Catechism and the Westminster Confession as first printed. Other traditions' confessions are labelled as theirs. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d) to sources/archive-org/schaff-creeds-v3-1877.txt (Internet Archive OCR of the 1877 Harper printing; checksum in Website/SOURCES.md). Read: the contents (pp. v-vii); the Remonstrance, Articles I-V and the conclusion (pp. 545-549) with Schaff's note that its English was made for this edition; the Canons of Dort, Schaff's note (p. 550) and First Head arts. 7 and 15, Second Head arts. 3, 5 and 8, Third and Fourth Heads arts. 11-12, Fifth Head art. 8; the Heidelberg Catechism, Question 27; the Westminster Confession 7.3, 7.5-6, 23.3, 25.2 and 28.4. Each quotation was compared with this file and with the site's creeds collection.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+      "basis": "Printed in the United States in 1877; Schaff died in 1893. The English of the Remonstrance was made for this edition (Schaff's note, p. 545); the Dort text is the older English adopted by the Reformed Dutch Church in America (p. 550)."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new source record, 'The Creeds of Christendom, vol. III: The Evangelical Protestant Creeds (1877)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "fd39fa9ac769365d883ed18962cb191beb2a232a9603650330510ad81762c980",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

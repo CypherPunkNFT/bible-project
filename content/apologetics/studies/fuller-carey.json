@@ -1,0 +1,257 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "fuller-carey",
+  "order": 108,
+  "publication": "published",
+  "content": {
+    "title": "Fuller and Carey: sovereignty and missions",
+    "topic": "reformed",
+    "summary": "How a Calvinist pastor's book and a shoemaker's pamphlet answered hyper-Calvinism and began the modern missionary movement.",
+    "format": "figure",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Andrew Fuller and William Carey were Particular Baptists who held that God chooses whom he will save, and who argued that this is no reason to stop calling sinners to Christ. Fuller's book of 1785 said that faith in Christ is the duty of everyone who hears the gospel. Carey's pamphlet of 1792 said that Christ's command to teach all nations still binds the church. Out of their friendship came the Baptist Missionary Society in 1792 and Carey's forty years in India.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "fuller-gospel-worthy",
+          "locator": "title page; Part II"
+        },
+        {
+          "kind": "source",
+          "source": "carey-enquiry",
+          "locator": "title page; Section I"
+        },
+        {
+          "kind": "source",
+          "source": "vedder-short-history",
+          "locator": "pp. 248-253"
+        }
+      ]
+    },
+    "figure": {
+      "name": "Andrew Fuller and William Carey",
+      "dates": "Fuller 1754–1815; Carey 1761–1834",
+      "tradition": "English Particular (Calvinistic) Baptists",
+      "roles": [
+        "pastor",
+        "theologian",
+        "missionary",
+        "translator"
+      ],
+      "citations": [
+        {
+          "kind": "source",
+          "source": "vedder-short-history",
+          "locator": "pp. 248-250 (Fuller born 1754, died 1815; Carey born 1761)"
+        },
+        {
+          "kind": "source",
+          "source": "carey-enquiry",
+          "locator": "library heading of the Internet Archive copy enquiryintooblig00care: 'Carey, William, 1761-1834'"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "life",
+        "text": "Fuller was born in Cambridgeshire in 1754, was baptized in 1770 and became pastor at Kettering in 1782, where he stayed until his death in 1815. He was mainly self-taught and became one of the most widely read Baptist writers of his day. Carey, born in 1761 to a Church of England family, was a journeyman shoemaker when John Ryland the younger baptized him in 1783. He taught himself languages while he worked and preached. After the Baptist Missionary Society was formed at Kettering on 2 October 1792, with Fuller as its first secretary, Carey sailed for India in June 1793. At Serampore, with Joshua Marshman and William Ward, he spent the rest of his life translating and printing the Scriptures; Vedder records versions in forty languages and dialects issued under his oversight. In 1801 he began teaching Bengali at the College of Fort William in Calcutta, becoming its professor in 1807.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "pp. 248-254"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 13:2-3"
+          }
+        ],
+        "title": "Two lives"
+      },
+      {
+        "id": "problem",
+        "text": "Many Particular Baptists of the time believed that since only the elect can believe, and no one can know who is elect, a preacher should not urge the unconverted to believe; to invite all would imply that all could come. Vedder tells the well-known story that when Carey raised the duty of preaching to the heathen at a ministers' meeting, an older minister, usually identified as John Collett Ryland, father of the John Ryland who baptized Carey (Vedder simply calls him Dr Ryland), told him to sit down, for when God pleased to convert the heathen he would do it without them. The story comes from later tellers and its details are uncertain, but the attitude it pictures is the one Carey named in his Enquiry: that if God intends the salvation of the heathen, he will some way or other bring them to the gospel.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "pp. 251-252"
+          },
+          {
+            "kind": "source",
+            "source": "carey-enquiry",
+            "locator": "Introduction"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 10:14-15"
+          }
+        ],
+        "title": "The problem they faced"
+      },
+      {
+        "id": "argued",
+        "text": "The Gospel of Christ Worthy of All Acceptation, printed at Northampton in 1785, argues that faith in Christ is the incumbent duty of men in general under the sound of the gospel, in the words of its second part. Fuller's case was biblical: Scripture commands unconverted sinners to believe; unbelief is condemned as a sin; and a person's inability to believe is moral, a matter of an unwilling heart, not a natural inability for which he could be excused. He kept his Calvinism: in his argument election settles who will believe, not who is bound to. The preacher's warrant to call everyone comes from God's command and promise, not from knowing who is elect. Vedder adds that Fuller held the atonement sufficient for the sins of the whole world, which some stricter Calvinists had called Arminian. Calvinist historians answer that the Synod of Dort had itself called Christ's death sufficient for all, and that Fuller still held it was designed to save the elect: his view joined a universal sufficiency to a particular purpose.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "fuller-gospel-worthy",
+            "locator": "Part II, Propositions I-VI; Part III"
+          },
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "p. 249"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:30"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 5:39-40"
+          },
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Canons of Dort, Second Head, art. 3, p. 586"
+          }
+        ],
+        "title": "What Fuller argued"
+      },
+      {
+        "id": "carey-argued",
+        "text": "Carey's Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (Leicester, 1792) is short and practical. Its first section asks whether the commission given by Christ to his disciples is still binding, and answers that if it was not meant for us, neither is the promise of his presence that goes with it. Then it surveys the world, country by country, with tables of the peoples and their religions, answers objections about distance, danger and language, and proposes a society, funds and prayer. On 30 May 1792 Carey preached to his association at Nottingham, on Isaiah 54:2-3, and Vedder gives the heads of that sermon: expect great things from God; attempt great things for God.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "carey-enquiry",
+            "locator": "Section I; Sections III-V"
+          },
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "p. 252"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 28:18-20"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 54:2-3"
+          }
+        ],
+        "title": "What Carey argued"
+      },
+      {
+        "id": "legacy",
+        "text": "Carey is often called the father of modern missions, not because Baptists were the first Protestants to send missionaries, but because his work drew all the churches' attention to the task. Fuller's book became the theology of that movement and of much later Baptist preaching, Calvinist and non-Calvinist alike. Both sides of today's Southern Baptist debate claim the two men: Calvinists as proof that the doctrines of grace drive missions, non-Calvinists as proof that the gospel must be offered to all without reserve.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "pp. 254-255"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "p. 167"
+          },
+          {
+            "kind": "source",
+            "source": "truth-trust-testimony-2013",
+            "locator": "Testimony"
+          }
+        ],
+        "title": "Legacy"
+      }
+    ],
+    "works": [
+      {
+        "title": "The Gospel of Christ Worthy of All Acceptation",
+        "date": "1785",
+        "url": "https://archive.org/details/bim_eighteenth-century_the-gospel-of-christ-wor_fuller-andrew_1785",
+        "note": "Fuller's case that every hearer of the gospel is bound to believe it. Held by the project in the first edition (Northampton, 1785)."
+      },
+      {
+        "title": "An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens",
+        "date": "1792",
+        "url": "https://archive.org/details/bim_eighteenth-century_an-enquiry-into-the-obli_carey-william_1792",
+        "note": "Carey's pamphlet on the commission, the state of the world and the means of mission. Held in the Leicester printing of 1792."
+      },
+      {
+        "title": "The Gospel Its Own Witness",
+        "date": "1799",
+        "url": "https://archive.org/details/gospelitsownwitn00full",
+        "note": "Fuller's answer to the deism of Thomas Paine, cited in the God & reality and Bible fields."
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article draws on the two men's own works and on Vedder's history of 1907, which admires them; modern biographies give fuller and more critical accounts, including the strains in Carey's family life and the disputes at Serampore. It does not decide the questions about election and the atonement that their heirs still debate.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "vedder-short-history",
+          "locator": "pp. 248-250"
+        },
+        {
+          "kind": "source",
+          "source": "fuller-gospel-worthy",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "carey-enquiry",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Matthew 28:18-20",
+        "note": "The commission Carey said still binds the church"
+      },
+      {
+        "reference": "Romans 10:14-15",
+        "note": "How will they hear?"
+      },
+      {
+        "reference": "John 5:39-40",
+        "note": "You refuse to come to me"
+      }
+    ],
+    "related": [
+      "general-particular-baptists",
+      "spurgeon-calvinist-evangelist",
+      "election",
+      "sharing-the-gospel",
+      "atonement-extent"
+    ],
+    "keywords": [
+      "Andrew Fuller",
+      "William Carey",
+      "missions",
+      "hyper-Calvinism",
+      "Baptist Missionary Society",
+      "duty faith",
+      "Serampore"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'Fuller and Carey: sovereignty and missions', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "5ea2f252ad6b62dcbecd7417d5d7af956735b217677994459c1a188354cd38b0",
+      "basisHash": "a14a5cbca27aea9851f7c47a30942080918b6dd29b4bb78f6f562ad967b90710"
+    }
+  ]
+}

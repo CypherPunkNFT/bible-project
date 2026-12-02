@@ -1,0 +1,708 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "general-particular-baptists",
+  "order": 107,
+  "publication": "published",
+  "content": {
+    "title": "General and Particular Baptists",
+    "topic": "reformed",
+    "summary": "Baptists began as two streams: General Baptists, who held that Christ died for all, and Particular Baptists, who held the Reformed doctrines of grace. How the two arose, what divided and joined them, and how both flowed into the Southern Baptist Convention.",
+    "format": "essay",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "English Baptists began twice. One group, later called General Baptists, formed among English exiles in Amsterdam about 1609 and held that Christ died for all people. Another, the Particular Baptists, grew out of a London Independent church in the 1630s and held that Christ died for the elect in particular. Both baptized only believers, gathered churches of the converted and pleaded for liberty of conscience. They wrote separate confessions, sometimes quarrelled and finally united in England in 1891. In America both streams fed the churches that formed the Southern Baptist Convention in 1845, which is one reason Southern Baptists still differ on election and the atonement while confessing one statement of faith.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "mcglothlin-confessions",
+          "locator": "pp. 51-53; pp. 167-169"
+        },
+        {
+          "kind": "source",
+          "source": "vedder-short-history",
+          "locator": "pp. 305-306, 318"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article V"
+        }
+      ]
+    },
+    "parts": [
+      {
+        "id": "two-beginnings",
+        "title": "Two beginnings",
+        "blocks": [
+          {
+            "id": "amsterdam",
+            "text": "The first English Baptist church was formed in exile. John Smyth and Thomas Helwys had led a congregation of Separatists from Gainsborough to Amsterdam to escape persecution, and there, in 1608 or 1609, Smyth and much of the church came to believe that infant baptism had no warrant in Scripture. Rather than join the Dutch Mennonites, with whom they disagreed on oaths, war and the magistrate, they began baptism anew: Smyth baptized himself and then about forty others. McGlothlin, the Southern Baptist historian whose collection of Baptist confessions is still standard, notes that along with infant baptism they gave up Calvinist theology and held the Arminian view then stirring the Netherlands. Smyth soon decided he had acted without warrant and sought to join the Mennonites; Helwys and others held that their baptism was valid, and about 1612 they returned to England, where Helwys's church is usually counted the first Baptist church on English soil.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "pp. 51-53"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Acts 8:36-39"
+              }
+            ]
+          },
+          {
+            "id": "london",
+            "text": "The second stream rose in London without any link to the Mennonites, as far as is known. In 1616 Henry Jacob gathered an Independent church there. In 1633 John Spilsbury and a few others left it, apparently opposing infant baptism, and in 1638 others followed. By 1641 at the latest they had come to practise baptism by immersion of believers only, and they kept the Calvinist theology and the congregational order of the church they had left. McGlothlin observes that England was then almost solidly Calvinist, which helped these churches gain a hearing. By 1644 there were seven of them in London.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "pp. 167-169"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Romans 6:3-4"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Colossians 2:12"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Acts 8:36-39",
+            "note": "The eunuch's question and his baptism"
+          },
+          {
+            "reference": "Romans 6:3-4",
+            "note": "Buried with him through baptism"
+          }
+        ]
+      },
+      {
+        "id": "what-divided",
+        "title": "What divided them",
+        "blocks": [
+          {
+            "id": "atonement",
+            "text": "The names came from the extent of the atonement. General Baptists held a general redemption: Christ died for every person, and anyone may believe. Helwys's Declaration of Faith, printed at Amsterdam in 1611 and generally recognized as the earliest Baptist confession, says that God predestined that all who believe in him shall be saved and all who do not believe shall be condemned, and denies that God predestined men to be wicked and so to be damned, for God would have all men saved. Particular Baptists held a particular redemption: Christ died to secure the salvation of the elect. The First London Confession of 1644, issued by the seven London churches, says that Christ by his death brought salvation and reconciliation only for the elect.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "Declaration of Faith of English People Remaining at Amsterdam (1611), intro. p. 84, art. 5, p. 87"
+              },
+              {
+                "kind": "source",
+                "source": "first-london-1644",
+                "locator": "Article XXI"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 Timothy 2:3-6"
+              },
+              {
+                "kind": "scripture",
+                "reference": "John 10:11"
+              }
+            ]
+          },
+          {
+            "id": "grace",
+            "text": "Behind the atonement lay election and grace. The Particular Baptists, with Westminster, held that God chose particular people for salvation of his free grace and that his call to them is effectual. The General Baptists held that God's election is of those he foresees will believe and that his grace may be resisted. Each side read the same Bible with care: the one began from the passages on God's choosing and drawing, the other from those on God's will that all be saved and his lament over those who would not come. The difference was serious enough that the two did not share associations for most of three centuries.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "lbcf",
+                "locator": "3.5-7; 10.1"
+              },
+              {
+                "kind": "source",
+                "source": "orthodox-creed-1679",
+                "locator": "Articles IX and XVIII"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Ephesians 1:4-6"
+              },
+              {
+                "kind": "scripture",
+                "reference": "John 6:44"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Matthew 23:37"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Peter 3:9"
+              }
+            ]
+          },
+          {
+            "id": "shared",
+            "text": "Yet more joined them than divided them. Both held that only those who profess faith should be baptized and that a church is a gathered body of believers, not a parish. Both were persecuted for it. Both pleaded that the state has no power over conscience, and both confessed the Trinity and the full deity and humanity of Christ against the errors of their day. Outsiders often called them both Anabaptists, a name both rejected.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "p. 169"
+              },
+              {
+                "kind": "source",
+                "source": "first-london-1644",
+                "locator": "Articles XXXIX and XL"
+              },
+              {
+                "kind": "source",
+                "source": "orthodox-creed-1679",
+                "locator": "Article XXXVIII"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Matthew 22:21"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "1 Timothy 2:3-6",
+            "note": "God wants all to be saved; a ransom for all"
+          },
+          {
+            "reference": "John 10:11",
+            "note": "The good shepherd lays down his life for the sheep"
+          },
+          {
+            "reference": "Ephesians 1:4-6",
+            "note": "Chosen in him before the foundation of the world"
+          }
+        ]
+      },
+      {
+        "id": "reading-texts",
+        "title": "How each stream read the texts",
+        "blocks": [
+          {
+            "id": "general-reading",
+            "text": "General Baptists began from the texts that speak of all. God so loved the world that he gave his Son; he wants all people to be saved and to come to the knowledge of the truth, and Christ gave himself as a ransom for all; he is not willing that any should perish; Christ is the atoning sacrifice for our sins and also for the sins of the whole world. Read plainly, they said, these mean every person. The Orthodox Creed of 1679 heads its eighteenth article 'Of Christ dying for all mankind' and holds that God gave Christ to die for all, so that all may be saved if they believe, while only believers actually receive the benefit. Helwys had already built his article on election on the same verses: God would have all saved, and those who perish do so because they are wicked, not because God decreed it.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "John 3:16"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 Timothy 2:3-6"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Peter 3:9"
+              },
+              {
+                "kind": "scripture",
+                "reference": "1 John 2:2"
+              },
+              {
+                "kind": "source",
+                "source": "orthodox-creed-1679",
+                "locator": "Article XVIII"
+              },
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "art. 5, p. 87"
+              }
+            ]
+          },
+          {
+            "id": "particular-reading",
+            "text": "Particular Baptists began from the texts that speak of a people. The good shepherd lays down his life for the sheep; Christ loved the church and gave himself up for her; he bought the church with his own blood; he prays for those the Father has given him and not for the world. They read the texts about all and the world as speaking of all kinds of people, Gentiles as well as Jews, or of the free offer made to everyone. The Second London Confession says that to all those for whom Christ obtained redemption he certainly and effectually applies it, and John Owen's Death of Death, which many Particular Baptists read, pressed the argument that if Christ bore the punishment of all the sins of all people, unbelief included, none could justly be punished at all. Each side answered the other's texts, and neither thought the other had ignored Scripture. The article on for whom Christ died sets the two readings out in full.",
+            "citations": [
+              {
+                "kind": "scripture",
+                "reference": "John 10:11-15"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Ephesians 5:25"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Acts 20:28"
+              },
+              {
+                "kind": "scripture",
+                "reference": "John 17:9"
+              },
+              {
+                "kind": "source",
+                "source": "lbcf",
+                "locator": "8.8"
+              },
+              {
+                "kind": "source",
+                "source": "owen-death-of-death",
+                "locator": "Book I, ch. III"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "John 3:16",
+            "note": "God so loved the world"
+          },
+          {
+            "reference": "1 John 2:2",
+            "note": "For the sins of the whole world"
+          },
+          {
+            "reference": "Ephesians 5:25",
+            "note": "Christ loved the church and gave himself for her"
+          }
+        ]
+      },
+      {
+        "id": "confessions",
+        "title": "Confessing the faith in a hostile age",
+        "blocks": [
+          {
+            "id": "general-confessions",
+            "text": "The General Baptists drew up their Standard Confession in March 1660 and presented it to Charles II in July, just after his restoration, to show that they were loyal and orthodox. In 1678 (January 1679 by modern reckoning) a group of General Baptists in Buckinghamshire and the neighbouring counties went further. Their Orthodox Creed, believed to be the work of Thomas Monk and signed by fifty-four messengers, elders and brethren, aimed to unite all true Protestants against Rome. McGlothlin calls it the first attempt at a compromise between the two great systems of theology: it comes as near the Calvinist position as it can and is unusually full on the Trinity and the person of Christ, against the Socinian views that troubled some General Baptists.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "pp. 109-110, 122-123"
+              },
+              {
+                "kind": "source",
+                "source": "orthodox-creed-1679",
+                "locator": "title; Article XVIII"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Jude 1:3"
+              }
+            ]
+          },
+          {
+            "id": "particular-confessions",
+            "text": "The Particular Baptists wrote the First London Confession in 1644 to distinguish themselves both from the Anabaptists and from the General Baptists, and revised it in 1646. In 1677, to show their large agreement with Presbyterians and Congregationalists, they adopted the Westminster Confession as the base of a new confession, altered to fit Baptist views of the church and its ordinances. After the Act of Toleration of 1689, messengers from one hundred and seven churches in England and Wales met in London from 3 to 12 September and approved it; it has been called the 1689 Confession ever since.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "pp. 169-170, 215-218"
+              },
+              {
+                "kind": "source",
+                "source": "lbcf",
+                "locator": "title"
+              },
+              {
+                "kind": "source",
+                "source": "first-london-1644",
+                "locator": "1644 and 1646 editions"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Timothy 1:13-14"
+              }
+            ]
+          },
+          {
+            "id": "baptist-changes",
+            "text": "The changes the Baptists made to Westminster show what they cared about most. They rewrote the chapters on the church so that each local congregation of professing believers governs itself under Christ. They rewrote the chapter on baptism: believers only, by immersion, where Westminster baptizes the infants of believers and allows pouring or sprinkling. They called baptism and the Supper ordinances. They dropped Westminster's paragraphs giving the civil magistrate power to suppress heresies and call synods, and, following the Congregationalists' Savoy Declaration of 1658, they included a chapter on the gospel and the extent of its grace, which Westminster lacks. McGlothlin notes that the 1677 confession, though it claimed agreement with that of 1644, is in the main a different and more thoroughly Calvinist document. The reading on where 1689 departs from Westminster puts the paragraphs side by side.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "lbcf",
+                "locator": "chs. 20, 24, 26, 28-29"
+              },
+              {
+                "kind": "source",
+                "source": "wcf",
+                "locator": "chs. 23.3, 25, 28.3-4"
+              },
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "pp. 216-217"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Jude 1:3",
+            "note": "Contend for the faith once delivered"
+          },
+          {
+            "reference": "2 Timothy 1:13-14",
+            "note": "Keep the pattern of sound teaching"
+          }
+        ]
+      },
+      {
+        "id": "conscience",
+        "title": "One plea for liberty",
+        "blocks": [
+          {
+            "id": "both-streams",
+            "text": "On one matter the two streams spoke almost with one voice: God alone is Lord of the conscience. The Orthodox Creed's forty-sixth article says that obedience to any command not revealed in or agreeable to Scripture betrays the true liberty of conscience, and that requiring implicit faith and absolute blind obedience destroys liberty of conscience and reason also. The Second London Confession's twenty-first chapter, taken from Westminster, says the same in its own words: God has left the conscience free from the doctrines and commandments of men which are contrary to his word or not contained in it. Both groups wrote as dissenters under laws that fined, jailed and silenced them, and both drew from Scripture that faith cannot be forced.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "Orthodox Creed, art. XLVI, p. 159"
+              },
+              {
+                "kind": "source",
+                "source": "lbcf",
+                "locator": "21.2"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Acts 5:29"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Romans 14:4"
+              }
+            ]
+          },
+          {
+            "id": "why-it-mattered",
+            "text": "That plea is why the two streams, for all their differences, are both counted Baptist. A gathered church of believers needs freedom to gather. A baptism that follows faith means nothing if faith is compelled. Baptists in England and America carried the plea into the struggle for religious liberty, and Southern Baptists confess it today in article XVII of their statement of faith, that church and state should be separate. The difference over election and the atonement was real, but it was a difference among people who agreed that no one should be punished for holding either view.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "bfm-2000",
+                "locator": "Article XVII"
+              },
+              {
+                "kind": "source",
+                "source": "abstract-of-principles",
+                "locator": "Article XVIII"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Matthew 22:21"
+              },
+              {
+                "kind": "scripture",
+                "reference": "2 Corinthians 4:2"
+              },
+              {
+                "kind": "scripture",
+                "reference": "John 18:36"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Acts 5:29",
+            "note": "We must obey God rather than men"
+          },
+          {
+            "reference": "Romans 14:4",
+            "note": "Who are you to judge another's servant?"
+          }
+        ]
+      },
+      {
+        "id": "decline-renewal",
+        "title": "Decline and renewal in England",
+        "blocks": [
+          {
+            "id": "generals",
+            "text": "The eighteenth century was hard on both. Religion declined across England, and the old General Baptist body was, in McGlothlin's words, deeply leavened with Socinian views; many churches denied the deity of Christ or closed, and in his own day the old General Assembly welcomed Unitarian churches into its fellowship. A renewal came from outside it. In 1770 Dan Taylor gathered evangelical General Baptist churches, some of them revived by contact with Methodism, into the New Connexion, with six articles that every preacher signed for its first years.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "pp. 163-164"
+              },
+              {
+                "kind": "scripture",
+                "reference": "John 1:1-3"
+              },
+              {
+                "kind": "scripture",
+                "reference": "John 20:28"
+              }
+            ]
+          },
+          {
+            "id": "particulars",
+            "text": "Many Particular Baptists, meanwhile, drifted into what both sides now call hyper-Calvinism: since only the elect can believe, some ministers held that saving faith is not the duty of the unconverted, and so would not urge or invite sinners in general to believe, offering Christ only to those already showing signs of grace. Andrew Fuller's Gospel of Christ Worthy of All Acceptation (1785) argued that faith in Christ is the duty of everyone who hears the gospel, and his friend William Carey's Enquiry (1792) argued that the command to teach all nations still binds the church. The Baptist Missionary Society followed that year, and Carey sailed for India in 1793. McGlothlin says that the Methodist revival, the missionary movement and Fuller's work modified the high Calvinism of the Particular Baptists, and that the two wings slowly drew together until most of both united in 1891. The article on Fuller and Carey tells their story.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "fuller-gospel-worthy",
+                "locator": "Part II"
+              },
+              {
+                "kind": "source",
+                "source": "carey-enquiry",
+                "locator": "Introduction; Section I"
+              },
+              {
+                "kind": "source",
+                "source": "vedder-short-history",
+                "locator": "pp. 248-253"
+              },
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "p. 167"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Matthew 28:19-20"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Matthew 28:19-20",
+            "note": "Go and make disciples of all nations"
+          },
+          {
+            "reference": "Romans 10:14-15",
+            "note": "How will they hear without a preacher?"
+          }
+        ]
+      },
+      {
+        "id": "america",
+        "title": "Both streams in America",
+        "blocks": [
+          {
+            "id": "colonies",
+            "text": "Both streams crossed the Atlantic. In the seventeenth and early eighteenth centuries Arminian Baptists were the stronger party in New England, New York and New Jersey. The Calvinist churches grew around Philadelphia, where a yearly meeting became a body of delegates from five churches in 1707: the Philadelphia Association. In 1742 it ordered the printing of the 1689 Confession with two added articles, on singing psalms in worship and on laying hands on baptized believers. Vedder, a Northern Baptist historian, calls that adoption a turning point that decided the course of American Baptist history in the Calvinist direction. In the South, William Screven's church, driven out of Kittery in Maine for denying infant baptism, resettled near Charleston, where Vedder dates its reorganizing to 1684; the Charleston Association followed in 1751.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "vedder-short-history",
+                "locator": "pp. 301-302, 305-306, 318"
+              },
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "pp. 294-296"
+              }
+            ]
+          },
+          {
+            "id": "separates",
+            "text": "A third current came with the Great Awakening. Shubael Stearns and Daniel Marshall, followers of George Whitefield's revival methods, carried that preaching into Virginia and North Carolina. Their churches were called Separate Baptists, and the first of them, Sandy Creek, helped found forty-two others in seventeen years. When Regulars and Separates united in Virginia in 1787, they did so on the Philadelphia Confession, with the stated understanding, as Robert Semple's 1810 history of Virginia Baptists records it, that this did not bind everyone to strict observance of everything it contained, a concession to Separates wary of creeds; and when they united elsewhere in the South as United Baptists, the terms provided that preaching a general atonement should be no bar to fellowship. Southern Baptist life began as that union of a Calvinist confession with revival preaching and a tolerance for those who held Christ died for all.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "vedder-short-history",
+                "locator": "pp. 318, 387"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Acts 2:41-42"
+              }
+            ]
+          },
+          {
+            "id": "general-america",
+            "text": "The General stream did not vanish in America. English General Baptists sent ministers to Virginia early in the eighteenth century, and in 1727 Paul Palmer gathered a church of thirty-two members in Chowan County, North Carolina. In 1729 Arminian Baptist churches in North Carolina formed an association; some later became Regular Baptists, and the rest, called Freewillers, became the Original Freewill Baptists, whose confession, Vedder says, holds that Christ tasted death for every man. In New England Benjamin Randall, converted under Whitefield's preaching, founded the Freewill Baptists in 1780 after the Calvinist Baptists of his region rejected his preaching of a full atonement for all. These bodies stayed outside the Southern Baptist Convention, but many Southern Baptists hold views close to theirs on the atonement.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "vedder-short-history",
+                "locator": "pp. 307, 385-386"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Hebrews 2:9"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "Acts 2:41-42",
+            "note": "Those who received the word were baptized"
+          },
+          {
+            "reference": "Acts 11:19-21",
+            "note": "Ordinary believers carry the gospel"
+          }
+        ]
+      },
+      {
+        "id": "into-sbc",
+        "title": "Into the Southern Baptist Convention",
+        "blocks": [
+          {
+            "id": "1845",
+            "text": "Southern Baptists formed their own convention at Augusta, Georgia, in May 1845, when about three hundred delegates (Vedder counts 310; the convention's records are usually cited as 293) met after the national mission board refused to appoint slaveholders as missionaries. In 1995 the convention acknowledged that slavery played a role in its formation and repented of racism; the timeline on Southern Baptists, slavery and abuse sets out that history. The Abstract of Principles of 1858, written for the first Southern Baptist seminary, drew on the 1689 Confession and is plainly Calvinist on election and grace.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "vedder-short-history",
+                "locator": "pp. 345-348"
+              },
+              {
+                "kind": "source",
+                "source": "sbc-racial-reconciliation-1995",
+                "locator": "whole resolution"
+              },
+              {
+                "kind": "source",
+                "source": "abstract-of-principles",
+                "locator": "Articles V and VIII"
+              }
+            ]
+          },
+          {
+            "id": "new-hampshire",
+            "text": "When Southern Baptists wrote a convention-wide statement in 1925, they took as their base the New Hampshire Confession of 1833. McGlothlin, writing in 1911, called it very moderately Calvinist and non-committal on every point of difference between the Calvinist and Arminian systems, and the most widely used Baptist statement of his day. The Baptist Faith and Message kept that breadth through its revisions of 1963 and 2000: its article on election calls it the gracious purpose of God, consistent with the free agency of man, without settling the old questions. That is why the convention holds both heirs of the two English streams.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "mcglothlin-confessions",
+                "locator": "p. 299"
+              },
+              {
+                "kind": "source",
+                "source": "new-hampshire-1833",
+                "locator": "Article IX"
+              },
+              {
+                "kind": "source",
+                "source": "bfm-2000",
+                "locator": "Article V"
+              }
+            ]
+          },
+          {
+            "id": "today",
+            "text": "Today the two traditions meet as Calvinist and non-Calvinist Southern Baptists. The 2012 Traditional Statement sets out the second view; the Founders movement and many seminary teachers hold the first. A 2013 report to the convention, written by Calvinists and non-Calvinists together, named the points of tension, from election and the extent of the atonement to whether the new birth comes before faith, and asked both sides to trust each other and work together in missions. The old English names are seldom used, but the old questions are the same. The article on Calvinist and non-Calvinist Southern Baptists compares their views without choosing between them.",
+            "citations": [
+              {
+                "kind": "source",
+                "source": "traditional-statement-2012",
+                "locator": "Articles 2, 3 and 6"
+              },
+              {
+                "kind": "source",
+                "source": "truth-trust-testimony-2013",
+                "locator": "Tensions; Trust"
+              },
+              {
+                "kind": "scripture",
+                "reference": "John 17:20-23"
+              },
+              {
+                "kind": "scripture",
+                "reference": "Ephesians 4:3-6"
+              }
+            ]
+          }
+        ],
+        "passages": [
+          {
+            "reference": "John 17:20-23",
+            "note": "That they may all be one"
+          },
+          {
+            "reference": "Ephesians 4:3-6",
+            "note": "The unity the Spirit gives"
+          }
+        ]
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This essay follows two older histories written from inside the tradition, McGlothlin's collection of confessions (1911) and Vedder's survey (1907), checked against the confessions themselves. Historians still debate how far the Mennonites influenced the first General Baptists, the exact dates of the earliest Calvinist Baptist immersions, and the date of the Charleston church. Modern studies such as Haykin's history of the London Particular Baptists add much that these older books lack. The essay describes both streams; it does not say which was right on election and the atonement.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "mcglothlin-confessions",
+          "locator": "Introduction, pp. 1-2"
+        },
+        {
+          "kind": "source",
+          "source": "vedder-short-history",
+          "locator": "Preface"
+        },
+        {
+          "kind": "source",
+          "source": "haykin-kiffin-knollys-keach",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Acts 8:36-39",
+        "note": "Baptism after faith"
+      },
+      {
+        "reference": "1 Timothy 2:3-6",
+        "note": "A ransom for all"
+      },
+      {
+        "reference": "John 10:11",
+        "note": "His life for the sheep"
+      },
+      {
+        "reference": "Ephesians 4:3-6",
+        "note": "The unity of the Spirit"
+      }
+    ],
+    "related": [
+      "reformed",
+      "fuller-carey",
+      "baptist-confessions-timeline",
+      "sbc-calvinism-debate",
+      "atonement-extent",
+      "do-baptists-have-creeds",
+      "sbc-slavery-abuse",
+      "1689-and-westminster",
+      "reformation-ten-documents",
+      "reformed-baptist-glossary",
+      "spurgeon-calvinist-evangelist",
+      "warning-passages"
+    ],
+    "keywords": [
+      "General Baptists",
+      "Particular Baptists",
+      "Helwys",
+      "Smyth",
+      "First London Confession",
+      "Orthodox Creed",
+      "Philadelphia Association",
+      "Sandy Creek",
+      "Separate Baptists",
+      "Baptist history"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'General and Particular Baptists', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "40763115247bc246e636173e7df7f9882fdc62e40d5c5f0323de87a2d7993e47",
+      "basisHash": "569469133da6d00d8289acef057fcf8984eb1a5934bb2481108c22ec21ca4444"
+    }
+  ]
+}

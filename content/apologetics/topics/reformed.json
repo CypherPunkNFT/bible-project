@@ -10,7 +10,12 @@
     "short": "Reformed",
     "color": "history",
     "description": "The Reformed tradition: a heritage many Baptists share. Its doctrines, its confessions, and where Baptists differ.",
-    "question": "How does the whole counsel of God hold together?"
+    "question": "How does the whole counsel of God hold together?",
+    "start": [
+      "reformed",
+      "general-particular-baptists",
+      "sbc-calvinism-debate"
+    ]
   },
   "reviews": [
     {
@@ -38,6 +43,15 @@
       "note": "Removes the old description's claim that Reformed theology is 'the faith you are defending', which the Baptist Faith and Message 2000 footing does not support. AI-assisted editorial review; not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "3df21298c8c66be9b4241613299aa90ccf1ebca52decbd1b8ac2a2ffbe930e05",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): the reformed topic's start list set to reformed, general-particular-baptists and sbc-calvinism-debate. Other fields unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "62c65c1bec531b3367ecd4adcff23198b1648b6fee8c10f6a0692716d4e1ca8c",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

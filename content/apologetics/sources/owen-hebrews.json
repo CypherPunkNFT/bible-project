@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "owen-hebrews",
+  "order": 495,
+  "publication": "published",
+  "content": {
+    "title": "An Exposition of the Epistle to the Hebrews, vol. III (1840 edition)",
+    "author": "John Owen · London: Thomas Tegg, 1840",
+    "kind": "Commentary",
+    "url": "https://archive.org/details/expositionofepis184003owen",
+    "role": "Reformed exposition",
+    "note": "The great Puritan commentary on Hebrews (first published 1668-1684). For the reading of Hebrews 6:4-6 as describing gospel privileges that people who are not truly regenerate may share, set against the 'things that accompany salvation' in verse 9. A Congregationalist, not a Baptist. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d) to sources/archive-org/owen-hebrews-tegg-1840-v3.txt (checksum in Website/SOURCES.md). Read: the exposition of Hebrews 6:4-6 (the opening argument that the privileges described are such as 'professors in those days were promiscuously made partakers of', and the reading of 'once enlightened'), and of 6:9-12.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "An Exposition of the Epistle to the Hebrews, a new edition in four volumes, vol. III (London: Thomas Tegg, 1840; Internet Archive expositionofepis184003owen)",
+      "basis": "Printed in 1840; Owen died in 1683."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new source record, 'An Exposition of the Epistle to the Hebrews, vol. III (1840 edition)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "c827054f462c4a5a1f7f43294458eb57c4cb7b4d292dcc97bc25f0fc7432dfe9",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

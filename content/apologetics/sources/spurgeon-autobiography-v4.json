@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "spurgeon-autobiography-v4",
+  "order": 493,
+  "publication": "published",
+  "content": {
+    "title": "C. H. Spurgeon's Autobiography, vol. IV: 1878-1892 (1900)",
+    "author": "C. H. Spurgeon, compiled by his wife and his private secretary · London: Passmore & Alabaster, 1900",
+    "kind": "Autobiography",
+    "url": "https://archive.org/details/spurgeonsautobio04spuruoft",
+    "role": "Baptist exposition",
+    "note": "The last volume, with chapter XCIX on the Down-grade controversy and the account of Spurgeon's death at Menton. Told from his and his wife's side. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d) to sources/archive-org/spurgeon-autobiography-v4-1900.txt (checksum in Website/SOURCES.md). Read: ch. XCIX, 'The Down-grade Controversy', pp. 254-256 (his articles in The Sword and the Trowel from August 1887 to February 1892, the withdrawal from the Baptist Union, the vote of censure and the April 1888 assembly at the City Temple, seven voting against), and the account of his death at Mentone on 31 January 1892.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "C. H. Spurgeon's Autobiography, vol. IV (London: Passmore & Alabaster, 1900; Internet Archive spurgeonsautobio04spuruoft)",
+      "basis": "Published in London in 1900."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new source record, 'C. H. Spurgeon's Autobiography, vol. IV: 1878-1892 (1900)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "39653a30f793b40c3535c471f61441ffef025ac9dd1d87c0e6d09bd65de10c4e",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

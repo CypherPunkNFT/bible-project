@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "spurgeon-autobiography-v1",
+  "order": 492,
+  "publication": "published",
+  "content": {
+    "title": "C. H. Spurgeon's Autobiography, vol. I: 1834-1854 (1897)",
+    "author": "C. H. Spurgeon, compiled by his wife and his private secretary · London: Passmore & Alabaster, 1897",
+    "kind": "Autobiography",
+    "url": "https://archive.org/details/spurgeonsautobio01spuruoft",
+    "role": "Baptist exposition",
+    "note": "Spurgeon's own account of his childhood, conversion and first ministry, with his letters. Chapter XVI is his 'Defence of Calvinism'. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d) to sources/archive-org/spurgeon-autobiography-v1-1897.txt (checksum in Website/SOURCES.md). Read: the birth date given at the head of the work (19 June 1834); the conversion in the Primitive Methodist chapel at Colchester and the editors' note fixing its date as 6 January 1850 (ch. XI); 'A Defence of Calvinism' (ch. XVI), including 'Calvinism is the gospel, and nothing else' (p. 172); the 1853-1854 letter calling 'Hyperism' 'too hot-spiced for my palate' (ch. XXX, p. 341).",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "C. H. Spurgeon's Autobiography, vol. I (London: Passmore & Alabaster, 1897; Internet Archive spurgeonsautobio01spuruoft)",
+      "basis": "Published in London in 1897; Spurgeon died in 1892 and his compilers before 1927."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new source record, 'C. H. Spurgeon's Autobiography, vol. I: 1834-1854 (1897)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "2dc2bc0eba7c5e1466a5a74a2c089ae4071a6c35bbcaf98ed772d5301b3c2291",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

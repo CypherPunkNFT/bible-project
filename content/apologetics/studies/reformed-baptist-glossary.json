@@ -1,0 +1,1194 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "reformed-baptist-glossary",
+  "order": 117,
+  "publication": "published",
+  "content": {
+    "title": "Reformed and Baptist terms: a glossary",
+    "topic": "reformed",
+    "summary": "Plain definitions of the words used when Baptists talk about election, grace, the covenants and their history, from TULIP and Dort to duty faith and dispensationalism.",
+    "format": "glossary",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Talk about Reformed theology and Baptist history comes with a vocabulary of its own: particular redemption, effectual calling, duty faith, covenant of works, progressive covenantalism. This glossary explains each term in plain words, gives a Scripture or confession that bears on it and names a source. Where Baptists disagree, it says so and does not choose.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article V"
+        },
+        {
+          "kind": "source",
+          "source": "truth-trust-testimony-2013",
+          "locator": "Tensions"
+        },
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "title"
+        }
+      ]
+    },
+    "terms": [
+      {
+        "id": "reformed-theology",
+        "term": "Reformed theology",
+        "text": "The Protestant tradition that grew from Zwingli's Zurich and Calvin's Geneva, confessed in the Heidelberg Catechism, the Canons of Dort and the Westminster Confession. Its marks include the supreme authority of Scripture, God's sovereignty in salvation and the covenants as a frame for reading the Bible. Calvinist Baptists share its doctrine of salvation but not its view of baptism and the church, and many do not share its covenant theology.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "contents, pp. v-vii"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "title"
+          }
+        ],
+        "seeAlso": [
+          "calvinism",
+          "doctrines-of-grace",
+          "westminster-confession"
+        ]
+      },
+      {
+        "id": "calvinism",
+        "term": "Calvinism",
+        "text": "A name, first used by opponents, for the Reformed teaching on salvation, especially election and grace. Calvin did not invent these doctrines and later Calvinists did not follow him on every point, so many prefer 'Reformed' or 'the doctrines of grace'.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "spurgeon-sermons",
+            "locator": "No. 181, 'Particular Redemption' (28 February 1858)"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 1:4-6"
+          }
+        ],
+        "seeAlso": [
+          "reformed-theology",
+          "doctrines-of-grace",
+          "tulip"
+        ]
+      },
+      {
+        "id": "doctrines-of-grace",
+        "term": "Doctrines of grace",
+        "text": "The Reformed account of salvation as God's work from first to last: human inability, unconditional election, particular redemption, effectual calling and perseverance. Calvinist Baptists commonly use the phrase.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "chs. 3, 8, 10 and 17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 2:8-9"
+          }
+        ],
+        "seeAlso": [
+          "tulip",
+          "calvinism"
+        ]
+      },
+      {
+        "id": "tulip",
+        "term": "TULIP",
+        "text": "An English memory aid for five points of Calvinism: total depravity, unconditional election, limited atonement, irresistible grace and perseverance of the saints. It is modern and its words are often misleading; the Canons of Dort answer the five articles of the Remonstrance in a different order and language.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Canons of Dort, pp. 581-597"
+          }
+        ],
+        "seeAlso": [
+          "total-depravity",
+          "unconditional-election",
+          "particular-redemption",
+          "effectual-calling",
+          "perseverance"
+        ]
+      },
+      {
+        "id": "total-depravity",
+        "term": "Total depravity",
+        "text": "The teaching that sin affects every part of human nature, mind, will and affections, so that no one can turn to God unaided. It does not mean that people are as wicked as they could be. Baptists differ on whether the fall leaves the will able to respond to the gospel.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "6.2-4"
+          },
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "Article 2, p. 16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 3:9-18"
+          }
+        ],
+        "seeAlso": [
+          "effectual-calling",
+          "prevenient-grace"
+        ]
+      },
+      {
+        "id": "unconditional-election",
+        "term": "Unconditional election",
+        "text": "The teaching that God chose particular people for salvation before the world began, not because he foresaw faith or merit in them but of his mercy in Christ. Non-Calvinist Baptists hold instead that election is God's plan to save those in Christ by faith.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "abstract-of-principles",
+            "locator": "Article V"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 1:4-6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 9:11-16"
+          }
+        ],
+        "seeAlso": [
+          "conditional-election",
+          "doctrines-of-grace"
+        ]
+      },
+      {
+        "id": "conditional-election",
+        "term": "Conditional election",
+        "text": "The view that God elects to salvation those he foresees will believe, or that election is of a people, those in Christ, rather than of individuals. The Remonstrants of 1610 and many Southern Baptists hold forms of it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Remonstrance, Art. I, pp. 545-546"
+          },
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "Article 6, p. 17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Peter 1:1-2"
+          }
+        ],
+        "seeAlso": [
+          "unconditional-election",
+          "arminianism"
+        ]
+      },
+      {
+        "id": "particular-redemption",
+        "term": "Particular redemption",
+        "text": "Also called limited or definite atonement: Christ died to secure the salvation of those the Father gave him, and his death certainly saves them. Its holders affirm that his death is sufficient for all and offered to all.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "8.5; 8.8"
+          },
+          {
+            "kind": "source",
+            "source": "owen-death-of-death",
+            "locator": "Book I, ch. III, pp. 25-26"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 10:11-15"
+          }
+        ],
+        "seeAlso": [
+          "general-atonement",
+          "sufficient-efficient"
+        ]
+      },
+      {
+        "id": "general-atonement",
+        "term": "General atonement",
+        "text": "Also called unlimited atonement: Christ died for the sins of every person, so that anyone may be saved by believing. The General Baptists' Orthodox Creed and the Traditional Statement hold it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "orthodox-creed-1679",
+            "locator": "Article XVIII"
+          },
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "Article 3, p. 16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 2:2"
+          }
+        ],
+        "seeAlso": [
+          "particular-redemption",
+          "general-baptists"
+        ]
+      },
+      {
+        "id": "sufficient-efficient",
+        "term": "Sufficient for all, efficient for the elect",
+        "text": "An old formula, used in different senses, that Christ's death is of infinite value, enough for the whole world, but saving in effect only for the elect or for believers. The Canons of Dort say both.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Canons of Dort, Second Head, arts. 3 and 8, pp. 586-587"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Timothy 4:10"
+          }
+        ],
+        "seeAlso": [
+          "particular-redemption",
+          "hypothetical-universalism"
+        ]
+      },
+      {
+        "id": "hypothetical-universalism",
+        "term": "Hypothetical universalism",
+        "text": "The view of some Reformed theologians, among them Moïse Amyraut in France, that Christ died for all on condition of faith and for the elect absolutely. Amyraut's French form is called Amyraldism; an English form was held by John Davenant, a delegate at Dort, and James Ussher; many moderate Calvinists hold something like it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "allen-extent-atonement",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 3:16-17"
+          }
+        ],
+        "seeAlso": [
+          "sufficient-efficient",
+          "general-atonement"
+        ]
+      },
+      {
+        "id": "effectual-calling",
+        "term": "Effectual calling",
+        "text": "The Spirit's inward call, through the gospel, which certainly brings a sinner to Christ, renewing the will so that the person comes freely. Often called irresistible grace, though Reformed writers mean that it overcomes resistance, not that it forces anyone.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "10.1-2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 6:44"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 16:14"
+          }
+        ],
+        "seeAlso": [
+          "general-call",
+          "regeneration",
+          "prevenient-grace"
+        ]
+      },
+      {
+        "id": "general-call",
+        "term": "General call",
+        "text": "The outward call of the gospel to everyone who hears it, to repent and believe. All Baptists hold it; Calvinist Baptists distinguish it from the effectual call, which the Traditional Statement denies is a separate call.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "10.4"
+          },
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "Article 8, pp. 17-18"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 22:14"
+          }
+        ],
+        "seeAlso": [
+          "effectual-calling",
+          "free-offer"
+        ]
+      },
+      {
+        "id": "free-offer",
+        "term": "Free offer of the gospel",
+        "text": "The teaching that God sincerely offers Christ to everyone who hears, and that it is every hearer's duty to believe. Andrew Fuller defended it against hyper-Calvinism.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "fuller-gospel-worthy",
+            "locator": "Part II"
+          },
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Canons of Dort, Second Head, art. 5, p. 586"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 55:1-7"
+          }
+        ],
+        "seeAlso": [
+          "hyper-calvinism",
+          "duty-faith"
+        ]
+      },
+      {
+        "id": "duty-faith",
+        "term": "Duty faith",
+        "text": "The view that faith in Christ is the duty of everyone who hears the gospel, set out in Andrew Fuller's Gospel Worthy of All Acceptation (1785). Its opponents held that only those with signs of grace should be urged to believe.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "fuller-gospel-worthy",
+            "locator": "Part II"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:30"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 3:23"
+          }
+        ],
+        "seeAlso": [
+          "free-offer",
+          "hyper-calvinism"
+        ]
+      },
+      {
+        "id": "hyper-calvinism",
+        "term": "Hyper-Calvinism",
+        "text": "A deviation in which sinners are not urged to believe, on the ground that only the elect can. It spread among some eighteenth-century English Particular Baptists; both Calvinists and non-Calvinists reject it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "fuller-gospel-worthy",
+            "locator": "Part III, objection III, pp. 132-134"
+          },
+          {
+            "kind": "source",
+            "source": "spurgeon-autobiography-v1",
+            "locator": "ch. XXX, pp. 341-342"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 10:14-15"
+          }
+        ],
+        "seeAlso": [
+          "duty-faith",
+          "free-offer"
+        ]
+      },
+      {
+        "id": "perseverance",
+        "term": "Perseverance of the saints",
+        "text": "The teaching that those God has truly called and justified will continue in faith to the end, because he keeps them. Southern Baptists confess that all true believers endure to the end.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article V"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "17.1-2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Philippians 1:6"
+          }
+        ],
+        "seeAlso": [
+          "eternal-security",
+          "apostasy"
+        ]
+      },
+      {
+        "id": "eternal-security",
+        "term": "Eternal security",
+        "text": "The confidence that a true believer cannot finally be lost. Popularly summed up as 'once saved, always saved'; some teach it without making continued faith the evidence of genuine faith, which most who confess perseverance reject.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "stanley-eternal-security",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 10:27-29"
+          }
+        ],
+        "seeAlso": [
+          "perseverance",
+          "assurance-term"
+        ]
+      },
+      {
+        "id": "free-grace",
+        "term": "Free grace",
+        "text": "The teaching that eternal life is received by faith alone and cannot be lost, and that continued faith and good works bear on reward rather than on proving salvation. Charles Stanley taught a form of it; most Baptists who confess perseverance hold instead that lasting faith is the mark of true faith.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "stanley-eternal-security",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article V"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 3:12-15"
+          }
+        ],
+        "seeAlso": [
+          "eternal-security",
+          "perseverance",
+          "assurance-term"
+        ]
+      },
+      {
+        "id": "assurance-term",
+        "term": "Assurance",
+        "text": "A believer's settled knowledge that they belong to Christ, resting on God's promises, the Spirit's witness and the fruit of a changed life. Perseverance is about God keeping believers; assurance is about their knowing it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "18.1-2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 5:13"
+          }
+        ],
+        "seeAlso": [
+          "perseverance",
+          "eternal-security"
+        ]
+      },
+      {
+        "id": "apostasy",
+        "term": "Apostasy",
+        "text": "A falling away from the faith once professed. All Baptists hold that it happens to professing Christians; they differ on whether a truly regenerate person can finally commit it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "Helwys, art. 7, pp. 87-88; Freewill Treatise, ch. XI, p. 321"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 6:4-6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 2:19"
+          }
+        ],
+        "seeAlso": [
+          "perseverance",
+          "arminianism"
+        ]
+      },
+      {
+        "id": "arminianism",
+        "term": "Arminianism",
+        "text": "The tradition named after Jacob Arminius (1560-1609), set out in the Remonstrance of 1610: conditional election, a general atonement, grace that enables and can be resisted, and in many forms the possibility of falling away. Methodists and Free Will Baptists stand in it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Remonstrance, Arts. I-V, pp. 545-549"
+          }
+        ],
+        "seeAlso": [
+          "remonstrance",
+          "prevenient-grace",
+          "conditional-election"
+        ]
+      },
+      {
+        "id": "remonstrance",
+        "term": "Remonstrance",
+        "text": "The five articles of 1610 in which the followers of Arminius set out their views, so called because they were a formal protest to the States of Holland. The Synod of Dort answered them.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Remonstrance, pp. 545-549"
+          }
+        ],
+        "seeAlso": [
+          "arminianism",
+          "synod-of-dort"
+        ]
+      },
+      {
+        "id": "synod-of-dort",
+        "term": "Synod of Dort",
+        "text": "The assembly of the Dutch Reformed church, with delegates from other Reformed churches, held at Dordrecht in 1618-1619. Its Canons answer the Remonstrance head by head.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Canons of Dort, pp. 550, 581-597"
+          }
+        ],
+        "seeAlso": [
+          "remonstrance",
+          "tulip"
+        ]
+      },
+      {
+        "id": "prevenient-grace",
+        "term": "Prevenient grace",
+        "text": "Grace that goes before a person's response, awakening and enabling the sinner to believe without compelling. The Remonstrance calls it prevenient or assisting grace and denies that it is irresistible; many non-Calvinist Baptists speak instead of the Spirit's drawing through the gospel.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Remonstrance, Art. IV, p. 547"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 12:32"
+          }
+        ],
+        "seeAlso": [
+          "effectual-calling",
+          "arminianism"
+        ]
+      },
+      {
+        "id": "regeneration",
+        "term": "Regeneration",
+        "text": "The new birth: the Holy Spirit's work of giving spiritual life, a change of heart. Baptists differ on whether it comes before faith, as its cause, or after faith, as God's answer to it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "abstract-of-principles",
+            "locator": "Article VIII"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article IV"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 3:3-8"
+          }
+        ],
+        "seeAlso": [
+          "ordo-salutis",
+          "effectual-calling"
+        ]
+      },
+      {
+        "id": "ordo-salutis",
+        "term": "Order of salvation",
+        "text": "Often given its Latin name, ordo salutis: the logical order of God's saving acts, such as calling, regeneration, faith, justification, sanctification and glorification. The chief Baptist dispute is whether regeneration or faith comes first.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:29-30"
+          },
+          {
+            "kind": "source",
+            "source": "truth-trust-testimony-2013",
+            "locator": "Tensions"
+          }
+        ],
+        "seeAlso": [
+          "regeneration"
+        ]
+      },
+      {
+        "id": "general-baptists",
+        "term": "General Baptists",
+        "text": "English Baptists, from Helwys's church of about 1612, who held that Christ died for all. Their Orthodox Creed (1679) is their fullest confession; Free Will Baptists in America share their view of the atonement.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 51-53, 122-123"
+          },
+          {
+            "kind": "source",
+            "source": "orthodox-creed-1679",
+            "locator": "Article XVIII"
+          }
+        ],
+        "seeAlso": [
+          "particular-baptists",
+          "general-atonement"
+        ]
+      },
+      {
+        "id": "free-will-baptists",
+        "term": "Free Will Baptists",
+        "text": "American Baptists of the General Baptist line, gathered by Paul Palmer in North Carolina from 1727 and by Benjamin Randall in New England from 1780, who hold a general atonement and, in their Treatise of 1834, that a regenerate person can finally fall away.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "pp. 307, 385-386"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "Freewill Treatise, ch. XI, p. 321"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 3:12-14"
+          }
+        ],
+        "seeAlso": [
+          "general-baptists",
+          "general-atonement",
+          "apostasy"
+        ]
+      },
+      {
+        "id": "particular-baptists",
+        "term": "Particular Baptists",
+        "text": "English Baptists who arose in London in the 1630s and held the Reformed doctrines, including particular redemption. Their First and Second London Confessions shaped American Baptist life through the Philadelphia Association.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 167-170"
+          },
+          {
+            "kind": "source",
+            "source": "first-london-1644",
+            "locator": "Article XXI"
+          }
+        ],
+        "seeAlso": [
+          "general-baptists",
+          "second-london-confession"
+        ]
+      },
+      {
+        "id": "second-london-confession",
+        "term": "Second London Confession",
+        "text": "The Particular Baptist confession of 1677, adapted from the Westminster Confession and the Congregationalist Savoy Declaration, and approved by an assembly in 1689, hence called the 1689 Confession. The Philadelphia Association adopted it in 1742.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 215-218, 294-296"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "title"
+          }
+        ],
+        "seeAlso": [
+          "westminster-confession",
+          "particular-baptists",
+          "abstract-of-principles"
+        ]
+      },
+      {
+        "id": "westminster-confession",
+        "term": "Westminster Confession",
+        "text": "The confession drawn up by the Westminster Assembly (1646), the standard of Presbyterian churches. The 1689 Baptists kept much of it, drawing also on the Congregationalists' Savoy Declaration of 1658, but rewrote its chapters on the covenant, the church, baptism and the magistrate.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Westminster Confession, from p. 600"
+          },
+          {
+            "kind": "source",
+            "source": "wcf",
+            "locator": "title"
+          }
+        ],
+        "seeAlso": [
+          "second-london-confession",
+          "covenant-theology"
+        ]
+      },
+      {
+        "id": "ordinance",
+        "term": "Ordinance",
+        "text": "The word Baptists use for baptism and the Lord's Supper: acts Christ appointed for his church to keep until he comes. The Westminster Confession calls them sacraments and seals of the covenant of grace; the 1689 Baptists kept much of its teaching but called them ordinances, given to believers only, with baptism by immersion.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "28.1; 29.2-4"
+          },
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Westminster Confession, 27.1, p. 660; 28.3-4, pp. 662-663"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article VII"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 28:19-20"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 11:23-26"
+          }
+        ],
+        "seeAlso": [
+          "second-london-confession",
+          "westminster-confession"
+        ]
+      },
+      {
+        "id": "abstract-of-principles",
+        "term": "Abstract of Principles",
+        "text": "The confession of the Southern Baptist Theological Seminary (1858), drawn from the Second London Confession and signed by its professors. It is Calvinist on election and grace.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "abstract-of-principles",
+            "locator": "Articles V and VIII"
+          }
+        ],
+        "seeAlso": [
+          "second-london-confession"
+        ]
+      },
+      {
+        "id": "covenant-theology",
+        "term": "Covenant theology",
+        "text": "The system that reads the Bible through a covenant of redemption, a covenant of works with Adam and a covenant of grace in Christ. Presbyterians and 1689 Baptists both hold forms of it, and differ on who belongs to the covenant of grace.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "7.1-3"
+          },
+          {
+            "kind": "source",
+            "source": "wcf",
+            "locator": "7.2-6"
+          }
+        ],
+        "seeAlso": [
+          "covenant-of-works",
+          "covenant-of-grace",
+          "covenant-of-redemption"
+        ]
+      },
+      {
+        "id": "1689-federalism",
+        "term": "1689 federalism",
+        "text": "Another name for 1689 covenant theology, from the Latin foedus, covenant: the reading of the covenants in the Second London Confession and Nehemiah Coxe, in which the covenant of grace is promised in the old covenants and formally made in the new.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "7.3"
+          },
+          {
+            "kind": "source",
+            "source": "coxe-covenants",
+            "locator": "ch. V (1681 printing)"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 8:6-13"
+          }
+        ],
+        "seeAlso": [
+          "covenant-theology",
+          "covenant-of-grace",
+          "second-london-confession"
+        ]
+      },
+      {
+        "id": "covenant-of-works",
+        "term": "Covenant of works",
+        "text": "The name covenant theology gives to God's arrangement with Adam before the fall: life promised for obedience, death threatened for disobedience. Genesis does not use the phrase; its holders draw it from Genesis 2 and Romans 5.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "19.1; 20.1"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Genesis 2:16-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 5:12-19"
+          }
+        ],
+        "seeAlso": [
+          "covenant-theology",
+          "federal-headship"
+        ]
+      },
+      {
+        "id": "covenant-of-grace",
+        "term": "Covenant of grace",
+        "text": "God's covenant, after the fall, to save sinners through Christ by faith. The 1689 Confession says it was revealed by steps from Genesis 3:15 and fully made known in the New Testament.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "7.2-3"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Genesis 3:15"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 8:6-13"
+          }
+        ],
+        "seeAlso": [
+          "covenant-theology",
+          "covenant-of-redemption"
+        ]
+      },
+      {
+        "id": "covenant-of-redemption",
+        "term": "Covenant of redemption",
+        "text": "The eternal agreement between the Father and the Son about the redemption of the elect, on which the covenant of grace rests. The 1689 Confession describes it in chapter 7 as the eternal covenant transaction between the Father and the Son; covenant theologians use the term, while other frameworks speak more generally of God's eternal plan.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "7.3; 8.1"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 17:4-6"
+          }
+        ],
+        "seeAlso": [
+          "covenant-of-grace"
+        ]
+      },
+      {
+        "id": "federal-headship",
+        "term": "Federal headship",
+        "text": "From the Latin for covenant: Adam acted as the representative of all humanity, and Christ as the representative of his people, so that Adam's sin and Christ's righteousness are counted to those they represent. Baptists differ on whether Adam's guilt, as well as his corrupted nature, is inherited.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "6.3"
+          },
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "Article 2, p. 16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 5:18-19"
+          }
+        ],
+        "seeAlso": [
+          "covenant-of-works"
+        ]
+      },
+      {
+        "id": "progressive-covenantalism",
+        "term": "Progressive covenantalism",
+        "text": "A framework, set out by Peter Gentry and Stephen Wellum, that traces the biblical covenants forward to their fulfilment in Christ and holds that the new covenant is new in kind.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "gentry-wellum-kingdom",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Jeremiah 31:31-34"
+          }
+        ],
+        "seeAlso": [
+          "covenant-theology",
+          "new-covenant-theology",
+          "dispensationalism"
+        ]
+      },
+      {
+        "id": "new-covenant-theology",
+        "term": "New covenant theology",
+        "text": "A framework holding that the law of Moses, Ten Commandments included, ended as a covenant with Christ, and that believers are under the law of Christ.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "wells-zaspel-nct",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 9:20-21"
+          }
+        ],
+        "seeAlso": [
+          "progressive-covenantalism",
+          "covenant-theology"
+        ]
+      },
+      {
+        "id": "dispensationalism",
+        "term": "Dispensationalism",
+        "text": "A framework that distinguishes God's purposes for Israel and for the church and expects Israel's national promises to be fulfilled in the future. It takes its name from the dispensations, or stewardships, by which God has governed his people in successive ages, and its holders stress a consistently plain reading of prophecy. Its classic and progressive forms differ on how far the kingdom has already begun.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "ryrie-dispensationalism",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "blaising-bock-progressive",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 11:25-29"
+          }
+        ],
+        "seeAlso": [
+          "progressive-covenantalism"
+        ]
+      },
+      {
+        "id": "regulative-principle",
+        "term": "Regulative principle of worship",
+        "text": "The Reformed rule that God may be worshipped only in ways he has commanded in Scripture, not by human invention. The 1689 Confession states it in chapter 22.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "22.1"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Deuteronomy 12:32"
+          }
+        ],
+        "seeAlso": [
+          "second-london-confession"
+        ]
+      },
+      {
+        "id": "providence-term",
+        "term": "Providence",
+        "text": "God's continuing care and government of everything he has made, directing all things to his ends without being the author of sin.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article II A"
+          },
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Heidelberg Catechism, Q. 27, p. 316"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 10:29-31"
+          }
+        ],
+        "seeAlso": [
+          "compatibilism",
+          "middle-knowledge"
+        ]
+      },
+      {
+        "id": "compatibilism",
+        "term": "Compatibilism",
+        "text": "The view that God's ordaining of all things is compatible with human freedom, understood as acting by one's own desires without compulsion. Many Calvinist Baptists hold it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "ware-greater-glory",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "3.1; 9.1"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Genesis 50:20"
+          }
+        ],
+        "seeAlso": [
+          "providence-term",
+          "middle-knowledge"
+        ]
+      },
+      {
+        "id": "middle-knowledge",
+        "term": "Middle knowledge",
+        "text": "God's knowledge of what every free creature would do in any possible circumstance, the core of Molinism, named after Luis de Molina. Some Southern Baptists, such as Kenneth Keathley, hold it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "keathley-salvation-sovereignty",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Samuel 23:10-13"
+          }
+        ],
+        "seeAlso": [
+          "compatibilism",
+          "providence-term"
+        ]
+      },
+      {
+        "id": "traditional-statement",
+        "term": "Traditional Statement",
+        "text": "A ten-article statement of 2012, drafted by Eric Hankins, setting out the non-Calvinist view that its signers called the traditional Southern Baptist understanding of salvation.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "preamble and Articles 1-10, pp. 14-18"
+          }
+        ],
+        "seeAlso": [
+          "general-atonement",
+          "conditional-election"
+        ]
+      },
+      {
+        "id": "presuppositionalism",
+        "term": "Presuppositional apologetics",
+        "text": "Cornelius Van Til's method: there is no neutral ground, and only the Christian worldview makes sense of reason, science and morality. Greg Bahnsen used it in his 1985 debate with Gordon Stein.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "van-til-defense",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "bahnsen-stein",
+            "locator": "whole transcript"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 10:5"
+          }
+        ],
+        "seeAlso": [
+          "old-princeton"
+        ]
+      },
+      {
+        "id": "old-princeton",
+        "term": "Old Princeton",
+        "text": "The theology of Princeton Seminary from Archibald Alexander and Charles Hodge to B. B. Warfield and J. Gresham Machen: Reformed confessionalism, a high view of Scripture's inspiration and a strong place for evidences in defending the faith.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "warfield-beattie-introduction",
+            "locator": "pp. 24-25"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Peter 3:15"
+          }
+        ],
+        "seeAlso": [
+          "presuppositionalism"
+        ]
+      }
+    ],
+    "passages": [
+      {
+        "reference": "Ephesians 1:3-14",
+        "note": "Chosen, redeemed, sealed"
+      },
+      {
+        "reference": "Romans 8:28-39",
+        "note": "Called, justified, glorified, kept"
+      },
+      {
+        "reference": "Jeremiah 31:31-34",
+        "note": "The new covenant"
+      }
+    ],
+    "related": [
+      "reformed",
+      "election",
+      "covenant-frameworks",
+      "sbc-calvinism-debate",
+      "atonement-extent",
+      "general-particular-baptists",
+      "ordinances",
+      "justification-views",
+      "assurance",
+      "covenant"
+    ],
+    "keywords": [
+      "glossary",
+      "Reformed terms",
+      "Calvinism",
+      "TULIP",
+      "covenant theology",
+      "Baptist history",
+      "doctrines of grace"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'Reformed and Baptist terms: a glossary', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "b772b0d1f94b3ec328b3691723ce36d07c26a93d261ddd4b3d7c8ecd20cc143c",
+      "basisHash": "9384b49f190ad0e305f4eae1c19fbf80f503137f2ee2232b1a9ea8207e71f8ce"
+    }
+  ]
+}

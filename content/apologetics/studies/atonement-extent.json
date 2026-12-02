@@ -1,0 +1,441 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "atonement-extent",
+  "order": 111,
+  "publication": "published",
+  "content": {
+    "title": "For whom did Christ die?",
+    "topic": "reformed",
+    "summary": "Christians agree that Christ's death is enough for the whole world. They differ on whom he intended to save by it. Particular redemption, general atonement and the views between them, with the texts each relies on.",
+    "format": "debate-guide",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Every Baptist view holds that Christ died in the place of sinners, that his death is sufficient for the sins of the whole world, and that the gospel is to be offered to everyone. The question is what God intended the cross to accomplish, and for whom. Particular redemption, the view of the Second London Confession, holds that Christ died to secure the salvation of those the Father gave him, and that his death certainly saves them. General atonement, the view of the General Baptists' Orthodox Creed and of the 2012 Traditional Statement, holds that he died for the sins of every person, so that anyone may be saved by believing. A third family of views holds that Christ died for all in one sense and for the elect in another. The Baptist Faith and Message says Christ's substitutionary death made provision for the redemption of men from sin, and does not settle the question.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "8.5; 8.8"
+        },
+        {
+          "kind": "source",
+          "source": "orthodox-creed-1679",
+          "locator": "Article XVIII"
+        },
+        {
+          "kind": "source",
+          "source": "traditional-statement-2012",
+          "locator": "Article 3, p. 16"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II B"
+        },
+        {
+          "kind": "source",
+          "source": "truth-trust-testimony-2013",
+          "locator": "Tensions"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "The common ground matters as much as the difference. All hold that Christ bore the penalty of sin as a substitute, that his death has infinite worth, that whoever believes in him will not perish, that the promise is to be declared to everyone without distinction, and that anyone who perishes does so through his own unbelief, not through any lack in Christ's sacrifice. The Canons of Dort, the classic Reformed statement on the subject, say all of this in its second head of doctrine before it says anything about the elect. The difference concerns God's design, not the value of the cross or the freeness of the offer.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "schaff-creeds-3",
+          "locator": "Canons of Dort, Second Head, arts. 3-6, pp. 586-587"
+        },
+        {
+          "kind": "scripture",
+          "reference": "John 3:16"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Isaiah 53:5-6"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Romans 5:8"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "particular",
+        "label": "Particular redemption",
+        "heldBy": [
+          "the First London Confession (1644), article XXI",
+          "the Second London Baptist Confession (1677, reissued 1689), chapter 8",
+          "John Owen (The Death of Death in the Death of Christ, 1647)",
+          "C. H. Spurgeon (sermon No. 181, 'Particular Redemption', 1858)"
+        ],
+        "texts": [
+          {
+            "reference": "John 10:11-15",
+            "note": "The good shepherd lays down his life for the sheep"
+          },
+          {
+            "reference": "Ephesians 5:25-27",
+            "note": "Christ loved the church and gave himself up for her"
+          },
+          {
+            "reference": "John 17:6-9",
+            "note": "I ask on behalf of those you have given me"
+          },
+          {
+            "reference": "Matthew 1:21",
+            "note": "He will save his people from their sins"
+          }
+        ],
+        "case": {
+          "id": "particular-case",
+          "text": "Christ came to save, and he does not fail. The Second London Confession says that by his obedience and sacrifice he satisfied God's justice and purchased an inheritance for all those whom the Father has given him, and that to all for whom he obtained redemption he certainly and effectually applies it. Scripture speaks of the shepherd dying for the sheep, of Christ giving himself for the church, and of his praying for those the Father gave him and not for the world. John Owen pressed a dilemma: Christ died either for all the sins of all people, or for all the sins of some, or for some sins of all; if for all the sins of all, why is anyone punished, unless for unbelief, and is unbelief not a sin? Spurgeon put it plainly from the pulpit in 1858: it is general atonement that limits the cross, because it secures no one's salvation, and he compared it to a great wide bridge with only half an arch, which does not go across the stream.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "8.5; 8.8"
+            },
+            {
+              "kind": "source",
+              "source": "first-london-1644",
+              "locator": "Article XXI"
+            },
+            {
+              "kind": "source",
+              "source": "owen-death-of-death",
+              "locator": "Book I, ch. III, pp. 25-26"
+            },
+            {
+              "kind": "source",
+              "source": "spurgeon-sermons",
+              "locator": "No. 181, 'Particular Redemption' (28 February 1858)"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Revelation 5:9"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 8:32-34"
+            }
+          ]
+        },
+        "reply": {
+          "id": "particular-reply",
+          "text": "Critics answer that the texts about the sheep and the church say Christ died for them without saying he died only for them; Paul also says the Son of God loved me and gave himself for me, without implying he died for no one else. They hold that the dilemma proves too much, since on any view the elect are under wrath until they believe. Particular Baptists reply that the texts about Christ's people speak of what his death secures, which those about the world do not.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Galatians 2:20"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Ephesians 2:3"
+            },
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "Article 3, p. 16"
+            },
+            {
+              "kind": "source",
+              "source": "allen-extent-atonement",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "general",
+        "label": "General atonement",
+        "heldBy": [
+          "Thomas Helwys's Declaration of Faith (1611)",
+          "the General Baptists' Orthodox Creed (1679), article XVIII",
+          "the Traditional Statement (2012), article 3",
+          "David L. Allen (The Extent of the Atonement, 2016)"
+        ],
+        "texts": [
+          {
+            "reference": "1 John 2:2",
+            "note": "For the sins of the whole world"
+          },
+          {
+            "reference": "1 Timothy 2:5-6",
+            "note": "A ransom for all"
+          },
+          {
+            "reference": "Hebrews 2:9",
+            "note": "Taste death for everyone"
+          },
+          {
+            "reference": "2 Peter 2:1",
+            "note": "Denying the Master who bought them"
+          }
+        ],
+        "case": {
+          "id": "general-case",
+          "text": "Christ died for every person. The Orthodox Creed of 1679, under the heading 'Of Christ dying for all mankind', says that Christ died for all men and that there is a sufficiency in his death for the sins of the whole world, so that if any perish it is not for want of the means of grace but for not using the grace of God offered freely to them in the gospel. The Traditional Statement affirms that Christ's penal substitution is the only available and effective sacrifice for the sins of every person, and denies that he died only for those who will be saved. The texts say so plainly, those who hold this view argue: he is the atoning sacrifice for the sins of the whole world, a ransom for all, tasting death for everyone; even false teachers deny the Master who bought them. If he did not die for some hearers, the preacher cannot honestly tell everyone that Christ died for them. David Allen's long history of the debate argues that many Reformed theologians, from the beginning, held an atonement for all.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "orthodox-creed-1679",
+              "locator": "Article XVIII"
+            },
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "pp. 137-138"
+            },
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "Article 3, p. 16"
+            },
+            {
+              "kind": "source",
+              "source": "allen-extent-atonement",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 5:14-15"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 1:29"
+            }
+          ]
+        },
+        "reply": {
+          "id": "general-reply",
+          "text": "Particular Baptists answer that 'world' and 'all' have more than one sense in Scripture, as when all Judea went out to John or the whole world went after Jesus; that John's letter sets Christ's death for the whole world against a Jewish limit, not against the elect; and that an atonement for everyone which saves only those who add faith leaves the decisive act with us. Those who hold a general atonement reply that faith receives salvation and adds nothing to it, as an empty hand adds nothing to a gift.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "spurgeon-sermons",
+              "locator": "No. 181, 'Particular Redemption' (28 February 1858)"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Mark 1:5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 12:19"
+            },
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "Article 4, p. 16"
+            }
+          ]
+        }
+      },
+      {
+        "id": "both",
+        "label": "For all, and for the elect",
+        "heldBy": [
+          "the Canons of Dort (1619), Second Head (sufficient for all, effective for the elect)",
+          "Andrew Fuller, in his later writings",
+          "moderate Calvinists who hold an atonement for all"
+        ],
+        "texts": [
+          {
+            "reference": "1 Timothy 4:10",
+            "note": "The Saviour of all, especially of believers"
+          },
+          {
+            "reference": "John 3:16-17",
+            "note": "That the world might be saved through him"
+          },
+          {
+            "reference": "John 10:15-16",
+            "note": "I lay down my life for the sheep; other sheep I have"
+          }
+        ],
+        "case": {
+          "id": "both-case",
+          "text": "Many hold that both sets of texts describe something real. Christ's death has a universal side: it is sufficient for everyone, it grounds a sincere offer to everyone, and Paul can call God the Saviour of all people, especially of those who believe. It also has a particular side: God designed it to bring the elect infallibly to salvation. The Canons of Dort say the death of the Son is of infinite worth and value, abundantly sufficient to expiate the sins of the whole world, and also that God willed its saving efficacy to extend to the elect alone. Andrew Fuller came to hold that the atonement was made for sinners as sinners and is particular in God's design to apply it; James Boyce, who described his view at length, judged the distinction not to be correct. Others in this family, called hypothetical universalists, say Christ died for all on condition of faith and for the elect absolutely.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "schaff-creeds-3",
+              "locator": "Canons of Dort, Second Head, arts. 3 and 8, pp. 586-587"
+            },
+            {
+              "kind": "source",
+              "source": "boyce-abstract",
+              "locator": "Lecture XXVIII, pp. 324-329 (1882 printing)"
+            },
+            {
+              "kind": "source",
+              "source": "allen-extent-atonement",
+              "locator": "whole work"
+            }
+          ]
+        },
+        "reply": {
+          "id": "both-reply",
+          "text": "Strict particularists answer that sufficiency describes the value of the cross, not God's intent, and that a design to save some cannot also be a design to save all. General atonement Baptists answer that a death sufficient for all but intended for some does not let the preacher say to every sinner that Christ died for him. Those who hold this view reply that both truths are in the text, and that Paul preached the cross to all without first asking who was elect.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "boyce-abstract",
+              "locator": "Lecture XXVIII, p. 324 (1882 printing)"
+            },
+            {
+              "kind": "source",
+              "source": "traditional-statement-2012",
+              "locator": "Article 1, p. 15"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 15:3"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "offer",
+        "text": "Both sides preach Christ to everyone, and each has had to answer the charge that its view weakens that preaching. Particular Baptists were told that if Christ did not die for every hearer, no hearer can be told to trust him. Andrew Fuller's answer in 1785 was that saving faith is not first a belief that Christ died for me in particular, which no unbeliever could know, but a hearty belief of the truth about Jesus and a casting of oneself on him. A condemned man may rightly throw himself on his prince's mercy; the four lepers of Samaria were right to go to the Aramean (Syrian) camp when every other way was death; and Christ has promised that whoever comes to him he will never cast out. General atonement Baptists have been told that their view makes the cross a provision that might in theory save no one; they answer that God has promised that it will save everyone who believes, and that a sure promise to all is the best ground for preaching to all.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "fuller-gospel-worthy",
+            "locator": "Part III, objection III, pp. 132-134"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Kings 7:3-8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 6:37"
+          },
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "Articles 1 and 10, pp. 15, 18"
+          }
+        ],
+        "title": "Does the view change the preaching?"
+      },
+      {
+        "id": "remonstrance",
+        "text": "The modern argument took its classic form in the Netherlands. In 1610 the followers of Jacob Arminius set out five articles, the Remonstrance; the second says that Jesus Christ died for all men and for every man, obtaining redemption and forgiveness for all, yet that no one actually enjoys that forgiveness except the believer, citing John 3:16 and 1 John 2:2. The Synod of Dort answered in 1619 with the second head of its canons, on the death of Christ. Each side's statement is careful to keep what the other cared about: the Remonstrants that only believers are saved, Dort that the gospel must be offered to all. The reading on Dort and the Remonstrance sets the two texts side by side.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Remonstrance, Art. II, p. 546; Canons of Dort, Second Head, pp. 586-587"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 3:16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 2:2"
+          }
+        ],
+        "title": "Where the debate took its classic form"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article sets out the views Baptists hold and the texts they use; it does not decide between them, because the Baptist Faith and Message does not, and the 2013 report to the Southern Baptist Convention names this as one of the differences both sides keep within one fellowship. The question is about God's design in the cross. It is not a question about whether Christ's death was enough, or whether anyone who comes to him will be turned away.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II B"
+        },
+        {
+          "kind": "source",
+          "source": "truth-trust-testimony-2013",
+          "locator": "Tensions; Trust"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "When you tell a friend about Christ, what do you say he did for them? How would each view word the invitation, and is anything lost either way?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "2 Corinthians 5:19-21"
+        },
+        {
+          "kind": "scripture",
+          "reference": "John 6:37"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "John 10:11-15",
+        "note": "His life for the sheep"
+      },
+      {
+        "reference": "1 John 2:2",
+        "note": "For the whole world"
+      },
+      {
+        "reference": "1 Timothy 2:5-6",
+        "note": "A ransom for all"
+      },
+      {
+        "reference": "1 Timothy 4:10",
+        "note": "Especially of believers"
+      },
+      {
+        "reference": "Isaiah 53:4-6",
+        "note": "The Lord laid on him the iniquity of us all"
+      }
+    ],
+    "related": [
+      "cross",
+      "penal-substitution-objections",
+      "sbc-calvinism-debate",
+      "general-particular-baptists",
+      "dort-remonstrance",
+      "election",
+      "fuller-carey",
+      "new-birth-and-faith",
+      "reformed-baptist-glossary",
+      "spurgeon-calvinist-evangelist"
+    ],
+    "keywords": [
+      "limited atonement",
+      "particular redemption",
+      "general atonement",
+      "unlimited atonement",
+      "extent of the atonement",
+      "Owen",
+      "Orthodox Creed",
+      "Dort",
+      "Amyraldism",
+      "hypothetical universalism"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'For whom did Christ die?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "f68b3ab9481f2b18e46c0cf1db64260df431514eeef6131bd27c134495187b8f",
+      "basisHash": "b3050b3afb3403a1c550f83d4857c74585e9fd2dd2ae4044c52561536c122407"
+    }
+  ]
+}

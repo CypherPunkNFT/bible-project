@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "scofield-reference-bible",
+  "order": 512,
+  "publication": "published",
+  "content": {
+    "title": "The Scofield Reference Bible (1909)",
+    "author": "C. I. Scofield, ed. (New York: Oxford University Press, 1909)",
+    "kind": "Theology",
+    "url": "https://openlibrary.org/search?q=Scofield+Reference+Bible+1909",
+    "role": "Scholarship · described, not quoted",
+    "note": "The annotated Bible that carried classic dispensationalism into many Baptist churches, dividing history into seven dispensations. Public domain in the United States, but not held: described, not quoted. In copyright: described in our own words and cited by whole work, never quoted; no page numbers are given because no copy is held.",
+    "read": "Not held. 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d): registered for the Reformed theology field; the link is a library catalogue search, not a copy. Described from general knowledge of its published argument, which this record does not present as a reading.",
+    "checked": "none"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new source record, 'The Scofield Reference Bible (1909)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "42d486f0c3444feb99c69218ffe954362b4d561f7b4647a75b9c4f43e2e47ffb",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "reformed-apologetics",
+  "order": 116,
+  "publication": "published",
+  "content": {
+    "title": "How Reformed Christians defend the faith",
+    "topic": "reformed",
+    "summary": "Old Princeton's evidences, Kuyper's caution, Van Til's presuppositions and Plantinga's properly basic belief: four Reformed answers to what argument can do when only the Spirit gives faith.",
+    "format": "debate-guide",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Reformed theology teaches that no one comes to faith unless the Holy Spirit gives new life. That raises a question for apologetics: if argument cannot make a Christian, what is it for? Reformed Christians have given four main answers. Old Princeton, with B. B. Warfield, held that the Spirit gives a new ability to respond to real evidence, so evidences matter greatly. Abraham Kuyper gave apologetics a smaller place, defending a faith that rests on the Spirit's witness. Cornelius Van Til and Greg Bahnsen denied any neutral ground and argued that only the Christian worldview makes sense of reason itself. Alvin Plantinga argued that belief in God can be rational without arguments at all. Baptists use all four; E. Y. Mullins, a Southern Baptist seminary president, wrote a book of evidences in 1905.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "warfield-beattie-introduction",
+          "locator": "pp. 21-25"
+        },
+        {
+          "kind": "source",
+          "source": "van-til-defense",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "plantinga-warranted-belief",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "mullins-why-true",
+          "locator": "ch. I, §22"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "All four agree on several things. Only the Holy Spirit can give a sinner faith; argument alone saves no one. Scripture is God's word and the final authority for the Christian. Unbelief is not merely an intellectual mistake but involves the heart's resistance to God, who has made himself known through what he has made. And Christians are commanded to be ready to give a reason for the hope they have, with gentleness and respect. They differ on where argument begins, what it can achieve, and what common ground believer and unbeliever share.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "1 Peter 3:15-16"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Romans 1:18-21"
+        },
+        {
+          "kind": "scripture",
+          "reference": "1 Corinthians 2:14"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article I"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "princeton",
+        "label": "Evidence and argument (Old Princeton)",
+        "heldBy": [
+          "B. B. Warfield (introductory note to Beattie's Apologetics, 1903)",
+          "Francis R. Beattie (Apologetics, 1903)",
+          "E. Y. Mullins (Why Is Christianity True?, 1905), a Baptist"
+        ],
+        "texts": [
+          {
+            "reference": "Acts 17:2-4",
+            "note": "Paul reasoned from the Scriptures"
+          },
+          {
+            "reference": "1 Corinthians 15:3-8",
+            "note": "Witnesses of the risen Christ"
+          },
+          {
+            "reference": "Acts 26:25-26",
+            "note": "True and reasonable words; not done in a corner"
+          }
+        ],
+        "case": {
+          "id": "princeton-case",
+          "text": "Faith is a form of conviction, and so it rests on grounds. Warfield, the leading Princeton theologian, wrote in 1903 that apologetics belongs first among the theological disciplines, because before we draw knowledge of God from Scripture we must be assured that there is a God to know and that Scripture is his word. He did not think argument could make a Christian: Paul plants and Apollos waters, but God gives the growth. Yet the Spirit does not create faith out of nothing. Warfield compared it to a photographic plate: no light makes an impression on an unprepared plate, but it would be absurd to say photography is therefore independent of light. The Holy Spirit does not work a blind, an ungrounded faith in the heart, he wrote; he gives a new ability to respond to grounds already present. Mullins's book of evidences, built as a cumulative case, belongs to the same approach.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "warfield-beattie-introduction",
+              "locator": "pp. 24-25"
+            },
+            {
+              "kind": "source",
+              "source": "mullins-why-true",
+              "locator": "ch. I, §22"
+            }
+          ]
+        },
+        "reply": {
+          "id": "princeton-reply",
+          "text": "Presuppositionalists answer that this grants the unbeliever a neutral reason fit to judge God's word, which Scripture denies, and that a probable argument yields only a probable God. Warfield's defenders reply that the apostles appealed to witnesses and evidence to unbelievers, and that a conviction grounded in evidence is not a weaker faith but a reasonable one.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "van-til-defense",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "bahnsen-stein",
+              "locator": "whole transcript"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 15:3-8"
+            }
+          ]
+        }
+      },
+      {
+        "id": "kuyper",
+        "label": "Apologetics in its place (Kuyper)",
+        "heldBy": [
+          "Abraham Kuyper (Encyclopaedia of Sacred Theology), as Warfield describes him"
+        ],
+        "texts": [
+          {
+            "reference": "1 Corinthians 2:12-14",
+            "note": "Spiritually discerned"
+          },
+          {
+            "reference": "John 3:3",
+            "note": "Unless born again, no one can see the kingdom"
+          },
+          {
+            "reference": "1 John 5:9-10",
+            "note": "The testimony of God in the believer"
+          }
+        ],
+        "case": {
+          "id": "kuyper-case",
+          "text": "Christianity is received by a new birth, not by demonstration. Kuyper, the Dutch theologian and statesman, held that the knowledge of God begins with the seed of religion in every human consciousness, renewed in the believer by regeneration, so that by the inner witness of the Holy Spirit the believer receives Scripture as God's word. Apologetics then has a real but limited task: to defend developed Christian teaching against false philosophy. Warfield, who admired him as one of the really great theologians of the time, describes Kuyper giving apologetics a place hidden as a subdivision of a subdivision of systematic theology. Calvin had already taught that Scripture is confirmed to us by the inner witness of the Spirit, which is stronger than any proof.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "warfield-beattie-introduction",
+              "locator": "pp. 21-23"
+            },
+            {
+              "kind": "source",
+              "source": "calvin-scripture",
+              "locator": "I.7.4-5"
+            }
+          ]
+        },
+        "reply": {
+          "id": "kuyper-reply",
+          "text": "Warfield answered that Kuyper's own outline, from the sense of God in every person through regeneration to the Spirit's witness, is itself an apologetics that must come first, and that leaving it to the end makes Christianity the great assumption on which all the rest hangs. Those who follow Kuyper reply that the believer's certainty rests on God's testimony, which needs no human proof, and that apologetics serves the church rather than founding it.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "warfield-beattie-introduction",
+              "locator": "pp. 22-24"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 John 5:9-10"
+            }
+          ]
+        }
+      },
+      {
+        "id": "presuppositional",
+        "label": "Presuppositional apologetics",
+        "heldBy": [
+          "Cornelius Van Til (The Defense of the Faith, 1955)",
+          "Greg Bahnsen (debate with Gordon Stein, 1985)"
+        ],
+        "texts": [
+          {
+            "reference": "Romans 1:18-21",
+            "note": "They knew God but did not honour him"
+          },
+          {
+            "reference": "2 Corinthians 10:5",
+            "note": "Taking every thought captive"
+          },
+          {
+            "reference": "Colossians 2:2-3",
+            "note": "All the treasures of wisdom and knowledge"
+          },
+          {
+            "reference": "Proverbs 1:7",
+            "note": "The fear of the Lord is the beginning of knowledge"
+          }
+        ],
+        "case": {
+          "id": "presuppositional-case",
+          "text": "There is no neutral ground between belief and unbelief. Everyone already knows God and suppresses that knowledge, so the apologist should not pretend to reason with the unbeliever from shared neutral premises toward a probable God. Van Til, who taught at Westminster Theological Seminary, argued instead from the truth of Scripture as the condition of all knowledge: only the Christian worldview can account for logic, science and morality, and the unbeliever must borrow from it even to argue against it. Greg Bahnsen pressed this transcendental argument in his 1985 debate with the atheist Gordon Stein, which made the method widely known.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "van-til-defense",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "bahnsen-stein",
+              "locator": "whole transcript"
+            }
+          ]
+        },
+        "reply": {
+          "id": "presuppositional-reply",
+          "text": "Critics answer that the transcendental argument still needs reasons the unbeliever can follow, so it uses the common ground it denies (as Warfield had argued, faith always rests on grounds), and that it can look like arguing in a circle. Defenders reply that Van Til never denied common ground, only neutral ground: every person bears God's image and already knows him, and the apologist appeals to that knowledge. They add that every worldview argues from its final commitment, that this circle is not vicious, and that Paul in Athens began from God as Creator and called for repentance.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "warfield-beattie-introduction",
+              "locator": "p. 25"
+            },
+            {
+              "kind": "source",
+              "source": "plantinga-warranted-belief",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 17:24-31"
+            }
+          ]
+        }
+      },
+      {
+        "id": "reformed-epistemology",
+        "label": "Reformed epistemology",
+        "heldBy": [
+          "Alvin Plantinga (Warranted Christian Belief, 2000)",
+          "Nicholas Wolterstorff and others"
+        ],
+        "texts": [
+          {
+            "reference": "Romans 1:19-20",
+            "note": "What may be known about God is plain"
+          },
+          {
+            "reference": "Psalm 19:1-4",
+            "note": "The heavens declare the glory of God"
+          },
+          {
+            "reference": "Romans 8:15-16",
+            "note": "The Spirit himself testifies with our spirit"
+          }
+        ],
+        "case": {
+          "id": "reformed-epistemology-case",
+          "text": "Belief in God can be rational without being based on arguments. We rightly believe in other minds, the past and the world around us without proof; Plantinga argues that belief in God can be properly basic in the same way, produced by a God-given sense of the divine of the kind Calvin described, and, for Christian belief, by the Spirit's inner witness. If Christianity is true, such belief is probably warranted; arguments against it must show it false, not merely that it lacks proofs. Plantinga does not reject arguments; he denies that the believer needs them to be rational.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "plantinga-warranted-belief",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "calvin-scripture",
+              "locator": "I.7.4-5"
+            }
+          ]
+        },
+        "reply": {
+          "id": "reformed-epistemology-reply",
+          "text": "Critics answer that the same reasoning would let any confident belief claim to be basic, and that the approach can defend the believer's rationality without giving the unbeliever any reason to believe. Plantinga's defenders reply that defending the believer's right to believe is a real task, and that his method leaves room for the arguments and evidences the other views supply, such as those of Warfield and Mullins.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "mullins-why-true",
+              "locator": "ch. I, §22"
+            },
+            {
+              "kind": "source",
+              "source": "warfield-beattie-introduction",
+              "locator": "p. 25"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "new-birth",
+        "text": "The debate is sharpest for Calvinists because of what they hold about the new birth. If the Spirit must give life before anyone believes, it can seem that reasons do nothing; if reasons persuade, it can seem that the Spirit is not needed. Warfield's answer was that both are true together: only the Spirit of life can give life to a dead soul, yet faith is in all its exercises a form of conviction and therefore grounded in evidence. We believe in Christ, he wrote, because it is rational to believe in him, not though it be irrational. Van Til drew the opposite lesson, that the unbeliever's reason is itself fallen and cannot be the judge. Non-Calvinist Baptists, who hold that the Spirit draws through the gospel and its evidences, often find Warfield's way the more natural.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "warfield-beattie-introduction",
+            "locator": "p. 25"
+          },
+          {
+            "kind": "source",
+            "source": "van-til-defense",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 20:30-31"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 1:3"
+          }
+        ],
+        "title": "Why the new birth raises the question"
+      },
+      {
+        "id": "baptists",
+        "text": "Baptists have no official apologetic method. Mullins's evidences of 1905 stand in the Princeton line, joined to an appeal to Christian experience; many Baptist teachers today use classical and evidential arguments; Reformed Baptists often favour Van Til; and Plantinga's work is widely read. The question beneath the debate, how the Spirit's work relates to reasons, is one that Calvinist and non-Calvinist Baptists both have to answer. The article on apologetic methods compares the five main methods across all traditions, and the field's debate guide sets the Bahnsen–Stein debate in context.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mullins-why-true",
+            "locator": "ch. I, §22"
+          },
+          {
+            "kind": "source",
+            "source": "bahnsen-stein",
+            "locator": "whole transcript"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Peter 3:15"
+          }
+        ],
+        "title": "Where Baptists stand"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article describes the four approaches; it does not rank them. Warfield is quoted from the held 1903 printing, and his account of Kuyper is Warfield's, a sympathetic critic's; Van Til and Plantinga are described in our own words. Each method has variants not covered here.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "warfield-beattie-introduction",
+          "locator": "pp. 21-25"
+        },
+        {
+          "kind": "source",
+          "source": "van-til-defense",
+          "locator": "whole work"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "When someone asks why you believe, what do you say first: what Scripture says, what happened in history, or what has happened to you? What would each of these four say about your answer?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "1 Peter 3:15"
+        },
+        {
+          "kind": "scripture",
+          "reference": "John 20:30-31"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "1 Peter 3:15-16",
+        "note": "Ready to give a reason"
+      },
+      {
+        "reference": "Acts 17:16-34",
+        "note": "Paul at Athens"
+      },
+      {
+        "reference": "Romans 1:18-21",
+        "note": "Knowing God and suppressing the truth"
+      },
+      {
+        "reference": "1 Corinthians 2:12-14",
+        "note": "The Spirit and understanding"
+      }
+    ],
+    "related": [
+      "apologetic-methods",
+      "reformed",
+      "faith-and-reason",
+      "scripture",
+      "new-birth-and-faith"
+    ],
+    "keywords": [
+      "presuppositional apologetics",
+      "Van Til",
+      "Bahnsen",
+      "Warfield",
+      "Old Princeton",
+      "Kuyper",
+      "Reformed epistemology",
+      "Plantinga",
+      "evidences"
+    ],
+    "debates": [
+      "bahnsen-stein"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'How Reformed Christians defend the faith', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "6da53709fa125e2e937f50a0dcb2a509f0b1bc780d4f1cfd403615eec6b38cb2",
+      "basisHash": "7ad374677acdb2212921231067d21b6c0cfb3a0583b085efbfcb06dd2f422ea4"
+    }
+  ]
+}

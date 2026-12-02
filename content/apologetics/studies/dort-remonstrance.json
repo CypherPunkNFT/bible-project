@@ -1,0 +1,279 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "dort-remonstrance",
+  "order": 118,
+  "publication": "published",
+  "content": {
+    "title": "Dort and the Remonstrance: the 'five points' in their own words",
+    "topic": "reformed",
+    "summary": "The five articles of Arminius's followers (1610) beside the Synod of Dort's answer (1619), read in the 1877 English of Schaff's Creeds of Christendom, with a note on when the name TULIP appeared.",
+    "format": "reading",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "The 'five points of Calvinism' began as an answer. In 1610 the followers of Jacobus (Jacob) Arminius, a professor at Leiden, set out their views in five articles addressed to the States of Holland, a remonstrance or protest, and so were called Remonstrants. The States General of the Dutch Republic called a national synod at Dordrecht (1618-19), with theologians from Reformed churches in Britain, the German lands and Switzerland, and its canons of 1619 answer the Remonstrance head by head. Both texts are short and careful. Reading them side by side shows how much the two sides shared, that salvation is by grace in Christ and that no one can do good without it, and exactly where they parted. The extracts below come from Schaff's 1877 edition; Scripture quotations within them are left out and marked.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "schaff-creeds-3",
+          "locator": "Remonstrance, pp. 545-549; Canons of Dort, pp. 550, 581-597"
+        }
+      ]
+    },
+    "extracts": [
+      {
+        "id": "rem-1",
+        "source": "schaff-creeds-3",
+        "locator": "The Remonstrance (1610), Art. I, pp. 545-546",
+        "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+        "translator": "English translation made by Philip Schaff for this edition, from the Dutch and Latin of 1610",
+        "text": "That God, by an eternal, unchangeable purpose in Jesus Christ his Son, before the foundation of the world, hath determined, out of the fallen, sinful race of men, to save in Christ, for Christ's sake, and through Christ, those who, through the grace of the Holy Ghost, shall believe on this his Son Jesus, and shall persevere in this faith and obedience of faith, through this grace, even to the end; and, on the other hand, to leave the incorrigible and unbelieving in sin and under wrath, and to condemn them as alienate from Christ, according to the word of the gospel in John iii. 36 ...",
+        "note": {
+          "id": "rem-1-note",
+          "text": "The Remonstrants do not deny election. They define it as God's decree to save those who will believe and persevere, so that faith is the condition of election, not its fruit. This is the view many call conditional election.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 3:36"
+            },
+            {
+              "kind": "source",
+              "source": "schaff-creeds-3",
+              "locator": "Remonstrance, Art. I, pp. 545-546"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rem-2",
+        "source": "schaff-creeds-3",
+        "locator": "The Remonstrance (1610), Art. II, p. 546",
+        "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+        "translator": "English translation made by Philip Schaff for this edition, from the Dutch and Latin of 1610",
+        "text": "That, agreeably thereto, Jesus Christ, the Saviour of the world, died for all men and for every man, so that he has obtained for them all, by his death on the cross, redemption and the forgiveness of sins; yet that no one actually enjoys this forgiveness of sins except the believer ...",
+        "note": {
+          "id": "rem-2-note",
+          "text": "The article cites John 3:16 and 1 John 2:2. Its last clause matters: the Remonstrants did not teach that everyone is saved. Christ obtained forgiveness for all, and only believers receive it. The article on for whom Christ died sets this beside the Reformed reading.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 3:16"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 John 2:2"
+            },
+            {
+              "kind": "source",
+              "source": "schaff-creeds-3",
+              "locator": "Remonstrance, Art. II, p. 546"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rem-4",
+        "source": "schaff-creeds-3",
+        "locator": "The Remonstrance (1610), Art. IV, p. 547",
+        "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+        "translator": "English translation made by Philip Schaff for this edition, from the Dutch and Latin of 1610",
+        "text": "That this grace of God is the beginning, continuance, and accomplishment of all good, even to this extent, that the regenerate man himself, without prevenient or assisting, awakening, following and co-operative grace, can neither think, will, nor do good, nor withstand any temptations to evil; so that all good deeds or movements, that can be conceived, must be ascribed to the grace of God in Christ. But as respects the mode of the operation of this grace, it is not irresistible, inasmuch as it is written concerning many, that they have resisted the Holy Ghost. Acts vii., and elsewhere in many places.",
+        "note": {
+          "id": "rem-4-note",
+          "text": "With the third article, which says a sinner must be born again of God in Christ to do anything truly good, this is far from the idea that people save themselves. The dispute is over one word: whether grace, which does everything, can be refused. The fifth article left open whether a believer could finally fall away, saying that must be more carefully determined from Scripture.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "schaff-creeds-3",
+              "locator": "Remonstrance, Arts. III-V, pp. 546-549"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 7:51"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dort-1-7",
+        "source": "schaff-creeds-3",
+        "locator": "Canons of Dort (1619), First Head, Art. VII, p. 582",
+        "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+        "translator": "The English abridgment adopted by the Reformed Dutch Church in America, as Schaff prints it",
+        "text": "Election is the unchangeable purpose of God, whereby, before the foundation of the world, he hath, out of mere grace, according to the sovereign good pleasure of his own will, chosen, from the whole human race, which had fallen through their own fault, from their primitive state of rectitude, into sin and destruction, a certain number of persons to redemption in Christ, whom he from eternity appointed the Mediator and head of the elect, and the foundation of salvation.",
+        "note": {
+          "id": "dort-1-7-note",
+          "text": "Dort answers the first article directly: God chose particular people out of mere grace, not because he foresaw their faith. The canon goes on to say that this elect number, no better than others, God decreed to give to Christ, to call effectually, and to give them faith. Faith is the fruit of election here, not its condition.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "schaff-creeds-3",
+              "locator": "Canons of Dort, First Head, arts. VII-IX, pp. 582-583"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Ephesians 1:4-6"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dort-2-8",
+        "source": "schaff-creeds-3",
+        "locator": "Canons of Dort (1619), Second Head, Art. VIII, p. 587",
+        "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+        "translator": "The English abridgment adopted by the Reformed Dutch Church in America, as Schaff prints it",
+        "text": "For this was the sovereign counsel and most gracious will and purpose of God the Father, that the quickening and saving efficacy of the most precious death of his Son should extend to all the elect, for bestowing upon them alone the gift of justifying faith, thereby to bring them infallibly to salvation ...",
+        "note": {
+          "id": "dort-2-8-note",
+          "text": "Before this article Dort says that the Son's death is of infinite worth and value, abundantly sufficient to expiate the sins of the whole world, that the promise must be published to all persons without distinction, and that those who perish do so through no defect in Christ's sacrifice. Its answer to the second article concerns God's design, not the cross's worth.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "schaff-creeds-3",
+              "locator": "Canons of Dort, Second Head, arts. III-VI, VIII, pp. 586-587"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 10:11"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dort-5-8",
+        "source": "schaff-creeds-3",
+        "locator": "Canons of Dort (1619), Fifth Head, Art. VIII, p. 594",
+        "edition": "The Creeds of Christendom, vol. III, ed. Philip Schaff (New York: Harper & Brothers, 1877; Internet Archive creedsofchriste03scha)",
+        "translator": "The English abridgment adopted by the Reformed Dutch Church in America, as Schaff prints it",
+        "text": "Thus, it is not in consequence of their own merits or strength, but of God's free mercy, that they do not totally fall from faith and grace, nor continue and perish finally in their backslidings; which, with respect to themselves is not only possible, but would undoubtedly happen; but with respect to God, it is utterly impossible, since his counsel can not be changed, nor his promise fail ...",
+        "note": {
+          "id": "dort-5-8-note",
+          "text": "Dort settles the question the Remonstrance left open. Its third and fourth heads had already described regeneration as a work God does without our aid, after which the renewed will itself becomes active; here the same grace keeps believers to the end. Dort adds that believers may have assurance of this, springing from God's promises, the Spirit's witness and a holy life.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "schaff-creeds-3",
+              "locator": "Canons of Dort, Third and Fourth Heads, art. XII, p. 590; Fifth Head, arts. VIII-X, p. 594"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 10:28-29"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "tulip",
+        "text": "Neither text uses the word TULIP. Dort's canons have five heads, not five points, and follow the order of the Remonstrance: election, the death of Christ, corruption and conversion (taken together as the third and fourth heads), and perseverance. The acronym, which puts depravity first, is a modern English memory aid; Kenneth Stewart, a Reformed historian, traces its first appearance in print to the early twentieth century. Its words can mislead: Dort never says 'limited atonement' and is at pains to call Christ's death sufficient for the whole world, and the word 'irresistible' comes from the Remonstrance, which denies that grace is irresistible; Dort answers by describing grace that renews the will so that it acts freely.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "stewart-ten-myths",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Canons of Dort, pp. 581-597; Remonstrance, Art. IV, p. 547"
+          }
+        ],
+        "title": "Where TULIP came from"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "These are extracts. The Remonstrance is printed whole in Schaff, pp. 545-549, and the Canons, with the errors they reject, at pp. 550-597; the English of Dort is an abridgment adopted in America, and Schaff notes at least one phrase it omits. Baptists hold both views: the Remonstrants' general atonement and conditional election are close to the Traditional Statement, though the Statement differs from the Remonstrance in denying that the fall disabled the will and in holding that no true believer can fall away; and Dort's canons are close to the Second London Confession. This page sets the texts out; it does not choose.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "schaff-creeds-3",
+          "locator": "pp. 545-597"
+        },
+        {
+          "kind": "source",
+          "source": "traditional-statement-2012",
+          "locator": "Articles 3 and 6, pp. 16-17"
+        },
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "chs. 3, 8, 10 and 17"
+        },
+        {
+          "kind": "source",
+          "source": "traditional-statement-2012",
+          "locator": "Articles 2 and 9, pp. 16, 18"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Read the second article of each text again. Where exactly do they agree, and in which words do they part?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "John 3:16"
+        },
+        {
+          "kind": "scripture",
+          "reference": "John 10:11-15"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Ephesians 1:3-14",
+        "note": "Chosen in him"
+      },
+      {
+        "reference": "John 3:16-18",
+        "note": "Whoever believes"
+      },
+      {
+        "reference": "Acts 7:51",
+        "note": "You always resist the Holy Spirit"
+      },
+      {
+        "reference": "John 10:27-29",
+        "note": "No one will snatch them"
+      }
+    ],
+    "related": [
+      "atonement-extent",
+      "election",
+      "reformed",
+      "new-birth-and-faith",
+      "warning-passages",
+      "reformation-ten-documents",
+      "grace",
+      "cross"
+    ],
+    "keywords": [
+      "Synod of Dort",
+      "Remonstrance",
+      "Arminius",
+      "five points of Calvinism",
+      "TULIP",
+      "Canons of Dort",
+      "Arminianism",
+      "1610",
+      "1619"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'Dort and the Remonstrance: the 'five points' in their own words', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "46ded9226483b1d9d2fd8ed983acf3c7628e9a405f27f47bddbf650daff38fad",
+      "basisHash": "9b81d3d51cbac52816dda73b5ebab8adce3b7a562aafe0e229d132a18429434b"
+    }
+  ]
+}

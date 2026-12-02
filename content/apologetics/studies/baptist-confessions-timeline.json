@@ -1,0 +1,458 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "baptist-confessions-timeline",
+  "order": 120,
+  "publication": "published",
+  "content": {
+    "title": "The Baptist confessions, 1611-2000",
+    "topic": "reformed",
+    "summary": "From Helwys's declaration in Amsterdam to the Baptist Faith and Message 2000: the confessions Baptists wrote, who wrote them, and what each settled or left open.",
+    "format": "timeline",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Baptists have always written confessions, though they say no confession binds the conscience above Scripture. The two English streams wrote their own: the General Baptists from Helwys in 1611 to the Orthodox Creed of 1679, the Particular Baptists from the First London Confession of 1644 to the Second of 1677 and 1689. In America the Philadelphia Association carried the Second London Confession across the colonies, the New Hampshire Confession of 1833 offered a briefer and more moderate statement, and Southern Baptists built the Baptist Faith and Message on it in 1925, revising it in 1963 and 2000. The timeline follows that line and notes what each confession said on the questions Baptists still discuss.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "mcglothlin-confessions",
+          "locator": "pp. 1-2, 84-87, 167-170, 215-218, 294-299"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Preamble"
+        },
+        {
+          "kind": "scripture",
+          "reference": "2 Timothy 1:13"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Acts 17:11"
+        }
+      ]
+    },
+    "events": [
+      {
+        "id": "1609-smyth",
+        "text": "John Smyth, leading English Separatist exiles in Amsterdam, baptizes himself and then others on profession of faith. Thomas Helwys is among them. McGlothlin notes that they gave up Calvinism for the views then rising in the Netherlands.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 51-53"
+          }
+        ],
+        "title": "Smyth's congregation begins believers' baptism in Amsterdam",
+        "date": "1609",
+        "certainty": "debated",
+        "dateNote": "The date is given as 1608 or 1609; McGlothlin does not fix the month."
+      },
+      {
+        "id": "1611-helwys",
+        "text": "Helwys's group, separating from Smyth, prints at Amsterdam a declaration of twenty-seven articles, generally reckoned the first English Baptist confession. It holds that God would have all saved and that people may fall from grace, and it baptizes only those who confess faith.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 84-88"
+          }
+        ],
+        "title": "Helwys's Declaration of Faith",
+        "date": "1611",
+        "certainty": "exact"
+      },
+      {
+        "id": "1612-england",
+        "text": "Helwys, John Murton and others return from Amsterdam to London and found the first church of English Baptists known on English soil, the beginning of the General Baptists.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "p. 53"
+          },
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "p. 205"
+          }
+        ],
+        "title": "The first Baptist church on English soil",
+        "date": "1612",
+        "certainty": "debated",
+        "dateNote": "McGlothlin dates the return 1612; Vedder says probably some time in 1611."
+      },
+      {
+        "id": "1644-first-london",
+        "text": "Seven Particular Baptist churches in London issue a confession to distinguish themselves from both the Anabaptists and the General Baptists. It confesses immersion of believers and the gathered church, and says Christ died for the elect. A revised edition follows in 1646.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "first-london-1644",
+            "locator": "1644 and 1646 editions"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 169-171"
+          }
+        ],
+        "title": "The First London Confession",
+        "date": "1644",
+        "certainty": "exact"
+      },
+      {
+        "id": "1660-standard",
+        "text": "Drawn up in March and presented to Charles II in July, just after his restoration, to show the General Baptists loyal and orthodox while asking for liberty.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 109-110"
+          }
+        ],
+        "title": "The General Baptists' Standard Confession",
+        "date": "1660",
+        "certainty": "exact"
+      },
+      {
+        "id": "1677-second-london",
+        "text": "Particular Baptists publish a confession built on the Westminster Confession, changed on the covenant, the church, baptism and the magistrate, and adding a chapter on the gospel taken from the Congregationalists' Savoy Declaration of 1658. The reading on where 1689 departs from Westminster shows the changes.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 215-218"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "title"
+          }
+        ],
+        "title": "The Second London Confession published",
+        "date": "1677",
+        "certainty": "exact"
+      },
+      {
+        "id": "1679-orthodox-creed",
+        "text": "General Baptists of Buckinghamshire and nearby counties, in a confession believed to have been drawn up by Thomas Monk and signed on 30 January 1678/9, agree a long confession meant to unite Protestants against Rome. It holds that Christ died for all mankind, yet says the effectually called will certainly persevere.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "orthodox-creed-1679",
+            "locator": "Articles XVIII and XXXVI"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 122-123, 151"
+          }
+        ],
+        "title": "The Orthodox Creed",
+        "date": "1679",
+        "certainty": "debated",
+        "dateNote": "Agreed in January 1678 by the old reckoning, which is 1679 by the modern; McGlothlin dates it 1678."
+      },
+      {
+        "id": "1689-assembly",
+        "text": "After the Act of Toleration, messengers from one hundred and seven churches in England and Wales meet in London from 3 to 12 September and approve the 1677 confession, ever after called the 1689 Confession.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 217-218"
+          }
+        ],
+        "title": "The 1689 assembly approves the confession",
+        "date": "1689",
+        "certainty": "exact"
+      },
+      {
+        "id": "1707-philadelphia",
+        "text": "The yearly general meeting of Baptist churches around Philadelphia becomes, for the first time, a body of delegates, five churches appointing them. This is the beginning of the Philadelphia Association, the first lasting Baptist association in America.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "pp. 305-306"
+          }
+        ],
+        "title": "The Philadelphia Association formed",
+        "date": "1707",
+        "certainty": "exact"
+      },
+      {
+        "id": "1742-philadelphia-confession",
+        "text": "The Philadelphia Association orders the 1689 Confession printed with two added articles, on singing in worship and on laying hands on the baptized. Vedder calls this a turning point that ensured Calvinism would prevail among American Baptists. The confession spreads with the association's influence; the Charleston Association adopts it in 1767.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 294-296"
+          },
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "pp. 305-306"
+          }
+        ],
+        "title": "The Philadelphia Confession",
+        "date": "1742",
+        "certainty": "exact"
+      },
+      {
+        "id": "1770-new-connexion",
+        "text": "Dan Taylor gathers evangelical General Baptist churches, many touched by the Methodist revival, into a new body with six articles, apart from the old General Assembly, where Socinian views had spread.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 163-164"
+          }
+        ],
+        "title": "The New Connexion of General Baptists",
+        "date": "1770",
+        "certainty": "exact"
+      },
+      {
+        "id": "1787-virginia",
+        "text": "Regular Baptists, heirs of Philadelphia, and Separate Baptists, heirs of the Great Awakening, unite on the basis of the Philadelphia Confession as the United Baptist Churches of Christ in Virginia, with the stated understanding that it did not bind everyone to strict observance of everything it contained. Vedder notes that the terms of the later United Baptist union made the teaching of a general atonement no bar to communion.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "pp. 318, 387"
+          }
+        ],
+        "title": "Regular and Separate Baptists unite in Virginia",
+        "date": "1787",
+        "certainty": "exact"
+      },
+      {
+        "id": "1833-new-hampshire",
+        "text": "Prepared for the New Hampshire Baptist Convention between 1830 and 1833, it is brief and, in McGlothlin's words, very moderately Calvinist. By 1911 McGlothlin could call it perhaps the most widely used Baptist statement in America.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "new-hampshire-1833",
+            "locator": "whole"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 299-301"
+          }
+        ],
+        "title": "The New Hampshire Confession",
+        "date": "1833",
+        "certainty": "exact"
+      },
+      {
+        "id": "1834-freewill",
+        "text": "The Freewill Baptists of New England, founded by Benjamin Randall in 1780, publish a treatise of their faith, which holds a general atonement and says the final salvation of the regenerate is not yet certain.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 310-311, 321"
+          },
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "pp. 385-386"
+          }
+        ],
+        "title": "The Freewill Baptist Treatise",
+        "date": "1834",
+        "certainty": "exact"
+      },
+      {
+        "id": "1845-sbc",
+        "text": "About three hundred delegates (Vedder counts 310; the convention's records are usually cited as 293) meet at Augusta, Georgia, in May, after the national mission board refuses to appoint slaveholders. The new convention adopts no confession of its own.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "vedder-short-history",
+            "locator": "pp. 345-348"
+          },
+          {
+            "kind": "source",
+            "source": "sbc-racial-reconciliation-1995",
+            "locator": "whole resolution"
+          }
+        ],
+        "title": "The Southern Baptist Convention formed",
+        "date": "1845",
+        "certainty": "exact"
+      },
+      {
+        "id": "1858-abstract",
+        "text": "The first Southern Baptist seminary adopts a confession drawn from the Second London Confession, Calvinist on election and regeneration, which its professors sign.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "abstract-of-principles",
+            "locator": "Articles V and VIII"
+          }
+        ],
+        "title": "The Abstract of Principles",
+        "date": "1858",
+        "certainty": "exact"
+      },
+      {
+        "id": "1891-union",
+        "text": "After a long drawing together, helped by the Methodist revival, the missionary movement and Andrew Fuller's theology, the majority of the General and Particular Baptists unite in a common statement of beliefs and drop their separate names.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "p. 167"
+          }
+        ],
+        "title": "General and Particular Baptists unite in England",
+        "date": "1891",
+        "certainty": "exact"
+      },
+      {
+        "id": "1925-bfm",
+        "text": "The Southern Baptist Convention adopts the New Hampshire Confession, revised at certain points and with added articles, as the Baptist Faith and Message, together with a statement on the historic Baptist view of confessions.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Preamble"
+          }
+        ],
+        "title": "The Baptist Faith and Message",
+        "date": "1925",
+        "certainty": "exact"
+      },
+      {
+        "id": "1963-bfm",
+        "text": "The convention adopts a revision, prompted, the later preamble says, by attacks on the authority and truthfulness of the Bible.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Preamble"
+          }
+        ],
+        "title": "The Baptist Faith and Message revised",
+        "date": "1963",
+        "certainty": "exact"
+      },
+      {
+        "id": "2000-bfm",
+        "text": "A committee appointed by the convention's president, Paige Patterson, and chaired by Adrian Rogers brings a revision, which the convention adopts on 14 June. The 2013 report to the convention on Calvinism names it as the confession that both Calvinist and non-Calvinist Southern Baptists share.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Preamble; Article V"
+          },
+          {
+            "kind": "source",
+            "source": "truth-trust-testimony-2013",
+            "locator": "Truth; Trust"
+          }
+        ],
+        "title": "The Baptist Faith and Message 2000",
+        "date": "2000",
+        "certainty": "exact"
+      }
+    ],
+    "sections": [
+      {
+        "id": "open-questions",
+        "text": "Read in order, the confessions show a pattern. On believers' baptism, the gathered church and liberty of conscience Baptists have spoken with one voice from 1611 to 2000. On election and the atonement the two English streams wrote different confessions, and the American statements from New Hampshire onward were written broadly enough for both. The 2012 Traditional Statement and the 2013 report to the convention continue that conversation; the article on Calvinist and non-Calvinist Southern Baptists describes it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "p. 299"
+          },
+          {
+            "kind": "source",
+            "source": "traditional-statement-2012",
+            "locator": "preamble, pp. 14-15"
+          },
+          {
+            "kind": "source",
+            "source": "truth-trust-testimony-2013",
+            "locator": "Trust"
+          }
+        ],
+        "title": "What the confessions leave open"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Dates and facts before 1911 follow McGlothlin's collection and Vedder's history, both written from inside the tradition, and later facts the Baptist Faith and Message's own preamble. Many smaller confessions are left out. A confession shows what a body agreed to confess, not what every member believed.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "mcglothlin-confessions",
+          "locator": "Introduction, pp. 1-2"
+        },
+        {
+          "kind": "source",
+          "source": "vedder-short-history",
+          "locator": "Preface"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Preamble"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Jude 1:3",
+        "note": "The faith once delivered"
+      },
+      {
+        "reference": "2 Timothy 1:13-14",
+        "note": "The pattern of sound words"
+      },
+      {
+        "reference": "1 Peter 3:15",
+        "note": "Give a reason for the hope"
+      }
+    ],
+    "related": [
+      "general-particular-baptists",
+      "1689-and-westminster",
+      "do-baptists-have-creeds",
+      "sbc-calvinism-debate",
+      "reformation-ten-documents",
+      "reformed"
+    ],
+    "keywords": [
+      "Baptist confessions",
+      "Helwys",
+      "First London Confession",
+      "1689 Confession",
+      "Orthodox Creed",
+      "Philadelphia Confession",
+      "New Hampshire Confession",
+      "Baptist Faith and Message",
+      "confession history"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'The Baptist confessions, 1611-2000', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "70dc31ba28b9004e016740daa22b49f8714d6b20898d0bdb0b9a2e07e679e692",
+      "basisHash": "09a78b4ff9c380a8a26ff2b4d98e8881aeee1ba3a21be2e72eab9f9ed8b77f24"
+    }
+  ]
+}

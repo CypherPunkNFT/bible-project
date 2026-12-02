@@ -1,0 +1,372 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "reformation-ten-documents",
+  "order": 121,
+  "publication": "published",
+  "content": {
+    "title": "The Reformation in ten documents",
+    "topic": "reformed",
+    "summary": "From Luther's theses to the Westminster Confession and the Baptist confession of 1689: ten documents that shaped the Protestant churches, with the Roman and Arminian answers that sharpened them.",
+    "format": "timeline",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "The Reformation is easiest to follow through its documents. Ten are chosen here: Luther's ninety-five theses, Zwingli's sixty-seven articles, the Anabaptists' Schleitheim articles, the Augsburg Confession, Calvin's Institutes, the Heidelberg Catechism, the Thirty-Nine Articles, the Canons of Dort, the Westminster Confession and the Baptist confession of 1689. Three answers that sharpened them are included, the Council of Trent's decrees on Scripture and on justification and the Arminian Remonstrance, together with the first Particular Baptist confession, which shows Reformed theology joined to believers' baptism. Baptists are heirs of the Reformation's teaching on Scripture and on justification by faith, and, through the Anabaptists in part, of its radical wing on baptism and the church.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "schaff-creeds-3",
+          "locator": "contents, pp. v-vii"
+        },
+        {
+          "kind": "source",
+          "source": "mcglothlin-confessions",
+          "locator": "pp. 1-5"
+        }
+      ]
+    },
+    "events": [
+      {
+        "id": "1517-theses",
+        "text": "Martin Luther, an Augustinian monk teaching at Wittenberg, sends out ninety-five theses for debate on indulgences. The first says that when Christ called people to repent, he meant the whole life of believers to be repentance. The protest about indulgences becomes a question about how sinners are forgiven.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "luther-95-theses",
+            "locator": "heading; theses 1-4, 62"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 4:17"
+          }
+        ],
+        "title": "Luther's ninety-five theses",
+        "date": "31 October 1517",
+        "certainty": "exact"
+      },
+      {
+        "id": "1523-zwingli",
+        "text": "Ulrich Zwingli sets out sixty-seven articles for a public disputation before the Zurich council: the gospel's authority does not depend on the church's approval, Christ is the only head of his people and the only mediator, and the Mass is no sacrifice. Zurich's reform begins the Reformed stream.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "The Sixty-seven Articles of Ulrich Zwingli, p. 197"
+          }
+        ],
+        "title": "Zwingli's sixty-seven articles",
+        "date": "January 1523",
+        "certainty": "exact"
+      },
+      {
+        "id": "1527-schleitheim",
+        "text": "Swiss and South German Anabaptists agree seven articles at Schlatten am Randen near Schaffhausen: baptism only for those taught repentance who believe, the Lord's Supper for the baptized, separation from the world, and refusal of the sword and the oath. McGlothlin prints them first in his collection of Baptist confessions; historians still debate how much the English Baptists owed to the Anabaptists.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 3-5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 2:38"
+          }
+        ],
+        "title": "The Schleitheim articles",
+        "date": "24 February 1527",
+        "certainty": "exact"
+      },
+      {
+        "id": "1530-augsburg",
+        "text": "Philip Melanchthon writes, and the Lutheran princes present to Emperor Charles V, the confession of the Lutheran churches. Its fourth article teaches that people are justified freely for Christ's sake through faith. Baptists share that teaching and differ from its articles on baptism and the Supper.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "augsburg-confession",
+            "locator": "Articles IV, IX and X"
+          },
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "p. 3"
+          }
+        ],
+        "title": "The Augsburg Confession",
+        "date": "25 June 1530",
+        "certainty": "exact"
+      },
+      {
+        "id": "1536-institutes",
+        "text": "John Calvin publishes the first edition of his Institutes of the Christian Religion at Basel, enlarging it until the final Latin edition of 1559. It becomes the most influential statement of Reformed theology; on Scripture it teaches that the Spirit's inner witness confirms God's word to the believer.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "calvin-scripture",
+            "locator": "I.7.4-5"
+          },
+          {
+            "kind": "source",
+            "source": "calvin-institutes-redeemer",
+            "locator": "whole chapter"
+          }
+        ],
+        "title": "Calvin's Institutes",
+        "date": "1536",
+        "certainty": "exact"
+      },
+      {
+        "id": "1546-trent-scripture",
+        "text": "The Council of Trent, Rome's answer to the Reformers, receives Scripture and the unwritten traditions with equal reverence and names the Latin Vulgate as the authentic text.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "trent-session-4",
+            "locator": "whole decree"
+          }
+        ],
+        "title": "Trent on Scripture and tradition",
+        "date": "8 April 1546",
+        "certainty": "exact"
+      },
+      {
+        "id": "1547-trent-justification",
+        "text": "Trent's sixth session defines justification as including the renewal of the inner person, and condemns the teaching that sinners are justified by faith alone. The Reformers' confessions answer it, and it answers them.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "trent-session-6",
+            "locator": "chs. VII-X; canons IX, XI, XII"
+          }
+        ],
+        "title": "Trent on justification",
+        "date": "13 January 1547",
+        "certainty": "exact"
+      },
+      {
+        "id": "1563-heidelberg",
+        "text": "Written for the Palatinate in Germany, the catechism teaches the faith in three parts, our misery, our deliverance and our gratitude, and begins by asking what is a person's only comfort in life and death. Its answer on providence says all things come not by chance, but by God's fatherly hand.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Heidelberg Catechism, p. 307; Q. 27, p. 316"
+          },
+          {
+            "kind": "source",
+            "source": "ursinus-catechesis",
+            "locator": "section III"
+          }
+        ],
+        "title": "The Heidelberg Catechism",
+        "date": "1563",
+        "certainty": "exact"
+      },
+      {
+        "id": "1571-thirty-nine",
+        "text": "The Church of England settles its articles of religion, first framed in 1563, in their final form. They are Reformed on justification and Scripture, while keeping bishops and infant baptism; Article VI lists the canonical books.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "thirty-nine-articles",
+            "locator": "Article VI"
+          },
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "p. 486"
+          }
+        ],
+        "title": "The Thirty-Nine Articles",
+        "date": "1571",
+        "certainty": "exact"
+      },
+      {
+        "id": "1610-remonstrance",
+        "text": "The followers of Jacob Arminius set out five articles on election, the atonement, grace and perseverance, which the Dutch Reformed church will answer.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Remonstrance, pp. 545-549"
+          }
+        ],
+        "title": "The Remonstrance",
+        "date": "1610",
+        "certainty": "exact"
+      },
+      {
+        "id": "1619-dort",
+        "text": "The Synod of Dort answers the Remonstrance in five heads of doctrine, the source of what were later called the five points of Calvinism. The reading on Dort and the Remonstrance sets them side by side.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Canons of Dort, pp. 550, 581-597"
+          }
+        ],
+        "title": "The Canons of Dort",
+        "date": "1619",
+        "certainty": "exact"
+      },
+      {
+        "id": "1644-first-london",
+        "text": "Seven Particular Baptist churches in London confess the Reformed faith with believers' baptism by immersion and the gathered church, showing that a Baptist could be Reformed.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "first-london-1644",
+            "locator": "1644 edition"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 169-171"
+          }
+        ],
+        "title": "The First London Confession",
+        "date": "1644",
+        "certainty": "exact"
+      },
+      {
+        "id": "1647-westminster",
+        "text": "The Westminster Assembly, called by the English Parliament, completes its confession in 1646, printed with Scripture proofs in 1647. It becomes the standard of Presbyterian churches and the base of the Baptists' own confession.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Westminster Confession, from p. 600"
+          },
+          {
+            "kind": "source",
+            "source": "wcf",
+            "locator": "title"
+          }
+        ],
+        "title": "The Westminster Confession",
+        "date": "1646-1647",
+        "certainty": "exact"
+      },
+      {
+        "id": "1689-second-london",
+        "text": "The Particular Baptists adapt Westminster for Baptist churches, publishing in 1677 and approving it at an assembly in 1689. It closes the line of Reformation confessions this timeline follows and opens the Baptist confessional tradition in America.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 215-218"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "title"
+          }
+        ],
+        "title": "The Second London Confession",
+        "date": "1677-1689",
+        "certainty": "exact"
+      }
+    ],
+    "sections": [
+      {
+        "id": "common-thread",
+        "text": "Set side by side, the Protestant documents agree on two things against Trent: Scripture is the final rule of faith, above the church's traditions, and sinners are justified by God's grace through faith in Christ, not by works or by a righteousness worked in them. They part on three questions. The first is the sacraments: Luther's Augsburg Confession holds that Christ's body and blood are truly present in the Supper; Zwingli taught that the Supper is chiefly a memorial; Calvin and the later Reformed confessions deny a bodily presence but teach that believers truly feed on Christ by the Spirit; and Schleitheim and the Baptists limit baptism to believers, Baptists confessing the Supper as a memorial. The second is election, which the Remonstrance and Dort answer differently. The third is the church and the state: the Lutheran, Anglican and Westminster texts expect a Christian magistrate to protect true religion, while Schleitheim refuses believers the sword and the magistrate's office altogether, and the Baptist confessions allow Christians to serve as magistrates but deny any ruler power over conscience and worship.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "augsburg-confession",
+            "locator": "Articles IV and X"
+          },
+          {
+            "kind": "source",
+            "source": "trent-session-6",
+            "locator": "canons IX, XI, XII"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "pp. 3-5"
+          },
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Westminster Confession, 23.3, p. 653"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "chs. 21 and 24"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article VII"
+          }
+        ],
+        "title": "What the documents share and where they part"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Choosing ten documents leaves out many that mattered, among them the Belgic Confession, the Second Helvetic Confession and the Scots Confession, which Schaff also prints. Each document belongs to a tradition, and the Lutheran, Roman and Arminian texts are described as their own teaching, not as this site's. Baptists stand with the Reformers on Scripture and justification and part from them on baptism and the church.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "schaff-creeds-3",
+          "locator": "contents, pp. v-vii"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Articles I, IV and VII"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Romans 3:21-28",
+        "note": "Justified freely by his grace through faith"
+      },
+      {
+        "reference": "Galatians 2:16",
+        "note": "Not by works of the law"
+      },
+      {
+        "reference": "2 Timothy 3:14-17",
+        "note": "All Scripture is God-breathed"
+      }
+    ],
+    "related": [
+      "reformed",
+      "dort-remonstrance",
+      "1689-and-westminster",
+      "baptist-confessions-timeline",
+      "justification-views",
+      "general-particular-baptists"
+    ],
+    "keywords": [
+      "Reformation",
+      "95 Theses",
+      "Augsburg Confession",
+      "Calvin's Institutes",
+      "Heidelberg Catechism",
+      "Westminster Confession",
+      "Canons of Dort",
+      "Schleitheim",
+      "Council of Trent",
+      "Protestant confessions"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'The Reformation in ten documents', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "ccd933f14e7b38a055d8a8f8cb92094d286431913f3d4432252e82181cea7ce9",
+      "basisHash": "f51d7b83d5f62507d5ed1c7f9568ece245fcc258e594eb17e040feea2f2bdb31"
+    }
+  ]
+}

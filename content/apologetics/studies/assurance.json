@@ -9,6 +9,7 @@
     "title": "Can a struggling Christian have assurance of salvation?",
     "topic": "reformed",
     "summary": "Distinguish Christ’s preserving promise, the reality of living faith and the believer’s changing sense of assurance.",
+    "format": "short-answer",
     "answer": {
       "id": "answer",
       "text": "Yes. The ground of salvation is Christ’s work and promise, not the strength of our feelings. God preserves those truly united to Christ (the site’s confession, the Baptist Faith and Message 2000, says true believers “will never fall away from the state of grace”, article V), yet their assurance can be weakened by sin, temptation or suffering. Scripture directs us to Christ, calls us to examine the fruit of faith and teaches us to seek the Spirit’s help through ordinary Christian life.",
@@ -168,6 +169,42 @@
           }
         ],
         "title": "Fruit without perfectionism"
+      },
+      {
+        "id": "eternal-security",
+        "text": "Southern Baptists confess that all true believers endure to the end and are kept by the power of God through faith unto salvation (Baptist Faith and Message, article V). The Abstract of Principles of 1858 says they will never totally nor finally fall away from grace, though they may fall into sin and be renewed to repentance; the New Hampshire Confession of 1833 says such only are real believers as endure to the end. Many Baptists put this as once saved, always saved. Some, like Charles Stanley, stress the promise and do not make continued faithfulness the test of having been saved; others, with the older confessions, hold that lasting faith is the mark of true faith. Both deny that a true believer can be lost.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article V"
+          },
+          {
+            "kind": "source",
+            "source": "abstract-of-principles",
+            "locator": "Article XIII"
+          },
+          {
+            "kind": "source",
+            "source": "new-hampshire-1833",
+            "locator": "Article XI"
+          },
+          {
+            "kind": "source",
+            "source": "stanley-eternal-security",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "schreiner-caneday-race",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 10:28-29"
+          }
+        ],
+        "title": "Eternal security: how Baptists put it"
       }
     ],
     "objection": "Does perseverance mean the warning passages can be ignored?",
@@ -195,6 +232,72 @@
         }
       ]
     },
+    "objections": [
+      {
+        "id": "hebrews-6",
+        "heldBy": [
+          "Arminian and Wesleyan readers",
+          "many anxious believers who read the passage alone",
+          "Free Will Baptists (Treatise of 1834, chapter XI)"
+        ],
+        "objection": "Hebrews 6 says that people who have been enlightened and shared in the Holy Spirit can fall away, and that it is impossible to restore them. Doesn't that mean I could lose my salvation?",
+        "reply": {
+          "id": "hebrews-6-reply",
+          "text": "Christians read the passage in four main ways. Arminian and Wesleyan readers, Free Will Baptists among them, take it as real believers who can fall away; the first English Baptist confession (Helwys, 1611) cited this passage. John Owen and many Reformed readers take it as people who shared the church's privileges without being born again. Others hold that the warning is real and is one of the means by which God keeps true believers going. Some eternal-security teachers read it as a loss of reward, not of salvation, and a few read it as hypothetical: an argument that falling away cannot happen, because if it did there could be no restoration. Baptists who confess that true believers endure take one of the last three. Read on to verse 9: the writer is confident of better things, things that accompany salvation. The warning passages article sets out each reading.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 6:4-9"
+            },
+            {
+              "kind": "source",
+              "source": "owen-hebrews",
+              "locator": "Hebrews 6:4-6, 6:9"
+            },
+            {
+              "kind": "source",
+              "source": "schreiner-caneday-race",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article V"
+            },
+            {
+              "kind": "source",
+              "source": "mcglothlin-confessions",
+              "locator": "Helwys, art. 7, pp. 87-88; Freewill Treatise, ch. XI, p. 321"
+            }
+          ]
+        }
+      },
+      {
+        "id": "unforgivable",
+        "heldBy": [
+          "many troubled believers"
+        ],
+        "objection": "I am afraid I have committed the unforgivable sin. How can I be sure I have not?",
+        "reply": {
+          "id": "unforgivable-reply",
+          "text": "Jesus spoke of blasphemy against the Holy Spirit when the scribes from Jerusalem said that his works, done by the Spirit, were done by Satan. Mark explains it: they were saying he had an unclean spirit. It is a settled, hardened rejection of the Spirit's witness to Christ, not a passing thought or a single sin. The person it describes does not want forgiveness. If you fear you have sinned beyond forgiveness and want to come to Christ, that very desire shows your heart is not hardened, and Jesus promises not to cast out anyone who comes.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Mark 3:22-30"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 6:37"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 John 1:9"
+            }
+          ]
+        }
+      }
+    ],
     "limit": {
       "id": "limit",
       "text": "A short guide cannot pronounce on an individual’s spiritual state. Persistent distress or concealed harm deserves patient care, honest confession and help from trustworthy church leaders. Neither a reassuring phrase nor an intense experience replaces the gospel’s call to faith and repentance.",
@@ -245,13 +348,20 @@
       {
         "reference": "Hebrews 3:12-14",
         "note": "Warnings and mutual encouragement"
+      },
+      {
+        "reference": "Hebrews 6:4-9",
+        "note": "The warning, and the better things that accompany salvation"
       }
     ],
     "related": [
       "reformed",
       "election",
       "grace",
-      "suffering"
+      "suffering",
+      "warning-passages",
+      "reformed-baptist-glossary",
+      "new-birth-and-faith"
     ],
     "keywords": [
       "assurance",
@@ -262,7 +372,12 @@
       "presumption",
       "repentance",
       "Baptist",
-      "1689 Baptist Confession"
+      "1689 Baptist Confession",
+      "Hebrews 6",
+      "once saved always saved",
+      "unforgivable sin",
+      "apostasy",
+      "warning passages"
     ]
   },
   "reviews": [
@@ -301,6 +416,15 @@
       "date": "2026-11-27",
       "contentHash": "b3456ceea154b2fc40105c44e22074ae857d794e8e00e957128718987ea8d13c",
       "basisHash": "681c366f94c6362b44ac2f98384335c54e47a17b5c9ba564dc978be2140ec3a5"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): study deepened to its format's depth target, 'Can a struggling Christian have assurance of salvation?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "3b5772d2f27dbbdea7ca1c3eb107a439bca231ce9c5172bd788ffea89039025f",
+      "basisHash": "0fc742f5ab6e6fa05049fda6555760e54b1c6cf0cb1f6f659a76e278f4d5d06c"
     }
   ]
 }

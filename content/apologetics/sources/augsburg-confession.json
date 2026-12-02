@@ -12,7 +12,7 @@
     "url": "https://bibleguide.io/study/creeds/augsburg-confession-1530",
     "role": "Primary record · not a teaching authority",
     "note": "The Lutheran confession presented to Emperor Charles V at Augsburg on 25 June 1530. Cited as Lutheran teaching, labelled as theirs: justification by faith (article IV), and baptism and the Lord's Supper (articles IX and X), where Baptists differ. Public domain: may be quoted, with an exact locator.",
-    "read": "Held in this project's corpus: the site's creeds data (Website/data/creeds/doc/augsburg-confession-1530.b1.json, Schaff's Creeds of Christendom vol. III). 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): articles IV (justification), VI (new obedience), IX (baptism) and X (the Lord's Supper) read for justification-views and ordinances.",
+    "read": "Held in this project's corpus: the site's creeds data (Website/data/creeds/doc/augsburg-confession-1530.b1.json, Schaff's Creeds of Christendom vol. III). 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): articles IV (justification), VI (new obedience), IX (baptism) and X (the Lord's Supper) read for justification-views and ordinances. 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d): Articles IV (justification), IX (baptism) and X (the Lord's Supper) read in the creeds collection for reformation-ten-documents; labelled as Lutheran teaching.",
     "checked": "corpus"
   },
   "reviews": [
@@ -23,6 +23,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
       "date": "2026-12-01",
       "contentHash": "9ad0aa15de1f927eb8730f9d230907925b9c5389d6dc3d8fcf386c0deeccf2e8",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): a step-12 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "57aa4bbd0034d2b913e926b528a207052f069d535cc96ea2d778b5ff00afaf34",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

@@ -1,0 +1,452 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "covenant-frameworks",
+  "order": 114,
+  "publication": "published",
+  "content": {
+    "title": "Four covenant frameworks Baptists hold",
+    "topic": "reformed",
+    "summary": "1689 covenant theology, progressive covenantalism, new covenant theology and dispensationalism: how each reads the covenants, Israel and the church, and the law, and where they part.",
+    "format": "debate-guide",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Baptists read the Bible's covenants in four main ways. 1689 covenant theology, named after the Second London Confession, sees one covenant of grace promised from the fall and formally made in the new covenant. Progressive covenantalism traces each biblical covenant forward until all are fulfilled in Christ. New covenant theology holds that the law of Moses ended as a whole with Christ and that the law of Christ now governs believers. Dispensationalism distinguishes God's purposes for Israel and for the church and expects his promises to Israel to be fulfilled in the future. All four hold that everyone ever saved is saved by grace through faith, on the ground of Christ's death (dispensationalists such as Ryrie add that the content of faith grew as God revealed more), and the Baptists who hold each of them baptize only believers. The Baptist Faith and Message does not choose among them.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "7.3"
+        },
+        {
+          "kind": "source",
+          "source": "gentry-wellum-kingdom",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "wells-zaspel-nct",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "ryrie-dispensationalism",
+          "locator": "whole work"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Articles I, VII and X"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "The four agree on more than their names suggest. God binds himself to his people by promise. Salvation in every age is by grace through faith, never by keeping the law; Abraham was counted righteous by believing, and Paul makes him the father of all who believe. The new covenant that Jeremiah promised was made in Christ's blood, and its members know the Lord and have their sins forgiven (classic dispensationalists held that the church shares in the new covenant's blessings while its promises to Israel await fulfilment). The whole Bible bears witness to Christ. And the Baptists who hold each framework give the sign of the new covenant only to those who profess faith, not to infants, which is the main point at which they part from Presbyterian covenant theology: 1689, progressive and new covenant theologians argue it from who belongs to the new covenant, and dispensational Baptists from the church's practice in Acts (dispensationalism as such is also held by Presbyterians who baptize infants).",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Genesis 15:6"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Romans 4:11-16"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Jeremiah 31:31-34"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Luke 22:20"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Articles I and VII"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "1689",
+        "label": "1689 covenant theology",
+        "heldBy": [
+          "Nehemiah Coxe (A Discourse of the Covenants, 1681)",
+          "the Second London Baptist Confession (1677, reissued 1689), chapter 7",
+          "many Reformed Baptist churches today"
+        ],
+        "texts": [
+          {
+            "reference": "Genesis 3:15",
+            "note": "The seed of the woman"
+          },
+          {
+            "reference": "Genesis 17:7-14",
+            "note": "The covenant of circumcision"
+          },
+          {
+            "reference": "Galatians 4:21-31",
+            "note": "Two covenants, two mothers"
+          },
+          {
+            "reference": "Hebrews 8:6-13",
+            "note": "A better covenant on better promises"
+          }
+        ],
+        "case": {
+          "id": "1689-case",
+          "text": "There is one covenant of grace, by which everyone saved in any age has been saved. The 1689 confession says it was revealed first to Adam in the promise of the woman's seed, then by further steps, until its full discovery was completed in the New Testament. Unlike Westminster, it does not call the old covenants the covenant of grace under another administration. Nehemiah Coxe, one of the London Particular Baptists, explained why in 1681. God's promises to Abraham were twofold: spiritual blessings for Abraham and his spiritual seed, and a separate set of promises to his natural offspring, given by stages and sealed in the covenant of circumcision, whose chief blessing was Israel's standing as a nation and a church after the flesh. Coxe calls that covenant a prelude to Sinai. So circumcision marked the natural seed, and baptism belongs only to the spiritual seed, those who believe.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "7.3"
+            },
+            {
+              "kind": "source",
+              "source": "coxe-covenants",
+              "locator": "ch. V, summary and §§1-2, pp. 89-92 (1681 printing)"
+            }
+          ]
+        },
+        "reply": {
+          "id": "1689-reply",
+          "text": "Progressive covenantalists answer that the covenant of works and the covenant of grace are theological summaries rather than covenants the Bible names, and that tracing the covenants as Scripture presents them is a surer guide. Dispensationalists answer that Coxe's reading still treats the promises to Abraham's natural seed as fulfilled in a type, where they read them as still awaiting fulfilment. 1689 covenant theologians reply that the New Testament itself reads Abraham's two seeds this way, in Galatians 4 and Romans 9.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "gentry-wellum-kingdom",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "blaising-bock-progressive",
+              "locator": "whole work"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 9:6-8"
+            }
+          ]
+        }
+      },
+      {
+        "id": "progressive",
+        "label": "Progressive covenantalism",
+        "heldBy": [
+          "Peter J. Gentry and Stephen J. Wellum (Kingdom through Covenant, 2012)"
+        ],
+        "texts": [
+          {
+            "reference": "Genesis 1:26-28",
+            "note": "Adam's calling as image and ruler"
+          },
+          {
+            "reference": "2 Samuel 7:12-16",
+            "note": "The covenant with David"
+          },
+          {
+            "reference": "Jeremiah 31:31-34",
+            "note": "All shall know me"
+          },
+          {
+            "reference": "2 Corinthians 1:20",
+            "note": "All God's promises are Yes in Christ"
+          }
+        ],
+        "case": {
+          "id": "progressive-case",
+          "text": "Scripture unfolds God's one plan through a series of covenants, with creation, Noah, Abraham, Israel at Sinai and David, each building on the last and each pointing beyond itself. All of them reach their fulfilment in Christ and the new covenant. Gentry and Wellum, who were both teaching at the Southern Baptist Theological Seminary when the book appeared, argue that the new covenant is new in kind: every member knows the Lord, is forgiven and has the Spirit, where Israel was a mixed people. The church is not simply Israel continued, nor a separate people beside Israel; Christ is the true Israel, and Jews and Gentiles who believe are one people in him. The land promised to Abraham points to the new creation. Believers keep the law as it is fulfilled in Christ.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "gentry-wellum-kingdom",
+              "locator": "whole work"
+            }
+          ]
+        },
+        "reply": {
+          "id": "progressive-reply",
+          "text": "1689 covenant theologians answer that the view loses the clarity of the covenant of works and the covenant of grace, which the confession draws from Romans 5. Dispensationalists answer that calling the land promise a type empties the plain sense of God's oath to Abraham's descendants. Progressive covenantalists reply that they follow the storyline as the apostles read it, as when Hebrews speaks of the rest that remains and Abraham's hope of a heavenly city.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "7.1-3"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 5:12-19"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 4:8-10"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 11:8-16"
+            }
+          ]
+        }
+      },
+      {
+        "id": "nct",
+        "label": "New covenant theology",
+        "heldBy": [
+          "Tom Wells and Fred Zaspel (New Covenant Theology, 2002)",
+          "some Reformed Baptist churches"
+        ],
+        "texts": [
+          {
+            "reference": "Romans 10:4",
+            "note": "Christ is the end of the law"
+          },
+          {
+            "reference": "1 Corinthians 9:20-21",
+            "note": "Under the law of Christ"
+          },
+          {
+            "reference": "Galatians 3:23-25",
+            "note": "No longer under a guardian"
+          },
+          {
+            "reference": "Hebrews 7:12",
+            "note": "A change of priesthood, a change of law"
+          }
+        ],
+        "case": {
+          "id": "nct-case",
+          "text": "The law given at Sinai, the Ten Commandments included, was the covenant document of Israel under the old covenant, and it ended as a whole when Christ came. Christians are now under the law of Christ: his teaching and the apostles', which repeats much of the moral content of the old law, often deepened, but which binds because Christ gave it, not because Moses did. On this view the Sabbath was a sign of the Mosaic covenant and is fulfilled in the rest Christ gives, rather than moved to the first day. Wells and Zaspel's book is the fullest statement. The view stands close to progressive covenantalism and shares its reading of the new covenant as new in kind.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "wells-zaspel-nct",
+              "locator": "whole work"
+            }
+          ]
+        },
+        "reply": {
+          "id": "nct-reply",
+          "text": "1689 covenant theologians answer that the moral law written on Adam's heart was delivered at Sinai in ten commandments and binds everyone for ever, as their confession says, and that Christ came not to abolish the law but to fulfil it; they keep the Lord's Day as the Christian Sabbath. New covenant theologians reply that Christ fulfilled the law by bringing what it pointed to, and that the New Testament never commands Gentile believers to keep the Sabbath.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "19.1-2, 19.5; 22.7"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 5:17-19"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Colossians 2:16-17"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dispensational",
+        "label": "Dispensationalism",
+        "heldBy": [
+          "the Scofield Reference Bible (1909)",
+          "Charles C. Ryrie (Dispensationalism Today, 1965)",
+          "Craig A. Blaising and Darrell L. Bock (Progressive Dispensationalism, 1993)",
+          "W. A. Criswell, pastor of First Baptist Church, Dallas, and Southern Baptist Convention president (1968-1970)"
+        ],
+        "texts": [
+          {
+            "reference": "Genesis 12:1-3",
+            "note": "The promise to Abraham"
+          },
+          {
+            "reference": "Romans 11:25-29",
+            "note": "All Israel will be saved"
+          },
+          {
+            "reference": "Acts 1:6-7",
+            "note": "Will you restore the kingdom to Israel?"
+          },
+          {
+            "reference": "Ezekiel 36:22-28",
+            "note": "I will bring you into your own land"
+          }
+        ],
+        "case": {
+          "id": "dispensational-case",
+          "text": "God has a purpose for Israel as a nation and a purpose for the church, and the promises he made to Israel, including the land and the throne of David, will be fulfilled to Israel as he made them. Read in their plain sense, the prophets promise a restored Israel, and Paul says God does not take back his gifts and calling to Israel. The Scofield Reference Bible of 1909 carried this reading into many Baptist churches, dividing history into seven dispensations. Charles Ryrie, the leading teacher of its revised (often called normative) form, named three essentials: a consistent distinction between Israel and the church, a consistently plain reading of Scripture, and God's glory as the unifying purpose of history. Progressive dispensationalists, among them Craig Blaising, who later taught at Southwestern Baptist Theological Seminary, hold that the kingdom has already begun in Christ, who reigns now as David's son, and that Israel and the church are one people of God in distinct roles, with Israel's national promises still to come.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "scofield-reference-bible",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "ryrie-dispensationalism",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "blaising-bock-progressive",
+              "locator": "whole work"
+            }
+          ]
+        },
+        "reply": {
+          "id": "dispensational-reply",
+          "text": "The other frameworks answer that the New Testament reads Old Testament promises through Christ: Jesus is the true vine and the temple, and Abraham's offspring are those who belong to Christ. Dispensationalists reply that Romans 11 still speaks of ethnic Israel's future after the church has come in, and that the apostles' question in Acts 1 is corrected only about its timing.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 15:1"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 2:19-21"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Galatians 3:29"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 11:25-29"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 1:6-7"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "westminster",
+        "text": "Presbyterian covenant theology, which the Westminster Confession states, teaches that the covenant of grace was administered one way under the law and another under the gospel, and that there are not two covenants of grace differing in substance but one under various dispensations. Because the covenant included believers and their children in Abraham's day, Presbyterians baptize the infants of believers, and Westminster says that not only those who profess faith but also the infants of believing parents are to be baptized. The 1689 Baptists kept most of Westminster's language, with much from the Savoy Declaration, but dropped those paragraphs, and the Baptists who hold each framework, by their own routes, end at believers' baptism. The reading on where 1689 departs from Westminster sets the paragraphs side by side.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "schaff-creeds-3",
+            "locator": "Westminster Confession, 7.5-6, pp. 617-618; 28.4, pp. 662-663"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "7.3; 29.2"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 2:38-41"
+          }
+        ],
+        "title": "The view no Baptist framework holds"
+      },
+      {
+        "id": "why-it-matters",
+        "text": "The frameworks are not only academic. They shape how a pastor preaches the Old Testament, whether a church treats Sunday as a Sabbath, how believers think about the modern state of Israel and the end times, and how they read the promises to Abraham. A church can hold any of them and confess the Baptist Faith and Message, whose article on last things says that God will bring the world to its end in his own time and way and leaves the millennium open. Because people often hold a framework without knowing its name, it helps to ask what a teacher thinks the new covenant changed, and why.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Articles VIII and X"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 24:25-27"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 1:1-2"
+          }
+        ],
+        "title": "What changes in a church"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article sets out four frameworks in summary; each has variants, and many Baptists hold a mix. The modern works are described in our own words; Coxe and the confessions are cited from the held texts. The article does not decide among the frameworks, because the Baptist Faith and Message does not.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "coxe-covenants",
+          "locator": "ch. V (1681 printing)"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article X"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "What do you think the new covenant changed? Take one promise to Abraham and trace how each framework would read its fulfilment.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Genesis 12:1-3"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Galatians 3:7-9"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Genesis 12:1-3",
+        "note": "The promise to Abraham"
+      },
+      {
+        "reference": "Jeremiah 31:31-34",
+        "note": "The new covenant promised"
+      },
+      {
+        "reference": "Galatians 3:15-29",
+        "note": "The promise, the law and the seed"
+      },
+      {
+        "reference": "Romans 11:25-29",
+        "note": "The gifts and calling of God"
+      },
+      {
+        "reference": "Hebrews 8:6-13",
+        "note": "A better covenant"
+      }
+    ],
+    "related": [
+      "covenant",
+      "1689-and-westminster",
+      "ordinances",
+      "reformed",
+      "reformed-baptist-glossary"
+    ],
+    "keywords": [
+      "covenant theology",
+      "1689 federalism",
+      "progressive covenantalism",
+      "new covenant theology",
+      "dispensationalism",
+      "Coxe",
+      "Israel and the church",
+      "Sabbath",
+      "infant baptism"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new study, 'Four covenant frameworks Baptists hold', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, where Southern Baptists differ each view is given from its holders and the site does not choose, and three independent fact-checks' 85 findings (history; debated doctrines; covenants, assurance and apologetics) are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "6efbe40d799d40eb233c956598ec6484a01034350a0359fd0cbee33f225b3d05",
+      "basisHash": "b710d52f66a62641b10a44e9772ee3dd8068b7ffe94ab58c1906e39b53e0bd2b"
+    }
+  ]
+}

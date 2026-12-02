@@ -12,7 +12,7 @@
     "url": "https://www.spurgeongems.org/",
     "role": "Baptist exposition",
     "note": "The printed sermons of the most widely read Baptist preacher. For Baptist preaching on the gospel, assurance, suffering and the authority of Scripture; cite by sermon number and date. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Held in this project's corpus: the Spurgeon Gems sermon files under sources/library/source-spurgeon-gems/ (3,652 files; library catalogue work-spurgeon-sermon-NNNN). Not yet read for any article. 2026-11-27 (plan APOLOGETICS-FIELDS step 6, atonement and Hume articles): Read in the held PDFs (sources/library/source-spurgeon-gems/, converted with pdftotext) for penal-substitution-objections and atonement-timeline: No. 310 'Christ-Our Substitute' (15 April 1860), whole; No. 173 'The Death of Christ' (24 January 1858), section I; No. 181 'Particular Redemption' (28 February 1858), the passage on who limits the atonement; No. 1910 'The Heart of the Gospel' (18 July 1886), section III.",
+    "read": "Held in this project's corpus: the Spurgeon Gems sermon files under sources/library/source-spurgeon-gems/ (3,652 files; library catalogue work-spurgeon-sermon-NNNN). Not yet read for any article. 2026-11-27 (plan APOLOGETICS-FIELDS step 6, atonement and Hume articles): Read in the held PDFs (sources/library/source-spurgeon-gems/, converted with pdftotext) for penal-substitution-objections and atonement-timeline: No. 310 'Christ-Our Substitute' (15 April 1860), whole; No. 173 'The Death of Christ' (24 January 1858), section I; No. 181 'Particular Redemption' (28 February 1858), the passage on who limits the atonement; No. 1910 'The Heart of the Gospel' (18 July 1886), section III. 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d): Sermons No. 181, 'Particular Redemption' (28 February 1858, Music Hall; the 'bridge with half an arch'), No. 207, 'Sovereign Grace and Man's Responsibility' (1 August 1858) and No. 227, 'Compel Them to Come In' (5 December 1858) read in the held texts for spurgeon-calvinist-evangelist, atonement-extent, new-birth-and-faith and the glossary.",
     "checked": "corpus"
   },
   "reviews": [
@@ -32,6 +32,15 @@
       "note": "AI-assisted register review of the record; not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "03d1da93edb9438446097a9865c7656a7a330b490912f29d5413f51f48972c28",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): a step-12 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "d7e3a98bbda3bfcb4de3042229dc08f88268863e3d5a3364846ffbb91d74608a",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

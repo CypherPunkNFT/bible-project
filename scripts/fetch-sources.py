@@ -234,6 +234,26 @@ DOWNLOADS = [
      "archive-org/spurgeon-soul-winner-1895.txt", None),
     ("ryle-holiness", "https://archive.org/download/HolinessJ.C.Ryle1887/Holiness%20-%20J.C.%20Ryle%20-%201887_djvu.txt",
      "archive-org/ryle-holiness-1887.txt", None),
+    # Apologetics step 12 (Reformed theology): all nine re-fetched and matched to the held copies byte for byte.
+    ("schaff-creeds-3", "https://archive.org/download/creedsofchriste03scha/creedsofchriste03scha_djvu.txt",
+     "archive-org/schaff-creeds-v3-1877.txt", None),
+    ("vedder-short-history", "https://archive.org/download/shorthistoryofba00vedd/shorthistoryofba00vedd_djvu.txt",
+     "archive-org/vedder-short-history-baptists-1907.txt", None),
+    ("spurgeon-autobiography-v1", "https://archive.org/download/spurgeonsautobio01spuruoft/spurgeonsautobio01spuruoft_djvu.txt",
+     "archive-org/spurgeon-autobiography-v1-1897.txt", None),
+    ("spurgeon-autobiography-v4", "https://archive.org/download/spurgeonsautobio04spuruoft/spurgeonsautobio04spuruoft_djvu.txt",
+     "archive-org/spurgeon-autobiography-v4-1900.txt", None),
+    ("carey-enquiry", "https://archive.org/download/bim_eighteenth-century_an-enquiry-into-the-obli_carey-william_1792/"
+     "bim_eighteenth-century_an-enquiry-into-the-obli_carey-william_1792_djvu.txt",
+     "archive-org/carey-enquiry-1792.txt", None),
+    ("owen-hebrews", "https://archive.org/download/expositionofepis184003owen/expositionofepis184003owen_djvu.txt",
+     "archive-org/owen-hebrews-tegg-1840-v3.txt", None),
+    ("warfield-beattie-introduction", "https://archive.org/download/apologeticsorrat01beat/apologeticsorrat01beat_djvu.txt",
+     "archive-org/beattie-apologetics-warfield-1903.txt", None),
+    ("flavel-providence", "https://archive.org/download/divineconductorm00flav/divineconductorm00flav_djvu.txt",
+     "archive-org/flavel-mystery-providence-1840.txt", None),
+    ("owen-death-of-death", "https://archive.org/download/saluselectorumsa00owen/saluselectorumsa00owen_djvu.txt",
+     "archive-org/owen-death-of-death-1845.txt", None),
 ]
 BUNDLED = [("faith-names", "cypherpunk-faith/faith-names.json"), ("faith-names-approved", "cypherpunk-faith/faith-names-approved.json")]
 

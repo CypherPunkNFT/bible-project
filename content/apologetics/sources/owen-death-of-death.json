@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "owen-death-of-death",
+  "order": 498,
+  "publication": "published",
+  "content": {
+    "title": "The Death of Death in the Death of Christ (1647; Edinburgh reprint, 1845)",
+    "author": "John Owen · Edinburgh: Robert Ogle and Oliver & Boyd, 1845",
+    "kind": "Theology",
+    "url": "https://archive.org/details/saluselectorumsa00owen",
+    "role": "Reformed exposition",
+    "note": "The classic defence of particular (definite) redemption: that Christ died to secure the salvation of the elect. Owen was a Congregationalist; Particular Baptists read him widely. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d) to sources/archive-org/owen-death-of-death-1845.txt (checksum in Website/SOURCES.md). Read: the title page ('reprinted from edition of 1648') and Book I, chapter III, including the dilemma at pp. 25-26: either all the sins of all men, or all the sins of some men, or some sins of all men.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "The Death of Death in the Death of Christ (Edinburgh: Robert Ogle and Oliver & Boyd, 1845; Internet Archive saluselectorumsa00owen)",
+      "basis": "Printed in 1845 from the edition of 1648; Owen died in 1683."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new source record, 'The Death of Death in the Death of Christ (1647; Edinburgh reprint, 1845)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "a96bd3d13a1138fd5daf1300afbeb0b0551349c90ef809d5b418c72ffd4a6f83",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

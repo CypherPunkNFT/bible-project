@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "luther-95-theses",
+  "order": 499,
+  "publication": "published",
+  "content": {
+    "title": "Disputation on the Power and Efficacy of Indulgences (the 95 Theses, 1517)",
+    "author": "Martin Luther · English translation in Project Gutenberg ebook 274",
+    "kind": "Disputation",
+    "url": "https://www.gutenberg.org/ebooks/274",
+    "role": "Historic Christian witness",
+    "note": "The theses Luther sent out on 31 October 1517, which began the Reformation. Another tradition's founding document, cited for its date and its first thesis on repentance.",
+    "read": "Held in this project's corpus: sources/library/bulk/gutenberg/274.txt. 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d): the heading and theses 1-4 and 62 read in the held text.",
+    "checked": "corpus"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new source record, 'Disputation on the Power and Efficacy of Indulgences (the 95 Theses, 1517)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "051626bf47341c25d57fff8feff339e8c6390d5b7b4c2cb1b22fdaf9c1b20777",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

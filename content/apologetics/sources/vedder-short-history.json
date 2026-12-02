@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "vedder-short-history",
+  "order": 491,
+  "publication": "published",
+  "content": {
+    "title": "A Short History of the Baptists, new and illustrated edition (1907)",
+    "author": "Henry C. Vedder · Philadelphia: American Baptist Publication Society, 1907",
+    "kind": "Historical study",
+    "url": "https://archive.org/details/shorthistoryofba00vedd",
+    "role": "Baptist exposition",
+    "note": "A Baptist church historian's survey, written from inside the tradition. For the English General and Particular Baptists, the Separate Baptists of Sandy Creek and the Charleston and Philadelphia associations, and the forming of the Southern Baptist Convention in 1845. Its account of the division of 1845 (pp. 345-348) names slavery as the cause but blames the Northern mission board's handling of it; the site's own account of the founding is in the timeline on Southern Baptists, slavery and abuse. Public domain: may be quoted, with the edition named and an exact locator.",
+    "read": "Downloaded 2026-12-01 (plan APOLOGETICS-FIELDS step 12, Reformed theology, job f5acb06d) to sources/archive-org/vedder-short-history-baptists-1907.txt (checksum in Website/SOURCES.md). Read: pp. 301-302 (Screven, Kittery and Charleston), p. 318 (Stearns, Marshall, Sandy Creek and the 1787 union in Virginia; the first southern associations: Charleston 1751, Sandy Creek 1758), pp. 345-348 (the slavery question, the board's reply of December 1844, and Augusta, May 1845) and the passage on the United Baptists and the general atonement (p. 387).",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "A Short History of the Baptists, new and illustrated edition (Philadelphia: American Baptist Publication Society, 1907; Internet Archive shorthistoryofba00vedd)",
+      "basis": "Published in the United States in 1907."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 12 (Reformed theology): new source record, 'A Short History of the Baptists, new and illustrated edition (1907)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job f5acb06d); not independent human theological approval.",
+      "date": "2026-12-02",
+      "contentHash": "be57a26b16d50bc502dd3b66a8eb67c78344a4652f99526b1b7a269e90b0d76a",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

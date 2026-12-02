@@ -2888,3 +2888,80 @@ Held already and read for step 11 (no new download): the Nicene and Post-Nicene 
 Augustine, Basil, Jerome, Leo and Socrates; Deane's Anselm; Owen's *Mortification*; Wesley's *Plain Account* (CCEL);
 Bunyan's works (Offor, Gutenberg #6046); Watson's *Body of Practical Divinity* (1692); Dagg's *Church Order*;
 McGlothlin's *Baptist Confessions*; and the creeds collection.
+
+## Apologetics fields: Reformed theology — registered 1 December 2026 (nothing released)
+
+Step 12 of [Plans/APOLOGETICS-FIELDS.md](../Plans/APOLOGETICS-FIELDS.md) (sequence 60, Fortress job f5acb06d) finished the
+Reformed theology list: four articles deepened (`reformed`, retitled "What is Reformed theology, and where do Baptists
+stand?", `election`, `covenant`, `assurance`) and fifteen written (`general-particular-baptists`, `fuller-carey`,
+`spurgeon-calvinist-evangelist`, `sbc-calvinism-debate`, `atonement-extent`, `new-birth-and-faith`, `providence`,
+`covenant-frameworks`, `warning-passages`, `reformed-apologetics`, `reformed-baptist-glossary`, `dort-remonstrance`,
+`1689-and-westminster`, `baptist-confessions-timeline`, `reformation-ten-documents`). They cite the 23 new
+source records below. 27 existing records now say in their `read` field what step 12 read or cited (among them
+`bfm-2000`, `lbcf`, `wcf`, `mcglothlin-confessions`, `abstract-of-principles`, `traditional-statement-2012`,
+`truth-trust-testimony-2013`, `fuller-gospel-worthy`, `boyce-abstract`, `coxe-covenants`, `spurgeon-sermons`,
+`orthodox-creed-1679`, `first-london-1644`, `new-hampshire-1833`); `mcglothlin-confessions` gained a `publicDomain`
+record (the 1911 edition).
+
+**Quotations.** Only from held public-domain texts, compared with the held file by script: Schaff's *Creeds* III (1877)
+for the Remonstrance (an English translation Schaff says was made for that edition), the Canons of Dort (the Reformed
+Dutch Church's English abridgment Schaff prints), Heidelberg and Westminster; McGlothlin (1911) for the Baptist
+confessions; Fuller (1785), Carey (1792), Owen, Flavel, Coxe (1681), Boyce (the 1882 printing), Spurgeon's
+autobiography and sermons, and Warfield (1903). The site's creeds collection gives embedded Scripture in the Berean,
+so extracts from it elide the Scripture texts. The Baptist Faith and Message 2000, the 2012 Traditional Statement and the
+2013 report "Truth, Trust, and Testimony in a Time of Tension" are quoted only in short phrases. Where Southern Baptists
+differ (election, the extent of the atonement, the order of new birth and faith, covenant frameworks, the warning
+passages, apologetic method, models of providence) each view is given from its own holders and the site does not
+choose. Every verse was read in the Berean Standard Bible and no verse's wording is stored whole (checked by script).
+
+**In copyright, cite only, not held** (`checked: none`; described in our own words, never quoted, no page numbers invented):
+
+| Record | Work | Role | Used by |
+|---|---|---|---|
+| `allen-extent-atonement` | David L. Allen (Nashville: B&H Academic, 2016), *The Extent of the Atonement: A Historical and Critical Review (2016)* | Scholarship · described, not quoted | `atonement-extent`, `reformed-baptist-glossary` |
+| `allen-lemke-whosoever-will` | David L. Allen and Steve W. Lemke, eds. (Nashville: B&H Academic, 2010), *Whosoever Will: A Biblical-Theological Critique of Five-Point Calvinism (2010)* | Scholarship · described, not quoted | `election`, `new-birth-and-faith`, `sbc-calvinism-debate` |
+| `blaising-bock-progressive` | Craig A. Blaising and Darrell L. Bock (Wheaton: BridgePoint, 1993), *Progressive Dispensationalism (1993)* | Scholarship · described, not quoted | `covenant`, `covenant-frameworks`, `reformed-baptist-glossary` |
+| `gentry-wellum-kingdom` | Peter J. Gentry and Stephen J. Wellum (Wheaton: Crossway, 2012), *Kingdom through Covenant: A Biblical-Theological Understanding of the Covenants (2012)* | Scholarship · described, not quoted | `covenant`, `covenant-frameworks`, `reformed-baptist-glossary` |
+| `haykin-kiffin-knollys-keach` | Michael A. G. Haykin (Leeds: Reformation Today Trust, 1996), *Kiffin, Knollys and Keach: Rediscovering Our English Baptist Heritage (1996)* | Scholarship · described, not quoted | `general-particular-baptists` |
+| `ryrie-dispensationalism` | Charles C. Ryrie (Chicago: Moody, 1965), *Dispensationalism Today (1965; revised as Dispensationalism, 1995)* | Scholarship · described, not quoted | `covenant`, `covenant-frameworks`, `reformed-baptist-glossary` |
+| `schreiner-caneday-race` | Thomas R. Schreiner and Ardel B. Caneday (Downers Grove: InterVarsity, 2001), *The Race Set Before Us: A Biblical Theology of Perseverance and Assurance (2001)* | Scholarship · described, not quoted | `assurance`, `warning-passages` |
+| `schreiner-ware-still-sovereign` | Thomas R. Schreiner and Bruce A. Ware, eds. (Grand Rapids: Baker, 2000), *Still Sovereign: Contemporary Perspectives on Election, Foreknowledge, and Grace (2000)* | Scholarship · described, not quoted | `election`, `new-birth-and-faith`, `sbc-calvinism-debate` |
+| `scofield-reference-bible` | C. I. Scofield, ed. (New York: Oxford University Press, 1909), *The Scofield Reference Bible (1909)* | Scholarship · described, not quoted | `covenant`, `covenant-frameworks` |
+| `stanley-eternal-security` | Charles Stanley (Nashville: Oliver Nelson, 1990), *Eternal Security: Can You Be Sure? (1990)* | Scholarship · described, not quoted | `assurance`, `reformed-baptist-glossary`, `warning-passages` |
+| `stewart-ten-myths` | Kenneth J. Stewart (Downers Grove: IVP Academic, 2011), *Ten Myths About Calvinism: Recovering the Breadth of the Reformed Tradition (2011)* | Scholarship · described, not quoted | `dort-remonstrance`, `reformed` |
+| `van-til-defense` | Cornelius Van Til (Philadelphia: Presbyterian and Reformed, 1955), *The Defense of the Faith (1955)* | Scholarship · described, not quoted | `reformed`, `reformed-apologetics`, `reformed-baptist-glossary` |
+| `wells-zaspel-nct` | Tom Wells and Fred Zaspel (Frederick, MD: New Covenant Media, 2002), *New Covenant Theology: Description, Definition, Defense (2002)* | Scholarship · described, not quoted | `covenant`, `covenant-frameworks`, `reformed-baptist-glossary` |
+
+**Read: held texts and the creeds collection:**
+
+| Record | Work | Checked | Public-domain edition | Used by |
+|---|---|---|---|---|
+| `carey-enquiry` | William Carey · Leicester: Ann Ireland, 1792, *An Enquiry into the Obligations of Christians, to Use Means for the Conversion of the Heathens (1792)* | corpus | yes | `fuller-carey`, `general-particular-baptists`, `reformed` |
+| `flavel-providence` | John Flavel · Philadelphia: Presbyterian Board of Publication, 1840, *Divine Conduct, or The Mystery of Providence (1678; 1840 printing)* | corpus | yes | `providence` |
+| `luther-95-theses` | Martin Luther · English translation in Project Gutenberg ebook 274, *Disputation on the Power and Efficacy of Indulgences (the 95 Theses, 1517)* | corpus | — | `reformation-ten-documents`, `reformed` |
+| `owen-death-of-death` | John Owen · Edinburgh: Robert Ogle and Oliver & Boyd, 1845, *The Death of Death in the Death of Christ (1647; Edinburgh reprint, 1845)* | corpus | yes | `atonement-extent`, `general-particular-baptists`, `reformed-baptist-glossary` |
+| `owen-hebrews` | John Owen · London: Thomas Tegg, 1840, *An Exposition of the Epistle to the Hebrews, vol. III (1840 edition)* | corpus | yes | `assurance`, `warning-passages` |
+| `schaff-creeds-3` | Philip Schaff, ed. · New York: Harper & Brothers, 1877, *The Creeds of Christendom, vol. III: The Evangelical Protestant Creeds (1877)* | corpus | yes | `1689-and-westminster`, `atonement-extent`, `covenant-frameworks`, `dort-remonstrance`, `fuller-carey`, `new-birth-and-faith`, `providence`, `reformation-ten-documents`, `reformed`, `reformed-baptist-glossary` |
+| `spurgeon-autobiography-v1` | C. H. Spurgeon, compiled by his wife and his private secretary · London: Passmore & Alabaster, 1897, *C. H. Spurgeon's Autobiography, vol. I: 1834-1854 (1897)* | corpus | yes | `reformed-baptist-glossary`, `spurgeon-calvinist-evangelist` |
+| `spurgeon-autobiography-v4` | C. H. Spurgeon, compiled by his wife and his private secretary · London: Passmore & Alabaster, 1900, *C. H. Spurgeon's Autobiography, vol. IV: 1878-1892 (1900)* | corpus | yes | `spurgeon-calvinist-evangelist` |
+| `vedder-short-history` | Henry C. Vedder · Philadelphia: American Baptist Publication Society, 1907, *A Short History of the Baptists, new and illustrated edition (1907)* | corpus | yes | `baptist-confessions-timeline`, `fuller-carey`, `general-particular-baptists`, `reformed-baptist-glossary`, `sbc-calvinism-debate`, `spurgeon-calvinist-evangelist` |
+| `warfield-beattie-introduction` | Benjamin B. Warfield · in Francis R. Beattie, Apologetics, vol. I (Richmond: Presbyterian Committee of Publication, 1903), *Introductory Note to F. R. Beattie, Apologetics (1903)* | corpus | yes | `reformed`, `reformed-apologetics`, `reformed-baptist-glossary` |
+
+**Downloaded 1 December 2026** into `sources/` and re-fetched by `scripts/fetch-sources.py`; each address was re-checked
+to reproduce the held file byte for byte:
+
+| File | What | Licence | SHA-256 |
+|---|---|---|---|
+| [schaff-creeds-3](sources/archive-org/schaff-creeds-v3-1877.txt) | Philip Schaff, ed., *The Creeds of Christendom*, vol. III (New York: Harper, 1877), Internet Archive OCR, item `creedsofchriste03scha` · the Remonstrance pp. 545-549, the Canons of Dort (English, pp. 581-597), the Heidelberg Catechism, the Westminster Confession | Public domain (1877; Schaff d. 1893) | 24e5f7cc9ac84691 |
+| [vedder-short-history](sources/archive-org/vedder-short-history-baptists-1907.txt) | Henry C. Vedder, *A Short History of the Baptists* (Philadelphia: American Baptist Publication Society, 1907), item `shorthistoryofba00vedd` | Public domain (1907) | e4a3b83f9c4059d1 |
+| [spurgeon-autobiography-v1](sources/archive-org/spurgeon-autobiography-v1-1897.txt) | *C. H. Spurgeon's Autobiography*, vol. I (London: Passmore & Alabaster, 1897), item `spurgeonsautobio01spuruoft` | Public domain (1897) | 529e66da826b749d |
+| [spurgeon-autobiography-v4](sources/archive-org/spurgeon-autobiography-v4-1900.txt) | *C. H. Spurgeon's Autobiography*, vol. IV (London: Passmore & Alabaster, 1900), item `spurgeonsautobio04spuruoft` | Public domain (1900) | 3e30932e35bfefc7 |
+| [carey-enquiry](sources/archive-org/carey-enquiry-1792.txt) | William Carey, *An Enquiry into the Obligations of Christians* (Leicester: Ann Ireland, 1792), item `bim_eighteenth-century_an-enquiry-into-the-obli_carey-william_1792` | Public domain (1792) | bf55a50803cfcb52 |
+| [owen-hebrews](sources/archive-org/owen-hebrews-tegg-1840-v3.txt) | John Owen, *An Exposition of the Epistle to the Hebrews*, vol. III (London: Tegg, 1840), item `expositionofepis184003owen` | Public domain (1840; Owen d. 1683) | 357de2793956aee1 |
+| [warfield-beattie-introduction](sources/archive-org/beattie-apologetics-warfield-1903.txt) | F. R. Beattie, *Apologetics*, vol. I (Richmond, 1903), with B. B. Warfield's Introductory Note, item `apologeticsorrat01beat` | Public domain (1903; Warfield d. 1921) | 4bb16c3027c27a78 |
+| [flavel-providence](sources/archive-org/flavel-mystery-providence-1840.txt) | John Flavel, *Divine Conduct, or The Mystery of Providence* (Philadelphia: Presbyterian Board of Publication, 1840), item `divineconductorm00flav` | Public domain (1840; Flavel d. 1691) | 60993659142aeb16 |
+| [owen-death-of-death](sources/archive-org/owen-death-of-death-1845.txt) | John Owen, *The Death of Death in the Death of Christ* (Edinburgh, 1845 reprint of 1648), item `saluselectorumsa00owen` | Public domain (1845) | 89c1e57691c18b6f |
+
+Checked but not filed in `sources/`: the 2012 Traditional Statement as printed in the *Journal for Baptist Theology and
+Ministry* 9:2 (Fall 2012, New Orleans Baptist Theological Seminary), used for its page locators; the 2013 report as
+printed by The Alabama Baptist; and the Baptist Faith and Message 2000 at bfm.sbc.net.
