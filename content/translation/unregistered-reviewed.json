@@ -46704,5 +46704,23 @@
     "zh"
    ]
   }
+ },
+ {
+  "check": "translation",
+  "finding": "numbers",
+  "item": "0a0a53d75c36",
+  "languages": [
+   "zh"
+  ],
+  "why": "Fortress job 1ee19a69 (card D69 second round, 2026-12-01), the Big Bang glossary note in chunk 1944: the Chinese writes 13.8 billion years as 138亿年, the way Chinese counts in units of 亿 (100 million), so the digits 13 and 8 never appear apart; the meaning is complete and correct, checked by reading the sentence against its English, so check.py's missing-number count is wrong here"
+ },
+ {
+  "check": "translation",
+  "finding": "numbers",
+  "item": "20db94498c1f",
+  "languages": [
+   "zh"
+  ],
+  "why": "Fortress job 1ee19a69 (card D69 second round, 2026-12-01), the Big Bang glossary note in chunk 1971: the Chinese writes 13.8 billion years as 138亿年, the way Chinese counts in units of 亿 (100 million), so the digits 13 and 8 never appear apart; the meaning is complete and correct, checked by reading the sentence against its English, so check.py's missing-number count is wrong here"
  }
 ]
