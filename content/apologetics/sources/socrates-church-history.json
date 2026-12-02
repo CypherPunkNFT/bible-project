@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "socrates-church-history",
+  "order": 465,
+  "publication": "published",
+  "content": {
+    "title": "Ecclesiastical History (c. 439)",
+    "author": "Socrates Scholasticus · Nicene and Post-Nicene Fathers, second series vol. 2 (1890), tr. A. C. Zenos",
+    "kind": "Historical study",
+    "url": "https://ccel.org/ccel/schaff/npnf202",
+    "role": "Historic Christian witness",
+    "note": "A fifth-century history of the church from Constantine to 439, written at Constantinople. Cited for the course of the Arian controversy: Arius and Alexander, the council of Nicaea, Constantine's recall of Arius, the deposition of Athanasius and Constantine's baptism at his death. A historian's account, written about a century later.",
+    "read": "Held in this project's corpus: sources/library/source-patristic-ccel/npnf202.txt (CCEL text of the 1890 translation). 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): Book I, ch. V (Arius disputes with Alexander), ch. VIII (the synod at Nicaea), chs. XXV-XXVI (Arius recalled through a presbyter at court), chs. XXXIV-XXXV (Athanasius condemned) and ch. XXXIX (Constantine baptized at Nicomedia shortly before his death) read for nicaea-chalcedon. Described, not quoted.",
+    "checked": "corpus"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'Ecclesiastical History (c. 439)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "032cfcd9fa2e52f097f0a10c08ffc690df21245d5b08ee4cf81f721c5d8ee8d1",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

@@ -9,6 +9,10 @@
     "title": "Does the Trinity mean three gods?",
     "topic": "faith",
     "summary": "One God, eternally Father, Son and Holy Spirit.",
+    "format": "short-answer",
+    "debates": [
+      "craig-ally-god"
+    ],
     "answer": {
       "id": "answer",
       "text": "No. There is one God in three distinct persons: Father, Son and Holy Spirit. Each person is fully God; they are not three gods, parts of God or successive disguises. This is the God revealed in Scripture, whom Christians worship.",
@@ -131,6 +135,123 @@
           }
         ],
         "title": "The Trinity and our salvation"
+      },
+      {
+        "id": "three-errors",
+        "text": "The doctrine is easiest to grasp by what it denies. Tritheism says there are three gods; Scripture says the Lord is one. Modalism says one person wears three masks in turn, Father in creation, Son at the cross, Spirit at Pentecost; yet at Jesus' baptism all three are present at once. Arianism says the Son is the first and highest creature, not God; yet John says all things were made through the Word, so he cannot be one of the things made. The article on three errors about the Trinity takes each in turn.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Deuteronomy 6:4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 3:16-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 1:1-3"
+          },
+          {
+            "kind": "source",
+            "source": "athanasius-against-arians",
+            "locator": "Discourse I"
+          }
+        ],
+        "title": "Three errors the church rejected"
+      },
+      {
+        "id": "son-spirit",
+        "text": "The New Testament gives the Son the names, works and worship that belong to God alone: Thomas calls him my Lord and my God, Hebrews applies to him a psalm addressed to God, and Paul calls him our great God and Saviour. The Spirit is not a force but a person who can be lied to, grieved and taught by, who searches the deep things of God and speaks what he hears; and to lie to the Spirit is to lie to God. The Baptist Faith and Message confesses the Spirit as the Spirit of God, fully divine (article II). Basil of Caesarea defended in about 375 that the Spirit is to be glorified together with the Father and the Son.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "John 20:28"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 1:8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Titus 2:13"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 5:3-4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 4:30"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 2:10-11"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article II"
+          },
+          {
+            "kind": "source",
+            "source": "basil-holy-spirit",
+            "locator": "whole work"
+          }
+        ],
+        "title": "The Son and the Spirit are God"
+      },
+      {
+        "id": "history",
+        "text": "The councils did not invent the doctrine; they defended what the churches already worshipped. At Nicaea in 325 the bishops confessed the Son to be of one being with the Father, against Arius. At Constantinople in 381 the creed was enlarged to confess the Spirit, the Lord and giver of life, worshipped and glorified with the Father and the Son. At Chalcedon in 451 the church confessed one Christ in two natures. The timeline from Nicaea to Chalcedon gives the dates and the disputes between them.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "nicene-creed-381",
+            "locator": "Paragraphs 2–4"
+          },
+          {
+            "kind": "source",
+            "source": "chalcedon-definition-451",
+            "locator": "whole text"
+          },
+          {
+            "kind": "source",
+            "source": "socrates-church-history",
+            "locator": "Book I, chs. V, VIII"
+          }
+        ],
+        "title": "From Nicaea to Chalcedon"
+      },
+      {
+        "id": "submission",
+        "text": "In 2016 evangelicals argued publicly over whether the Son's submission to the Father belongs only to his mission as man or also to his eternal relation to the Father. Some, including the Southern Baptist theologian Bruce Ware, hold that it is eternal; others, including the writers of Trinity without Hierarchy, hold that eternal submission departs from Nicaea. Both sides confess the Son fully God, equal in being. This site does not settle the question, which the Baptist Faith and Message does not address.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "ware-starke-one-god",
+            "locator": "whole work"
+          },
+          {
+            "kind": "source",
+            "source": "bird-harrower-trinity",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 15:28"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Philippians 2:6-8"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article II"
+          }
+        ],
+        "title": "An open question: is the Son's submission eternal?"
       }
     ],
     "objection": "Isn't the Trinity a contradiction?",
@@ -154,6 +275,117 @@
         }
       ]
     },
+    "objections": [
+      {
+        "id": "word-missing",
+        "heldBy": [
+          "Muslim and Unitarian critics",
+          "Jehovah's Witnesses"
+        ],
+        "objection": "The word Trinity is not in the Bible, so the doctrine cannot be biblical.",
+        "reply": {
+          "id": "word-missing-reply",
+          "text": "Words like Trinity are names for what the texts teach, as monotheism is not a biblical word either. The test is whether Scripture teaches one God, and Father, Son and Spirit each as God and as distinct persons. It does, and it names the three together in the one baptismal name and in Paul's blessing.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 28:19"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 13:14"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Deuteronomy 6:4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "nicaea-invented",
+        "heldBy": [
+          "popular claims, e.g. in The Da Vinci Code"
+        ],
+        "objection": "The Trinity was invented at Nicaea in 325, when the emperor Constantine forced it on the church.",
+        "reply": {
+          "id": "nicaea-invented-reply",
+          "text": "The church baptized in the threefold name and worshipped Jesus long before 325. Nor did Constantine settle the matter: within a few years he recalled Arius, and Athanasius, Nicaea's chief defender, was condemned and sent into exile. The doctrine prevailed through decades of argument from Scripture, against emperors more often than with them.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 28:19"
+            },
+            {
+              "kind": "source",
+              "source": "socrates-church-history",
+              "locator": "Book I, chs. XXV–XXXV"
+            },
+            {
+              "kind": "source",
+              "source": "athanasius-against-arians",
+              "locator": "Discourse I"
+            }
+          ]
+        }
+      },
+      {
+        "id": "greater",
+        "heldBy": [
+          "Arius (fourth century)",
+          "Jehovah's Witnesses today"
+        ],
+        "objection": "Jesus said, The Father is greater than I. How can he be equal to the Father?",
+        "reply": {
+          "id": "greater-reply",
+          "text": "Jesus said this on the night before he died, as the one who had taken the form of a servant. Athanasius read greater as pointing to the Father as the one from whom the Son is begotten, not greater in being or in time. Many also read it of the mission, in which the Son is sent by the Father; greater in office in that mission is not greater in being. The same Gospel records Jesus saying that he and the Father are one. The article on Jesus' hard sayings takes this and three similar texts.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 14:28"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Philippians 2:6-8"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 10:30"
+            },
+            {
+              "kind": "source",
+              "source": "athanasius-against-arians",
+              "locator": "Discourse I, ch. XIII (§58)"
+            }
+          ]
+        }
+      },
+      {
+        "id": "a-god",
+        "heldBy": [
+          "Jehovah's Witnesses (the New World Translation of John 1:1)"
+        ],
+        "objection": "John 1:1 should be translated the Word was a god, since the Greek has no article before God.",
+        "reply": {
+          "id": "a-god-reply",
+          "text": "In the Greek of John 1:1 God stands first and without the article to describe what the Word is, not to name him as a second, lesser god; John is a Jew who believed in one God, so a lesser god beside God would contradict his whole Gospel. The same Gospel ends with Thomas calling Jesus my Lord and my God, and verse 3 says that nothing that was made was made without the Word.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 1:1-3"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 20:28"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Isaiah 43:10"
+            }
+          ]
+        }
+      }
+    ],
     "limit": {
       "id": "limit",
       "text": "We know what God reveals without comprehending God exhaustively. Mystery does not permit us to replace his revelation with a different god.",
@@ -190,6 +422,14 @@
       {
         "reference": "John 1:1-3",
         "note": "The Word and God"
+      },
+      {
+        "reference": "Matthew 3:16-17",
+        "note": "Father, Son and Spirit at the baptism"
+      },
+      {
+        "reference": "Acts 5:3-4",
+        "note": "Lying to the Spirit is lying to God"
       }
     ],
     "related": [
@@ -199,13 +439,23 @@
       "titles-of-jesus",
       "five-ways",
       "god-reality-glossary",
-      "ontological-argument"
+      "ontological-argument",
+      "trinity-errors",
+      "nicaea-chalcedon",
+      "hard-sayings-son",
+      "why-god-became-man",
+      "learning-to-pray"
     ],
     "keywords": [
       "Trinity",
       "foundation",
       "persons",
-      "being"
+      "being",
+      "Nicaea",
+      "modalism",
+      "Arianism",
+      "Holy Spirit",
+      "eternal submission"
     ]
   },
   "reviews": [
@@ -253,6 +503,15 @@
       "date": "2026-11-28",
       "contentHash": "f1d86db353830637e2b01021bdcdb76398f05e00cb93d806ede49abee1fe2d80",
       "basisHash": "dde3ba34c97ae7e8e0b4d5cc01b402d49a6ebb733bede8c8acbc1d6659dc082b"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): study deepened to its format's depth target, 'Does the Trinity mean three gods?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "a07f2d0363a477601b4dd9eb8849557344118c4e036e8de3c5cb51da3cba412c",
+      "basisHash": "db953faa4fb5053bae00025dd5255a9b209a931aa64d7ee062284ce6f6d23e77"
     }
   ]
 }

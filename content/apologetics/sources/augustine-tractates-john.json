@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "augustine-tractates-john",
+  "order": 469,
+  "publication": "published",
+  "content": {
+    "title": "Tractates on the Gospel of John",
+    "author": "Augustine of Hippo · Nicene and Post-Nicene Fathers, first series vol. 7 (1888), tr. John Gibb and James Innes",
+    "kind": "Commentary",
+    "url": "https://ccel.org/ccel/schaff/npnf107",
+    "role": "Historic Christian witness",
+    "note": "Augustine's sermons on John's Gospel. Tractate 29, on John 7:14-18, gives his best-known account of faith seeking understanding. Public domain (1888 translation).",
+    "read": "Held in this project's corpus: sources/library/source-patristic-ccel/npnf107.txt. 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): Tractate 29, §6 ('Understanding is the reward of faith') read for faith-and-reason; that phrase quoted.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Nicene and Post-Nicene Fathers, first series vol. 7, tr. John Gibb and James Innes (1888)",
+      "basis": "Printed in 1888 and held as CCEL's text of that printing: public domain in the US and, its translators long dead, worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'Tractates on the Gospel of John'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "6d3d99fb930750fd37f3329c3e0f7cdabdddbf2e4c600675840654227893e879",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

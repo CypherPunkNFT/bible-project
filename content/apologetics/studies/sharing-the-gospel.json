@@ -1,0 +1,358 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "sharing-the-gospel",
+  "order": 105,
+  "publication": "published",
+  "content": {
+    "title": "Sharing the gospel: questions people ask",
+    "topic": "faith",
+    "summary": "Twelve plain questions Christians ask about telling others about Jesus, answered from Scripture, the Baptist Faith and Message and Spurgeon's lectures on winning souls.",
+    "format": "faq",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "The Baptist Faith and Message says it is the duty of every child of God to seek constantly to win the lost to Christ by verbal witness undergirded by a Christian lifestyle. Many believers want to and do not know how to begin, or fear doing it badly. These answers are for them. They draw on Scripture first and on C. H. Spurgeon, the Baptist preacher whose lectures The Soul-Winner were printed in 1895.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article XI"
+        },
+        {
+          "kind": "source",
+          "source": "spurgeon-soul-winner",
+          "locator": "Prefatory note"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Romans 1:16"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "what",
+        "text": "Paul summed it up as the message of first importance: Christ died for our sins according to the Scriptures, he was buried, and he was raised on the third day. God made us and we have turned from him; Christ, God the Son, died in our place and rose again; whoever repents and trusts him is forgiven and made new. The Baptist Faith and Message says salvation is offered freely to all who accept Jesus Christ as Lord and Saviour.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 15:3-5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 3:23-24"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article IV"
+          }
+        ],
+        "question": "What is the gospel, in a few sentences?"
+      },
+      {
+        "id": "who",
+        "text": "Every Christian. When the Jerusalem church was scattered by persecution, the scattered believers went about preaching the word wherever they went, and they were ordinary believers, not apostles. Peter tells all believers to be ready to give a reason for their hope. The Baptist Faith and Message calls it the duty and privilege of every follower of Christ.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 8:4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Peter 3:15-16"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article XI"
+          }
+        ],
+        "question": "Is every Christian meant to share it, or only pastors?"
+      },
+      {
+        "id": "answers",
+        "text": "You do not need to know everything to say what you know. The man born blind could not answer the Pharisees' theology, but he could say, I was blind, but now I see. The rulers saw that Peter and John were unschooled, ordinary men and recognised that they had been with Jesus. When you do not know, say so, and promise to find out; this library exists partly for that.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "John 9:25"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 4:13"
+          }
+        ],
+        "question": "What if I do not know the answers to people's questions?"
+      },
+      {
+        "id": "start",
+        "text": "Jesus began with a request for a drink and moved to living water. Paul told the Colossians to let their speech be gracious, seasoned with salt, so that they would know how to answer everyone. Ask questions, listen, and look for the place where someone's own words open a door. Spurgeon wanted every church to make sure no visitor went away without a personal warning, a personal invitation, and a personal exhortation to come to Christ.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "John 4:7-10"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Colossians 4:5-6"
+          },
+          {
+            "kind": "source",
+            "source": "spurgeon-soul-winner",
+            "locator": "'How to induce our people to win souls', p. 119"
+          }
+        ],
+        "question": "How do I start a conversation?"
+      },
+      {
+        "id": "rude",
+        "text": "Coercion is wrong, and Baptists have defended everyone's religious liberty for four centuries. But persuasion is not coercion. Paul wrote, we try to persuade men, and he renounced deceit, commending himself to every conscience by setting forth the truth plainly. Spurgeon also warned against poaching members from other churches: the aim is to bring souls to Christ, he said, not to make converts to our synagogue.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 5:11"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 4:2"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article XVII"
+          },
+          {
+            "kind": "source",
+            "source": "spurgeon-soul-winner",
+            "locator": "'What is it to win a soul?', p. 9"
+          }
+        ],
+        "question": "Isn't it rude to try to change someone's religion?"
+      },
+      {
+        "id": "ask",
+        "text": "The same thing Jesus and the apostles asked: repent and believe the gospel. Paul testified to Jews and Greeks alike about repentance to God and faith in our Lord Jesus Christ. To believe is to trust Christ himself, to confess him as Lord and to believe that God raised him from the dead. The Baptist Faith and Message calls repentance and faith inseparable experiences of grace.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Mark 1:15"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 20:21"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 10:9-10"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article IV"
+          }
+        ],
+        "question": "What should I ask someone to do?"
+      },
+      {
+        "id": "prayer",
+        "text": "Many Baptists help a new believer put their trust into words, and Scripture promises that everyone who calls on the name of the Lord will be saved. But no set form of words saves; the tax collector's prayer was seven words long and came from the heart. What matters is that the person truly turns to Christ, not that they repeat a sentence. Spurgeon warned against being in a hurry to count converts.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 10:13"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 18:13-14"
+          },
+          {
+            "kind": "source",
+            "source": "spurgeon-soul-winner",
+            "locator": "'What is it to win a soul?', p. 33"
+          }
+        ],
+        "question": "Should I lead them in a sinner's prayer?"
+      },
+      {
+        "id": "spirit",
+        "text": "God does. The Holy Spirit convicts the world of sin, righteousness and judgment, and the Lord opened Lydia's heart to respond to Paul's message. Paul planted, Apollos watered, but God gave the growth. That frees you from pressure: your part is to be faithful, not to produce results.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "John 16:8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 16:14"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 3:6-7"
+          }
+        ],
+        "question": "Who actually brings someone to faith?"
+      },
+      {
+        "id": "election",
+        "text": "Because God saves through the preaching of his word: how can they believe in one of whom they have not heard? When Paul was afraid at Corinth, the Lord told him to keep speaking, because he had many people in that city. Southern Baptists who differ on the details of election agree that God's purpose of grace is consistent with human free agency, and that we must preach to all. The article on election sets out the views.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 10:13-15"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 18:9-10"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article V"
+          }
+        ],
+        "question": "If God chooses who will be saved, why should I evangelise?"
+      },
+      {
+        "id": "no",
+        "text": "Then you are in good company. When Paul spoke of the resurrection at Athens, some mocked, some wanted to hear more, and a few believed. Peter tells believers to answer with gentleness and respect, keeping a clear conscience. A refusal today is not the end of the story; keep praying and stay a friend. The case study on Paul at Athens shows all three responses.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:32-34"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Peter 3:15-16"
+          }
+        ],
+        "question": "What if they say no, or laugh at me?"
+      },
+      {
+        "id": "family",
+        "text": "Often, yes. Jesus sent the healed man home to tell his own people how much the Lord had done for him, and Andrew first found his brother Simon. Family members know your life, which makes your words harder to dismiss and your failures harder to hide. Spurgeon urged Sunday-school teachers to take children one by one into a room alone and pray with them.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Mark 5:19"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 1:40-42"
+          },
+          {
+            "kind": "source",
+            "source": "spurgeon-soul-winner",
+            "locator": "'How to raise the dead', p. 148"
+          }
+        ],
+        "question": "Should I start with my family?"
+      },
+      {
+        "id": "religions",
+        "text": "Speak with the same respect you would want. Jesus said, I am the way and the truth and the life; no one comes to the Father except through me, and Peter said there is no other name by which we must be saved. Those claims are why Christians share the gospel with Muslims, Jews, Hindus and the non-religious alike. Learn what your friend actually believes before you answer it; this library's worldview articles can help.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "John 14:6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 4:12"
+          }
+        ],
+        "question": "What about people of other religions?"
+      },
+      {
+        "id": "why",
+        "text": "Because people are eternal. Proverbs says he who wins souls is wise, and Daniel that those who lead many to righteousness will shine like the stars for ever. Spurgeon explained the proverb: the soul-winner is wise because he has chosen immortal souls, whose existence shall outlast the stars, as his material. We are ambassadors for Christ, as though God were making his appeal through us.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Proverbs 11:30"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Daniel 12:3"
+          },
+          {
+            "kind": "source",
+            "source": "spurgeon-soul-winner",
+            "locator": "'Soul-winning explained', p. 229"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 5:20"
+          }
+        ],
+        "question": "Why does it matter so much?"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "These are short answers to common questions, not a training course; churches and mission boards offer fuller ones. Spurgeon is quoted from the 1895 Revell printing of The Soul-Winner, which is in the public domain.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "spurgeon-soul-winner",
+          "locator": "title page"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article XI"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Acts 8:26-36",
+        "note": "Philip and the Ethiopian"
+      },
+      {
+        "reference": "John 4:1-42",
+        "note": "Jesus and the Samaritan woman"
+      },
+      {
+        "reference": "Romans 10:9-17",
+        "note": "How beautiful are the feet"
+      }
+    ],
+    "related": [
+      "conversation",
+      "paul-at-athens",
+      "faith-and-reason",
+      "apologetic-methods",
+      "election",
+      "grace"
+    ],
+    "keywords": [
+      "evangelism",
+      "sharing the gospel",
+      "witness",
+      "soul-winning",
+      "Spurgeon",
+      "sinner's prayer",
+      "Great Commission",
+      "persuasion",
+      "religious liberty"
+    ],
+    "debates": [
+      "craig-hitchens",
+      "lennox-dawkins"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Sharing the gospel: questions people ask', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "58998c19edf3ba37f8155f57c9d863dcba211e4e8f236e8237bd6a38deed9add",
+      "basisHash": "644fe4d82f49aa7b6d6861eed48fb784e492f979bc3b05612091f096c8b76bbe"
+    }
+  ]
+}

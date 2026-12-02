@@ -12,7 +12,7 @@
     "url": "https://www.gutenberg.org/ebooks/18269",
     "role": "Catholic contribution · limited scope",
     "note": "The Catholic mathematician's notes for an apology for Christianity, including the wager and the hiddenness of God. Cited for these arguments, labelled as a Catholic writer's. Public domain: may be quoted, with the translator or edition named and an exact locator.",
-    "read": "Downloaded 2026-11-27 to sources/gutenberg/ (Project Gutenberg #18269) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article. 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0): Pensées 194, 242, 430, 555-556 and 584 (Trotter's numbering) read in the held Gutenberg text for hiddenness, hiddenness-argument and doubt-glossary; paraphrased, not quoted. The held text is the 1958 Dutton printing with T. S. Eliot's introduction, so no public-domain edition is recorded here.",
+    "read": "Downloaded 2026-11-27 to sources/gutenberg/ (Project Gutenberg #18269) (checksum in Website/SOURCES.md, 'Apologetics fields: the Baptist footing'). Not yet read for any article. 2026-12-01 (plan APOLOGETICS-FIELDS step 10, Suffering & doubt, job 39b461e0): Pensées 194, 242, 430, 555-556 and 584 (Trotter's numbering) read in the held Gutenberg text for hiddenness, hiddenness-argument and doubt-glossary; paraphrased, not quoted. The held text is the 1958 Dutton printing with T. S. Eliot's introduction, so no public-domain edition is recorded here. 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): Pensées 233, 277 and 282 read in the held text for faith-and-reason.",
     "checked": "corpus"
   },
   "reviews": [
@@ -32,6 +32,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job 39b461e0); not independent human theological approval.",
       "date": "2026-12-01",
       "contentHash": "ea18ab303672fa010e802721f416d40e90020f2b68b06213d9f83b4446654e95",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): a step-11 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "a857f14fac1c5365489e34fe703ecfb83187a8f1f4b80d7311b9a5e9ef08cd7e",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

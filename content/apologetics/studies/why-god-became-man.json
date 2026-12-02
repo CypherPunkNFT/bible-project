@@ -1,0 +1,261 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "why-god-became-man",
+  "order": 98,
+  "publication": "published",
+  "content": {
+    "title": "Why God became man",
+    "topic": "faith",
+    "summary": "Two classic answers read slowly: Athanasius's On the Incarnation (c. 318) and Anselm's Cur Deus Homo (1098), with what Scripture and the Baptist confession say.",
+    "format": "reading",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Christians confess that the eternal Son became man, conceived by the Holy Spirit and born of the virgin Mary, fully God and fully man. Why did he have to? Two of the church's most famous books ask exactly that question. Athanasius, a young man in Alexandria, wrote On the Incarnation, probably before the Arian controversy broke out, though some scholars date it to the mid-330s. Anselm, archbishop of Canterbury, wrote Cur Deus Homo, Why God Became Man, in the 1090s. Their answers differ in emphasis and agree at the centre. Read the extracts slowly, with the notes.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "John 1:14"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Galatians 4:4-5"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II"
+        }
+      ]
+    },
+    "extracts": [
+      {
+        "id": "athanasius-8",
+        "source": "athanasius-incarnation",
+        "locator": "§8.2",
+        "edition": "Nicene and Post-Nicene Fathers, second series vol. 4, tr. Archibald Robertson (1892)",
+        "translator": "Archibald Robertson",
+        "text": "He took pity on our race, and had mercy on our infirmity, and condescended to our corruption, and, unable to bear that death should have the mastery--lest the creature should perish, and His Father's handiwork in men be spent for nought--He takes unto Himself a body, and that of no different sort from ours.",
+        "note": {
+          "id": "athanasius-8-note",
+          "text": "Athanasius begins with God's pity. Humanity, made in God's image, was sliding back toward the nothing it came from, by sin and death; the Word who made it could not let his handiwork perish. Note the last phrase: of no different sort from ours. The Son did not appear to be human or wear a human costume; he took a real body, as the Gospels insist, born, hungry, tired and mortal.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 1:14"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 2:14-15"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 2:7"
+            }
+          ]
+        }
+      },
+      {
+        "id": "athanasius-7",
+        "source": "athanasius-incarnation",
+        "locator": "§7.5",
+        "edition": "Nicene and Post-Nicene Fathers, second series vol. 4, tr. Archibald Robertson (1892)",
+        "translator": "Archibald Robertson",
+        "text": "For His it was once more both to bring the corruptible to incorruption, and to maintain intact the just claim of the Father upon all. For being Word of the Father, and above all, He alone of natural fitness was both able to recreate everything, and worthy to suffer on behalf of all and to be ambassador for all with the Father.",
+        "note": {
+          "id": "athanasius-7-note",
+          "text": "Just before this, Athanasius asks whether repentance would be enough, and answers that it would not: it would not satisfy God's just word that sin brings death, and it would not undo the corruption sin had brought. Only the Creator could re-create; only one worthy of all could suffer for all. Here the two sides of the cross meet, God's justice upheld and humanity restored, a pairing Anselm would develop.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Romans 3:25-26"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 5:17-21"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Colossians 1:19-20"
+            }
+          ]
+        }
+      },
+      {
+        "id": "anselm-weight",
+        "source": "anselm-proslogium",
+        "locator": "Cur Deus Homo I.21",
+        "edition": "St. Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo, translated by Sidney Norton Deane (Chicago: Open Court, 1903)",
+        "translator": "Sidney Norton Deane",
+        "text": "Boso. Did I not hear you question the thing, I should suppose that a single repentant feeling on my part would blot out this sin. Anselm. You have not as yet estimated the great burden of sin.",
+        "note": {
+          "id": "anselm-weight-note",
+          "text": "Anselm writes as a dialogue with his pupil Boso. Here Boso voices what most people assume: surely being sorry is enough? Anselm's reply is the turning point of the book. We underrate sin because we measure it by ourselves, not by the God against whom it is done. Scripture's own language agrees: against you, you only, have I sinned.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Psalms 51:3-4"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Isaiah 6:5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 3:23"
+            }
+          ]
+        }
+      },
+      {
+        "id": "anselm-god-man",
+        "source": "anselm-proslogium",
+        "locator": "Cur Deus Homo II.6",
+        "edition": "St. Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo, translated by Sidney Norton Deane (Chicago: Open Court, 1903)",
+        "translator": "Sidney Norton Deane",
+        "text": "Anselm. Therefore none but God can make this satisfaction. Boso. So it appears. Anselm. But none but a man ought to do this, otherwise man does not make the satisfaction.",
+        "note": {
+          "id": "anselm-god-man-note",
+          "text": "This is the most quoted step in the book. The debt is humanity's, so a man must pay it; it is greater than anything a creature could give, so only God can pay it. Therefore the one who pays must be both: the God-man. Anselm framed this in the language of honour and satisfaction familiar in his world, and Protestants later restated it as Christ bearing the penalty of sin in our place. The Baptist Faith and Message speaks of his substitutionary death on the cross.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "1 Timothy 2:5-6"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 2:17"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article II"
+            }
+          ]
+        }
+      },
+      {
+        "id": "anselm-natures",
+        "source": "anselm-proslogium",
+        "locator": "Cur Deus Homo II.7",
+        "edition": "St. Anselm: Proslogium; Monologium; An Appendix in Behalf of the Fool by Gaunilon; and Cur Deus Homo, translated by Sidney Norton Deane (Chicago: Open Court, 1903)",
+        "translator": "Sidney Norton Deane",
+        "text": "The Divine and human natures cannot alternate, so that the Divine should become human or the human Divine; nor can they be so commingled as that a third should be produced from the two which is neither wholly Divine nor wholly human.",
+        "note": {
+          "id": "anselm-natures-note",
+          "text": "Anselm draws the conclusion that Chalcedon had stated six centuries earlier: the God-man must be perfect God and perfect man in one person, not a mixture that is neither. If he were less than God he could not pay; if less than man he would not pay for us. In the next chapter Anselm argues that he must come from Adam's race, born of a woman, and fittingly of a virgin.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "chalcedon-definition-451",
+              "locator": "whole text"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 1:35"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 1:20-23"
+            }
+          ]
+        }
+      },
+      {
+        "id": "athanasius-54",
+        "source": "athanasius-incarnation",
+        "locator": "§54.3",
+        "edition": "Nicene and Post-Nicene Fathers, second series vol. 4, tr. Archibald Robertson (1892)",
+        "translator": "Archibald Robertson",
+        "text": "For He was made man that we might be made God; and He manifested Himself by a body that we might receive the idea of the unseen Father; and He endured the insolence of men that we might inherit immortality.",
+        "note": {
+          "id": "athanasius-54-note",
+          "text": "This is Athanasius's most famous sentence, and it needs care. By made God he does not mean that believers become divine in being, which he denies everywhere; he means that they are brought to share in God's life, immortality and holiness by grace, what Peter calls sharing in the divine nature. Baptists usually say this in other words: adoption as God's children and, at the last, glorification. The pattern is what matters: he became what we are so that we might receive what he gives.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "2 Peter 1:4"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Galatians 4:4-7"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 8:9"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 John 3:2"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Both writers are quoted from public-domain translations held in this project. Athanasius and Anselm wrote before the Reformation and are cited for their teaching on the incarnation, not as authorities on everything they held; Baptists, with other Protestants, describe the atonement chiefly as penal substitution, which the article on penal substitution sets out.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "athanasius-incarnation",
+          "locator": "§§7–8, 54"
+        },
+        {
+          "kind": "source",
+          "source": "anselm-proslogium",
+          "locator": "Cur Deus Homo I.21, II.6–7"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "John 1:1-14",
+        "note": "The Word became flesh"
+      },
+      {
+        "reference": "Hebrews 2:9-18",
+        "note": "Made like his brothers in every way"
+      },
+      {
+        "reference": "Philippians 2:5-11",
+        "note": "He emptied himself"
+      }
+    ],
+    "related": [
+      "virgin-birth",
+      "atonement-timeline",
+      "penal-substitution-objections",
+      "cross",
+      "god",
+      "nicaea-chalcedon",
+      "trinity-errors"
+    ],
+    "keywords": [
+      "incarnation",
+      "Athanasius",
+      "Anselm",
+      "Cur Deus Homo",
+      "God-man",
+      "two natures",
+      "virgin birth",
+      "satisfaction"
+    ],
+    "debates": [
+      "craig-ally-god"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Why God became man', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "2d05ae265f4c7006b70bdd46db26f60ad4ae5786091eccb2e11ec36b18a667af",
+      "basisHash": "c90965a96d5f8a5373a61d3a3bac837ba45bdae6d50f664760865905717d80f9"
+    }
+  ]
+}

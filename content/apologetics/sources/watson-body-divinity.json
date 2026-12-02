@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "watson-body-divinity",
+  "order": 484,
+  "publication": "published",
+  "content": {
+    "title": "A Body of Practical Divinity (1692), with its exposition of the Lord's Prayer",
+    "author": "Thomas Watson (London, 1692; published after his death)",
+    "kind": "Theology",
+    "url": "https://archive.org/details/bim_early-english-books-1641-1700_a-body-of-practical-divi_watson-thomas_1692",
+    "role": "Reformed exposition",
+    "note": "The Puritan Thomas Watson's sermons on the Westminster Shorter Catechism, published after his death, ending with his exposition of the Lord's Prayer (later printed on its own as The Lord's Prayer). Cited for that exposition. Public domain.",
+    "read": "Held in this project's corpus: sources/library/bulk/ia/bim_early-english-books-1641-1700_a-body-of-practical-divi_watson-thomas_1692.txt (Internet Archive OCR of the 1692 printing, with long s and OCR faults). 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): the introduction to the Lord's Prayer read for learning-to-pray; short extracts quoted with the long s and the OCR's obvious misreadings set right, and the spelling otherwise kept. 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): Also read: the preface ('Our Father') and the first petition ('Hallowed be thy Name'), for learning-to-pray.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "A Body of Practical Divinity (London, 1692), Internet Archive OCR",
+      "basis": "Watson died in 1686 and this printing is from 1692: public domain everywhere."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'A Body of Practical Divinity (1692), with its exposition of the Lord's Prayer'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "34365ade4c0cbed5a8511414e62cd7734dc38bb8d4d2f970bf18f6dcd0d9393c",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

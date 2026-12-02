@@ -12,8 +12,12 @@
     "url": "https://archive.org/details/churchorderteati0000jlda",
     "role": "Baptist exposition",
     "note": "Dagg's companion volume on the church, its ordinances and its government, the classic Southern Baptist statement of believer's baptism and congregational order. Public domain: may be quoted, with the translator or edition named and an exact locator. Name the 1858 text: the held scan may be a later reprint, so confirm its title page before quoting.",
-    "read": "Held in this project's corpus: the Internet Archive text sources/library/bulk/ia/churchorderteati0000jlda.txt (printing not yet confirmed), and Founders Ministries chapter pages. Not yet read for any article.",
-    "checked": "corpus"
+    "read": "Held in this project's corpus: the Internet Archive text sources/library/bulk/ia/churchorderteati0000jlda.txt (printing not yet confirmed), and Founders Ministries chapter pages. Not yet read for any article. 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): the title page shows the held scan is the Philadelphia printing of 1871 (Bible and Publication Society), a public-domain reprint of the 1858 work. Read: the contents; ch. I, secs. 2-4 (meaning of baptize, subjects, design); ch. IV (infant membership and the arguments for infant baptism, headings); ch. V, sec. 2 (the design of the Supper); ch. IX, sec. 1 (admission of members), for ordinances and why-church-matters. Quoted from the 1871 printing.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "A Treatise on Church Order (Philadelphia: Bible and Publication Society, 1871 printing; Internet Archive churchorderteati0000jlda)",
+      "basis": "Dagg died in 1884 and this printing was entered for copyright in 1871: public domain in the US and worldwide."
+    }
   },
   "reviews": [
     {
@@ -23,6 +27,15 @@
       "note": "AI-assisted register review of the record itself; no claim drawn from the source has been checked, and no article cites it yet. Not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "78c5e46bc68c455d8792c8f5cdf42d2e2ac9a20fdec783d4c1211fce1a73a106",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): a step-11 read note and a publicDomain record naming the held edition added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "a558ce178d82e86fcf505a446ef655332b3a53973390bd0a2f73dcd899badbb1",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

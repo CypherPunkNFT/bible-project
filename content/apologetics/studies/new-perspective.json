@@ -1,0 +1,431 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "new-perspective",
+  "order": 101,
+  "publication": "published",
+  "content": {
+    "title": "The New Perspective on Paul",
+    "topic": "faith",
+    "summary": "Since 1977 some scholars have argued that the Reformers misread Paul and the Judaism he answered. What Sanders, Dunn and Wright say, what they got right, and the replies.",
+    "format": "debate-guide",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "The New Perspective on Paul is not a single doctrine but a family of readings that began with E. P. Sanders's Paul and Palestinian Judaism (1977) and was given its name by James Dunn's lecture of 1982. Its claim is that the Judaism of Paul's day was not a religion of earning salvation by works, so that Paul's quarrel with it must have been about something else: chiefly whether Gentiles must become Jews to belong to God's people. Baptist scholars have engaged it closely. Many accept some of its historical findings while holding, with the Baptist Faith and Message, that justification is God's full acquittal of sinners who believe in Christ.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "sanders-paul-palestinian-judaism",
+          "locator": "thesis"
+        },
+        {
+          "kind": "source",
+          "source": "dunn-new-perspective",
+          "locator": "the lecture's thesis"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article IV"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "What both sides hold. Everyone in this debate, old perspective and new, agrees that Paul taught salvation through the death and resurrection of Jesus, that God's grace comes first, that Gentiles are included in God's people by faith and not by becoming Jews, and that a believer's life must change. Wright and his critics alike affirm the bodily resurrection and the deity of Christ. The argument is about what Paul meant by works of the law and by justification, not about whether the gospel is true.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Romans 3:29-30"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Ephesians 2:11-16"
+        },
+        {
+          "kind": "source",
+          "source": "wright-what-saint-paul",
+          "locator": "outline"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "reformation",
+        "label": "The Reformation reading",
+        "heldBy": [
+          "Luther and Calvin",
+          "The Reformed and Baptist confessions",
+          "Thomas Schreiner",
+          "John Piper"
+        ],
+        "texts": [
+          {
+            "reference": "Romans 4:1-8",
+            "note": "Wages and gift"
+          },
+          {
+            "reference": "Philippians 3:4-9",
+            "note": "A righteousness of my own"
+          }
+        ],
+        "case": {
+          "id": "reformation-case",
+          "text": "Paul's question is how a guilty sinner can stand before God, and his answer is that God credits righteousness to the one who trusts him, apart from any works. Works of the law means all that the law commands, and no one keeps it. Paul's own former life shows the danger: blameless as to righteousness in the law, he counted it loss to gain a righteousness from God through faith. Luther's lectures on Galatians, given in 1531, set this reading at the heart of the Reformation; Schreiner's Faith Alone (2015) and Piper's reply to Wright (2007) defend it today.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Romans 4:4-5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Galatians 3:10-11"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Philippians 3:6-9"
+            },
+            {
+              "kind": "source",
+              "source": "luther-galatians",
+              "locator": "lectures of 1531"
+            },
+            {
+              "kind": "source",
+              "source": "schreiner-faith-alone",
+              "locator": "whole"
+            },
+            {
+              "kind": "source",
+              "source": "piper-future-justification",
+              "locator": "whole"
+            }
+          ]
+        },
+        "reply": {
+          "id": "reformation-reply",
+          "text": "New Perspective writers answer that this reading drew more from the anxious conscience of a sixteenth-century monk than from Paul, who before Christ says he was blameless and does not seem to have felt guilty, and that it turned Paul's Jewish opponents into medieval merit-seekers. Defenders reply that Paul's diagnosis covers both Jew and Gentile and does not depend on how Paul once felt.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Philippians 3:6"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 3:9-20"
+            }
+          ]
+        }
+      },
+      {
+        "id": "sanders",
+        "label": "Sanders: covenantal nomism",
+        "heldBy": [
+          "E. P. Sanders (Paul and Palestinian Judaism, 1977)"
+        ],
+        "texts": [
+          {
+            "reference": "Galatians 1:13-14",
+            "note": "Paul's former life in Judaism"
+          },
+          {
+            "reference": "Romans 9:30-33",
+            "note": "Israel's pursuit of righteousness"
+          }
+        ],
+        "case": {
+          "id": "sanders-case",
+          "text": "Sanders surveyed Jewish writings from about 200 BC to AD 200 and concluded that they share a pattern he called covenantal nomism: Israel enters the covenant by God's gracious election, and stays in it by obedience, with sacrifice and repentance for failure. On this view first-century Judaism was a religion of grace, and Paul's objection to it was not legalism but simply that it was not faith in Christ: he reasoned from the solution, Christ, back to the plight.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "sanders-paul-palestinian-judaism",
+              "locator": "thesis"
+            }
+          ]
+        },
+        "reply": {
+          "id": "sanders-reply",
+          "text": "Critics accept that ancient Judaism spoke much of grace and that Christians had often caricatured it. They reply that the sources are more varied than one pattern, that staying in by obedience still makes final acceptance depend on works, and that Paul himself says Israel sought to establish their own righteousness. A religion can begin with grace and still lean on works at the end.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Romans 10:3"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 9:31-32"
+            },
+            {
+              "kind": "source",
+              "source": "schreiner-faith-alone",
+              "locator": "replies to the New Perspective"
+            }
+          ]
+        }
+      },
+      {
+        "id": "dunn",
+        "label": "Dunn: the works that divide",
+        "heldBy": [
+          "James D. G. Dunn (the Manson Memorial Lecture, 1982)"
+        ],
+        "texts": [
+          {
+            "reference": "Galatians 2:11-16",
+            "note": "Peter at Antioch"
+          },
+          {
+            "reference": "Romans 3:27-30",
+            "note": "God of Gentiles too"
+          }
+        ],
+        "case": {
+          "id": "dunn-case",
+          "text": "Dunn argued that the works of the law Paul rejects are chiefly the markers that set Jews apart from Gentiles: circumcision, the food laws and the sabbath. Paul's target was not good works in general but a nationalism that made these badges the test of membership. Galatians 2 supports him: the question at Antioch was whether Jewish believers could eat with Gentiles, and Paul's first statement about justification by faith comes in that setting.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "dunn-new-perspective",
+              "locator": "the lecture's thesis"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Galatians 2:11-16"
+            }
+          ]
+        },
+        "reply": {
+          "id": "dunn-reply",
+          "text": "Replies accept that the boundary markers were often in view, but note that Paul also speaks of works in general, of wages and of boasting, and that Romans 4:4-5 contrasts the worker with the one who does not work. Paul's argument moves from the law's badges to the law as a whole, which curses everyone who does not continue to do everything written in it. And in Ephesians, salvation not by works is set beside a separate passage on Jew and Gentile made one, as if Paul held both truths, not one in place of the other.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Romans 4:4-5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Galatians 3:10"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Ephesians 2:8-9"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Ephesians 2:11-16"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wright",
+        "label": "Wright: who belongs to God's people",
+        "heldBy": [
+          "N. T. Wright (What Saint Paul Really Said, 1997, and later works)"
+        ],
+        "texts": [
+          {
+            "reference": "Romans 1:16-17",
+            "note": "The righteousness of God revealed"
+          },
+          {
+            "reference": "Galatians 3:6-14",
+            "note": "The blessing of Abraham for the nations"
+          }
+        ],
+        "case": {
+          "id": "wright-case",
+          "text": "Wright argues that the gospel is the announcement that the crucified and risen Jesus is Lord, and that justification is God's declaration of who belongs to his covenant family, marked out by faith. The righteousness of God is chiefly his faithfulness to his covenant promises to Abraham. Present justification by faith anticipates a future verdict that will accord with the whole life lived. Wright is clear that salvation is by grace; he doubts that imputed righteousness is the right way to describe it, preferring to speak of union with Christ.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "wright-what-saint-paul",
+              "locator": "outline"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 1:16-17"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 2:6-7"
+            }
+          ]
+        },
+        "reply": {
+          "id": "wright-reply",
+          "text": "Piper's book-length reply argued that Wright's reading loses Paul's answer to the question of how sinners stand before God, and that the future verdict must rest on Christ's righteousness counted to us, not on a life lived. Baptists also note that Paul's term for the righteousness from God is set against a righteousness of my own, which is a question about the individual before God, not only about membership. Wright answered Piper in Justification (2009); the exchange is the best place to see both sides.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "piper-future-justification",
+              "locator": "whole"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Philippians 3:9"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 5:21"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "romans-3",
+        "text": "Romans 3 is a test case. Paul gathers Jew and Gentile alike under sin, so that every mouth may be silenced and the whole world held accountable to God. Then he says that no one will be justified by works of the law, and gives the reason: through the law comes awareness of sin. If works of the law were only badges of membership, the reason would not follow; Paul's point is that the law exposes everyone it measures. Yet in the same chapter he asks whether God is the God of Jews only, and answers that he justifies the circumcised and the uncircumcised by the same faith. Both concerns are Paul's.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 3:9-20"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 3:29-30"
+          }
+        ],
+        "title": "What the law does, in Romans 3"
+      },
+      {
+        "id": "reading",
+        "text": "Readers do not need to master the scholarship to test it. Read Romans 1 to 4 and Galatians 2 to 3 at a sitting, noting each time Paul says works, law, faith and righteousness, and ask of each verse whether it is about who belongs to God's people, about how a sinner stands before God, or about both. Most readers find both questions there, joined at the root: the same faith that unites Jew and Gentile is the faith that is credited as righteousness.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 4:9-16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Galatians 3:6-9"
+          }
+        ],
+        "title": "How to weigh the debate"
+      },
+      {
+        "id": "gains",
+        "text": "Even its critics grant three things. Ancient Judaism was not the caricature some Christian preaching had made of it: Jewish writers spoke often of God's mercy and election. The inclusion of Gentiles is not a side issue in Paul but at the centre of Romans, Galatians and Ephesians. And justification has a corporate side: those justified by faith are one family, so that Jews and Gentiles eat at the same table. Baptists, who practise the Supper together across every background, should welcome all three.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 3:29-30"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Galatians 3:28-29"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 2:14-16"
+          }
+        ],
+        "title": "What the New Perspective got right"
+      },
+      {
+        "id": "baptists",
+        "text": "The Baptist Faith and Message does not mention the New Perspective, but its article on salvation states the older reading in plain words: justification is God's gracious and full acquittal upon principles of his righteousness of all sinners who repent and believe, bringing them into peace and favour with God. Southern Baptist scholars such as Schreiner have answered the New Perspective at length while learning from it. Baptists hold that the question of the guilty sinner before a holy God is Paul's own, and that the answer is Christ's righteousness received by faith.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article IV"
+          },
+          {
+            "kind": "source",
+            "source": "schreiner-faith-alone",
+            "locator": "whole"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 5:1"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:33-34"
+          }
+        ],
+        "title": "Where Baptists stand"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "The modern books are in copyright and are described in outline from their own theses, not quoted; readers should read Sanders, Dunn and Wright in their own words before judging them. This article simplifies a debate of thousands of pages; the writers grouped under each view differ among themselves.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "sanders-paul-palestinian-judaism",
+          "locator": "thesis"
+        },
+        {
+          "kind": "source",
+          "source": "wright-what-saint-paul",
+          "locator": "outline"
+        },
+        {
+          "kind": "source",
+          "source": "dunn-new-perspective",
+          "locator": "the lecture's thesis"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Read Galatians 2:11-21. Notice that Paul's first words about justification come in a quarrel over a shared meal. What does that tell you about how the doctrine and the church's unity belong together?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Galatians 2:11-21"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Galatians 2:11-21",
+        "note": "Justified by faith, at the shared table"
+      },
+      {
+        "reference": "Philippians 3:4-11",
+        "note": "Paul's old righteousness and his new"
+      },
+      {
+        "reference": "Romans 3:21-31",
+        "note": "For Jews and Gentiles alike"
+      }
+    ],
+    "related": [
+      "justification-views",
+      "faith-alone-james",
+      "grace",
+      "paul-at-athens",
+      "covenant"
+    ],
+    "keywords": [
+      "New Perspective on Paul",
+      "E. P. Sanders",
+      "James Dunn",
+      "N. T. Wright",
+      "covenantal nomism",
+      "works of the law",
+      "justification",
+      "imputation",
+      "Piper",
+      "Schreiner"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'The New Perspective on Paul', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "ea4de224747dbb5c17d5c4d4c35ec9988f028279732418350ff9746627befc80",
+      "basisHash": "87835978a23385c33258bed8ba711c5768f859900a18742b9a3538c5d1bb8350"
+    }
+  ]
+}

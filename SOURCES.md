@@ -2814,3 +2814,77 @@ Held already and read for step 10 (no new download): Spurgeon's *Lectures to My 
 Edwards's *Justice of God* (1773 Boston reprint), Butler's *Analogy* (Malcom's 1873 edition), Pascal (Trotter), Hume's
 *Dialogues*, Dostoevsky (Garnett), Murray's *With Christ in the School of Prayer* and the Nicene and Post-Nicene Fathers
 volumes for Augustine.
+
+## Apologetics fields: Faith & witness — registered 1 December 2026 (nothing released)
+
+Step 11 of [Plans/APOLOGETICS-FIELDS.md](../Plans/APOLOGETICS-FIELDS.md) (sequence 60, Fortress job 6376544c) finished the
+Faith & witness list: three articles deepened (`conversation`, `god`, `grace`) and fifteen written (`faith-and-reason`,
+`growing-holy`, `paul-at-athens`, `trinity-errors`, `hard-sayings-son`, `nicaea-chalcedon`, `why-god-became-man`,
+`faith-alone-james`, `justification-views`, `new-perspective`, `ordinances`, `do-baptists-have-creeds`,
+`why-church-matters`, `sharing-the-gospel`, `learning-to-pray`); `apologetic-methods` (primary field God & reality)
+was already listed in this field too. They cite the 26 new source records below. 15 existing records now say
+in their `read` field what step 11 read or cited (`anselm-proslogium`, `aquinas-summa-part1`, `athanasius-incarnation`,
+`augustine-confessions`, `bfm-2000`, `dagg-church-order`, `first-london-1644`, `lbcf`, `luther-galatians`,
+`mcglothlin-confessions`, `new-hampshire-1833`, `orthodox-creed-1679`, `pascal-pensees`, `ramsay-st-paul`, `wcf`);
+`athanasius-incarnation` and `dagg-church-order` gained a `publicDomain` edition. The held Dagg is the
+Philadelphia printing of 1871, so it is quoted as that printing.
+
+**Quotations.** Only from held public-domain texts, each compared with the held file by script: Athanasius (NPNF, 1892),
+Anselm (Deane, 1903), Augustine's *Tractates on John*, Jerome, Ryle (1887), Wesley's *Plain Account*, Spurgeon's
+*Soul-Winner* (1895), Dagg (1871 printing), Bunyan (Offor's edition) and Watson (1692) in `learning-to-pray`, the last
+two as extracts naming the edition their source's `publicDomain` record gives; and councils and confessions from the
+site's creeds collection (Schaff's translations of Trent and Augsburg, Westminster, the 1644 and 1689 Baptist
+confessions, the Orthodox Creed in McGlothlin). Pascal is paraphrased, not quoted (the held printing is Dutton's 1958
+one); Calvin's *Institutes* III.17 is quoted in one phrase from Beveridge's translation as read on CCEL. The Baptist
+Faith and Message and the 1999 Joint Declaration are quoted only in short phrases. Other traditions' teaching on
+justification and the sacraments is given in their own confessions' words and labelled as theirs (doctrinal foundation,
+article 7). Every verse was read in the Berean Standard Bible and no verse's wording is stored whole (checked by script).
+
+**In copyright, cite only, not held** (`checked: none`; described in our own words, never quoted, no page numbers invented):
+
+| Record | Work | Role | Used by |
+|---|---|---|---|
+| `bird-harrower-trinity` | Michael F. Bird and Scott Harrower, eds. (Grand Rapids: Kregel Academic, 2019), *Trinity without Hierarchy: Reclaiming Nicene Orthodoxy in Evangelical Theology (2019)* | Scholarship · described, not quoted | `god`, `hard-sayings-son` |
+| `bruce-acts` | F. F. Bruce (Grand Rapids: Eerdmans, 1954; revised 1988), *Commentary on the Book of the Acts (New International Commentary on the New Testament)* | Scholarship · described, not quoted | `paul-at-athens` |
+| `dunn-new-perspective` | James D. G. Dunn, *The New Perspective on Paul (Manson Memorial Lecture, 1982), Bulletin of the John Rylands Library 65 (1983)* | Scholarship · described, not quoted | `new-perspective` |
+| `five-views-sanctification` | Melvin E. Dieter, Anthony A. Hoekema, Stanley M. Horton, J. Robertson McQuilkin and John F. Walvoord (Grand Rapids: Zondervan, 1987), *Five Views on Sanctification (1987)* | Scholarship · described, not quoted | `growing-holy` |
+| `piper-future-justification` | John Piper (Wheaton: Crossway, 2007), *The Future of Justification: A Response to N. T. Wright (2007)* | Scholarship · described, not quoted | `new-perspective` |
+| `sanders-paul-palestinian-judaism` | E. P. Sanders (London: SCM; Philadelphia: Fortress, 1977), *Paul and Palestinian Judaism: A Comparison of Patterns of Religion (1977)* | Scholarship · described, not quoted | `new-perspective` |
+| `schreiner-faith-alone` | Thomas R. Schreiner (Grand Rapids: Zondervan, 2015), *Faith Alone: The Doctrine of Justification (2015)* | Scholarship · described, not quoted | `faith-alone-james`, `new-perspective` |
+| `ware-starke-one-god` | Bruce A. Ware and John Starke, eds. (Wheaton: Crossway, 2015), *One God in Three Persons: Unity of Essence, Distinction of Persons, Implications for Life (2015)* | Scholarship · described, not quoted | `god`, `hard-sayings-son` |
+| `wright-what-saint-paul` | N. T. Wright (Oxford: Lion; Grand Rapids: Eerdmans, 1997), *What Saint Paul Really Said (1997)* | Scholarship · described, not quoted | `justification-views`, `new-perspective` |
+
+**Read: held texts, the creeds collection and official pages:**
+
+| Record | Work | Checked | Public-domain edition | Used by |
+|---|---|---|---|---|
+| `athanasius-against-arians` | Athanasius of Alexandria · Nicene and Post-Nicene Fathers, second series vol. 4 (1892), tr. J. H. Newman, revised by Archibald Robertson, *Four Discourses Against the Arians (c. 339-345)* | corpus | — | `god`, `hard-sayings-son`, `nicaea-chalcedon`, `trinity-errors` |
+| `augsburg-confession` | Philip Melanchthon for the Lutheran princes · Schaff's translation on the site's creeds page, *The Augsburg Confession (1530)* | corpus | — | `justification-views`, `ordinances` |
+| `augustine-tractates-john` | Augustine of Hippo · Nicene and Post-Nicene Fathers, first series vol. 7 (1888), tr. John Gibb and James Innes, *Tractates on the Gospel of John* | corpus | yes | `faith-and-reason` |
+| `basil-holy-spirit` | Basil of Caesarea · Nicene and Post-Nicene Fathers, second series vol. 8 (1895), tr. Blomfield Jackson, *On the Holy Spirit (c. 375)* | corpus | — | `god`, `nicaea-chalcedon` |
+| `bunyan-works-offor` | John Bunyan · ed. George Offor (Glasgow: Blackie and Son, 1850s), Project Gutenberg #6046, *The Works of John Bunyan, vol. 1, ed. George Offor (including I Will Pray with the Spirit, 1663)* | corpus | yes | `learning-to-pray` |
+| `calvin-institutes-james` | John Calvin · Henry Beveridge translation (1845), CCEL text, *Institutes III.17: the promises of the law and the gospel reconciled* | edition | — | `faith-alone-james`, `grace` |
+| `jerome-luciferians` | Jerome · Nicene and Post-Nicene Fathers, second series vol. 6 (1893), tr. W. H. Fremantle, *Dialogue against the Luciferians (c. 379)* | corpus | yes | `nicaea-chalcedon` |
+| `joint-declaration-1999` | Lutheran World Federation and the Roman Catholic Church · Lutheran World Federation resource page, *Joint Declaration on the Doctrine of Justification (31 October 1999)* | edition | — | `grace`, `justification-views` |
+| `leo-tome` | Leo the Great · Nicene and Post-Nicene Fathers, second series vol. 12 (1895), tr. C. L. Feltoe, *Letter XXVIII, to Flavian (the Tome, 449)* | corpus | — | `nicaea-chalcedon` |
+| `owen-mortification` | John Owen · Text Creation Partnership transcription (EEBO-TCP A53715, CC0), as held in the site's teacher library, *Of the Mortification of Sin in Believers (1656)* | corpus | — | `growing-holy` |
+| `ryle-holiness` | J. C. Ryle (London: William Hunt, 1887), *Holiness: Its Nature, Hindrances, Difficulties, and Roots (enlarged edition, 1887)* | corpus | yes | `growing-holy` |
+| `socrates-church-history` | Socrates Scholasticus · Nicene and Post-Nicene Fathers, second series vol. 2 (1890), tr. A. C. Zenos, *Ecclesiastical History (c. 439)* | corpus | — | `god`, `nicaea-chalcedon` |
+| `spurgeon-soul-winner` | C. H. Spurgeon (New York: Fleming H. Revell, 1895), *The Soul-Winner; or, How to Lead Sinners to the Saviour (1895)* | corpus | yes | `faith-and-reason`, `sharing-the-gospel` |
+| `trent-sacraments` | Council of Trent · Schaff's translation on the site's creeds page, *Council of Trent, Seventh and Thirteenth Sessions: the sacraments, baptism and the Eucharist (1547, 1551)* | corpus | — | `ordinances` |
+| `trent-session-6` | Council of Trent · Schaff's translation on the site's creeds page, *Council of Trent, Sixth Session: Decree on Justification (13 January 1547)* | corpus | — | `faith-alone-james`, `grace`, `justification-views` |
+| `watson-body-divinity` | Thomas Watson (London, 1692; published after his death), *A Body of Practical Divinity (1692), with its exposition of the Lord's Prayer* | corpus | yes | `learning-to-pray` |
+| `wesley-plain-account` | John Wesley · The Works of John Wesley, ed. Thomas Jackson (1872), vol. 11, CCEL text, *A Plain Account of Christian Perfection (1766; as revised 1777)* | corpus | yes | `growing-holy` |
+
+**Downloaded 1 December 2026** into `sources/` and re-fetched by `scripts/fetch-sources.py`; each address was re-checked
+to reproduce the held file byte for byte:
+
+| File | What | Licence | SHA-256 |
+|---|---|---|---|
+| [spurgeon-soul-winner](sources/archive-org/spurgeon-soul-winner-1895.txt) | C. H. Spurgeon, *The Soul-Winner; or, How to Lead Sinners to the Saviour* (New York: Revell, 1895), Internet Archive OCR, item `soulwinnerorhowt00spur` · pp. 9-10, 33, 119, 148, 229 (`sharing-the-gospel`, `faith-and-reason`) | Public domain (1895; Spurgeon d. 1892) | 0161f4e46389337d |
+| [ryle-holiness](sources/archive-org/ryle-holiness-1887.txt) | J. C. Ryle, *Holiness*, enlarged edition (London: William Hunt, 1887), Internet Archive OCR, item `HolinessJ.C.Ryle1887` · preface, introduction, 'Sanctification' (`growing-holy`) | Public domain (1887; Ryle d. 1900) | 51a89f250a587bde |
+
+Held already and read for step 11 (no new download): the Nicene and Post-Nicene Fathers volumes for Athanasius,
+Augustine, Basil, Jerome, Leo and Socrates; Deane's Anselm; Owen's *Mortification*; Wesley's *Plain Account* (CCEL);
+Bunyan's works (Offor, Gutenberg #6046); Watson's *Body of Practical Divinity* (1692); Dagg's *Church Order*;
+McGlothlin's *Baptist Confessions*; and the creeds collection.

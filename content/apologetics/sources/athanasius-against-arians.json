@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "athanasius-against-arians",
+  "order": 464,
+  "publication": "published",
+  "content": {
+    "title": "Four Discourses Against the Arians (c. 339-345)",
+    "author": "Athanasius of Alexandria · Nicene and Post-Nicene Fathers, second series vol. 4 (1892), tr. J. H. Newman, revised by Archibald Robertson",
+    "kind": "Historical text",
+    "url": "https://ccel.org/ccel/schaff/npnf204",
+    "role": "Historic Christian witness",
+    "note": "Athanasius's answer to the Arian reading of the texts that seem to make the Son less than the Father: Proverbs 8:22, Colossians 1:15, John 14:28 and Mark 13:32 among them. Cited for how the fourth-century church read those texts. The 1892 printed translation is in the public domain; the held copy is CCEL's electronic text of it.",
+    "read": "Held in this project's corpus: CCEL's text export of NPNF II/4, sources/library/source-ccel/asset-lc01-d5e964c1e8ccf10c567e/original.txt (the same file as On the Incarnation). 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): Discourse II, chs. XIX-XXI (Proverbs 8:22 and 'first-born', Colossians 1:15), Discourse III, ch. XXIV (John 14:28 among the texts the Son spoke of the Father) and ch. XXVI onward (Mark 13:32, the Son's not knowing the day) located and read for hard-sayings-son. Described, not quoted.",
+    "checked": "corpus"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'Four Discourses Against the Arians (c. 339-345)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "9ffee9efe4c2508451ffc67163b215ff013f3b47d34ef25d7136f804f4b137fb",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

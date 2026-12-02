@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "leo-tome",
+  "order": 467,
+  "publication": "published",
+  "content": {
+    "title": "Letter XXVIII, to Flavian (the Tome, 449)",
+    "author": "Leo the Great · Nicene and Post-Nicene Fathers, second series vol. 12 (1895), tr. C. L. Feltoe",
+    "kind": "Historical text",
+    "url": "https://ccel.org/ccel/schaff/npnf212",
+    "role": "Historic Christian witness",
+    "note": "Leo of Rome's letter on the two natures of Christ, rejected at the second council of Ephesus (449) and received at Chalcedon (451). Cited for its place in the road to Chalcedon. Leo was bishop of Rome; cited for this letter's teaching on Christ, not for the papacy.",
+    "read": "Held in this project's corpus: sources/library/source-patristic-ccel/npnf212.txt. 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): the editor's introduction on the Tome's history (not read at Ephesus in 449, received at Chalcedon) and the Tome's own chapters on the two natures in one person read for nicaea-chalcedon. Described, not quoted.",
+    "checked": "corpus"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'Letter XXVIII, to Flavian (the Tome, 449)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "135868b908e458738e8364d4d996a6b0e3b96b43296dcd0c1c312041629000da",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

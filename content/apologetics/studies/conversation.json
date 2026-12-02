@@ -9,6 +9,10 @@
     "title": "How do we defend the faith without becoming combative?",
     "topic": "faith",
     "summary": "Christ is Lord; our witness should be truthful, gentle and clear.",
+    "format": "short-answer",
+    "debates": [
+      "craig-hitchens"
+    ],
     "answer": {
       "id": "answer",
       "text": "Peter commands readiness to give a reason for our hope with gentleness and respect, while honouring Christ as Lord. Faithful apologetics neither softens the gospel into agreeable generalities nor treats another person as an opponent to humiliate. We speak truth and depend on God to give repentance.",
@@ -55,7 +59,7 @@
       },
       {
         "id": "reason-2",
-        "text": "Our answer should name the Christian hope and its reason, not merely our preference. Southern Baptists confess that every Christian is to seek to win the lost by verbal witness undergirded by a Christian life (Baptist Faith and Message 2000, article XI).",
+        "text": "Our answer should name the Christian hope and its reason, not merely our preference. Southern Baptists confess that every Christian is to seek to win the lost by verbal witness undergirded by a Christian lifestyle (Baptist Faith and Message 2000, article XI).",
         "citations": [
           {
             "kind": "scripture",
@@ -132,6 +136,78 @@
           }
         ],
         "title": "Let Scripture do more than decorate the reply"
+      },
+      {
+        "id": "athens",
+        "text": "Acts 17 shows the pattern at work. Paul was deeply disturbed by a city full of idols, yet he did not begin with contempt. He reasoned daily in the synagogue and the marketplace, listened long enough to quote the Athenians' own altar and poets, and started from what they already sensed: that there is a God who made the world and is not far from any of us. He did not stop there. He called for repentance, named the coming judgement and pointed to the resurrection of Jesus as God's proof. Some mocked, some wanted to hear more, and a few believed. The article on Paul at Athens walks through the speech line by line.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:16-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:22-31"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:32-34"
+          },
+          {
+            "kind": "source",
+            "source": "ramsay-st-paul",
+            "locator": "ch. XI, §1"
+          }
+        ],
+        "title": "The Bible's own model: Paul at Athens"
+      },
+      {
+        "id": "exchanges",
+        "text": "A colleague says over lunch that all religions are basically the same. You might ask what she means: the same in teaching kindness, or the same in what they say about God? She says the second. You could agree that many traditions teach kindness, then gently note that they disagree on the central question, because Christianity says God became man and rose from the dead, and Islam says he did neither. Both cannot be right, and the honest course is to look at the evidence. You offer to read Luke's account of Easter with her. A grieving neighbour asks a different question: how could God let this happen? There an argument would be cruel. You sit with him, say you do not know why, pray if he wants you to, and later, when he asks, tell him why Christians still trust a God who himself suffered.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Proverbs 18:13"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 12:15"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:31"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Peter 3:15-16"
+          }
+        ],
+        "title": "Two conversations, told as they might go"
+      },
+      {
+        "id": "urgency",
+        "text": "Gentleness is not indifference. Southern Baptists confess that there is no salvation apart from personal faith in Jesus Christ as Lord (article IV), and that it is the duty and privilege of every follower of Christ to seek to make disciples of all nations (article XI). Paul's question still stands: how will people believe in one of whom they have not heard? That is why the manner matters so much. A message this urgent deserves a messenger who listens.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 10:14-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 4:12"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article IV"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article XI"
+          }
+        ],
+        "title": "Why it matters enough to speak"
       }
     ],
     "objection": "Does gentleness mean avoiding hard truths?",
@@ -149,6 +225,66 @@
         }
       ]
     },
+    "objections": [
+      {
+        "id": "disrespect",
+        "heldBy": [
+          "many in a religiously plural society",
+          "the view that faith is purely private"
+        ],
+        "objection": "Trying to convert people is disrespectful. In a plural society each person's beliefs are their own business, and telling someone they need to change religion treats them as a project.",
+        "reply": {
+          "id": "disrespect-reply",
+          "text": "Respect is shown by taking a person's beliefs seriously, which includes saying honestly where we differ, and then leaving them entirely free to answer. Baptists have long defended that freedom for everyone: the Baptist Faith and Message says that God alone is Lord of the conscience, that church and state should be separate, and that the church should not use the civil power to do its work (article XVII). The gospel is offered, never imposed. Paul told King Agrippa he wished all his hearers would become what he was, and then left them to decide.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article XVII"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 26:28-29"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 4:2"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 5:20"
+            }
+          ]
+        }
+      },
+      {
+        "id": "just-live-it",
+        "heldBy": [
+          "a common saying among believers",
+          "sometimes attributed to Francis of Assisi, without good evidence"
+        ],
+        "objection": "Preach the gospel at all times; if necessary, use words. Shouldn't I just live a good life and let people ask?",
+        "reply": {
+          "id": "just-live-it-reply",
+          "text": "A changed life matters, and Peter assumes people will ask about the hope they see in us. But the gospel is news about what Christ has done, and news has to be told. Faith comes from hearing the message, and Paul asks how anyone can hear without someone to tell them. The Baptist Faith and Message joins the two: verbal witness undergirded by a Christian lifestyle (article XI).",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "1 Peter 3:15"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 10:14-17"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article XI"
+            }
+          ]
+        }
+      }
+    ],
     "limit": {
       "id": "limit",
       "text": "A well-handled discussion cannot manufacture conversion. We plant and water; God gives growth. Do not judge faithfulness solely by whether the person immediately agrees.",
@@ -185,20 +321,36 @@
       {
         "reference": "Colossians 4:5-6",
         "note": "Speech seasoned with grace"
+      },
+      {
+        "reference": "Acts 17:22-31",
+        "note": "Paul at the Areopagus"
+      },
+      {
+        "reference": "Romans 10:14-17",
+        "note": "How will they hear?"
       }
     ],
     "related": [
       "grace",
       "church-harm",
       "islam-trinity",
-      "apologetic-methods"
+      "apologetic-methods",
+      "paul-at-athens",
+      "sharing-the-gospel",
+      "faith-and-reason",
+      "learning-to-pray",
+      "why-church-matters"
     ],
     "keywords": [
       "witness",
       "evangelism",
       "gentleness",
       "dialogue",
-      "listen"
+      "listen",
+      "Acts 17",
+      "Areopagus",
+      "religious liberty"
     ]
   },
   "reviews": [
@@ -237,6 +389,15 @@
       "date": "2026-11-28",
       "contentHash": "8ca35d3f1c102a68156db3e49a8e3810f8cffd7c476e9679df6ade69312abdb3",
       "basisHash": "624a384df426e9cde38a3fd23278618260e4d0467612b22f22055cd51d1464f4"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): study deepened to its format's depth target, 'How do we defend the faith without becoming combative?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "7c86a1c5b2919b19e72b91ba5ed5ed4a6db22e8be5700307e6ce91c096e45cdd",
+      "basisHash": "38f25c46e0b6849c35811c253abd86a55002e56b7ac4a9177d789ad84ef405ab"
     }
   ]
 }

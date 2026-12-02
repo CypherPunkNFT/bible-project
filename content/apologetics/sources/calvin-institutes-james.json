@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "calvin-institutes-james",
+  "order": 470,
+  "publication": "published",
+  "content": {
+    "title": "Institutes III.17: the promises of the law and the gospel reconciled",
+    "author": "John Calvin · Henry Beveridge translation (1845), CCEL text",
+    "kind": "Theology",
+    "url": "https://ccel.org/ccel/calvin/institutes.v.xviii.html",
+    "role": "Reformed exposition",
+    "note": "The chapter in which Calvin answers the use of James 2 against justification by faith alone (sections 11-12). Cited for the classic Protestant reading of James, labelled as Calvin's.",
+    "read": "2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): sections 11 and 12 read at ccel.org (Beveridge translation): James's 'faith' is an empty opinion, which he calls dead (11); James speaks 'of the manifestation, not of the imputation of righteousness' (12). That phrase quoted.",
+    "checked": "edition"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'Institutes III.17: the promises of the law and the gospel reconciled'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "b8d7eee826dd4e75aaf9637fc95b4e98bb00f5bf4fdbc6e28dd85e066ce20d8c",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

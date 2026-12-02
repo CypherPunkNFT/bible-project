@@ -229,6 +229,11 @@ DOWNLOADS = [
      "archive-org/douglass-narrative-1845.txt", None),
     ("las-casas-destruction", "https://archive.org/download/abriefaccountoft20321gut/20321.txt",
      "gutenberg/las-casas-destruction-20321.txt", None),
+    # Apologetics step 11 (Faith & witness): both re-fetched and matched to the held copies byte for byte.
+    ("spurgeon-soul-winner", "https://archive.org/download/soulwinnerorhowt00spur/soulwinnerorhowt00spur_djvu.txt",
+     "archive-org/spurgeon-soul-winner-1895.txt", None),
+    ("ryle-holiness", "https://archive.org/download/HolinessJ.C.Ryle1887/Holiness%20-%20J.C.%20Ryle%20-%201887_djvu.txt",
+     "archive-org/ryle-holiness-1887.txt", None),
 ]
 BUNDLED = [("faith-names", "cypherpunk-faith/faith-names.json"), ("faith-names-approved", "cypherpunk-faith/faith-names-approved.json")]
 

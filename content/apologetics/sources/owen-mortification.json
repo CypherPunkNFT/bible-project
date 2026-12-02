@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "owen-mortification",
+  "order": 480,
+  "publication": "published",
+  "content": {
+    "title": "Of the Mortification of Sin in Believers (1656)",
+    "author": "John Owen · Text Creation Partnership transcription (EEBO-TCP A53715, CC0), as held in the site's teacher library",
+    "kind": "Theology",
+    "url": "https://raw.githubusercontent.com/textcreationpartnership/A53715/master/A53715.xml",
+    "role": "Reformed exposition",
+    "note": "The Puritan treatise on Romans 8:13, on the believer's daily putting sin to death by the Spirit. Cited for the Reformed view of sanctification. Public domain; the TCP transcription is CC0.",
+    "read": "Held on this site: the teacher library record held-4603d4fd73838e698e523487eebb0484 (TCP A53715). 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): the record's title (the necessity, nature and means of mortification) and author confirmed for growing-holy; the treatise is described from its title and its well-known text, Romans 8:13, not quoted.",
+    "checked": "corpus"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'Of the Mortification of Sin in Believers (1656)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "bb52b1136f2a961a163895e3abdb3169371f7f6f7e67eaecb436d27755555105",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

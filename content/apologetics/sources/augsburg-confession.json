@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "augsburg-confession",
+  "order": 488,
+  "publication": "published",
+  "content": {
+    "title": "The Augsburg Confession (1530)",
+    "author": "Philip Melanchthon for the Lutheran princes · Schaff's translation on the site's creeds page",
+    "kind": "Confession",
+    "url": "https://bibleguide.io/study/creeds/augsburg-confession-1530",
+    "role": "Primary record · not a teaching authority",
+    "note": "The Lutheran confession presented to Emperor Charles V at Augsburg on 25 June 1530. Cited as Lutheran teaching, labelled as theirs: justification by faith (article IV), and baptism and the Lord's Supper (articles IX and X), where Baptists differ. Public domain: may be quoted, with an exact locator.",
+    "read": "Held in this project's corpus: the site's creeds data (Website/data/creeds/doc/augsburg-confession-1530.b1.json, Schaff's Creeds of Christendom vol. III). 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): articles IV (justification), VI (new obedience), IX (baptism) and X (the Lord's Supper) read for justification-views and ordinances.",
+    "checked": "corpus"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'The Augsburg Confession (1530)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "9ad0aa15de1f927eb8730f9d230907925b9c5389d6dc3d8fcf386c0deeccf2e8",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

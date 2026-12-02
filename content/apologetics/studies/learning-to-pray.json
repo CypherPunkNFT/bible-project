@@ -1,0 +1,248 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "learning-to-pray",
+  "order": 106,
+  "publication": "published",
+  "content": {
+    "title": "Learning to pray: the Lord's Prayer",
+    "topic": "faith",
+    "summary": "Matthew 6:9-13 read slowly with two old guides: the Puritan Thomas Watson and the Baptist John Bunyan.",
+    "format": "reading",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "In the Sermon on the Mount, and again in a shorter form when the disciples asked him to teach them to pray, Jesus gave a short prayer: Our Father in heaven, hallowed be your name, your kingdom come, your will be done on earth; and then requests for daily bread, forgiveness and deliverance from evil. It begins with God's name, kingdom and will before it turns to our needs. Christians have prayed it in its own words for two thousand years and used it as a pattern for their own. Two seventeenth-century writers help us read it: Thomas Watson, a Puritan minister whose exposition was printed in 1692, and John Bunyan, the Baptist author of The Pilgrim's Progress.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Matthew 6:9-13"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Luke 11:1-4"
+        }
+      ]
+    },
+    "extracts": [
+      {
+        "id": "pattern",
+        "source": "watson-body-divinity",
+        "locator": "The Lord's Prayer: the introduction",
+        "edition": "A Body of Practical Divinity (London, 1692), Internet Archive OCR",
+        "translator": "Watson's own English (not a translation)",
+        "text": "The Ten Commandments are the rule of our Life, the Creed is the summe of our Faith, and the Lords Prayer is the pattern of our Prayer: as God did prescribe Moses a pattern of the Tabernacle, Exod. 25. 9. so Christ hath here prescribed us a pattern of Prayer: After this manner pray ye. … Not that we are tied to the words of the Lords-prayer: Christ saith not after these words, pray ye, but after this manner; that is, let all your petitions agree and symbolize with the things contained in the Lords prayer.",
+        "note": {
+          "id": "pattern-note",
+          "text": "Watson notices that Jesus said this is how you should pray, not only these are the words to say. The prayer is a pattern: our own prayers, in our own words, should ask for the same things in the same order. Jesus had just warned against babbling like pagans who think many words will be heard.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 6:7-9"
+            }
+          ]
+        }
+      },
+      {
+        "id": "father",
+        "source": "watson-body-divinity",
+        "locator": "The Lord's Prayer: the preface, 'Our Father'",
+        "edition": "A Body of Practical Divinity (London, 1692), Internet Archive OCR",
+        "translator": "Watson's own English (not a translation)",
+        "text": "Princes on Earth give themselves Titles expressing their Greatness, as High and Mighty: God might have done so, and expressed himself Our Judge, but he gives himself another Title, Our Father, an expression of Love and Condescension.",
+        "note": {
+          "id": "father-note",
+          "text": "The first word is a family word. Paul says the Spirit of sonship makes believers cry Abba, Father. Prayer begins not with a petitioner approaching a ruler but with a child coming home, and the word our reminds us that we never pray alone.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Romans 8:15-16"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Galatians 4:6"
+            }
+          ]
+        }
+      },
+      {
+        "id": "hallowed",
+        "source": "watson-body-divinity",
+        "locator": "The Lord's Prayer: the first petition, 'Hallowed be thy Name'",
+        "edition": "A Body of Practical Divinity (London, 1692), Internet Archive OCR",
+        "translator": "Watson's own English (not a translation)",
+        "text": "When some of the other Petitions shall be useless and out of date, we shall not need pray in Heaven, Give us our daily bread, because there shall be no hunger; nor, Forgive us our trespasses, because there shall be no sin; nor, Lead us not into temptation, because the Old Serpent is not there to tempt: Yet the hallowing of Gods Name shall be in great use, and request in Heaven.",
+        "note": {
+          "id": "hallowed-note",
+          "text": "Watson sees why the prayer begins where it does. The requests for bread, pardon and protection belong to this life; the longing that God's name be honoured will last for ever. To pray hallowed be your name first is to practise now what heaven will do always.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Revelation 4:8-11"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Psalms 115:1"
+            }
+          ]
+        }
+      },
+      {
+        "id": "what-prayer-is",
+        "source": "bunyan-works-offor",
+        "locator": "I Will Pray with the Spirit, 'What prayer is'",
+        "edition": "The Works of John Bunyan, vol. 1, ed. George Offor (Project Gutenberg #6046)",
+        "translator": "Bunyan's own English (not a translation)",
+        "text": "Prayer is a sincere, sensible, affectionate pouring out of the heart or soul to God, through Christ, in the strength and assistance of the Holy Spirit, for such things as God hath promised, or according to the Word, for the good of the church, with submission, in faith, to the will of God.",
+        "note": {
+          "id": "what-prayer-is-note",
+          "text": "Bunyan wrote this book in prison in 1662, as Offor's edition records. His definition gathers up the Lord's Prayer: to God, through Christ, by the Spirit, for what God has promised, for the good of all his people, and ending in your will be done. The Psalms call prayer pouring out your heart before God.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Psalms 62:8"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 8:26-27"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 John 5:14-15"
+            }
+          ]
+        }
+      },
+      {
+        "id": "our-father-questions",
+        "source": "bunyan-works-offor",
+        "locator": "I Will Pray with the Spirit, the use and application, (1.)",
+        "edition": "The Works of John Bunyan, vol. 1, ed. George Offor (Project Gutenberg #6046)",
+        "translator": "Bunyan's own English (not a translation)",
+        "text": "Dost thou know the meaning of the very first words of this prayer? Canst thou indeed, with the rest of the saints, cry, Our Father? Art thou truly born again? Hast thou received the spirit of adoption? Dost thou see thyself in Christ, and canst thou come to God as a member of him?",
+        "note": {
+          "id": "our-father-questions-note",
+          "text": "Bunyan's questions are sharp because he had seen the prayer recited by people who never meant it. They are not meant to keep anyone from praying, but to send us to Christ, through whom alone anyone may call God Father. Jesus warned against praying to be seen, and told his disciples to pray to the Father who sees in secret.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 1:12-13"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 6:5-6"
+            }
+          ]
+        }
+      },
+      {
+        "id": "heart",
+        "source": "bunyan-works-offor",
+        "locator": "Mr. John Bunyan's Dying Sayings, 'Of prayer'",
+        "edition": "The Works of John Bunyan, vol. 1, ed. George Offor (Project Gutenberg #6046)",
+        "translator": "Bunyan's own English (not a translation)",
+        "text": "When thou prayest, rather let thy hearts be without words, than thy words without a heart. Prayer will make a man cease from sin, or sin will entice a man to cease from prayer.",
+        "note": {
+          "id": "heart-note",
+          "text": "These two sentences make a good place to end. A child who can only sigh is heard, for the Spirit helps us in our weakness; a fluent prayer with no heart in it is not. And praying and sinning cannot live long together: one will drive the other out. Paul's word is simple: in everything, by prayer and petition, with thanksgiving, present your requests to God.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Romans 8:26"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Philippians 4:6-7"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "shape",
+        "text": "The prayer has an address and six requests (some, Watson among them, count seven). The first three are about God: his name, his kingdom and his will. The last three are about us: bread for today, forgiveness as we forgive, and rescue from temptation and the evil one. The Berean ends at deliver us from the evil one. Its note says that the closing words many churches add, for yours is the kingdom and the power and the glory, for ever, are found in the Byzantine text and the Textus Receptus. The Textus Receptus is the Greek text behind the King James Version, and the words echo David's praise in 1 Chronicles 29:11; Christians of every tradition gladly pray them.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 6:9-13"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Chronicles 29:11"
+          }
+        ],
+        "title": "The shape of the prayer"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Watson is quoted from the Internet Archive's OCR of the 1692 printing, with the long s and obvious misreadings set right and the old spelling kept; Bunyan from George Offor's edition of his works, held as Project Gutenberg's text. Both are in the public domain. Watson was a Puritan of the Reformed tradition, not a Baptist; he is quoted for what he says about this prayer.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "watson-body-divinity",
+          "locator": "title"
+        },
+        {
+          "kind": "source",
+          "source": "bunyan-works-offor",
+          "locator": "title"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Pray Matthew 6:9-13 slowly, stopping after each line to put it into your own words for today. Which line was hardest to mean?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Matthew 6:9-13"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Matthew 6:5-15",
+        "note": "This is how you should pray"
+      },
+      {
+        "reference": "Luke 11:1-13",
+        "note": "Lord, teach us to pray"
+      },
+      {
+        "reference": "Romans 8:15-27",
+        "note": "The Spirit helps us in our weakness"
+      }
+    ],
+    "related": [
+      "unanswered-prayer",
+      "growing-holy",
+      "god",
+      "why-church-matters",
+      "conversation"
+    ],
+    "keywords": [
+      "prayer",
+      "Lord's Prayer",
+      "Our Father",
+      "Thomas Watson",
+      "John Bunyan",
+      "I Will Pray with the Spirit",
+      "hallowed be your name",
+      "Puritan"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Learning to pray: the Lord's Prayer', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "e994c5270e17eef3b1eb9ad851a6a86eaa218f5abca3d2432c4ba75e33123737",
+      "basisHash": "36f3d24b9f3de928f8912b49fd6813246dbc1c8893a45b11b7a8bb62dea4ea27"
+    }
+  ]
+}

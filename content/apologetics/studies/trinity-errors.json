@@ -1,0 +1,295 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "trinity-errors",
+  "order": 95,
+  "publication": "published",
+  "content": {
+    "title": "Three errors about the Trinity",
+    "topic": "faith",
+    "summary": "Tritheism, modalism and Arianism: what each says, why it appeals, and the texts that rule it out.",
+    "format": "short-answer",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "The doctrine of the Trinity says that there is one God, eternally Father, Son and Holy Spirit. It is easiest to see what that means by looking at the three main ways of getting it wrong. Tritheism keeps the three and loses the one. Modalism keeps the one and loses the three. Arianism keeps one God by making the Son, and later the Spirit, less than God. The early church rejected all three from Scripture, and the Baptist Faith and Message confesses the triune God, Father, Son and Holy Spirit, without division of nature, essence or being (article II).",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Deuteronomy 6:4"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Matthew 28:19"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II"
+        }
+      ]
+    },
+    "reasoning": [
+      {
+        "id": "reason-1",
+        "text": "Scripture insists there is only one God, and the New Testament writers, all of them Jews, never abandon that confession.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Deuteronomy 6:4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 45:5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 8:4-6"
+          }
+        ]
+      },
+      {
+        "id": "reason-2",
+        "text": "Scripture also shows the Father, the Son and the Spirit as distinct, speaking to and about one another.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 3:16-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 17:5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 14:26"
+          }
+        ]
+      },
+      {
+        "id": "reason-3",
+        "text": "And it gives each the names, works and worship of God.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "John 1:1-3"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 20:28"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 5:3-4"
+          }
+        ]
+      }
+    ],
+    "conclusion": {
+      "id": "conclusion",
+      "text": "Each error resolves the tension by dropping one of these three lines of evidence. The doctrine of the Trinity is the refusal to drop any of them.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "athanasius-against-arians",
+          "locator": "Discourse I"
+        },
+        {
+          "kind": "source",
+          "source": "nicene-creed-381",
+          "locator": "Paragraphs 1–4"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "tritheism",
+        "text": "Tritheism treats Father, Son and Spirit as three separate beings who agree, like a committee. Few Christians teach it on purpose, but careless illustrations slide toward it, and Muslim critics often assume it is what Christians mean. Scripture rules it out: the Lord our God, the Lord is one; there is no God besides me. Jesus sends his disciples to baptize into the one name, not the names, of the Father, the Son and the Holy Spirit.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Deuteronomy 6:4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Isaiah 45:5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 28:19"
+          }
+        ],
+        "title": "Tritheism: three gods"
+      },
+      {
+        "id": "modalism",
+        "text": "Modalism, taught by Sabellius in the third century and found in some churches today, says God is one person who appears as Father in creation, as Son in redemption and as Spirit in the church, as one actor might wear three masks. The analogy of water as ice, liquid and steam teaches the same thing. Scripture rules it out because the three are present at once and relate to one another: at Jesus' baptism the Son is in the water, the Spirit descends and the Father speaks from heaven; the Son prays to the Father and is sent by him; the Father and the Son send the Spirit.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 3:16-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 17:1-5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 14:16-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 15:26"
+          }
+        ],
+        "title": "Modalism: one person in three roles"
+      },
+      {
+        "id": "arianism",
+        "text": "Arius, a priest of Alexandria, taught around 318 that the Son was the first and greatest of God's creatures, through whom everything else was made, so that there was once when he was not. Jehovah's Witnesses teach a similar view today. It appeals because it seems to protect God's oneness and to fit texts that speak of the Son receiving from the Father. Scripture rules it out because all things were created through the Son, so he cannot be one of them, and because the Son shares the Father's glory before the world existed. Athanasius answered Arius at length, and the article on Jesus' hard sayings takes the texts Arius used.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "John 1:1-3"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Colossians 1:16-17"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 17:5"
+          },
+          {
+            "kind": "source",
+            "source": "athanasius-against-arians",
+            "locator": "Discourse I"
+          }
+        ],
+        "title": "Arianism: a created Son"
+      }
+    ],
+    "objection": "Isn't this just a puzzle that does not matter for ordinary believers?",
+    "reply": {
+      "id": "reply",
+      "text": "Each error changes the gospel. If the Son is a creature, a creature saves us and we worship one who is not God. If the three are masks, the Son's prayer in Gethsemane was theatre and no one stands between us and the Father. If there are three gods, the Bible's central confession falls. The doctrine guards the Christian's access to the Father, through the Son, by the Spirit.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Matthew 26:39"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Ephesians 2:18"
+        },
+        {
+          "kind": "scripture",
+          "reference": "1 Timothy 2:5"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "analogies",
+        "heldBy": [
+          "Christian teachers using illustrations such as the egg or the shamrock"
+        ],
+        "objection": "Surely a simple illustration helps: an egg has shell, white and yolk, or water can be ice, liquid and steam.",
+        "reply": {
+          "id": "analogies-reply",
+          "text": "Illustrations help with the idea of one thing in three, but each slips into an error: the egg's parts are each only a third of the egg (partialism: each person only a part of God), and water's states come one after another (modalism). It is safer to say what Scripture says, and to admit that God has no exact likeness in creation. That is not a weakness of the doctrine; it is what we would expect if God is the Creator and not a creature.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Isaiah 40:18"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Isaiah 46:9"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 11:33-36"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "The three errors mark the edges of the doctrine; they do not explain the inner life of God, which Scripture reveals without making comprehensible to us. The Study section's Trinity articles take the doctrine further.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Deuteronomy 29:29"
+        },
+        {
+          "kind": "scripture",
+          "reference": "1 Corinthians 13:12"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "When you pray, do you come to the Father, through the Son, by the Spirit? Which of the three do you find it hardest to think of as truly God?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Ephesians 2:18"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Galatians 4:6"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Matthew 3:13-17",
+        "note": "Father, Son and Spirit together"
+      },
+      {
+        "reference": "John 1:1-3",
+        "note": "All things were made through him"
+      },
+      {
+        "reference": "Deuteronomy 6:4-5",
+        "note": "The LORD is one"
+      }
+    ],
+    "related": [
+      "god",
+      "hard-sayings-son",
+      "nicaea-chalcedon",
+      "islam-trinity",
+      "titles-of-jesus",
+      "why-god-became-man",
+      "do-baptists-have-creeds"
+    ],
+    "keywords": [
+      "Trinity",
+      "tritheism",
+      "modalism",
+      "Sabellius",
+      "Arianism",
+      "Arius",
+      "Jehovah's Witnesses",
+      "heresy"
+    ],
+    "debates": [
+      "craig-ally-god"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Three errors about the Trinity', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "223237a2f4185616e29d8b9872404fbe0a9036becb855acbb5e79cbd8c5a0fec",
+      "basisHash": "bc7755557cf29f2cc29d79784b3244ea36c4bca081c784a03fd95965f4624cc5"
+    }
+  ]
+}

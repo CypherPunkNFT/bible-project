@@ -12,7 +12,7 @@
     "role": "Reformed confession",
     "url": "https://www.the1689confession.com/",
     "note": "The Baptist revision of the Westminster Confession, written by Particular (Calvinistic) Baptists in London in 1677 and adopted by their General Assembly in 1689. These guides cite it beside Westminster: the two agree on most doctrine and differ above all on the covenants, the church and baptism. Citations give chapter and paragraph; its numbering follows Westminster's closely but not exactly. The site's own doctrinal standard is the Baptist Faith and Message 2000, and Scripture judges every confession (1.10).",
-    "read": "Every chapter and paragraph the guides cite, checked on 2026-11-06 against the site's pinned CC0 text (lwalen/lbcf) for existence and parallel meaning (review of that date). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): Chapter 1, paragraphs 1-5 (Scripture's sufficiency, the canon, the Apocrypha, authority from God, the evidences and the Spirit's inward witness) read in the pinned CC0 text (sources/library/source-lwalen-lbcf) for the Bible field's articles, including luke-acts-record and prophecy-fair (1.5).",
+    "read": "Every chapter and paragraph the guides cite, checked on 2026-11-06 against the site's pinned CC0 text (lwalen/lbcf) for existence and parallel meaning (review of that date). 2026-11-28 (plan APOLOGETICS-FIELDS step 9, job eee73d5e): Chapter 1, paragraphs 1-5 (Scripture's sufficiency, the canon, the Apocrypha, authority from God, the evidences and the Spirit's inward witness) read in the pinned CC0 text (sources/library/source-lwalen-lbcf) for the Bible field's articles, including luke-acts-record and prophecy-fair (1.5). 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): Chapters 1.5, 1.10, 6.5, 11.1-2, 13.2, 26.5-7, 26.12, 28.1-2, 29.1-2, 29.4, 30.1 and 30.6-7 read in the site's creeds collection (1689-london-baptist-confession-1677) for the justification, ordinances, creeds and church articles.",
     "checked": "corpus"
   },
   "reviews": [
@@ -50,6 +50,15 @@
       "note": "AI-assisted editorial review by the job that made the change (Fortress job eee73d5e); not independent human theological approval.",
       "date": "2026-11-28",
       "contentHash": "9d9efaa1f99f27a57637fb3dbb578763a6ed32186e2881381528df02d261521e",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): a step-11 read note added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "7f4fb3c270b31a4613e34c168aeaace511056356e67659ff73e1bcde5c68b742",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

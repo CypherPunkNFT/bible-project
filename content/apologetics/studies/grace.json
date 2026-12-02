@@ -9,6 +9,7 @@
     "title": "If salvation is a gift, why do good works matter?",
     "topic": "faith",
     "summary": "Justified by faith alone; renewed for a life of obedience.",
+    "format": "short-answer",
     "answer": {
       "id": "answer",
       "text": "God justifies sinners by grace alone, through faith alone, on the basis of Christ's righteousness alone. Our works do not contribute to that verdict. The same grace renews us, so genuine faith bears fruit in repentance, love and obedience. Justification and sanctification are inseparable benefits, but they are not the same thing.",
@@ -151,6 +152,52 @@
           }
         ],
         "title": "Salvation, faith included, is all of grace"
+      },
+      {
+        "id": "rome",
+        "text": "The Council of Trent answered the Reformers in its sixth session (1547). It taught that justification is not remission of sins merely, but also the sanctification and renewal of the inward man (chapter VII); that the justified, faith co-operating with good works, increase in that justice and are still further justified, citing James 2:24 (chapter X); and it condemned anyone who says that by faith alone the impious is justified in the sense it describes (canon IX), or that good works are merely the fruits and signs of justification obtained (canon XXIV). Trent also taught that no one is justified by works without God's grace (canon I). The disagreement is not over whether grace is needed, but over what justification is: a renewal within us that grows, or God's verdict counting us righteous for Christ's sake.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "trent-session-6",
+            "locator": "ch. VII"
+          },
+          {
+            "kind": "source",
+            "source": "trent-session-6",
+            "locator": "ch. X"
+          },
+          {
+            "kind": "source",
+            "source": "trent-session-6",
+            "locator": "canons I, IX, XXIV"
+          }
+        ],
+        "title": "What Rome teaches, in its own words"
+      },
+      {
+        "id": "counted",
+        "text": "Paul's answer rests on texts that speak of righteousness credited, not grown. David speaks of the blessedness of the man to whom God credits righteousness apart from works. God made the sinless one to be sin for us, so that in him we might become the righteousness of God. Paul wanted to be found in Christ, not having a righteousness of his own from the law, but one that comes through faith. The Baptist Faith and Message calls justification God's gracious and full acquittal upon principles of His righteousness of all sinners who repent and believe in Christ (article IV). Renewal follows, but the verdict does not wait for it.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 4:4-8"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 5:21"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Philippians 3:8-9"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article IV"
+          }
+        ],
+        "title": "Counted righteous in Christ"
       }
     ],
     "objection": "Does faith alone give us permission to live however we please?",
@@ -172,6 +219,67 @@
         }
       ]
     },
+    "objections": [
+      {
+        "id": "james-224",
+        "heldBy": [
+          "the Council of Trent (Session 6, ch. X)",
+          "Catholic readers of James"
+        ],
+        "objection": "James says plainly that a person is justified by works and not by faith alone. Protestants have to explain away the only verse in the Bible that contains the words faith alone.",
+        "reply": {
+          "id": "james-224-reply",
+          "text": "James is answering someone who says he has faith but has no deeds, a faith that even demons share. His example is Abraham offering Isaac, years after Genesis 15 had already said that Abraham believed and it was credited to him as righteousness; the offering showed that the faith was real and fulfilled that Scripture. Calvin put it that James is speaking of the manifestation, not of the imputation, of righteousness. Paul asks how a sinner is accepted by God; James asks how true faith is known. The article on faith alone and James 2 goes through both chapters.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "James 2:14-24"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Genesis 15:6"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 4:2-5"
+            },
+            {
+              "kind": "source",
+              "source": "calvin-institutes-james",
+              "locator": "§§11–12"
+            }
+          ]
+        }
+      },
+      {
+        "id": "same-thing",
+        "heldBy": [
+          "some modern Catholics and Protestants",
+          "readers of the 1999 Joint Declaration"
+        ],
+        "objection": "Since 1999 Lutherans and Catholics say they agree on justification. Isn't the whole quarrel over words?",
+        "reply": {
+          "id": "same-thing-reply",
+          "text": "The Joint Declaration of 1999 is a real event, and it shows how much both sides affirm: no one is accepted by God apart from grace. But Trent's decree still stands in Rome's teaching, and the question it answered has not gone away: is the believer accepted because Christ's righteousness is counted to him, or because of a righteousness worked in him that can grow and be lost? No Baptist body has signed the declaration. The article comparing Rome, Wittenberg and the Baptists sets the views side by side.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "joint-declaration-1999",
+              "locator": "resource page"
+            },
+            {
+              "kind": "source",
+              "source": "trent-session-6",
+              "locator": "canon XI"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 3:28"
+            }
+          ]
+        }
+      }
+    ],
     "limit": {
       "id": "limit",
       "text": "Neither a profession of faith nor a moving testimony excuses ongoing harm. Repentance must bear fruit, while our confidence for forgiveness rests in Christ.",
@@ -208,6 +316,14 @@
       {
         "reference": "Titus 3:3-8",
         "note": "Mercy and renewal"
+      },
+      {
+        "reference": "James 2:14-26",
+        "note": "Faith without deeds is dead"
+      },
+      {
+        "reference": "2 Corinthians 5:21",
+        "note": "The righteousness of God in him"
       }
     ],
     "related": [
@@ -215,14 +331,25 @@
       "church-harm",
       "morality",
       "atonement-timeline",
-      "penal-substitution-objections"
+      "penal-substitution-objections",
+      "faith-alone-james",
+      "justification-views",
+      "new-perspective",
+      "growing-holy",
+      "conversation",
+      "ordinances",
+      "sharing-the-gospel"
     ],
     "keywords": [
       "faith alone",
       "imputation",
       "justification",
       "sanctification",
-      "foundation"
+      "foundation",
+      "James 2",
+      "Council of Trent",
+      "works",
+      "Catholic"
     ]
   },
   "reviews": [
@@ -261,6 +388,15 @@
       "date": "2026-11-28",
       "contentHash": "60f7b4265240ec3411ecb793af57fd047358cd3ad517083186e8116410d6b08e",
       "basisHash": "4ae0154ad9326c9023db7a84956d333ee18a8e5b3e3be30d5bf8ef87276f409b"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): study deepened to its format's depth target, 'If salvation is a gift, why do good works matter?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "0f6b0df2cd623b3e37707c2e2d12a79fdcf411d2efb9cd52deb8e884cfcadf06",
+      "basisHash": "fdcba91d3d85e4437e9afe5c81acfbe9e155cb314761a7197d376be805076c5e"
     }
   ]
 }

@@ -1,0 +1,464 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "ordinances",
+  "order": 102,
+  "publication": "published",
+  "content": {
+    "title": "Ordinances, not sacraments",
+    "topic": "faith",
+    "summary": "Why Baptists baptize believers by immersion and keep the Lord's Supper as a memorial, how other traditions teach otherwise, and the objections Baptists most often meet.",
+    "format": "objections",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Christ gave his church two ordinances: baptism and the Lord's Supper. The Baptist Faith and Message defines baptism as the immersion of a believer in water in the name of the Father, the Son and the Holy Spirit, an act of obedience symbolizing the believer's faith in a crucified, buried and risen Saviour; and the Supper as a symbolic act of obedience in which members of the church memorialize the death of the Redeemer and anticipate his second coming. Baptists call them ordinances, things Christ ordered, rather than sacraments that convey saving grace by being performed. They do not save; they show and seal in public what Christ has done.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article VII"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Matthew 28:19"
+        },
+        {
+          "kind": "scripture",
+          "reference": "1 Corinthians 11:23-26"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "ordered",
+        "text": "The Second London Confession calls baptism and the Supper ordinances of positive and sovereign institution, appointed by the Lord Jesus, the only lawgiver, to be continued in his church to the end of the world. Their authority is his command: make disciples, baptizing them; do this in remembrance of me. The New Testament church kept both from its first day, devoting itself to the apostles' teaching, the fellowship, the breaking of bread and prayer.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "28.1"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 28:19-20"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 22:19-20"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 2:41-42"
+          }
+        ],
+        "title": "Why ordinances"
+      },
+      {
+        "id": "baptism",
+        "text": "In the New Testament, those who heard, believed and were baptized are the same people, men and women alike. The word baptize means to dip, and the scenes fit it: Jesus came up out of the water; Philip and the eunuch went down into the water; John baptized at Aenon because there was plenty of water there. Paul pictures baptism as burial with Christ and rising with him. The Second London Confession says those who actually profess repentance and faith are the only proper subjects, and that immersion is necessary to the due administration of the ordinance. Dagg, an early Southern Baptist theologian, called baptism the ceremony of Christian profession.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 8:12"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Mark 1:9-10"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 8:38-39"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 3:23"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 6:3-4"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "29.2, 29.4"
+          },
+          {
+            "kind": "source",
+            "source": "dagg-church-order",
+            "locator": "ch. I, sec. 4 (1871 printing)"
+          }
+        ],
+        "title": "Believers, by immersion"
+      },
+      {
+        "id": "supper",
+        "text": "Jesus said, do this in remembrance of me, and Paul adds that whenever we eat the bread and drink the cup we proclaim the Lord's death until he comes. Dagg wrote that the Supper was designed to be a memorial of Christ, a representation that the communicant receives spiritual nourishment from him, and a token of fellowship among the communicants. Baptists differ in how much they say about that nourishment. The Baptist Faith and Message speaks of a symbolic act of remembrance; the Second London Confession says that worthy receivers spiritually receive and feed upon Christ crucified by faith, the body and blood being spiritually present to the faith of believers. The Second London Confession rejects any change in the bread and wine, and the Baptist Faith and Message's symbolic reading leaves no room for one.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Luke 22:19"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 11:26"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 10:16-17"
+          },
+          {
+            "kind": "source",
+            "source": "dagg-church-order",
+            "locator": "ch. V, sec. 2 (1871 printing)"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article VII"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "30.6–7"
+          }
+        ],
+        "title": "The Supper: remembrance, fellowship and hope"
+      },
+      {
+        "id": "table",
+        "text": "The Baptist Faith and Message says that baptism, being a church ordinance, is prerequisite to the privileges of church membership and to the Lord's Supper. Within that line Baptist churches differ: some keep the table for their own members, others welcome baptized believers of like faith from other churches. Some Baptist churches practise open communion, welcoming all believers; that departs from the confession's sentence and is described here, not adopted. All agree with Paul that each one must examine himself before he eats.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article VII"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 11:27-29"
+          }
+        ],
+        "title": "Who comes to the table"
+      }
+    ],
+    "objections": [
+      {
+        "id": "sacrament",
+        "heldBy": [
+          "The Roman Catholic Church (Council of Trent, Seventh Session, 1547)"
+        ],
+        "objection": "The sacraments are not mere signs. They contain the grace they signify and confer it by the act performed, and they are necessary to salvation, in fact or in desire; faith alone in God's promise is not enough.",
+        "reply": {
+          "id": "sacrament-reply",
+          "text": "That is Rome's teaching, in the words of Trent's canons on the sacraments, which condemn anyone who says that faith alone in the divine promise suffices for obtaining grace. Baptists answer from the order of Scripture. Abraham received circumcision as a seal of the righteousness he already had by faith. Cornelius and his household received the Holy Spirit while Peter was still preaching, and were baptized afterwards. The thief on the cross was promised paradise without either ordinance. Peter says the baptism that saves is not the removal of dirt from the body but the pledge of a clear conscience toward God, through the resurrection of Jesus.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "trent-sacraments",
+              "locator": "Seventh Session, On the Sacraments in General, Canons IV, VI, VIII"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 4:10-11"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 10:44-48"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 23:42-43"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Peter 3:21"
+            }
+          ]
+        }
+      },
+      {
+        "id": "acts-2-38",
+        "heldBy": [
+          "Churches of Christ and others who teach baptism for the forgiveness of sins",
+          "The Augsburg Confession (Lutheran), which calls baptism necessary to salvation"
+        ],
+        "objection": "Peter said repent and be baptized for the forgiveness of your sins, and Ananias told Paul to be baptized and wash his sins away. Baptism is when sins are forgiven.",
+        "reply": {
+          "id": "acts-2-38-reply",
+          "text": "In the New Testament, conversion was one act of turning to Christ in which repentance, faith and baptism came close together, so the apostles could name the whole by any part. But forgiveness is promised repeatedly to faith without mention of baptism: everyone who believes in him receives forgiveness of sins through his name; believe in the Lord Jesus and you will be saved. Paul thanked God he had baptized few Corinthians, for Christ did not send him to baptize but to preach the gospel; he could not have said that of the means of forgiveness. Baptists therefore read Acts 2:38 as a call to the faith that baptism confesses.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Acts 2:38"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 22:16"
+            },
+            {
+              "kind": "source",
+              "source": "augsburg-confession",
+              "locator": "Article IX"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 10:43"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 16:31"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 1:14-17"
+            }
+          ]
+        }
+      },
+      {
+        "id": "infants",
+        "heldBy": [
+          "The Westminster Confession (Presbyterian)",
+          "The Augsburg Confession (Lutheran)",
+          "The Roman Catholic, Orthodox and Anglican churches"
+        ],
+        "objection": "Not only believers but the infants of believers are to be baptized. Baptism replaces circumcision, and whole households were baptized in Acts.",
+        "reply": {
+          "id": "infants-reply",
+          "text": "This is the teaching of Westminster and of most churches in history, and many who hold it are Baptists' brothers and sisters in Christ. Dagg answered its arguments one by one. Paul does link baptism and circumcision, but he speaks of the circumcision performed by Christ, buried with him in baptism and raised through your faith, which an infant cannot exercise. The household texts describe households who heard and believed: the jailer's whole house heard the word and rejoiced that they had come to believe; Crispus believed with his whole household. Baptists hold that the new covenant people are those who know the Lord, and that its sign belongs to them.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "wcf",
+              "locator": "28.4"
+            },
+            {
+              "kind": "source",
+              "source": "dagg-church-order",
+              "locator": "ch. IV (1871 printing)"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Colossians 2:11-12"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 16:31-34"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 18:8"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "29.2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "mode",
+        "heldBy": [
+          "The Westminster Confession, and churches that baptize by pouring or sprinkling"
+        ],
+        "objection": "Dipping is not necessary; baptism is rightly given by pouring or sprinkling water on the person. The amount of water does not matter.",
+        "reply": {
+          "id": "mode-reply",
+          "text": "Westminster says exactly this, and Baptists do not doubt the faith of those who were sprinkled. But the meaning of the word and the picture Paul draws both point to immersion: we were buried with him through baptism into death, so that we might walk in newness of life. A burial needs a grave. The New Testament scenes of going down into the water and coming up out of it fit no other mode. The first London Baptist confession of 1644 gave the reason: baptism is a sign, and a sign must answer the thing signified, the believer's share in Christ's death, burial and resurrection. Baptists immerse because the sign then says what Christ said it means.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "wcf",
+              "locator": "28.3"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 6:3-4"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Colossians 2:12"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 8:38-39"
+            },
+            {
+              "kind": "source",
+              "source": "first-london-1644",
+              "locator": "Article XL (1644)"
+            },
+            {
+              "kind": "source",
+              "source": "dagg-church-order",
+              "locator": "ch. I, sec. 2 (1871 printing)"
+            }
+          ]
+        }
+      },
+      {
+        "id": "real-presence",
+        "heldBy": [
+          "The Roman Catholic Church (Council of Trent, Thirteenth Session, 1551)",
+          "The Augsburg Confession (Lutheran)"
+        ],
+        "objection": "Jesus said, this is my body. In the Eucharist the body and blood of Christ are truly, really and substantially present, and whoever eats his flesh has eternal life.",
+        "reply": {
+          "id": "real-presence-reply",
+          "text": "Trent teaches that Christ is truly, really and substantially contained under the species of bread and wine, and condemns anyone who says he is present only as in a sign; Augsburg teaches that his true body and blood are truly present and given to those who eat. Baptists answer that when Jesus said this is my body he was sitting at the table in that body, holding bread, as he said I am the door and I am the vine. He told the disciples to eat in remembrance of him, and Paul says the Supper proclaims his death until he comes, language for one absent in body. In John 6 Jesus himself explains that the Spirit gives life and the flesh profits nothing; the words he has spoken are spirit and life.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "trent-sacraments",
+              "locator": "Thirteenth Session, Chapter I; Canon I"
+            },
+            {
+              "kind": "source",
+              "source": "augsburg-confession",
+              "locator": "Article X"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Matthew 26:26-29"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 10:9"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 15:5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 11:24-26"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 6:53-56"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 6:63"
+            }
+          ]
+        }
+      },
+      {
+        "id": "why-bother",
+        "heldBy": [
+          "Believers who wonder why the ordinances matter if they do not save"
+        ],
+        "objection": "If baptism and the Supper do not save, they are optional extras. Why make a fuss about them?",
+        "reply": {
+          "id": "why-bother-reply",
+          "text": "Because Christ commanded them, and love obeys. The Baptist Faith and Message calls baptism an act of obedience, a testimony to the believer's faith, and makes it the door to church membership and the table. Paul warns that eating the Supper in an unworthy manner is sinning against the body and blood of the Lord, which no one would say of a trifle. The first London Baptists put it simply in 1644: baptism is an ordinance of the New Testament, given by Christ. What Christ gives is never an extra.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 14:15"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article VII"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 11:27-29"
+            },
+            {
+              "kind": "source",
+              "source": "first-london-1644",
+              "locator": "Article XXXIX (1644)"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "Other traditions' sacramental teaching is quoted from their confessions as their own, and is answered, not ridiculed; many who hold it love Christ. Trent, Augsburg and Westminster are quoted from the site's creeds collection; Dagg from the 1871 printing of his Treatise on Church Order, which is in the public domain.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "trent-sacraments",
+          "locator": "Seventh Session"
+        },
+        {
+          "kind": "source",
+          "source": "wcf",
+          "locator": "27–29"
+        },
+        {
+          "kind": "source",
+          "source": "dagg-church-order",
+          "locator": "title page (1871 printing)"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Read Romans 6:1-11. If you have been baptized, what did that act say about you? If you have not, what would it say?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Romans 6:1-11"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Romans 6:1-11",
+        "note": "Buried with him through baptism"
+      },
+      {
+        "reference": "1 Corinthians 11:17-34",
+        "note": "Do this in remembrance of me"
+      },
+      {
+        "reference": "Acts 8:26-36",
+        "note": "What is there to prevent me from being baptized?"
+      },
+      {
+        "reference": "Matthew 28:16-20",
+        "note": "Make disciples, baptizing them"
+      }
+    ],
+    "related": [
+      "justification-views",
+      "why-church-matters",
+      "do-baptists-have-creeds",
+      "grace",
+      "faith-alone-james"
+    ],
+    "keywords": [
+      "ordinances",
+      "sacraments",
+      "baptism",
+      "believer's baptism",
+      "immersion",
+      "infant baptism",
+      "Lord's Supper",
+      "communion",
+      "transubstantiation",
+      "real presence",
+      "Trent",
+      "Westminster"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Ordinances, not sacraments', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "bd0cac991b30fb88fe2a6aea5c35958e494dd476cf77a3fe7925b5cba4732484",
+      "basisHash": "384eec22af0ad26deaaebe9e408f2c7e6423ad93f7222ad07580ab6dee6e181b"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "wesley-plain-account",
+  "order": 481,
+  "publication": "published",
+  "content": {
+    "title": "A Plain Account of Christian Perfection (1766; as revised 1777)",
+    "author": "John Wesley · The Works of John Wesley, ed. Thomas Jackson (1872), vol. 11, CCEL text",
+    "kind": "Theology",
+    "url": "https://ccel.org/ccel/wesley/perfection",
+    "role": "Historic Christian witness",
+    "note": "Wesley's account of 'Christian perfection': love of God and neighbour filling the heart, received by faith in this life. Cited as the Methodist view, labelled as Wesley's, not as this site's. Public domain.",
+    "read": "Held in this project's corpus: sources/library/bulk/ccel/wesley_perfection.xml (CCEL's text of Jackson's 1872 edition). 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): the conference answers defining perfection as loving God with all the heart, mind, soul and strength, and §19 (sin 'properly so called' as 'a voluntary transgression of a known law'; involuntary transgressions remain, so 'sinless perfection is a phrase I never use') read for growing-holy.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "The Works of John Wesley, ed. Thomas Jackson (1872), vol. 11, as transcribed by CCEL",
+      "basis": "Wesley died in 1791 and Jackson's edition is from 1872: public domain in the US and worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'A Plain Account of Christian Perfection (1766; as revised 1777)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "642a70efcb5e1b03f81642b59fba4940e27c0270e46ece530b94fbc725035de4",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "faith-alone-james",
+  "order": 99,
+  "publication": "published",
+  "content": {
+    "title": "Faith alone and James 2",
+    "topic": "faith",
+    "summary": "Paul says we are justified by faith apart from works; James says not by faith alone. Why both are true, and the objections people raise.",
+    "format": "objections",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Paul writes that a man is justified by faith apart from works of the law. James writes that a man is justified by his deeds and not by faith alone. Baptists, with the Reformers, hold that both are true because they answer different questions. Paul asks on what ground a guilty sinner is accepted by God, and answers: by faith in Christ, not by anything the sinner does. James asks what kind of faith is real, and answers: the kind that acts. The Baptist Faith and Message calls justification God's gracious and full acquittal of all sinners who repent and believe in Christ, and describes faith as the commitment of the entire personality to him as Lord and Saviour. An old summary puts it this way: faith alone justifies, but the faith that justifies is never alone.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Romans 3:28"
+        },
+        {
+          "kind": "scripture",
+          "reference": "James 2:24"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article IV"
+        },
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "11.2"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "abraham",
+        "text": "Both apostles quote the same verse from Genesis: Abram believed, and it was credited to him as righteousness. Paul takes it from Genesis 15, where God promises Abram a son and Abram, still childless, trusts him; Paul points out that this happened before Abram was circumcised, and with nothing to boast of before God. James takes Abraham to Genesis 22, many years later, when he offered Isaac on the altar, and says that in that act the Scripture was fulfilled. The offering did not create a righteousness Abraham lacked; it showed and completed the faith God had already credited. Hebrews calls the offering itself an act of faith: Abraham reasoned that God could raise the dead.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Genesis 15:5-6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 4:2-5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 4:9-11"
+          },
+          {
+            "kind": "scripture",
+            "reference": "James 2:21-23"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 11:17-19"
+          }
+        ],
+        "title": "Abraham in Genesis 15 and Genesis 22"
+      },
+      {
+        "id": "words",
+        "text": "The two letters use their key words differently. When Paul says works, he means anything offered to God as the ground of acceptance, above all the works of the law; when James says deeds, he means the fruit a living faith bears, like Rahab's welcome to the spies. When Paul says faith, he means trust in Christ; James is answering someone who says he has faith but has no deeds, a faith he compares to the demons' bare belief that God is one. Justify can mean to declare someone righteous, as when God justifies the ungodly, or to show someone to be in the right, as when Jesus says wisdom is vindicated by her children. Calvin read James this way: he speaks, Calvin wrote, of the manifestation, not of the imputation of righteousness.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 4:5"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 7:35"
+          },
+          {
+            "kind": "scripture",
+            "reference": "James 2:14-19"
+          },
+          {
+            "kind": "scripture",
+            "reference": "James 2:25-26"
+          },
+          {
+            "kind": "source",
+            "source": "calvin-institutes-james",
+            "locator": "III.17.11–12"
+          }
+        ],
+        "title": "Same words, different questions"
+      }
+    ],
+    "objections": [
+      {
+        "id": "contradiction",
+        "heldBy": [
+          "Sceptics who list contradictions in the Bible"
+        ],
+        "objection": "Paul and James flatly contradict each other: one says justified by faith apart from works, the other says justified by works and not by faith alone.",
+        "reply": {
+          "id": "contradiction-reply",
+          "text": "A contradiction needs the same words in the same sense about the same question. Here the words carry different senses (see above), and the questions differ: Paul is explaining how sinners are accepted by God, James is warning people who use a faith that claims but does not act. Both quote Genesis 15:6 approvingly, and Paul himself insists that what matters is faith expressed through love, while James praises the faith that was credited to Abraham. Read whole, each letter guards the other's flank.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Galatians 5:6"
+            },
+            {
+              "kind": "scripture",
+              "reference": "James 2:23"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 3:28"
+            },
+            {
+              "kind": "scripture",
+              "reference": "James 2:14"
+            }
+          ]
+        }
+      },
+      {
+        "id": "trent",
+        "heldBy": [
+          "The Council of Trent, Sixth Session (1547), as Roman Catholic teaching"
+        ],
+        "objection": "James says it outright: not by faith alone. The Council of Trent cited James 2:24 to teach that the justified, faith co-operating with good works, increase in justice and are further justified. Protestants built their doctrine on two words James denies.",
+        "reply": {
+          "id": "trent-reply",
+          "text": "Trent's teaching is stated here in its own words, and Baptists agree with part of it: a faith without works is dead and does not save. The difference lies in the ground of acceptance. Trent taught that justification is not remission of sins merely, but also the sanctification and renewal of the inward man; Baptists hold, from Paul, that God credits righteousness to the one who does not work but trusts him who justifies the ungodly, and that if it is by grace it is no longer by works. James's faith alone is the faith of verse 14, a claim with nothing behind it. The article on justification compares the traditions at length.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "trent-session-6",
+              "locator": "Chapter X; Chapter VII"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 4:4-5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 11:6"
+            },
+            {
+              "kind": "scripture",
+              "reference": "James 2:14"
+            }
+          ]
+        }
+      },
+      {
+        "id": "price",
+        "heldBy": [
+          "Anxious believers, and critics of the Reformation who see a contradiction in it"
+        ],
+        "objection": "If true faith must produce works, then works are part of the price after all. I am saved by faith plus my record.",
+        "reply": {
+          "id": "price-reply",
+          "text": "Fruit is not root. Paul says we are saved by grace through faith, not by works, and then in the next breath that we are God's workmanship, created in Christ Jesus to do good works. The Second London Confession says faith is the alone instrument of justification, yet it is not alone in the person justified, but is ever accompanied with all other saving graces. Works do not buy the verdict; they are what the verdict's new life looks like. A believer who stumbles is not cancelled, because acceptance rests on Christ.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Ephesians 2:8-10"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Titus 3:5-8"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "11.2"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 8:1"
+            }
+          ]
+        }
+      },
+      {
+        "id": "licence",
+        "heldBy": [
+          "A common misunderstanding of faith alone"
+        ],
+        "objection": "Then anyone who once said a prayer is safe, whatever he does afterwards.",
+        "reply": {
+          "id": "licence-reply",
+          "text": "That is exactly the faith James calls dead. Jesus warned that not everyone who says Lord, Lord, will enter the kingdom, but the one who does his Father's will, and John told his readers to love not in word but in action and truth. The Baptist Faith and Message defines faith as the acceptance of Jesus Christ and commitment of the entire personality to him as Lord and Saviour, and says repentance and faith are inseparable. Baptists teach that true believers will never fall away; they also teach that a life untouched by Christ gives no ground for assurance.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 7:21"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 John 3:18"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article IV; Article V"
+            },
+            {
+              "kind": "scripture",
+              "reference": "James 2:17"
+            }
+          ]
+        }
+      },
+      {
+        "id": "demons",
+        "heldBy": [
+          "Readers puzzled by James 2:19"
+        ],
+        "objection": "If even the demons believe, how can believing save anyone?",
+        "reply": {
+          "id": "demons-reply",
+          "text": "James is not mocking faith but a counterfeit of it. The demons believe that God is one, and shudder; they hold a true fact and hate the God it describes. Saving faith is trust in a person, not only agreement with a statement, which is why Scripture speaks of believing in him, receiving him and resting on him. Rahab is James's contrast: she staked her life on the God of Israel before she saw him act.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "James 2:19"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 1:12"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Joshua 2:8-11"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 11:31"
+            }
+          ]
+        }
+      },
+      {
+        "id": "judgment",
+        "heldBy": [
+          "Readers of Romans 2, and some modern interpreters of Paul"
+        ],
+        "objection": "Paul himself says it is the doers of the law who will be declared righteous, and that God will repay everyone according to what he has done. So the final verdict is by works.",
+        "reply": {
+          "id": "judgment-reply",
+          "text": "Scripture does say that all must appear before the judgment seat of Christ, and that deeds will be weighed. Romans 2 sets out God's standard before Paul shows, in Romans 3, that no one meets it by works of the law, and then that righteousness comes through faith in Christ to all who believe. Baptists hold that at the judgment a believer's works are the public evidence of a faith already credited, not a second ground of acceptance. The article on the New Perspective shows where modern scholars differ on this.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Romans 2:6-7"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 2:13"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 3:20-24"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 5:10"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "These replies show that Paul and James can be read together without strain; they do not settle every detail of how faith and works relate, on which Protestant writers still differ. Trent is quoted from Schaff's public-domain translation; Calvin from Beveridge's; modern writers are described, not quoted.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "trent-session-6",
+          "locator": "Chapter X"
+        },
+        {
+          "kind": "source",
+          "source": "calvin-institutes-james",
+          "locator": "III.17.12"
+        },
+        {
+          "kind": "source",
+          "source": "schreiner-faith-alone",
+          "locator": "on James 2"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Read James 2:14-26 and then Romans 4:1-8. Where does each writer start, and what danger is each one guarding against? Which danger is nearer to you?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "James 2:14-26"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Romans 4:1-8"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "James 2:14-26",
+        "note": "Faith without deeds is dead"
+      },
+      {
+        "reference": "Romans 4:1-8",
+        "note": "Credited, not earned"
+      },
+      {
+        "reference": "Genesis 15:1-6",
+        "note": "Abram believed the LORD"
+      },
+      {
+        "reference": "Genesis 22:1-18",
+        "note": "The offering of Isaac"
+      }
+    ],
+    "related": [
+      "grace",
+      "justification-views",
+      "new-perspective",
+      "growing-holy",
+      "contradictions",
+      "assurance",
+      "ordinances"
+    ],
+    "keywords": [
+      "faith alone",
+      "sola fide",
+      "James 2",
+      "James 2:24",
+      "justification",
+      "works",
+      "Abraham",
+      "Rahab",
+      "Trent",
+      "Calvin"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Faith alone and James 2', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "f911752786c96f38ae545952b49ecf9e09a96ae5af6490e8f6eef21bddde9a2e",
+      "basisHash": "36c37bd0ffb487ef60752d3a61b4829c755723b522dbdd3b8a23255ec1b1819f"
+    }
+  ]
+}

@@ -12,8 +12,12 @@
     "url": "https://ccel.org/ccel/schaff/npnf204",
     "role": "Historic Christian witness",
     "note": "The classic early account of why the Word became flesh, died and rose. For the incarnation and the atonement in the early church. Public domain: may be quoted, with the translator or edition named and an exact locator. The held copy is CCEL's electronic text of a public-domain translation; quote the printed translation, and check a long extract against a scan of the printed volume first (CCEL's terms cover its electronic edition).",
-    "read": "Held in this project's corpus: CCEL's text export sources/library/source-ccel/asset-lc01-d5e964c1e8ccf10c567e/original.txt. Not yet read for any article. 2026-11-27 (plan APOLOGETICS-FIELDS step 6, atonement and Hume articles): On the Incarnation chs. 8-9, 20 and 25, and Robertson's introduction (the date 'in or shortly before 318'), read in the held CCEL text (asset-lc01-d5e964c1e8ccf10c567e) for atonement-timeline and penal-substitution-objections.",
-    "checked": "corpus"
+    "read": "Held in this project's corpus: CCEL's text export sources/library/source-ccel/asset-lc01-d5e964c1e8ccf10c567e/original.txt. Not yet read for any article. 2026-11-27 (plan APOLOGETICS-FIELDS step 6, atonement and Hume articles): On the Incarnation chs. 8-9, 20 and 25, and Robertson's introduction (the date 'in or shortly before 318'), read in the held CCEL text (asset-lc01-d5e964c1e8ccf10c567e) for atonement-timeline and penal-substitution-objections. 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): §§7-8, 20 and 54 read in the held CCEL text for why-god-became-man; short extracts from §§7.5, 8.2 and 54.3 quoted there, with the translator's bracketed note numbers left out.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Nicene and Post-Nicene Fathers, second series vol. 4, tr. Archibald Robertson (1892)",
+      "basis": "Robertson's translation was printed in 1892 (New York: Christian Literature; Oxford: Parker): public domain in the US; Robertson died in 1931, so public domain worldwide. The held copy is CCEL's transcription of that printing; extracts are short and checked against it."
+    }
   },
   "reviews": [
     {
@@ -32,6 +36,15 @@
       "note": "AI-assisted register review of the record; not independent human approval.",
       "date": "2026-11-27",
       "contentHash": "ff3d9c9f618ae341cf96c318f008fbbdae346138d926de58c5920e45367becf0",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): a step-11 read note and a publicDomain record naming the held edition added, naming the passages read for the field's articles and where. Title, author, link and role unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "5b1f22c77998c0decd6ceb37fad462d94398f3f0381d3fdfb20f6aec7d096b8c",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

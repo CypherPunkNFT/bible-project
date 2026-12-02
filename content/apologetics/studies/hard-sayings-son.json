@@ -1,0 +1,351 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "hard-sayings-son",
+  "order": 96,
+  "publication": "published",
+  "content": {
+    "title": "Jesus' hard sayings about the Father",
+    "topic": "faith",
+    "summary": "The Father is greater than I; not even the Son knows the day; the firstborn of creation; the LORD created me. How Christians have read the texts that seem to make the Son less than God.",
+    "format": "objections",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Arius in the fourth century, and Jehovah's Witnesses, Unitarians and many Muslim writers today, point to a handful of texts that seem to place the Son below the Father. They are real texts and deserve real answers. The answer Athanasius gave, and the church has kept, is that Scripture speaks of the Son in two ways: as the eternal Word who is God, and as the one who became man and took the form of a servant. Texts of the second kind must not be used to cancel texts of the first.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "athanasius-against-arians",
+          "locator": "Discourse III, ch. XXVI"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Philippians 2:6-8"
+        },
+        {
+          "kind": "scripture",
+          "reference": "John 1:1"
+        },
+        {
+          "kind": "scripture",
+          "reference": "John 1:14"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article II, B"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "greater",
+        "heldBy": [
+          "Arius",
+          "Jehovah's Witnesses",
+          "Muslim writers, e.g. in debate with Christians"
+        ],
+        "objection": "Jesus said, The Father is greater than I. If the Father is greater, the Son cannot be equal to him.",
+        "reply": {
+          "id": "greater-reply",
+          "text": "Jesus said this on the night before he died, explaining why the disciples should rejoice that he was going to the Father: he was returning from the humiliation of his earthly mission to the glory he had before the world existed. Athanasius read greater as pointing to the Father as the one from whom the Son is begotten, not greater in being or in time; the word itself, he said, shows the Son belongs to the Father's own nature. Many readers also take it of the mission: greater in role within that mission does not mean greater in being; a king's son sent on an errand is not of a lower nature than his father. The same Gospel says that Jesus made himself equal with God and that he said he and the Father are one.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "John 14:28"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 17:5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 5:18"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 10:30"
+            },
+            {
+              "kind": "source",
+              "source": "athanasius-against-arians",
+              "locator": "Discourse I, ch. XIII (§58)"
+            }
+          ]
+        }
+      },
+      {
+        "id": "day-hour",
+        "heldBy": [
+          "Arius",
+          "modern critics of Jesus' deity"
+        ],
+        "objection": "Jesus said that no one knows the day or hour of his return, not even the Son, but only the Father. God knows everything, so the Son cannot be God.",
+        "reply": {
+          "id": "day-hour-reply",
+          "text": "Athanasius answered that the Son spoke here as man, according to the human nature he had taken, in which he grew in wisdom and learned obedience. The church at Chalcedon later confessed one Christ in two natures, each keeping its own properties; so the same person can be said to know all things, as the disciples confessed, and, as man, not to know the day. Christians still discuss exactly how to describe this, but none needs to deny either text.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Mark 13:32"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 2:52"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 16:30"
+            },
+            {
+              "kind": "source",
+              "source": "athanasius-against-arians",
+              "locator": "Discourse III, ch. XXVI ff."
+            },
+            {
+              "kind": "source",
+              "source": "chalcedon-definition-451",
+              "locator": "whole text"
+            }
+          ]
+        }
+      },
+      {
+        "id": "firstborn",
+        "heldBy": [
+          "Arius",
+          "Jehovah's Witnesses (Colossians 1:15)"
+        ],
+        "objection": "Paul calls the Son the firstborn over all creation. Firstborn means the first one born or made, so the Son is the first creature.",
+        "reply": {
+          "id": "firstborn-reply",
+          "text": "In the Old Testament firstborn often means the heir with first rank, not the first in time: God calls David his firstborn, the highest of the kings of the earth, though David was the youngest son of Jesse. The very next verse says that in him all things were created, and that he is before all things, so Paul cannot mean that he is one of the created things. Athanasius made the same point.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Colossians 1:15-17"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Psalms 89:27"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Samuel 16:10-13"
+            },
+            {
+              "kind": "source",
+              "source": "athanasius-against-arians",
+              "locator": "Discourse II, ch. XXI"
+            }
+          ]
+        }
+      },
+      {
+        "id": "created-me",
+        "heldBy": [
+          "Arius (Proverbs 8:22 in the Greek Old Testament)"
+        ],
+        "objection": "Proverbs 8 has Wisdom say that the LORD created her as the first of his works, before his deeds of old. The early church identified Wisdom with Christ, so Christ was created.",
+        "reply": {
+          "id": "created-me-reply",
+          "text": "This was Arius's favourite text, and the Berean also reads created. But the speaker is Wisdom personified in a poem, the same Wisdom who in chapter 9 builds a house and sets a table, and the chapter's point is that God never lacked wisdom. Athanasius, who accepted that the passage speaks of Christ, warned that proverbs are figurative and argued that created refers to the human body the Son took when he became man, created for the works, not to his divine being, which was before the works. Many Christians today read it simply as poetry about God's wisdom, which the New Testament says is found in Christ.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Proverbs 8:22-31"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Proverbs 9:1-2"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 1:24"
+            },
+            {
+              "kind": "source",
+              "source": "athanasius-against-arians",
+              "locator": "Discourse II, chs. XIX–XXI"
+            }
+          ]
+        }
+      },
+      {
+        "id": "subject",
+        "heldBy": [
+          "Unitarian and Muslim critics",
+          "some readers in the 2016 debate on the Son's submission"
+        ],
+        "objection": "Paul says that at the end the Son himself will be made subject to the Father, so that God may be all in all. That is subordination for ever.",
+        "reply": {
+          "id": "subject-reply",
+          "text": "Paul is speaking of the Son's work as the risen man who reigns until every enemy is defeated, and then hands the kingdom to the Father. Christians agree the Son is not less than God in being; they differ, as the 2016 debate showed, over whether the Son's submission to the Father's authority belongs to his eternal relation to the Father or only to his mission as man. The site states both views and does not choose. Neither side reads the verse as Arius did.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 15:24-28"
+            },
+            {
+              "kind": "source",
+              "source": "ware-starke-one-god",
+              "locator": "whole work"
+            },
+            {
+              "kind": "source",
+              "source": "bird-harrower-trinity",
+              "locator": "whole work"
+            }
+          ]
+        }
+      },
+      {
+        "id": "originator",
+        "heldBy": [
+          "Jehovah's Witnesses (Revelation 3:14)"
+        ],
+        "objection": "Revelation calls Jesus the beginning of God's creation. That means he was the first thing God created.",
+        "reply": {
+          "id": "originator-reply",
+          "text": "The Berean renders the phrase the Originator of God's creation, and the Greek word can mean source or ruler as well as first. Revelation itself gives the Son the title the First and the Last, which Isaiah gives to the LORD alone, and shows him worshipped with the one on the throne. A writer who did that did not think of him as a creature.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Revelation 3:14"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Revelation 1:17-18"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Isaiah 44:6"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Revelation 5:13-14"
+            }
+          ]
+        }
+      },
+      {
+        "id": "why-good",
+        "heldBy": [
+          "Unitarian and Muslim critics (Mark 10:18)"
+        ],
+        "objection": "When a man called Jesus good teacher, Jesus answered, Why do you call me good? No one is good except God alone. He was denying that he is God.",
+        "reply": {
+          "id": "why-good-reply",
+          "text": "Jesus did not say that he was not good; he asked the man to think about what he had just said. If only God is good, and the man was right to call Jesus good, the conclusion points the other way. In the same conversation Jesus tells him to give everything away and follow me, a claim on a whole life that only God may make. Athanasius listed this saying among those in which the Son gives glory to the Father, not among those that deny his deity.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Mark 10:17-21"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 8:46"
+            },
+            {
+              "kind": "source",
+              "source": "athanasius-against-arians",
+              "locator": "Discourse III, ch. XXIV"
+            }
+          ]
+        }
+      },
+      {
+        "id": "prays",
+        "heldBy": [
+          "a common question from Muslim and Unitarian readers"
+        ],
+        "objection": "Jesus prayed to the Father, and in Gethsemane asked that the cup might pass. If Jesus is God, was God praying to himself?",
+        "reply": {
+          "id": "prays-reply",
+          "text": "The question assumes that God is one person, which is what the doctrine of the Trinity denies. The Son praying to the Father is one person of the Godhead speaking to another, as at the baptism the Father speaks to the Son. It also shows the Son's true humanity: as man he prayed, wept, was tempted and submitted his human will to the Father's. Far from disproving the Trinity, his prayers are among the clearest evidence that Father and Son are distinct persons, against the modalist view.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Matthew 26:39"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 17:1-5"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 5:7-8"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Hebrews 4:15"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "These replies show that the texts do not require Arius's reading; they do not remove every difficulty in how one person can be both God and man. Athanasius is summarised, not quoted, and the modern writers are described from their published positions.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "athanasius-against-arians",
+          "locator": "Discourses II–III"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Deuteronomy 29:29"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "John 14:28-31",
+        "note": "The Father is greater than I"
+      },
+      {
+        "reference": "Philippians 2:5-11",
+        "note": "Equal with God, in the form of a servant"
+      },
+      {
+        "reference": "Colossians 1:15-20",
+        "note": "The firstborn over all creation"
+      }
+    ],
+    "related": [
+      "trinity-errors",
+      "god",
+      "titles-of-jesus",
+      "islam-trinity",
+      "jesus-claims",
+      "nicaea-chalcedon"
+    ],
+    "keywords": [
+      "Arius",
+      "Athanasius",
+      "John 14:28",
+      "Mark 13:32",
+      "Colossians 1:15",
+      "Proverbs 8:22",
+      "subordination",
+      "Jehovah's Witnesses"
+    ],
+    "debates": [
+      "craig-ally-god"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Jesus' hard sayings about the Father', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "b2a8af495a5cc1387f9088372d3ba1f5a31abf72594b016d90e1dcaf9f902df0",
+      "basisHash": "85883bed7f408514d60c578c6a2b52536ef8f73286b817d60a3860b7c4870d24"
+    }
+  ]
+}

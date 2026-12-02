@@ -1,0 +1,297 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "do-baptists-have-creeds",
+  "order": 103,
+  "publication": "published",
+  "content": {
+    "title": "Do Baptists have creeds?",
+    "topic": "faith",
+    "summary": "Baptists write confessions of faith but refuse to put any of them over Scripture or the conscience. What that means, and why it is not a contradiction.",
+    "format": "short-answer",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Baptists have confessions of faith, not creeds in the sense of documents imposed by an authority on every believer. The preamble to the Baptist Faith and Message calls Baptists a confessional people, who adopt statements of faith as a witness to their beliefs and a pledge of faithfulness to the doctrines revealed in Scripture. It also repeats the Southern Baptists' statement of 1925: the sole authority for faith and practice among Baptists is the Scriptures, and confessions are only guides in interpretation, having no authority over the conscience. Both halves matter.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Preamble"
+        },
+        {
+          "kind": "scripture",
+          "reference": "2 Timothy 1:13-14"
+        }
+      ]
+    },
+    "reasoning": [
+      {
+        "id": "reason-1",
+        "text": "Scripture alone is the final judge. The Baptist Faith and Message calls it the supreme standard by which all human conduct, creeds and religious opinions should be tried, and the Second London Confession says every council and opinion must be examined by it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article I"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "1.10"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 17:11"
+          }
+        ]
+      },
+      {
+        "id": "reason-2",
+        "text": "No authority may impose a confession. Baptists deny the right of any secular or religious authority to impose a confession on a church, because faith that is forced is not faith.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Preamble; Article XVII"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 14:4-5"
+          }
+        ]
+      },
+      {
+        "id": "reason-3",
+        "text": "Yet churches must guard the truth. Paul told Timothy to keep the pattern of sound teaching, and Jude urged believers to contend for the faith once for all entrusted to the saints. A confession says openly what a church believes the Bible teaches.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "2 Timothy 1:13-14"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Jude 1:3"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Preamble"
+          }
+        ]
+      }
+    ],
+    "conclusion": {
+      "id": "conclusion",
+      "text": "So Baptists hold their confessions firmly and humbly at once: firmly, as instruments of doctrinal accountability, in the preamble's words; humbly, as human statements always open to correction from Scripture.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Preamble"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Galatians 1:8-9"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "history",
+        "text": "Baptists have written confessions from the start: the First London Confession of 1644, the Second London Confession of 1677, reissued in 1689, the General Baptists' Orthodox Creed of 1679, and in America the New Hampshire Confession of 1833. Southern Baptists adopted the New Hampshire Confession, revised, as the Baptist Faith and Message in 1925, and revised it again in 1963 and 2000. McGlothlin, a Southern Baptist historian, wrote in 1911 that these were statements of what a group of Baptists believed at a given time, rather than a creed every Baptist must believe at all times; in that sense, he said, there has been no Baptist creed.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "first-london-1644",
+            "locator": "1644 edition"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "title"
+          },
+          {
+            "kind": "source",
+            "source": "orthodox-creed-1679",
+            "locator": "title"
+          },
+          {
+            "kind": "source",
+            "source": "new-hampshire-1833",
+            "locator": "whole"
+          },
+          {
+            "kind": "source",
+            "source": "mcglothlin-confessions",
+            "locator": "Introduction, pp. xi–xii"
+          }
+        ],
+        "title": "A line of confessions"
+      },
+      {
+        "id": "ancient",
+        "text": "Baptists do not reject the creeds of the early church; they receive what those creeds say because they find it in Scripture. The Orthodox Creed of 1679 printed the Apostles', Nicene and Athanasian creeds and said they ought thoroughly to be received and believed, because they may be proved by most undoubted authority of holy scripture. The Baptist Faith and Message states the same faith in one God, eternally three persons. The Nicaea to Chalcedon timeline tells how those creeds came to be written.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "orthodox-creed-1679",
+            "locator": "Article XXXVIII"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article II"
+          },
+          {
+            "kind": "source",
+            "source": "nicene-creed-381",
+            "locator": "whole"
+          }
+        ],
+        "title": "The ancient creeds"
+      }
+    ],
+    "objection": "Isn't the Baptist slogan no creed but the Bible? Why write anything at all?",
+    "reply": {
+      "id": "reply",
+      "text": "Everyone who reads the Bible reads it in some way; a confession simply says openly how a church reads it, so that others can test it by Scripture. The New Testament itself contains short summaries of the faith, such as the one Paul received and passed on: that Christ died for our sins according to the Scriptures, was buried and was raised on the third day. And the apostles and elders at Jerusalem wrote down their decision for the churches.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "1 Corinthians 15:3-5"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Acts 15:22-29"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Preamble"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "accountability",
+        "heldBy": [
+          "Baptists who fear that a confession used for accountability becomes a creed in all but name"
+        ],
+        "objection": "If a seminary professor or missionary must agree with the Baptist Faith and Message to keep his post, the confession has become a creed after all.",
+        "reply": {
+          "id": "accountability-reply",
+          "text": "The preamble answers this directly: Baptist churches, associations and general bodies adopt confessions as a witness to the world and as instruments of doctrinal accountability. A body that pays teachers may ask what they teach, just as a church may ask what its members believe. What no one may do is bind a person's conscience: the preamble gives confessions no authority over the conscience, and denies any authority the right to impose one.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Preamble"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Titus 1:9"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article XVII"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rome",
+        "heldBy": [
+          "Some free-church Christians who see the ancient creeds as Roman Catholic tradition"
+        ],
+        "objection": "The creeds belong to Rome. Baptists should have nothing to do with the Nicene Creed.",
+        "reply": {
+          "id": "rome-reply",
+          "text": "The Nicene Creed was written more than a thousand years before the Reformation, and the Orthodox, Lutheran, Reformed and Baptist churches all confess its faith. Baptists who receive it do so for the reason the General Baptists' Orthodox Creed gave: not because a council said it, but because Scripture proves it. A Baptist who confesses the Trinity and the two natures of Christ is confessing what Nicaea and Chalcedon confessed.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "orthodox-creed-1679",
+              "locator": "Article XXXVIII"
+            },
+            {
+              "kind": "scripture",
+              "reference": "John 1:1-3"
+            },
+            {
+              "kind": "source",
+              "source": "chalcedon-definition-451",
+              "locator": "whole"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article describes how Baptists use confessions; it does not settle how strictly a given church or body should apply its own, which each decides for itself. The preamble is quoted in short phrases from the Southern Baptist Convention's published text.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Preamble"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Does your church have a statement of faith? Read it beside 1 Corinthians 15:1-8. Which of its sentences could you show from Scripture to a friend who asked?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "1 Corinthians 15:1-8"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "1 Corinthians 15:1-8",
+        "note": "What I received I passed on to you"
+      },
+      {
+        "reference": "2 Timothy 1:13-14",
+        "note": "Guard the good deposit"
+      },
+      {
+        "reference": "Acts 17:10-12",
+        "note": "The Bereans examined the Scriptures"
+      }
+    ],
+    "related": [
+      "nicaea-chalcedon",
+      "trinity-errors",
+      "why-church-matters",
+      "inerrancy-sbc-timeline",
+      "ordinances"
+    ],
+    "keywords": [
+      "creeds",
+      "confessions of faith",
+      "Baptist Faith and Message",
+      "preamble",
+      "no creed but the Bible",
+      "Orthodox Creed",
+      "New Hampshire Confession",
+      "Nicene Creed",
+      "soul competency"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Do Baptists have creeds?', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "cd4384bed0f471c3855bcdad950abbb60a2085b7b88f50254eb2e61e4b35f81a",
+      "basisHash": "b43953e35642bbfdf7a0b9f05c021b38e8897d292cd1461cd3192a666ecaa89c"
+    }
+  ]
+}

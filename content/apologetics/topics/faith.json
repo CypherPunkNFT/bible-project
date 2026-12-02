@@ -10,7 +10,12 @@
     "short": "Witness",
     "color": "epistles",
     "description": "Grace, conviction and conversations that leave room for a person.",
-    "question": "How do we live and share this hope?"
+    "question": "How do we live and share this hope?",
+    "start": [
+      "grace",
+      "faith-and-reason",
+      "sharing-the-gospel"
+    ]
   },
   "reviews": [
     {
@@ -29,6 +34,15 @@
       "note": "No claim in this document presents Westminster or the Reformed tradition as the site's own standard; no text change needed. AI-assisted editorial review; not independent human theological approval.",
       "date": "2026-11-06",
       "contentHash": "bee25a0d7d6ba34d3cc41da2c767246b86de1ae2a23b508679a3c1a80d0392a9",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    },
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): the faith topic's start list set to grace, faith-and-reason and sharing-the-gospel. Other fields unchanged.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "b67120e1d2e3d1d4abfea9fda43c18f203de26a258d813b01b8e1830368f4a4c",
       "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
     }
   ]

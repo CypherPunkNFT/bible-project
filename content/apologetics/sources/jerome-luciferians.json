@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "jerome-luciferians",
+  "order": 466,
+  "publication": "published",
+  "content": {
+    "title": "Dialogue against the Luciferians (c. 379)",
+    "author": "Jerome · Nicene and Post-Nicene Fathers, second series vol. 6 (1893), tr. W. H. Fremantle",
+    "kind": "Historical text",
+    "url": "https://ccel.org/ccel/schaff/npnf206",
+    "role": "Historic Christian witness",
+    "note": "Jerome's dialogue on whether bishops who signed the Arian-leaning formula of Ariminum (359) could be received back. It contains his famous line on the year the Nicene faith seemed lost. Public domain (1893 translation).",
+    "read": "Held in this project's corpus: sources/library/source-patristic-ccel/npnf206.txt. 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): §19 (the council of Ariminum: 'The whole world groaned, and was astonished to find itself Arian') read for nicaea-chalcedon; that sentence is quoted.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "Nicene and Post-Nicene Fathers, second series vol. 6, tr. W. H. Fremantle (1893)",
+      "basis": "Printed in 1893 and held as CCEL's text of that printing: public domain in the US; Fremantle died in 1916, so public domain worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'Dialogue against the Luciferians (c. 379)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "645fed289dfbb2bb73664f1cbc0ce7a78dd394bc3e2e548325c0842ba8603398",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

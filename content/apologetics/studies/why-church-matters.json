@@ -1,0 +1,303 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "why-church-matters",
+  "order": 104,
+  "publication": "published",
+  "content": {
+    "title": "Why the church matters",
+    "topic": "faith",
+    "summary": "Why a Christian belongs in a local church, what Baptists mean by a church, and the questions people ask about it.",
+    "format": "short-answer",
+    "spine": "scripture-theology",
+    "answer": {
+      "id": "answer",
+      "text": "Christ did not save people to live alone. He promised to build his church, bought it with his own blood, and gave it to his people as the place where they are baptized, taught, cared for and sent. The Baptist Faith and Message describes a New Testament church as an autonomous local congregation of baptized believers, associated by covenant in the faith and fellowship of the gospel, observing the two ordinances, governed by Christ's laws, and seeking to extend the gospel to the ends of the earth. It adds that the church is also the body of Christ, which includes all of the redeemed of all the ages.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Matthew 16:18"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Acts 20:28"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article VI"
+        }
+      ]
+    },
+    "reasoning": [
+      {
+        "id": "reason-1",
+        "text": "Christ founded the church and loves it. Paul says Christ loved the church and gave himself up for her.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 16:18"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 5:25-27"
+          }
+        ]
+      },
+      {
+        "id": "reason-2",
+        "text": "The first believers joined a church at once. Those who received the word were baptized and added to the believers, and they devoted themselves to the apostles' teaching and the fellowship. The Second London Confession says all believers are bound to join themselves to particular churches when they have opportunity.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Acts 2:41-47"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "26.12"
+          }
+        ]
+      },
+      {
+        "id": "reason-3",
+        "text": "Growth, care and correction happen there. The gifts Christ gives build up the body until it reaches maturity, and believers are told not to neglect meeting together but to spur one another on.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Ephesians 4:11-16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 10:24-25"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Matthew 18:15-17"
+          }
+        ]
+      }
+    ],
+    "conclusion": {
+      "id": "conclusion",
+      "text": "A Christian without a church is like a hand without a body: alive for a while, but not as God made it to live.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "1 Corinthians 12:12-27"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "members",
+        "text": "Baptists hold that a church's members should be people who profess faith and have been baptized. The Second London Confession calls members saints by calling, who visibly show their obedience to Christ's call and willingly consent to walk together. Dagg wrote that a properly organized church consists of disciples who have professed their faith in Christ by baptism, and that such persons only should be admitted to membership. This is called regenerate church membership, and it is why Baptists baptize believers rather than infants.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "26.6"
+          },
+          {
+            "kind": "source",
+            "source": "dagg-church-order",
+            "locator": "ch. IX, sec. 1 (1871 printing)"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 2:41"
+          }
+        ],
+        "title": "Believers only"
+      },
+      {
+        "id": "self-governing",
+        "text": "Each Baptist congregation governs itself under the lordship of Christ. The Baptist Faith and Message says it operates through democratic processes, with each member responsible and accountable to Christ as Lord. In the New Testament the whole church chose the seven, and discipline was carried out by the majority. Churches cooperate freely in associations and conventions, but no outside body rules them.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article VI"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 6:3-6"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 2:6"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "26.7"
+          }
+        ],
+        "title": "Each church under Christ"
+      },
+      {
+        "id": "offices",
+        "text": "The Baptist Faith and Message names two scriptural offices, pastor/elder/overseer and deacon, and since its amendment of 2023 says that while both men and women are gifted for service in the church, the office of pastor/elder/overseer is limited to men as qualified by Scripture. Paul greets the overseers and deacons at Philippi and sets out the qualifications of both in his first letter to Timothy.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article VI (amended 2023)"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Philippians 1:1"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Timothy 3:1-13"
+          }
+        ],
+        "title": "Pastors and deacons"
+      }
+    ],
+    "objection": "I can follow Jesus on my own. Why do I need to join a church?",
+    "reply": {
+      "id": "reply",
+      "text": "Almost every command in the New Testament letters is written to a church, and many of them cannot be obeyed alone: bear one another's burdens, forgive one another, admonish one another. The Supper is shared at one table, and baptism brings a believer into a visible people. Jesus promised his presence where two or three gather in his name.",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Galatians 6:2"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Colossians 3:13-16"
+        },
+        {
+          "kind": "scripture",
+          "reference": "1 Corinthians 10:17"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Matthew 18:20"
+        }
+      ]
+    },
+    "objections": [
+      {
+        "id": "hurt",
+        "heldBy": [
+          "People who have been wounded by a church"
+        ],
+        "objection": "I was hurt by a church. Why would I go back?",
+        "reply": {
+          "id": "hurt-reply",
+          "text": "That pain is real, and some churches have done grave wrong; the article on harm done by Christians speaks to it honestly. Christ's own letters to the seven churches show that he sees their failures and calls them to repent. The answer to a bad church is not no church but a faithful one, where leaders are accountable and wrong is named.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Revelation 2:1-7"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Timothy 5:19-20"
+            }
+          ]
+        }
+      },
+      {
+        "id": "membership",
+        "heldBy": [
+          "Christians who see church membership as a modern invention"
+        ],
+        "objection": "Church membership is not in the Bible. It is just a list.",
+        "reply": {
+          "id": "membership-reply",
+          "text": "The New Testament churches knew who belonged to them. Luke counts those added; Paul distinguishes those inside the church, whom the church judges, from those outside, and speaks of a punishment imposed by the majority, which assumes a known body. Membership is the church's way of saying, these are the people we have promised to watch over.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Acts 2:41"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 5:12-13"
+            },
+            {
+              "kind": "scripture",
+              "reference": "2 Corinthians 2:6"
+            }
+          ]
+        }
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article states the Baptist understanding of the church; other traditions organise churches differently, under bishops or presbyteries, and many of them are true churches of Christ. Dagg is quoted from the 1871 printing of his Treatise on Church Order, which is in the public domain.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "dagg-church-order",
+          "locator": "title page (1871 printing)"
+        },
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article VI"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Read Acts 2:41-47. Which of the things the first church did together is missing from your own week?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Acts 2:41-47"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Acts 2:41-47",
+        "note": "The first church"
+      },
+      {
+        "reference": "Ephesians 4:11-16",
+        "note": "The body builds itself up in love"
+      },
+      {
+        "reference": "Hebrews 10:23-25",
+        "note": "Do not neglect meeting together"
+      }
+    ],
+    "related": [
+      "ordinances",
+      "do-baptists-have-creeds",
+      "growing-holy",
+      "church-harm",
+      "conversation",
+      "learning-to-pray"
+    ],
+    "keywords": [
+      "church",
+      "local church",
+      "church membership",
+      "regenerate membership",
+      "congregationalism",
+      "autonomy",
+      "pastor",
+      "elder",
+      "deacon",
+      "Baptist Faith and Message"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Why the church matters', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "7e038d687d345c163586ed872814f4c43408bccb6b5fbf265f64d38d59e456cb",
+      "basisHash": "7f38ee13716a17b086fb0df4f2026dc370e404257cf9858f0c13c599b387975f"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "bunyan-works-offor",
+  "order": 483,
+  "publication": "published",
+  "content": {
+    "title": "The Works of John Bunyan, vol. 1, ed. George Offor (including I Will Pray with the Spirit, 1663)",
+    "author": "John Bunyan · ed. George Offor (Glasgow: Blackie and Son, 1850s), Project Gutenberg #6046",
+    "kind": "Historical text",
+    "url": "https://www.gutenberg.org/ebooks/6046",
+    "role": "Baptist exposition",
+    "note": "The first volume of Offor's edition of Bunyan, the Bedford Baptist preacher. It holds I Will Pray with the Spirit (written in prison, 1662; published 1663), his discourse on prayer, and the Dying Sayings. Cited as a Baptist witness on prayer. Public domain.",
+    "read": "Held in this project's corpus: sources/library/bulk/gutenberg/6046.txt. 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): I Will Pray with the Spirit, its title page, its definition of prayer and its questions to those who say 'Our Father', and the Dying Sayings ('Of Prayer') read for learning-to-pray; quoted there as extracts.",
+    "checked": "corpus",
+    "publicDomain": {
+      "edition": "The Works of John Bunyan, vol. 1, ed. George Offor (Project Gutenberg #6046)",
+      "basis": "Bunyan died in 1688 and Offor in 1864; the edition was printed in the 1850s: public domain in the US and worldwide."
+    }
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'The Works of John Bunyan, vol. 1, ed. George Offor (including I Will Pray with the Spirit, 1663)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "5a185c19ce78c3beec35aaee4c211446189916f1b39891858fe4e84c43401939",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

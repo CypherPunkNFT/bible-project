@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "basil-holy-spirit",
+  "order": 468,
+  "publication": "published",
+  "content": {
+    "title": "On the Holy Spirit (c. 375)",
+    "author": "Basil of Caesarea · Nicene and Post-Nicene Fathers, second series vol. 8 (1895), tr. Blomfield Jackson",
+    "kind": "Theological treatise",
+    "url": "https://ccel.org/ccel/schaff/npnf208",
+    "role": "Historic Christian witness",
+    "note": "Basil's defence of giving the Spirit the same glory as the Father and the Son, written against those who denied the Spirit's deity. Cited for the Spirit's place in the fourth-century settlement that the council of 381 confirmed.",
+    "read": "Held in this project's corpus: sources/library/source-patristic-ccel/npnf208.txt. 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): the treatise's opening on the doxology and its argument that the Spirit is glorified together with the Father and the Son located and read for nicaea-chalcedon and god. Described, not quoted.",
+    "checked": "corpus"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'On the Holy Spirit (c. 375)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "7b7906a6268d77622fa344adeb1f7bdbf8c9f0c21e26ddaf3b8a913bf40aa211",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}

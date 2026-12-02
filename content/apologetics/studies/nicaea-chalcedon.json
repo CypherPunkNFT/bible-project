@@ -1,0 +1,370 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "nicaea-chalcedon",
+  "order": 97,
+  "publication": "published",
+  "content": {
+    "title": "Nicaea to Chalcedon, 325–451",
+    "topic": "faith",
+    "summary": "How the church came to confess the Trinity and the two natures of Christ: what the councils decided, what they did not, and whether Constantine invented the doctrine.",
+    "format": "timeline",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "A popular claim says the Trinity was invented at the council of Nicaea in 325 under the emperor Constantine. The record shows something different: a church that already worshipped Father, Son and Spirit, a long and costly argument about how to say so, emperors who often backed the losing side, and four councils that fixed the words. These dated events give the outline. They are drawn from the councils' own texts, the fathers who took part, and the fifth-century historian Socrates.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "socrates-church-history",
+          "locator": "Book I"
+        },
+        {
+          "kind": "source",
+          "source": "nicene-creed-381",
+          "locator": "whole text"
+        },
+        {
+          "kind": "source",
+          "source": "chalcedon-definition-451",
+          "locator": "whole text"
+        }
+      ]
+    },
+    "events": [
+      {
+        "id": "threefold-name",
+        "text": "Long before any council, Jesus' command to baptize in the name of the Father and of the Son and of the Holy Spirit shaped the church's worship, and Paul could bless a church in the names of all three without explaining himself. The councils were later attempts to say what this worship already assumed.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Matthew 28:19"
+          },
+          {
+            "kind": "scripture",
+            "reference": "2 Corinthians 13:14"
+          }
+        ],
+        "title": "Baptism in the threefold name",
+        "date": "c. 55–80",
+        "certainty": "estimate",
+        "dateNote": "2 Corinthians is dated about 55; Matthew's Gospel is dated by most scholars between about 70 and 80, by some earlier."
+      },
+      {
+        "id": "justin",
+        "text": "Justin's defence of Christianity to the emperor says that Christians worship the Father, the Son who came from him, and the prophetic Spirit, while refusing the gods of Rome. In the same sentence he also names the host of good angels who follow the Son, a wording later writers found awkward. He had not worked out the later terms, but he shows that the three were honoured together in the second century.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "justin-first-apology",
+            "locator": "ch. 6"
+          }
+        ],
+        "title": "Justin Martyr describes Christian worship",
+        "date": "c. 155",
+        "certainty": "circa"
+      },
+      {
+        "id": "irenaeus",
+        "text": "Irenaeus of Lyons, against the Gnostics, summarised the faith the churches had received: one God the Father, Creator; one Christ Jesus, the Son of God, made flesh for our salvation; and the Holy Spirit who spoke through the prophets. Creeds grew from summaries like this.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "irenaeus-against-heresies",
+            "locator": "Book I, ch. 10"
+          }
+        ],
+        "title": "Irenaeus and the rule of faith",
+        "date": "c. 180",
+        "certainty": "circa"
+      },
+      {
+        "id": "arius",
+        "text": "Arius, a priest in Alexandria, taught that the Son was the first creature and that there was a time when he was not. His bishop Alexander condemned the teaching, and the quarrel spread across the eastern churches.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "socrates-church-history",
+            "locator": "Book I, ch. V"
+          }
+        ],
+        "title": "Arius disputes with his bishop",
+        "date": "c. 318",
+        "certainty": "estimate",
+        "dateNote": "The year is inferred from the course of events before Nicaea; sources give no exact date."
+      },
+      {
+        "id": "nicaea",
+        "text": "Constantine called the bishops to Nicaea in Bithynia; tradition put their number at 318. The council confessed the Son to be of one being with the Father, homoousios, and condemned Arius's formulas. It decided how to describe the Son's relation to the Father; it did not invent belief in his deity, which Arius's opponents defended from Scripture, nor settle the Spirit's place, which it barely mentioned.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "socrates-church-history",
+            "locator": "Book I, ch. VIII"
+          }
+        ],
+        "title": "The council of Nicaea",
+        "date": "325",
+        "certainty": "exact"
+      },
+      {
+        "id": "athanasius-bishop",
+        "text": "Athanasius, a young deacon at Nicaea, succeeded Alexander. He would spend the next forty-five years defending the Nicene faith, and was sent into exile five times by four emperors; the first exile, in 335, is the event told below.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "socrates-church-history",
+            "locator": "Book I, ch. XV"
+          }
+        ],
+        "title": "Athanasius becomes bishop of Alexandria",
+        "date": "328",
+        "certainty": "exact"
+      },
+      {
+        "id": "arius-recalled",
+        "text": "Through a presbyter at court Constantine was persuaded to recall Arius. The council of Tyre condemned Athanasius in 335 and the emperor sent him into exile at Trier. If Constantine had imposed a doctrine, this was not it: within ten years of Nicaea the emperor was favouring its opponents.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "socrates-church-history",
+            "locator": "Book I, chs. XXV–XXXV"
+          }
+        ],
+        "title": "Constantine recalls Arius; Athanasius exiled",
+        "date": "c. 335",
+        "certainty": "estimate",
+        "dateNote": "Arius's recall is placed in the years after 327; the exact year is disputed."
+      },
+      {
+        "id": "constantine-dies",
+        "text": "Constantine was baptized at Nicomedia shortly before his death, and entrusted his will to the presbyter who had secured Arius's recall. His son Constantius, who ruled the East, favoured the anti-Nicene party.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "socrates-church-history",
+            "locator": "Book I, ch. XXXIX"
+          }
+        ],
+        "title": "Constantine baptized and dies",
+        "date": "337",
+        "certainty": "exact"
+      },
+      {
+        "id": "athanasius-arians",
+        "text": "In his Discourses against the Arians Athanasius took the Arians' proof texts one by one, Proverbs 8:22, Colossians 1:15, John 14:28 and Mark 13:32 among them, and argued that the Son is not a creature but the Father's own Word.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "athanasius-against-arians",
+            "locator": "Discourses I–III"
+          }
+        ],
+        "title": "Athanasius writes against the Arians",
+        "date": "c. 339–345",
+        "certainty": "estimate",
+        "dateNote": "Dates for the Discourses range from the late 330s to the 350s; most scholars place the first three in Athanasius's second exile."
+      },
+      {
+        "id": "ariminum",
+        "text": "Under pressure from Constantius, bishops of the West at Ariminum and of the East at Seleucia accepted a creed that dropped the Nicene word. Jerome later wrote of that year: The whole world groaned, and was astonished to find itself Arian. The Nicene faith survived because its defenders kept arguing from Scripture, not because the empire backed them.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "jerome-luciferians",
+            "locator": "§19"
+          },
+          {
+            "kind": "source",
+            "source": "socrates-church-history",
+            "locator": "Book II, ch. XXXIX"
+          }
+        ],
+        "title": "The councils of Ariminum and Seleucia",
+        "date": "359",
+        "certainty": "exact"
+      },
+      {
+        "id": "basil",
+        "text": "Basil of Caesarea defended giving glory to the Spirit together with the Father and the Son, against those who called the Spirit a creature or a servant. His work prepared the confession of the Spirit made at Constantinople.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "basil-holy-spirit",
+            "locator": "whole work"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Acts 5:3-4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 Corinthians 2:10-11"
+          }
+        ],
+        "title": "Basil writes On the Holy Spirit",
+        "date": "c. 375",
+        "certainty": "circa"
+      },
+      {
+        "id": "constantinople",
+        "text": "The council confirmed Nicaea and enlarged its creed, confessing the Holy Spirit as the Lord, the giver of life, who with the Father and the Son is worshipped and glorified. This is the creed most churches call the Nicene Creed. The Western clause and the Son was added later and is still disputed with the Orthodox churches.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "nicene-creed-381",
+            "locator": "Paragraph 4"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 15:26"
+          }
+        ],
+        "title": "The council of Constantinople",
+        "date": "381",
+        "certainty": "exact"
+      },
+      {
+        "id": "ephesus",
+        "text": "The council condemned Nestorius, bishop of Constantinople, who was understood to divide Christ into two persons and refused to call Mary Theotokos, the one who bore God. The council's point was about Christ, not Mary: the one born of her was God the Son in the flesh. Baptists accept the point about Christ without the later Marian devotion the title came to carry.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "socrates-church-history",
+            "locator": "Book VII, ch. XXXIV"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Luke 1:35"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Galatians 4:4"
+          }
+        ],
+        "title": "The council of Ephesus",
+        "date": "431",
+        "certainty": "exact"
+      },
+      {
+        "id": "robber-synod",
+        "text": "Eutyches taught that after the incarnation Christ had only one nature. A second council at Ephesus upheld him, and refused to read the letter Leo of Rome had sent to Flavian of Constantinople, his Tome, setting out the two natures in one person. Leo condemned its proceedings as brigandage, latrocinium, and it has been known as the Robber Synod since.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "leo-tome",
+            "locator": "Letter XXVIII and its introduction"
+          }
+        ],
+        "title": "The second council of Ephesus and Leo's Tome",
+        "date": "449",
+        "certainty": "exact"
+      },
+      {
+        "id": "chalcedon",
+        "text": "The council confessed one and the same Christ, truly God and truly man, made known in two natures without confusion, change, division or separation. It received Leo's Tome. Most churches East and West accept Chalcedon; the Oriental Orthodox churches did not, and the division remains. The definition marks the edges of what may be said rather than explaining the union.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "chalcedon-definition-451",
+            "locator": "whole text"
+          },
+          {
+            "kind": "source",
+            "source": "leo-tome",
+            "locator": "Letter XXVIII"
+          },
+          {
+            "kind": "scripture",
+            "reference": "John 1:14"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 2:14-17"
+          }
+        ],
+        "title": "The council of Chalcedon",
+        "date": "451",
+        "certainty": "exact"
+      },
+      {
+        "id": "baptist-confessions",
+        "text": "Baptists do not treat councils as authorities over Scripture, but their confessions have kept the councils' teaching on God and Christ: the Second London Confession on the Trinity and the two natures, and the Baptist Faith and Message on the triune God and on Christ as fully God and fully man.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "2.3; 8.2"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article II"
+          }
+        ],
+        "title": "Baptists and the councils",
+        "date": "1677–2000",
+        "certainty": "exact"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "The dates are those of the councils and the histories; the inner motives of emperors and bishops are matters of judgement. Socrates wrote about a century after Nicaea, and the councils' acts survive incompletely. The timeline shows that the doctrine was argued and contested, not that every argument made for it was a good one.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "socrates-church-history",
+          "locator": "Book I, preface"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Deuteronomy 29:29"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "John 1:1-18",
+        "note": "The Word was God and became flesh"
+      },
+      {
+        "reference": "Philippians 2:5-11",
+        "note": "In the form of God, in the form of a servant"
+      }
+    ],
+    "related": [
+      "god",
+      "trinity-errors",
+      "hard-sayings-son",
+      "why-god-became-man",
+      "do-baptists-have-creeds",
+      "atonement-timeline"
+    ],
+    "keywords": [
+      "Nicaea",
+      "Constantinople",
+      "Ephesus",
+      "Chalcedon",
+      "Arius",
+      "Athanasius",
+      "Constantine",
+      "homoousios",
+      "creed"
+    ],
+    "debates": [
+      "craig-ally-god"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Nicaea to Chalcedon, 325–451', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "c5983a33c2d9e21af3458ce4d42dc502239a64db6ddb2d19dd5b6d29d2c2fb42",
+      "basisHash": "8fdf6fa2a83e721628d6d06f42fd400518fcccfcbdd6e62f0f89476cf79e26c9"
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "study",
+  "id": "justification-views",
+  "order": 100,
+  "publication": "published",
+  "content": {
+    "title": "Justification: Rome, Wittenberg and the Baptists",
+    "topic": "faith",
+    "summary": "How the Catholic Church, the Lutherans and the Reformed and Baptist confessions define justification, each in its own words, and what the 1999 Joint Declaration did and did not settle.",
+    "format": "debate-guide",
+    "spine": "academic",
+    "answer": {
+      "id": "answer",
+      "text": "Justification answers the question of how a guilty person can be right with a holy God. In the sixteenth century the Western church divided over it. This article lets three traditions state their teaching from their own confessions: the Roman Catholic Church at the Council of Trent, the Lutheran churches in the Augsburg Confession, and the Reformed and Baptist confessions. The site's own view is that of the Baptist Faith and Message: justification is God's gracious and full acquittal, upon principles of his righteousness, of all sinners who repent and believe in Christ. Other views are shown faithfully as their teaching, and answered from Scripture.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "bfm-2000",
+          "locator": "Article IV"
+        },
+        {
+          "kind": "source",
+          "source": "trent-session-6",
+          "locator": "Chapter VII"
+        },
+        {
+          "kind": "source",
+          "source": "augsburg-confession",
+          "locator": "Article IV"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Romans 3:21-26"
+        }
+      ]
+    },
+    "common": {
+      "id": "common",
+      "text": "What all three hold. Each tradition confesses that sinners cannot save themselves, that Christ's death and resurrection are the only foundation of salvation, that grace comes first, and that faith is necessary. Trent itself said that none of the things which precede justification, whether faith or works, merit the grace of justification. Each also insists that a justified person must live a holy life. The disagreement is narrower than often thought, and deeper: whether the righteousness by which we stand before God is Christ's, counted to us, or a righteousness God works in us.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "trent-session-6",
+          "locator": "Chapter VIII"
+        },
+        {
+          "kind": "source",
+          "source": "augsburg-confession",
+          "locator": "Article VI"
+        },
+        {
+          "kind": "source",
+          "source": "lbcf",
+          "locator": "11.1"
+        },
+        {
+          "kind": "scripture",
+          "reference": "Romans 3:23-24"
+        }
+      ]
+    },
+    "views": [
+      {
+        "id": "rome",
+        "label": "Rome: justice poured in",
+        "heldBy": [
+          "The Roman Catholic Church (Council of Trent, Sixth Session, 1547)"
+        ],
+        "texts": [
+          {
+            "reference": "James 2:24",
+            "note": "Cited by Trent for the increase of justification"
+          },
+          {
+            "reference": "Romans 5:5",
+            "note": "God's love poured into our hearts"
+          }
+        ],
+        "case": {
+          "id": "rome-case",
+          "text": "Trent taught that justification is not remission of sins merely, but also the sanctification and renewal of the inward man. Its single formal cause is the justice of God, not that whereby he himself is just, but that whereby he maketh us just. Baptism is the instrumental cause. The justified, faith co-operating with good works, increase in that justice, and good works truly merit increase of grace and eternal life. Trent condemned the teaching that justifying faith is nothing else but confidence in the divine mercy which remits sins for Christ's sake.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "trent-session-6",
+              "locator": "Chapters VII, X; Canons XI, XII, XXXII"
+            },
+            {
+              "kind": "scripture",
+              "reference": "James 2:24"
+            }
+          ]
+        },
+        "reply": {
+          "id": "rome-reply",
+          "text": "Baptists reply from Paul that God justifies the ungodly, crediting righteousness apart from works, and that the tax collector went home justified the same day he cried for mercy, with no renewal yet to show. Paul wanted to be found in Christ, not having a righteousness of his own but the righteousness from God on the basis of faith. If justification rests on a justice worked in us, it can grow and be lost, and Trent accordingly warned against the vain confidence of those who rest on certainty of forgiveness alone, and denied that the justified must settle without any doubting that they are justified; Paul instead says that those justified through faith have peace with God now, and that there is no condemnation for those in Christ Jesus.",
+          "citations": [
+            {
+              "kind": "scripture",
+              "reference": "Romans 4:4-8"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Luke 18:13-14"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Philippians 3:9"
+            },
+            {
+              "kind": "source",
+              "source": "trent-session-6",
+              "locator": "Chapter IX"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 5:1"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 8:1"
+            }
+          ]
+        }
+      },
+      {
+        "id": "wittenberg",
+        "label": "Wittenberg: faith counted for righteousness",
+        "heldBy": [
+          "The Lutheran churches (Augsburg Confession, 1530)"
+        ],
+        "texts": [
+          {
+            "reference": "Romans 3:21-28",
+            "note": "Apart from works of the law"
+          },
+          {
+            "reference": "Romans 4:1-8",
+            "note": "Credited as righteousness"
+          }
+        ],
+        "case": {
+          "id": "wittenberg-case",
+          "text": "The Augsburg Confession teaches that men can not be justified before God by their own powers, merits, or works, but are justified freely for Christ's sake through faith, when they believe that they are received into favour and their sins forgiven for Christ's sake, who by his death hath satisfied for our sins. This faith God imputes for righteousness. Article VI adds that faith should bring forth good fruits, done because God wills them, not as a means of meriting justification. Lutherans also teach that grace is offered in baptism and that baptism is necessary to salvation.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "augsburg-confession",
+              "locator": "Articles IV, VI, IX"
+            }
+          ]
+        },
+        "reply": {
+          "id": "wittenberg-reply",
+          "text": "On justification itself Baptists stand with Augsburg: by grace, for Christ's sake, through faith, apart from works. They part company over baptism. Baptists do not hold that baptism is necessary to salvation or that grace is offered to infants through it; they hold that baptism follows faith as its public confession. The ordinances article sets out why.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article VII"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Acts 10:43-48"
+            }
+          ]
+        }
+      },
+      {
+        "id": "reformed-baptist",
+        "label": "The Reformed and Baptist confessions: Christ's righteousness imputed",
+        "heldBy": [
+          "The Westminster Confession (1647)",
+          "The Second London Baptist Confession (1677/1689)",
+          "The Baptist Faith and Message (2000)"
+        ],
+        "texts": [
+          {
+            "reference": "2 Corinthians 5:21",
+            "note": "That in him we might become the righteousness of God"
+          },
+          {
+            "reference": "Romans 5:18-19",
+            "note": "Through the obedience of the one"
+          }
+        ],
+        "case": {
+          "id": "reformed-baptist-case",
+          "text": "The Westminster and Second London confessions say that God justifies those he calls not by infusing righteousness into them but by pardoning their sins and accepting their persons as righteous, for Christ's sake alone; not by counting faith itself as their righteousness, but by imputing Christ's obedience to them as they receive and rest on him by faith. The Baptist confession adds Christ's active obedience unto the whole law and passive obedience in his death. Faith is the alone instrument of justification, yet never alone in the person justified. The Baptist Faith and Message calls justification a full acquittal that brings the believer into peace and favour with God.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "wcf",
+              "locator": "11.1–2"
+            },
+            {
+              "kind": "source",
+              "source": "lbcf",
+              "locator": "11.1–2"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article IV"
+            }
+          ]
+        },
+        "reply": {
+          "id": "reformed-baptist-reply",
+          "text": "Catholic critics answer that a merely declared righteousness would be a legal fiction, and some Protestant scholars, Wright among them, doubt that imputation is the best way to describe what Paul teaches. The confessions' reply is that the verdict is no fiction, because it rests on a real union with Christ and a real obedience, his; and that the same union always brings renewal, which Baptists call sanctification and treat as inseparable from justification but never its ground.",
+          "citations": [
+            {
+              "kind": "source",
+              "source": "wright-what-saint-paul",
+              "locator": "outline"
+            },
+            {
+              "kind": "scripture",
+              "reference": "Romans 5:18-19"
+            },
+            {
+              "kind": "scripture",
+              "reference": "1 Corinthians 1:30"
+            },
+            {
+              "kind": "source",
+              "source": "bfm-2000",
+              "locator": "Article IV"
+            }
+          ]
+        }
+      }
+    ],
+    "sections": [
+      {
+        "id": "words",
+        "text": "Much of the argument turns on two words. To impute is to count something to someone's account, as a debt is credited; to infuse is to pour something in, so that it becomes part of the person. Rome taught that the justice by which we are justified is infused, so that justification includes renewal; the Reformers taught that Christ's righteousness is imputed, so that justification is a verdict and renewal follows it. Paul's word for credited is the one he uses of wages and of gifts.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 4:3-6"
+          },
+          {
+            "kind": "source",
+            "source": "trent-session-6",
+            "locator": "Chapter VII"
+          },
+          {
+            "kind": "source",
+            "source": "wcf",
+            "locator": "11.1"
+          }
+        ],
+        "title": "The words in dispute"
+      },
+      {
+        "id": "simul",
+        "text": "A second difference concerns the believer's remaining sin. Lutherans describe the Christian as at the same time righteous and sinner: wholly righteous, because God forgives and grants Christ's righteousness, and yet, looked at through the law, still a sinner in whom sin lives. Catholics hold that the grace given in baptism takes away all that is sin in the proper sense, and that what remains, a desire that inclines toward sin, is not sin in an authentic sense. The Joint Declaration sets the two explanations side by side. The Second London Baptist Confession, with the Reformed, sides with the Lutherans here, calling the corruption that remains in the regenerate truly and properly sin: Paul says that sin still dwells in him, and John that if we claim to be without sin we deceive ourselves.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "joint-declaration-1999",
+            "locator": "§§29–30"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 7:18-25"
+          },
+          {
+            "kind": "scripture",
+            "reference": "1 John 1:8-9"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "13.2"
+          },
+          {
+            "kind": "source",
+            "source": "lbcf",
+            "locator": "6.5"
+          }
+        ],
+        "title": "Righteous and sinner at once?"
+      },
+      {
+        "id": "why-it-matters",
+        "text": "This is not a quarrel for theologians only. Every believer will one day face God's judgment, and many face it first on a sickbed, aware of how little they have changed. The question then is whether they stand on what God has made of them, or on what Christ has done for them. Paul's answer is the one Baptists preach at every funeral: it is God who justifies; who is there to condemn? Christ Jesus, who died, and more than that was raised, is at the right hand of God interceding for us.",
+        "citations": [
+          {
+            "kind": "scripture",
+            "reference": "Romans 8:33-34"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Hebrews 9:27-28"
+          },
+          {
+            "kind": "source",
+            "source": "bfm-2000",
+            "locator": "Article IV"
+          }
+        ],
+        "title": "Why the question still matters"
+      },
+      {
+        "id": "joint-declaration",
+        "text": "On 31 October 1999 the Lutheran World Federation and the Catholic Church signed a Joint Declaration on the Doctrine of Justification at Augsburg. Together they confessed that by grace alone, in faith in Christ's saving work and not because of any merit, we are accepted by God and receive the Spirit, who renews our hearts. They stated that a consensus in basic truths now exists, that the remaining differences of language and emphasis are acceptable, and that the Lutheran teaching it presents does not fall under Trent's condemnations, nor Catholic teaching it presents under the Lutheran ones; the condemnations themselves were not withdrawn. The Methodist, Anglican and Reformed world bodies later affirmed it. No Baptist body has signed it.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "joint-declaration-1999",
+            "locator": "§§15, 40–42"
+          },
+          {
+            "kind": "source",
+            "source": "joint-declaration-1999",
+            "locator": "the Lutheran World Federation's resource page"
+          }
+        ],
+        "title": "The Joint Declaration of 1999"
+      },
+      {
+        "id": "baptists-and-the-declaration",
+        "text": "Baptists welcome every sign that Christians are reading Paul together, and the declaration's common confession of grace is good news. But the same document keeps the differences it calls acceptable: the Catholic paragraphs still say that persons are justified through baptism and that good works contribute to growth in grace, so that the righteousness from God is preserved. Those are the points on which Baptists, with the Reformers, believe Scripture speaks plainly. Agreement on words like grace alone is real; agreement on whether a believer stands before God in Christ's righteousness or in a righteousness at work within has not been reached.",
+        "citations": [
+          {
+            "kind": "source",
+            "source": "joint-declaration-1999",
+            "locator": "§§27, 38"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Galatians 2:16"
+          },
+          {
+            "kind": "scripture",
+            "reference": "Romans 11:6"
+          }
+        ],
+        "title": "What Baptists make of it"
+      }
+    ],
+    "limit": {
+      "id": "limit",
+      "text": "This article states each tradition from its confession; it does not survey the range of opinion inside each one today, and many Catholics and Lutherans would explain their own teaching with more nuance than a short summary allows. Trent and Augsburg are quoted from Schaff's public-domain translations; the Joint Declaration is described and quoted only in brief phrases.",
+      "citations": [
+        {
+          "kind": "source",
+          "source": "trent-session-6",
+          "locator": "Sixth Session"
+        },
+        {
+          "kind": "source",
+          "source": "augsburg-confession",
+          "locator": "Article IV"
+        },
+        {
+          "kind": "source",
+          "source": "joint-declaration-1999",
+          "locator": "§40"
+        }
+      ]
+    },
+    "prompt": {
+      "id": "conversation",
+      "text": "Read Luke 18:9-14. On what did each man rest his hope? If you were asked tonight why God should accept you, what would you say?",
+      "citations": [
+        {
+          "kind": "scripture",
+          "reference": "Luke 18:9-14"
+        }
+      ]
+    },
+    "passages": [
+      {
+        "reference": "Romans 3:21-28",
+        "note": "Righteousness from God, through faith"
+      },
+      {
+        "reference": "Luke 18:9-14",
+        "note": "The Pharisee and the tax collector"
+      },
+      {
+        "reference": "Philippians 3:4-9",
+        "note": "Not a righteousness of my own"
+      }
+    ],
+    "related": [
+      "grace",
+      "faith-alone-james",
+      "new-perspective",
+      "ordinances",
+      "assurance",
+      "reformed"
+    ],
+    "keywords": [
+      "justification",
+      "Council of Trent",
+      "Augsburg Confession",
+      "Joint Declaration",
+      "imputation",
+      "infusion",
+      "Catholic",
+      "Lutheran",
+      "Reformation",
+      "faith alone"
+    ]
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new study, 'Justification: Rome, Wittenberg and the Baptists', checked against the Baptist Faith and Message 2000 and the Berean Standard Bible; every source reference resolves, no whole verse stored, quotations match the held public-domain editions, other traditions' teaching is quoted from their own confessions and labelled, and an independent fact-check's corrections are applied.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "e78b6aa4dadf518ef2d4822a8ee8ee8c335994cf821251b2974ad4b6d6407c2f",
+      "basisHash": "3d1478f97fb91f0323bfab08eae2efed74f2c8a935e9464bf315d2e525b9687e"
+    }
+  ]
+}

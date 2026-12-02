@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema.json",
+  "schemaVersion": 1,
+  "kind": "source",
+  "id": "trent-sacraments",
+  "order": 489,
+  "publication": "published",
+  "content": {
+    "title": "Council of Trent, Seventh and Thirteenth Sessions: the sacraments, baptism and the Eucharist (1547, 1551)",
+    "author": "Council of Trent · Schaff's translation on the site's creeds page",
+    "kind": "Convention record",
+    "url": "https://bibleguide.io/study/creeds/council-of-trent-canons-and-decrees-1563",
+    "role": "Catholic contribution · limited scope",
+    "note": "The Roman Catholic Church's definitions on the sacraments in general and on baptism (Seventh Session, 3 March 1547) and on the Eucharist (Thirteenth Session, 11 October 1551). Cited as Rome's own teaching, labelled as theirs, so that its view is stated in its own words before the Baptist reply. Public domain: may be quoted, with an exact locator.",
+    "read": "Held in this project's corpus: the site's creeds data (Website/data/creeds/doc/council-of-trent-canons-and-decrees-1563.b1.json and .b2.json). 2026-12-01 (plan APOLOGETICS-FIELDS step 11, Faith & witness, job 6376544c): Seventh Session, canons IV, VI and VIII on the sacraments in general and canon V on baptism; Thirteenth Session, chapter I (on the real presence) and canons I and II, read for ordinances.",
+    "checked": "corpus"
+  },
+  "reviews": [
+    {
+      "reviewer": "Claude",
+      "kind": "ai-assisted",
+      "scope": "Plan APOLOGETICS-FIELDS step 11 (Faith & witness): new source record, 'Council of Trent, Seventh and Thirteenth Sessions: the sacraments, baptism and the Eucharist (1547, 1551)'; title, author, date, link, licence and role checked against the publisher or the held edition.",
+      "note": "AI-assisted editorial review by the job that made the change (Fortress job 6376544c); not independent human theological approval.",
+      "date": "2026-12-01",
+      "contentHash": "167b7c0f10f9538b9a8f9d5a6bd9da638f21ac75ae76ac2708b62c510a3b35e8",
+      "basisHash": "747d213631113cc946f851a3ab0ec7153a938cade92f2f377c7dee9fe4756a9e"
+    }
+  ]
+}
