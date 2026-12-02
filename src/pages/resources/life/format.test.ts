@@ -10,6 +10,9 @@ const read = (path: string) => JSON.parse(readFileSync(path, "utf8")) as LifeDat
 const english = read("src/data/resources/life.json");
 const entries = (data: LifeData): Help[] => [...data.groups.flatMap((g) => g.entries), ...data.cities.flatMap((c) => [...c.entries, ...(c.lines ?? [])])];
 const ways = (text: string) => text.split("  ·  ")[0];
+// Paired by id, not position: a copy written before an entry was removed from the English (owner, 2026-12-02: faith-policy.ts)
+// still holds it, and the page drops it on reading (loadResource), so only the English entries are compared.
+const byId = (data: LifeData) => new Map(entries(data).map((entry) => [entry.id, entry]));
 
 // Known wrong, found 2026-11-06 when this test stopped covering only Spanish and Portuguese (translation system, stage 3
 // job 3): answersAlways in format.ts knows only English "24/7" and Spanish/Portuguese "24 horas", so these copies
@@ -21,9 +24,11 @@ for (const { folder } of SITE_LANGUAGES.filter((language) => language.folder && 
   describe.skipIf(!existsSync(path))(`Help for life in the ${folder} copy`, () => {
     const translated = existsSync(path) ? read(path) : english;
     it("keeps every call and text button, with its number, keyword and the key to press", () => {
-      const all = entries(translated);
-      const differ = entries(english).flatMap((entry, i) => {
-        const [want, got] = [JSON.stringify(quickActions(entry, 2)), JSON.stringify(quickActions(all[i], 2))];
+      const all = byId(translated);
+      const differ = entries(english).flatMap((entry) => {
+        const copy = all.get(entry.id);
+        if (!copy) return [`${entry.id}: missing from the ${folder} copy (rerun content/translation/apply.py)`];
+        const [want, got] = [JSON.stringify(quickActions(entry, 2)), JSON.stringify(quickActions(copy, 2))];
         return want === got ? [] : [`${entry.id}: ${want} became ${got}`];
       });
       expect(differ).toEqual([]);
@@ -32,8 +37,8 @@ for (const { folder } of SITE_LANGUAGES.filter((language) => language.folder && 
       english.groups.forEach((group, i) => expect(groupStats(translated.groups[i]).n, group.id).toBe(groupStats(group).n));
       english.groups.forEach((group, i) => expect(groupStats(translated.groups[i]).line.split(" · ")[0].replace(/\D/g, ""), group.id)
         .toBe(groupStats(group).line.split(" · ")[0].replace(/\D/g, "")));
-      const all = entries(translated);
-      entries(english).forEach((entry, i) => expect(ways(subtitle(all[i])), entry.id).toBe(ways(subtitle(entry))));
+      const all = byId(translated);
+      entries(english).forEach((entry) => expect(all.has(entry.id) && ways(subtitle(all.get(entry.id)!)), entry.id).toBe(ways(subtitle(entry))));
     });
   });
 }

@@ -3,6 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { CITY_FILES } from "@/pages/resources/life/format";
+import { HELD_FOR_REVIEW, faithVerdict } from "./faith-policy";
 import type { CityFacts, CityMap, FellowshipsData, Help, LearningData, LifeData, UsStates } from "./index";
 
 const DIR = path.resolve(__dirname);
@@ -75,6 +76,17 @@ describe("life.json", () => {
       }
       for (const line of c.lines ?? []) { expectHelp(line, c.id); expect(line.contact.length, line.id).toBeGreaterThan(0); }
     }
+  });
+
+  // The owner's rule of 2026-12-02 (faith-policy.ts). The app copies life.json as it is, so the file itself must hold to it.
+  it.skipIf(!data)("lists no organisation of another religion, and every unclear one is held for the owner's review", () => {
+    const all = [...data!.groups.flatMap((g) => g.entries), ...data!.cities.flatMap((c) => [...c.entries, ...(c.lines ?? [])])];
+    for (const e of all) {
+      const judged = faithVerdict(e);
+      expect(judged.verdict, `${e.id}: its name states another religion, so it may not be listed (faith-policy.ts)`).not.toBe("excluded");
+      if (judged.verdict === "review") expect(HELD_FOR_REVIEW.has(e.id), `${e.id} ("${judged.marker}"): ask the owner, and add it to HELD_FOR_REVIEW until they answer`).toBe(true);
+    }
+    for (const id of HELD_FOR_REVIEW) expect(all.some((e) => e.id === id), `HELD_FOR_REVIEW names ${id}, which life.json no longer lists`).toBe(true);
   });
 });
 

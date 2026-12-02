@@ -5,6 +5,7 @@
 import { useEffect, useState } from "react";
 import { languageFolder, useSiteLanguage } from "@/lib/language";
 import { readPacked } from "@/lib/translated-packs";
+import { withoutExcluded } from "./faith-policy";
 
 export interface Workbook {
   id: string; title: string; kind: string; sessions: number; pages: number; summary: string;
@@ -113,7 +114,9 @@ export async function loadResource<K extends ResourceFile>(name: K): Promise<Fil
   const load = FILES[path(name)];
   if (!load) return null;
   const key = cacheKey(name), folder = translatedFolder(name);
-  const value = ((folder ? await readTranslated(folder, name) : null) ?? (await load()).default) as Files[K];
+  const read = ((folder ? await readTranslated(folder, name) : null) ?? (await load()).default) as Files[K];
+  // Help for life lists no organisation of another religion than the Christian or Jewish faith (faith-policy.ts).
+  const value = (name === "life" ? withoutExcluded(read as LifeData) : read) as Files[K];
   loaded.set(key, value);
   return value;
 }

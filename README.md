@@ -88,6 +88,33 @@ build on.
 - **Apologetics**: 21 connected guides, learning paths, worldview comparisons, debate records and conversation
   practice, with Scripture and source citations beside substantive explanations.
 
+## Help for life: which organisations are listed
+
+**Owner's decision, 2 December 2026.** Help for life (`/resources/life`, and the places it feeds: the home page's
+places near you, the sympathy pages' help strip and the "When you're…" pages) is a faith-based resource, so it lists
+only Christian or Jewish organisations, or organisations with no religious affiliation. An organisation that belongs
+to another religion (a mosque, a Muslim or Islamic charity, a Hindu or Buddhist temple, a Sikh gurdwara and so on) is
+not listed.
+
+- **Judged on what the organisation says about itself**, never guessed: its name, and its description as its own
+  website gives it. A word in the name that states another religion leaves it out. Such a word only in the description, a
+  name that also names a church or the Christian or Jewish faith, or a word that leaves the affiliation unclear
+  (Unitarian, interfaith, multi-faith) holds the entry for the owner's review; it stays listed until the owner decides.
+- **Where it is enforced.** [faith-policy.ts](src/data/resources/faith-policy.ts) holds the rule. `loadResource`
+  ([index.ts](src/data/resources/index.ts)) drops any entry it leaves out from every copy it reads, translated
+  copies too (organisation names are not translated). [resources.test.ts](src/data/resources/resources.test.ts) fails
+  if [life.json](src/data/resources/life.json) lists such an entry, or an unclear one not yet in `HELD_FOR_REVIEW`,
+  so a re-researched or newly added city is checked before it ships. The phone app copies life.json as it is
+  (`npm run sync:site` in the App), so it relies on that test.
+- **This is not the `faith` field.** `faith: true` only shows the "Faith-based" tag beside an entry.
+- **Removed on 2 December 2026:** Muslim American Social Services (MASS Clinic) food pantry, Jacksonville; Masjid
+  Tazkiah (Foundation of Lights), Ocoee, Orlando; Shifa Free Clinic (ICNA Relief) hunger programs, Charleston; Memphis
+  Dawah Association (Whitehaven Kulliye), Memphis; ICNA Relief Houston food pantry, Houston.
+- **Held for the owner's review:** Central Louisville Community Ministries, Louisville. It is based at First
+  Unitarian Church and does not state its own affiliation.
+- The full research record is
+  [Research/Resources/HELP-FOR-LIFE.md](../Research/Resources/HELP-FOR-LIFE.md).
+
 ## The texts and data, and their licences
 
 Every Bible text but one is in the public domain. They come from eBible.org: the King James Version, Geneva,
