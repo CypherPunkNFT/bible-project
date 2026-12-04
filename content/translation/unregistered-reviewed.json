@@ -25222,5 +25222,489 @@
    "zh"
   ],
   "why": "Fortress job 1ee19a69 (card D69 second round, 2026-12-01), the Big Bang glossary note in chunk 1971: the Chinese writes 13.8 billion years as 138亿年, the way Chinese counts in units of 亿 (100 million), so the digits 13 and 8 never appear apart; the meaning is complete and correct, checked by reading the sentence against its English, so check.py's missing-number count is wrong here"
+ },
+ {
+  "check": "fields",
+  "item": "public/circles/catalogue.json .works[].records[].uses[].consultation",
+  "why": "Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the note the source records keep on how a work was consulted, shown in the Scholars source details beside the locator only when it differs from it; kept with the citation it belongs to, like the locator beside it (.uses[].locator). The field came with the Teachers circles rebuild (Website 5588a95da, job 67dcb150)"
+ },
+ {
+  "check": "translation",
+  "finding": "english",
+  "item": "2015",
+  "languages": [
+   "ar",
+   "es",
+   "hi",
+   "id",
+   "pt",
+   "zh"
+  ],
+  "why": "Fortress job 1ee19a69 (card D69 third round, 2026-12-04): every string of chunk 2015 that check.py counts as still English is a list of links to the Apologetics source and debate notes ('- [source/hume-enquiry](source-hume-enquiry.md)'): each label is the note's file name, an identifier, so it stays as written; the third round's correction pass had translated the labels ('[fonte/...]', '[来源/...]') and was undone. The rest of the chunk is translated"
+ },
+ {
+  "check": "translation",
+  "finding": "english",
+  "item": "1985",
+  "languages": [
+   "pt"
+  ],
+  "why": "Fortress job 1ee19a69 (card D69 third round, 2026-12-04): read every string check.py counts as unchanged in this chunk in Portuguese (68): each is the title of a published book or article ('Misquoting Jesus: ...', 'The Problem of Pain (1940)', 'The Scofield Reference Bible (1909)'), kept as published (titles stay as published; ruling 591 and the 1974 / 1975 rulings are the same case). The rest of the chunk is translated"
+ },
+ {
+  "check": "translation",
+  "finding": "numbers",
+  "item": "df3e982f15af",
+  "languages": [
+   "zh"
+  ],
+  "why": "Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the 95 Theses' title in chunk 1985; Chinese names them 《九十五条论纲》, the number written in characters as the work's established Chinese title, so the digits 95 never appear; checked against the English"
+ },
+ {
+  "check": "translation",
+  "finding": "numbers",
+  "item": "1c2c5788ea6a",
+  "languages": [
+   "hi",
+   "zh"
+  ],
+  "why": "Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the note on The Great Dechurching in chunk 2008: 'roughly 40 million' is 4000万 in Chinese and 4 करोड़ in Hindi, each language's own unit for ten million, so the digits 40 never appear; the meaning is complete and correct, checked against the English"
+ },
+ {
+  "check": "translation",
+  "finding": "numbers",
+  "item": "92bedf263b78",
+  "languages": [
+   "zh"
+  ],
+  "why": "Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the same note on The Great Dechurching in chunk 2054: 'roughly 40 million' is 4000万 in Chinese (Chinese counts in units of 万, ten thousand), so the digits 40 never appear; checked against the English"
+ },
+ {
+  "check": "waiting",
+  "job": "27",
+  "finding": "reading",
+  "item": "the Help for life opening hours line read in English on /resources/life (Fortress job 1ee19a69 (card D69 third round, 2026-12-04))",
+  "keys": {
+   "Sundays 1:30-3:30 pm and Tuesdays 9:30-11:30 am": [
+    "es",
+    "id",
+    "pt"
+   ]
+  },
+  "why": "Fortress job 1ee19a69 (card D69 third round, 2026-12-04): out/<lang>/0856.json translates it in all six languages (Domingos 1:30-3:30 pm y martes ..., Domingos ... e terças ..., Minggu ... dan Selasa ...), yet the sample reading of /resources/life shows the English in these three; zh, ar and hi show their translation. The page was re-read because the faith-policy commit (af9f95304) changed it; why the page translator misses this one line in these three is not traced. Live already, before this release"
+ },
+ {
+  "check": "kept-english",
+  "item": "A church food pantry on its Baymeadows Road campus, walk-up only, with no appointment or ID required according to its page.",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "A church food pantry that its page says is open to needy Arlington residents.",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "A weekly Celebrate Recovery group that meets Sunday evenings in the south end of the D building at Trinity Baptist's Hammond location, with childcare for birth through fifth grade.",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Admissions 24 hours a day, 7 days a week",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Breakfast and Meals 2 Go, a food pantry, and transitional housing (priority to veterans).",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "By appointment. Jacksonville Beach pantry: Mon, Tue, Thu, Fri 9:15 am-3:45 pm; Wed and Sat 9:15 am-12:45 pm (closed on the fifth Saturday of a month). A second pantry and mobile pantries are listed on the same page.",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Day facility: Mon-Fri 10 am-1 pm (lunch and showers) and 4-7 pm (dinner and showers); Sat-Sun 10 am-1 pm. Intake and case management Mon-Thu starting at 10 am and 4 pm; no case management on Fridays.",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Dinner for guests not staying overnight 4:30–5:30pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Emergency services downtown: meals, shelter, showers, clothing and hygiene kits, and help into programmes to end homelessness.",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Every day, 24 hours",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Food pantry Sundays at 12 noon (Sunday service 10 am)",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Food pantry Tue & Thu 10am–12pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Food pantry by appointment, plus refugee services, HIV care and financial coaching.",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Free (the page says all residential services are free and confidential)",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Free, confidential pregnancy testing, ultrasound confirmation, a nurse to talk with, pregnancy and parenting support, and abortion after-care.",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Generally at no cost to participants, per its page",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Groceries and clothing Mon, Wed, Fri 9am–12pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Hotline 24/7; office Mon–Fri 9am–5pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Housing walk-in Mon–Fri 9:30am–3pm; community lunch daily 12–1pm, dinner 5–5:30pm; Urban Rest Stop 9:30am–5:30pm daily",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Life-affirming pregnancy counselling with education and referrals, adoption services, and lifetime counselling for birth mothers.",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Meals Mon–Fri 8:30–10:30am; pantry Tue–Thu 9–10:30am; also 3rd Wednesdays 3–6pm at 4850 Moncrief Rd",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Mon 10 am-4 pm and 6-8 pm; Tue 10 am-4 pm; Wed 10 am-1 pm (closed the first Wednesday of each month); Thu 10 am-4 pm and 6-8 pm; Fri 10 am-1 pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Mon 10am–1pm; Tue 10am–1pm & 2–6pm; Wed 10am–1pm & 2–5pm (closed 1st Wed); Thu 10am–1pm, 2–4pm & 5–8pm; Fri 10am–1pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Mon 10am–4pm & 6–8pm; Tue 10am–1pm, 2–5pm & 6–8pm; Wed 10am–1pm (closed 1st Wed); Thu 10am–1pm, 2–5pm & 6–8pm; Fri 10am–1pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Mon 10am–4pm & 6–8pm; Tue 10am–1pm, 2–5pm & 6–8pm; Wed 10am–1pm (closed 1st Wed); Thu 10am–4pm; Fri 10am–1pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Mon, Tue, Thu, Fri 8am–3:30pm; Wed 8:30am–3:30pm; Sat 8am–12pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Mon, Wed, Fri 10am–1pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Mon, Wed, Fri 9am–2pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Mon, Wed, Thu, Fri 8:30am–3pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Monday-Thursday 9 am-2 pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "No-cost confidential assessment",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Office 8am–4pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Office Mon–Fri 9am–3pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Pantry Tuesday-Friday 10 am-12 pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Pantry hours 9:30 am-1:00 pm (days not stated on the page); food locker 3:30-7:00 pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Rape recovery services for people of all genders in Duval, Baker and Nassau counties, plus counselling and support groups.",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Saturdays 7:30-8:30 am (drive-thru and walk-up)",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Sundays 1:30-3:30 pm and Tuesdays 9:30-11:30 am",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Sundays: large group 5:55 pm, small groups 6:55 pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Thursdays 9:00 am-12:00 pm per the page text; its event listing shows 9:30 am-12:30 pm, so confirm by phone",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Tuesday and Thursday 10:00 am-12:00 pm (public/community distribution)",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Tuesday and Thursday 5:30-6:30 pm",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Walk-in Mon–Thu 8–11am",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Wednesdays 8:30-11:30 am",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Wednesdays 9:00-11:00 am",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
+ },
+ {
+  "check": "kept-english",
+  "item": "Wednesdays and Fridays (arrive about 8am)",
+  "languages": [
+   "xa",
+   "xb"
+  ],
+  "why": "xa, xb: en-XA and ar-XB are made-up test languages never offered to readers; the text is judged in the real ones, where the sample reading of /resources/life shows it translated (Fortress job 1ee19a69 (card D69 third round, 2026-12-04): the page was re-read because the Help for life faith-policy commit af9f95304 changed it)"
  }
 ]
