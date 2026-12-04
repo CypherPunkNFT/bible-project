@@ -1048,6 +1048,12 @@
  },
  {
   "check": "code",
+  "file": "src/lib/apologetics-search.ts",
+  "item": "once saved always saved",
+  "why": "a lay phrase in the English search's synonym table (SEARCH_SYNONYMS, Fortress job 0ec21248), compared with the words a reader types; never shown on a page"
+ },
+ {
+  "check": "code",
   "file": "src/components/moses-page/runtime.js",
   "item": "Rameses",
   "why": "a lookup key or code value the code compares or maps; never shown on a page"
