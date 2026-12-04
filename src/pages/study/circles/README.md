@@ -19,3 +19,14 @@ Data (2026-11-19): the explorer reads the split of `public/circles/catalogue.jso
 categories, studies, leaders and the catalogue's works at once (about 115 KB compressed instead of 310 KB), a leader's own
 works when that leader's page opens, and a work's records and reading copy when the work is opened. Where the split is
 missing it reads the two files whole, as before. Keep editing the two public files; the split is rebuilt from them.
+
+Rebuilding the catalogue (2026-12-03, job 67dcb150): a teacher reaches their own page here only if they are among its
+leaders, so a new teacher needs a rebuild. Run `node design/scholars-built-directions/build-rings-data.mjs`, copy its
+`rings-data.json` over `public/circles/catalogue.json` (never rerun `.local/port-approved-circles.mjs`, which also
+rewrites this folder's code and repacks the documents), then `node --experimental-strip-types scripts/split-data.ts circles`.
+The catalogue numbers its works by position (`work-<n>`), and `readers.json` names six Spurgeon books (All of Grace,
+Morning and Evening, the Pulpit, Lectures to My Students, Commenting and Commentaries, the Treasury of David) by those
+numbers: after a rebuild, move each of those six keys to the new number of the work with the same leader and title, in
+both `public/circles/readers.json` and `design/scholars-built-directions/readers.json`, or the books open the wrong
+reading copy. Rebuilt on 2026-12-03: 1,384 works, 907 leaders, every Teachers profile a leader; the six books are now
+`work-1352` to `work-1357`.

@@ -50,7 +50,7 @@
   },
   "counts": {
     "preacher": 22,
-    "author": 30,
+    "author": 35,
     "scholar": 200
   },
   "teachers": [
@@ -915,6 +915,71 @@
       "cited": []
     },
     {
+      "id": "author-james-p-boyce",
+      "name": "James P. Boyce",
+      "origin": "library",
+      "sections": [
+        "author"
+      ],
+      "basis": {
+        "author": "The Apologetics pages cite 1 piece of their writing."
+      },
+      "traditions": [
+        "baptist",
+        "reformed"
+      ],
+      "evidence": {
+        "url": "https://en.wikipedia.org/wiki/James_Petigru_Boyce",
+        "locator": "Life dates, Charleston birth, Greenville and Louisville seminary, Princeton training"
+      },
+      "published": [],
+      "apologetics": [
+        {
+          "title": "Abstract of Systematic Theology (1887)",
+          "url": "https://archive.org/details/abstractofsystem00boyc",
+          "studies": [
+            {
+              "label": "For whom did Christ die?",
+              "href": "/apologetics/study/atonement-extent"
+            },
+            {
+              "label": "How Christians have described the cross, 180–1931",
+              "href": "/apologetics/study/atonement-timeline"
+            },
+            {
+              "label": "Why would forgiveness involve the cross?",
+              "href": "/apologetics/study/cross"
+            },
+            {
+              "label": "What did Jesus claim about himself?",
+              "href": "/apologetics/study/jesus-claims"
+            },
+            {
+              "label": "Objections to substitution",
+              "href": "/apologetics/study/penal-substitution-objections"
+            },
+            {
+              "label": "Free will, providence and suffering: how Baptists read it",
+              "href": "/apologetics/study/providence-views"
+            },
+            {
+              "label": "Calvinist and non-Calvinist Southern Baptists",
+              "href": "/apologetics/study/sbc-calvinism-debate"
+            },
+            {
+              "label": "Southern Baptists, slavery and abuse: telling the truth",
+              "href": "/apologetics/study/sbc-slavery-abuse"
+            },
+            {
+              "label": "Messiah, Son of Man, Lord: the titles of Jesus",
+              "href": "/apologetics/study/titles-of-jesus"
+            }
+          ]
+        }
+      ],
+      "cited": []
+    },
+    {
       "id": "cited-j-h-breasted",
       "name": "J. H. Breasted",
       "origin": "cited",
@@ -1365,7 +1430,7 @@
         "author"
       ],
       "basis": {
-        "author": "The library catalogues 1,026 written works by them."
+        "author": "The library catalogues 1,026 written works by them. The Apologetics pages cite 1 piece of their writing."
       },
       "dates": "d. 1688",
       "traditions": [
@@ -1390,7 +1455,18 @@
         "sermonBooks": 0
       },
       "published": [],
-      "apologetics": [],
+      "apologetics": [
+        {
+          "title": "The Works of John Bunyan, vol. 1, ed. George Offor (including I Will Pray with the Spirit, 1663)",
+          "url": "https://www.gutenberg.org/ebooks/6046",
+          "studies": [
+            {
+              "label": "Learning to pray: the Lord's Prayer",
+              "href": "/apologetics/study/learning-to-pray"
+            }
+          ]
+        }
+      ],
       "cited": []
     },
     {
@@ -1479,6 +1555,42 @@
       ],
       "apologetics": [
         {
+          "title": "Institutes III.17: the promises of the law and the gospel reconciled",
+          "url": "https://ccel.org/ccel/calvin/institutes.v.xviii.html",
+          "studies": [
+            {
+              "label": "Faith alone and James 2",
+              "href": "/apologetics/study/faith-alone-james"
+            },
+            {
+              "label": "If salvation is a gift, why do good works matter?",
+              "href": "/apologetics/study/grace"
+            }
+          ]
+        },
+        {
+          "title": "Institutes II.16: how Christ performed the office of Redeemer",
+          "url": "https://ccel.org/ccel/calvin/institutes/institutes.iv.xvii.html",
+          "studies": [
+            {
+              "label": "How Christians have described the cross, 180–1931",
+              "href": "/apologetics/study/atonement-timeline"
+            },
+            {
+              "label": "Objections to substitution",
+              "href": "/apologetics/study/penal-substitution-objections"
+            },
+            {
+              "label": "The Reformation in ten documents",
+              "href": "/apologetics/study/reformation-ten-documents"
+            },
+            {
+              "label": "What is Reformed theology, and where do Baptists stand?",
+              "href": "/apologetics/study/reformed"
+            }
+          ]
+        },
+        {
           "title": "Of Justification by Faith",
           "url": "https://learn.ligonier.org/articles/of-justification-by-faith",
           "studies": [
@@ -1505,8 +1617,24 @@
               "href": "/apologetics/study/conversation"
             },
             {
+              "label": "Faith and reason",
+              "href": "/apologetics/study/faith-and-reason"
+            },
+            {
+              "label": "Are the Gospels reliable history?",
+              "href": "/apologetics/study/gospels-reliable"
+            },
+            {
               "label": "Has the Bible been changed beyond recognition?",
               "href": "/apologetics/study/manuscripts"
+            },
+            {
+              "label": "The Reformation in ten documents",
+              "href": "/apologetics/study/reformation-ten-documents"
+            },
+            {
+              "label": "How Reformed Christians defend the faith",
+              "href": "/apologetics/study/reformed-apologetics"
             },
             {
               "label": "Does the resurrection really matter?",
@@ -2116,6 +2244,51 @@
       ]
     },
     {
+      "id": "author-nehemiah-coxe",
+      "name": "Nehemiah Coxe",
+      "origin": "library",
+      "sections": [
+        "author"
+      ],
+      "basis": {
+        "author": "The Apologetics pages cite 1 piece of their writing."
+      },
+      "traditions": [
+        "baptist",
+        "reformed"
+      ],
+      "evidence": {
+        "url": "https://en.wikipedia.org/wiki/Nehemiah_Coxe",
+        "locator": "Death date, Bedford and Petty France memberships, Discourse of the Covenants"
+      },
+      "published": [],
+      "apologetics": [
+        {
+          "title": "A Discourse of the Covenants that God Made with Men before the Law (1681)",
+          "url": "https://quod.lib.umich.edu/e/eebo/A34849.0001.001",
+          "studies": [
+            {
+              "label": "Where 1689 departs from Westminster",
+              "href": "/apologetics/study/1689-and-westminster"
+            },
+            {
+              "label": "Four covenant frameworks Baptists hold",
+              "href": "/apologetics/study/covenant-frameworks"
+            },
+            {
+              "label": "How do the covenants connect the whole Bible?",
+              "href": "/apologetics/study/covenant"
+            },
+            {
+              "label": "Reformed and Baptist terms: a glossary",
+              "href": "/apologetics/study/reformed-baptist-glossary"
+            }
+          ]
+        }
+      ],
+      "cited": []
+    },
+    {
       "id": "cited-james-crichton",
       "name": "James Crichton",
       "origin": "cited",
@@ -2145,6 +2318,51 @@
           ]
         }
       ]
+    },
+    {
+      "id": "author-john-l-dagg",
+      "name": "John L. Dagg",
+      "origin": "library",
+      "sections": [
+        "author"
+      ],
+      "basis": {
+        "author": "The Apologetics pages cite 2 pieces of their writing."
+      },
+      "dates": "1794–1884",
+      "traditions": [
+        "baptist",
+        "reformed"
+      ],
+      "era": "1800s",
+      "eraBasis": "The registry's evidence gives 1794–1884.",
+      "evidence": {
+        "url": "https://en.wikipedia.org/wiki/John_L._Dagg",
+        "locator": "Life dates, Middleburg birth, Mercer presidency, Manual of Theology"
+      },
+      "published": [],
+      "apologetics": [
+        {
+          "title": "A Treatise on Church Order (1858)",
+          "url": "https://archive.org/details/churchorderteati0000jlda",
+          "studies": [
+            {
+              "label": "Ordinances, not sacraments",
+              "href": "/apologetics/study/ordinances"
+            },
+            {
+              "label": "Why the church matters",
+              "href": "/apologetics/study/why-church-matters"
+            }
+          ]
+        },
+        {
+          "title": "Manual of Theology (1857)",
+          "url": "https://archive.org/details/manualoftheology02dagg",
+          "studies": []
+        }
+      ],
+      "cited": []
     },
     {
       "id": "cited-a-b-davidson",
@@ -2792,7 +3010,7 @@
       ],
       "basis": {
         "preacher": "The library catalogues 64 sermons by them.",
-        "author": "The library catalogues 409 written works by them."
+        "author": "The library catalogues 409 written works by them. The Apologetics pages cite 1 piece of their writing."
       },
       "dates": "d. 1758",
       "traditions": [
@@ -2842,7 +3060,18 @@
           "rights": "public-domain"
         }
       ],
-      "apologetics": [],
+      "apologetics": [
+        {
+          "title": "The Justice of God in the Damnation of Sinners (sermon on Romans 3:19, first published 1738)",
+          "url": "https://archive.org/details/bim_eighteenth-century_the-justice-of-god-in-th_edwards-jonathan_1773",
+          "studies": [
+            {
+              "label": "Is hell just?",
+              "href": "/apologetics/study/is-hell-just"
+            }
+          ]
+        }
+      ],
       "cited": []
     },
     {
@@ -3496,7 +3725,7 @@
       ],
       "basis": {
         "preacher": "The library catalogues 89 sermons by them.",
-        "author": "The library catalogues 130 written works by them."
+        "author": "The library catalogues 130 written works by them. The Apologetics pages cite 1 piece of their writing."
       },
       "dates": "d. 1691",
       "traditions": [
@@ -3538,7 +3767,18 @@
           "rights": "public-domain"
         }
       ],
-      "apologetics": [],
+      "apologetics": [
+        {
+          "title": "Divine Conduct, or The Mystery of Providence (1678; 1840 printing)",
+          "url": "https://archive.org/details/divineconductorm00flav",
+          "studies": [
+            {
+              "label": "What is God's providence?",
+              "href": "/apologetics/study/providence"
+            }
+          ]
+        }
+      ],
       "cited": []
     },
     {
@@ -3602,6 +3842,97 @@
           ]
         }
       ]
+    },
+    {
+      "id": "author-andrew-fuller",
+      "name": "Andrew Fuller",
+      "origin": "library",
+      "sections": [
+        "author"
+      ],
+      "basis": {
+        "author": "The Apologetics pages cite 2 pieces of their writing."
+      },
+      "traditions": [
+        "baptist",
+        "reformed"
+      ],
+      "evidence": {
+        "url": "https://en.wikipedia.org/wiki/Andrew_Fuller",
+        "locator": "Life dates, Wicken birth, Soham and Kettering pastorates, BMS secretaryship"
+      },
+      "published": [],
+      "apologetics": [
+        {
+          "title": "The Gospel Worthy of All Acceptation (1785)",
+          "url": "https://archive.org/details/bim_eighteenth-century_the-gospel-of-christ-wor_fuller-andrew_1785",
+          "studies": [
+            {
+              "label": "For whom did Christ die?",
+              "href": "/apologetics/study/atonement-extent"
+            },
+            {
+              "label": "How Christians have described the cross, 180–1931",
+              "href": "/apologetics/study/atonement-timeline"
+            },
+            {
+              "label": "Why would forgiveness involve the cross?",
+              "href": "/apologetics/study/cross"
+            },
+            {
+              "label": "Fuller and Carey: sovereignty and missions",
+              "href": "/apologetics/study/fuller-carey"
+            },
+            {
+              "label": "General and Particular Baptists",
+              "href": "/apologetics/study/general-particular-baptists"
+            },
+            {
+              "label": "Objections to substitution",
+              "href": "/apologetics/study/penal-substitution-objections"
+            },
+            {
+              "label": "Reformed and Baptist terms: a glossary",
+              "href": "/apologetics/study/reformed-baptist-glossary"
+            },
+            {
+              "label": "What is Reformed theology, and where do Baptists stand?",
+              "href": "/apologetics/study/reformed"
+            }
+          ]
+        },
+        {
+          "title": "The Gospel Its Own Witness (1799)",
+          "url": "https://archive.org/details/gospelitsownwitn00full",
+          "studies": [
+            {
+              "label": "Does God exist? A map of the arguments",
+              "href": "/apologetics/study/arguments-map"
+            },
+            {
+              "label": "The Euthyphro dilemma",
+              "href": "/apologetics/study/euthyphro"
+            },
+            {
+              "label": "Faith and reason",
+              "href": "/apologetics/study/faith-and-reason"
+            },
+            {
+              "label": "Messianic prophecy: claims and cautions",
+              "href": "/apologetics/study/messianic-prophecy"
+            },
+            {
+              "label": "Does morality need God?",
+              "href": "/apologetics/study/moral-argument"
+            },
+            {
+              "label": "Can we be good without believing in God?",
+              "href": "/apologetics/study/morality"
+            }
+          ]
+        }
+      ],
+      "cited": []
     },
     {
       "id": "cited-c-j-gadd",
@@ -3718,7 +4049,13 @@
           "rights": "public-domain"
         }
       ],
-      "apologetics": [],
+      "apologetics": [
+        {
+          "title": "A Body of Doctrinal Divinity (1769)",
+          "url": "https://archive.org/details/bim_eighteenth-century_a-body-of-doctrinal-divi_gill-john_1769_1",
+          "studies": []
+        }
+      ],
       "cited": [
         {
           "title": "An Exposition of the New Testament",
@@ -4874,7 +5211,34 @@
           "rights": "public-domain"
         }
       ],
-      "apologetics": [],
+      "apologetics": [
+        {
+          "title": "What Is Darwinism? (1874)",
+          "url": "https://www.gutenberg.org/ebooks/19192",
+          "studies": [
+            {
+              "label": "The Bible and science",
+              "href": "/apologetics/study/bible-and-science"
+            },
+            {
+              "label": "How old is the earth? The views Baptists hold",
+              "href": "/apologetics/study/creation-views"
+            },
+            {
+              "label": "Paley's watch and Hume's objections",
+              "href": "/apologetics/study/paley-hume"
+            },
+            {
+              "label": "Was there ever a war between science and faith?",
+              "href": "/apologetics/study/science-faith-history"
+            },
+            {
+              "label": "Has science made God unnecessary?",
+              "href": "/apologetics/study/science"
+            }
+          ]
+        }
+      ],
       "cited": []
     },
     {
@@ -7730,7 +8094,7 @@
       ],
       "basis": {
         "preacher": "The library catalogues 73 sermons by them.",
-        "author": "The library catalogues 427 written works by them."
+        "author": "The library catalogues 427 written works by them. The Apologetics pages cite 3 pieces of their writing."
       },
       "dates": "d. 1683",
       "traditions": [
@@ -7795,7 +8159,50 @@
           "rights": "public-domain"
         }
       ],
-      "apologetics": [],
+      "apologetics": [
+        {
+          "title": "The Death of Death in the Death of Christ (1647; Edinburgh reprint, 1845)",
+          "url": "https://archive.org/details/saluselectorumsa00owen",
+          "studies": [
+            {
+              "label": "For whom did Christ die?",
+              "href": "/apologetics/study/atonement-extent"
+            },
+            {
+              "label": "General and Particular Baptists",
+              "href": "/apologetics/study/general-particular-baptists"
+            },
+            {
+              "label": "Reformed and Baptist terms: a glossary",
+              "href": "/apologetics/study/reformed-baptist-glossary"
+            }
+          ]
+        },
+        {
+          "title": "An Exposition of the Epistle to the Hebrews, vol. III (1840 edition)",
+          "url": "https://archive.org/details/expositionofepis184003owen",
+          "studies": [
+            {
+              "label": "Can a struggling Christian have assurance of salvation?",
+              "href": "/apologetics/study/assurance"
+            },
+            {
+              "label": "The warning passages: can a Christian fall away?",
+              "href": "/apologetics/study/warning-passages"
+            }
+          ]
+        },
+        {
+          "title": "Of the Mortification of Sin in Believers (1656)",
+          "url": "https://raw.githubusercontent.com/textcreationpartnership/A53715/master/A53715.xml",
+          "studies": [
+            {
+              "label": "Growing holy",
+              "href": "/apologetics/study/growing-holy"
+            }
+          ]
+        }
+      ],
       "cited": []
     },
     {
@@ -10364,6 +10771,10 @@
               "href": "/apologetics/study/contradictions"
             },
             {
+              "label": "How historians weigh the Gospels",
+              "href": "/apologetics/study/gospels-as-history"
+            },
+            {
               "label": "Has the Bible been changed beyond recognition?",
               "href": "/apologetics/study/manuscripts"
             },
@@ -10391,6 +10802,10 @@
           "title": "The Christian and Science",
           "url": "https://learn.ligonier.org/articles/christian-and-science",
           "studies": [
+            {
+              "label": "The Bible and science",
+              "href": "/apologetics/study/bible-and-science"
+            },
             {
               "label": "Has science made God unnecessary?",
               "href": "/apologetics/study/science"
@@ -10420,7 +10835,7 @@
       ],
       "basis": {
         "preacher": "The library catalogues 3,566 sermons by them.",
-        "author": "The library catalogues 259 written works by them."
+        "author": "The library catalogues 259 written works by them. The Apologetics pages cite 2 pieces of their writing."
       },
       "traditions": [
         "baptist",
@@ -10495,7 +10910,60 @@
           "rights": "public-domain"
         }
       ],
-      "apologetics": [],
+      "apologetics": [
+        {
+          "title": "Lectures to My Students, first series (1875)",
+          "url": "https://archive.org/details/lecturestomystud00spurrich",
+          "studies": [
+            {
+              "label": "Suffering & doubt: a glossary",
+              "href": "/apologetics/study/doubt-glossary"
+            },
+            {
+              "label": "Spurgeon's \"fainting fits\": faith and depression",
+              "href": "/apologetics/study/faith-and-depression"
+            },
+            {
+              "label": "Why does God sometimes seem absent?",
+              "href": "/apologetics/study/hiddenness"
+            }
+          ]
+        },
+        {
+          "title": "The New Park Street and Metropolitan Tabernacle Pulpit (1855–1917)",
+          "url": "https://www.spurgeongems.org/",
+          "studies": [
+            {
+              "label": "For whom did Christ die?",
+              "href": "/apologetics/study/atonement-extent"
+            },
+            {
+              "label": "How Christians have described the cross, 180–1931",
+              "href": "/apologetics/study/atonement-timeline"
+            },
+            {
+              "label": "Why would forgiveness involve the cross?",
+              "href": "/apologetics/study/cross"
+            },
+            {
+              "label": "Which comes first, the new birth or faith?",
+              "href": "/apologetics/study/new-birth-and-faith"
+            },
+            {
+              "label": "Objections to substitution",
+              "href": "/apologetics/study/penal-substitution-objections"
+            },
+            {
+              "label": "Reformed and Baptist terms: a glossary",
+              "href": "/apologetics/study/reformed-baptist-glossary"
+            },
+            {
+              "label": "Spurgeon: Calvinist and evangelist",
+              "href": "/apologetics/study/spurgeon-calvinist-evangelist"
+            }
+          ]
+        }
+      ],
       "cited": []
     },
     {
@@ -10966,7 +11434,11 @@
           "url": "https://ccel.org/ccel/ursinus/catechism/catechism.i.html",
           "studies": [
             {
-              "label": "What is Reformed theology, and why does it matter for apologetics?",
+              "label": "The Reformation in ten documents",
+              "href": "/apologetics/study/reformation-ten-documents"
+            },
+            {
+              "label": "What is Reformed theology, and where do Baptists stand?",
               "href": "/apologetics/study/reformed"
             }
           ]
@@ -11252,7 +11724,52 @@
           "rights": "public-domain"
         }
       ],
-      "apologetics": [],
+      "apologetics": [
+        {
+          "title": "Introductory Note to F. R. Beattie, Apologetics (1903)",
+          "url": "https://archive.org/details/apologeticsorrat01beat",
+          "studies": [
+            {
+              "label": "How Reformed Christians defend the faith",
+              "href": "/apologetics/study/reformed-apologetics"
+            },
+            {
+              "label": "Reformed and Baptist terms: a glossary",
+              "href": "/apologetics/study/reformed-baptist-glossary"
+            },
+            {
+              "label": "What is Reformed theology, and where do Baptists stand?",
+              "href": "/apologetics/study/reformed"
+            }
+          ]
+        },
+        {
+          "title": "Revelation and Inspiration (essays first printed 1888–1915)",
+          "url": "https://archive.org/details/revelationinspir00warf",
+          "studies": [
+            {
+              "label": "Why Baptists don't read the Apocrypha as Scripture",
+              "href": "/apologetics/study/apocrypha"
+            },
+            {
+              "label": "What \"inerrant\" means, and what it doesn't",
+              "href": "/apologetics/study/inerrancy-defined"
+            },
+            {
+              "label": "Scripture and the Southern Baptists: a timeline",
+              "href": "/apologetics/study/inerrancy-sbc-timeline"
+            },
+            {
+              "label": "What did Jesus believe about Scripture?",
+              "href": "/apologetics/study/jesus-view-of-scripture"
+            },
+            {
+              "label": "What does it mean to say the Bible is trustworthy?",
+              "href": "/apologetics/study/scripture"
+            }
+          ]
+        }
+      ],
       "cited": []
     },
     {
@@ -11459,10 +11976,12 @@
       "name": "John Wesley",
       "origin": "library",
       "sections": [
-        "preacher"
+        "preacher",
+        "author"
       ],
       "basis": {
-        "preacher": "The library catalogues 141 sermons by them."
+        "preacher": "The library catalogues 141 sermons by them.",
+        "author": "The Apologetics pages cite 1 piece of their writing."
       },
       "traditions": [
         "anglican"
@@ -11484,7 +12003,18 @@
         "sermonBooks": 35
       },
       "published": [],
-      "apologetics": [],
+      "apologetics": [
+        {
+          "title": "A Plain Account of Christian Perfection (1766; as revised 1777)",
+          "url": "https://ccel.org/ccel/wesley/perfection",
+          "studies": [
+            {
+              "label": "Growing holy",
+              "href": "/apologetics/study/growing-holy"
+            }
+          ]
+        }
+      ],
       "cited": []
     },
     {
@@ -12061,10 +12591,6 @@
       "reason": "The library holds none of their works yet and no page cites them."
     },
     {
-      "name": "Andrew Fuller",
-      "reason": "The library holds none of their works yet and no page cites them."
-    },
-    {
       "name": "Anonymous",
       "reason": "A reference work, institution, council or unnamed author, not a person."
     },
@@ -12165,10 +12691,6 @@
       "reason": "An ancient, patristic or medieval writer cited as a primary source, not a modern commentator or scholar."
     },
     {
-      "name": "James P. Boyce",
-      "reason": "The library holds none of their works yet and no page cites them."
-    },
-    {
       "name": "Jerome",
       "reason": "An ancient, patristic or medieval writer cited as a primary source, not a modern commentator or scholar."
     },
@@ -12189,10 +12711,6 @@
       "reason": "An ancient, patristic or medieval writer cited as a primary source, not a modern commentator or scholar."
     },
     {
-      "name": "John L. Dagg",
-      "reason": "The library holds none of their works yet and no page cites them."
-    },
-    {
       "name": "John MacArthur",
       "reason": "The library holds none of their works yet and no page cites them."
     },
@@ -12211,10 +12729,6 @@
     {
       "name": "Macrobius",
       "reason": "An ancient, patristic or medieval writer cited as a primary source, not a modern commentator or scholar."
-    },
-    {
-      "name": "Nehemiah Coxe",
-      "reason": "The library holds none of their works yet and no page cites them."
     },
     {
       "name": "Origen",
