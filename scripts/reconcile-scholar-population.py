@@ -87,6 +87,17 @@ def main():
             raw=p.read_bytes();v=json.loads(raw);assert v['id'] not in target
             target[v['id']]=v;checks.append(p.name+':'+hashlib.sha256(raw).hexdigest())
         canonical_hashes[folder]=digest('\n'.join(checks))
+    # A namesake's work (passage-overlays "notBy", e.g. namesakes-*.json, job 61cd017d) joins no entry of the preacher
+    # it was filed under, by work ID or by the held file its evidence names; the Teachers build and the teacher library drop him too.
+    not_by={};not_by_hash={}
+    for p in sorted((ROOT/'content/library/passage-overlays').glob('*.json')):
+        corrections={wid:e['notBy'] for wid,e in read(p)['works'].items() if e.get('notBy')}
+        if not corrections:continue
+        inputs[str(p.relative_to(ROOT)).replace('\\','/')]=hashlib.sha256(p.read_bytes()).hexdigest()
+        for wid,n in corrections.items():
+            not_by[wid]=n['authorId']
+            for e in n.get('evidence',[]):
+                if e.get('sha256'):not_by_hash[e['sha256'].lower()]=n['authorId']
     for w in works.values():
         for c in w.get('creators',[]):
             if c.get('authorId'):ensure(c['authorId'],provenance='canonical work creator')
@@ -138,8 +149,13 @@ def main():
         all_records[rid]={k:r.get(k) for k in ['id','title','workId','editionId','language','source','sourceId','sourceUrl','availability','reviewWarning','authors','editors','translators','licence','sha256']}
         all_records[rid].update(origin='packaged-record',publicReadable=r.get('availability')=='on-site-text' and r.get('pages',0)>0,localReadable=False,provenance=['public/content/teacher-library/records'])
         if r.get('sha256'):public_hash[r['sha256']].append(rid)
+    def not_his(eid,rid):
+        r=all_records[rid]
+        wrong={not_by[w] for w in [r.get('workId'),*r.get('intakeWorkIds',[])] if w in not_by}|{not_by_hash.get(str(r.get('sha256')or'').lower())}
+        return bool(wrong&set(people[eid]['contributorIds']))
     def associate(eid,rid,role,basis):
         assert eid in people and rid in all_records
+        if not_his(eid,rid):return
         value={'role':role,'basis':basis}
         if value not in members[eid][rid]:members[eid][rid].append(value)
         record_members[rid].add(eid)
@@ -164,10 +180,10 @@ def main():
     work_members=defaultdict(lambda:defaultdict(list))
     for wid,w in works.items():
         for c in w.get('creators',[]):
-            if c.get('authorId'):work_members[ensure(c['authorId'])][wid].append({'role':c.get('role','author'),'basis':'content/library/catalog/works/'+wid+'.json'})
+            if c.get('authorId') and c['authorId']!=not_by.get(wid):work_members[ensure(c['authorId'])][wid].append({'role':c.get('role','author'),'basis':'content/library/catalog/works/'+wid+'.json'})
     for eid,e in editions.items():
         for c in e.get('contributors',[]):
-            if c.get('authorId') and e.get('workId') in works:work_members[ensure(c['authorId'])][e['workId']].append({'role':c.get('role','contributor'),'basis':'content/library/catalog/editions/'+eid+'.json','editionId':eid})
+            if c.get('authorId') and e.get('workId') in works and c['authorId']!=not_by.get(e['workId']):work_members[ensure(c['authorId'])][e['workId']].append({'role':c.get('role','contributor'),'basis':'content/library/catalog/editions/'+eid+'.json','editionId':eid})
     local_path=ROOT/'.local/local-library/index.json';local=read(local_path) if local_path.exists() else None
     local_audit=read(ROOT/'.local/local-library/catalog-audit.json') if local else None
     local_docs=local['documents'] if local else {}

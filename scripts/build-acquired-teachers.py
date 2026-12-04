@@ -57,6 +57,19 @@ def name(value):
     return value
 
 
+def namesakes():
+    """Works filed under a preacher that are by someone else of the same name: {workId: notBy} from
+    content/library/passage-overlays/namesakes-*.json (job 61cd017d). The Teachers build (scripts/teacher-pages/people.ts)
+    and the profile shelves drop that preacher from the work; so does this build."""
+    out = {}
+    for f in sorted((SITE / 'content/library/passage-overlays').glob('*.json')):
+        for wid, entry in read(f)['works'].items():
+            if not entry.get('notBy'): continue
+            if wid in out: raise ValueError(f'{f.name}: work {wid} is corrected by two passage overlays')
+            out[wid] = entry['notBy']
+    return out
+
+
 def local_path(row):
     raw = row.get('path') or row.get('relativePath') or row.get('sourceRelativePath')
     if not isinstance(raw, str):
@@ -209,6 +222,15 @@ def main():
         if wid:
             for u in [a.get('canonicalUrl'), a.get('finalUrl')]:
                 if u: url_to_work[u] = wid
+    # A namesake's work loses the preacher it is filed under, here and on the held copies whose files it names.
+    not_by = namesakes()
+    for wid, wrong in not_by.items():
+        if wid not in works: continue
+        if not any(c.get('authorId') == wrong['authorId'] for c in works[wid].get('creators', [])):
+            raise ValueError(f"passage overlay: {wid} is marked not by {wrong['authorId']}, who is not among its creators")
+        works[wid] = works[wid] | {'creators': [c for c in works[wid]['creators'] if c.get('authorId') != wrong['authorId']]}
+    held_not_by = {e['sha256'].lower(): n['authorId'] for n in not_by.values() for e in n.get('evidence', []) if e.get('sha256')}
+    namesake_drops = []
     rows = {}
     stock = ROOT / 'KnowledgeBase/campaign-stocktake/private-catalog.jsonl'
     with stock.open(encoding='utf-8-sig') as stream:
@@ -320,12 +342,15 @@ def main():
                 label = dated or label
             ident = contributor(label, 'author')
             if ident and ident not in author_ids: author_ids.append(ident)
+        wrong = held_not_by.get(sha.lower()) or (not_by.get(wid) or {}).get('authorId')
+        if wrong in author_ids:
+            author_ids.remove(wrong); namesake_drops.append(rid)
         if not author_ids: unknown += 1
         credits = []
         for role in ['editor','translator']:
             for label in row.get(role, []) if isinstance(row.get(role), list) else re.split(r';\s*', str(row.get(role) or '')):
                 ident = contributor(label, role)
-                if ident: credits.append(ident)
+                if ident and ident != wrong: credits.append(ident)
         # Only explicitly named contributors are catalogued; credited digital roles
         # are retained on the edition without inventing biography or faith.
         record = {'id':rid,'title':title,'authors':[contributors[i]['name'] for i in author_ids], 'contributors':author_ids + credits,
@@ -348,6 +373,9 @@ def main():
                 if not stale.is_relative_to((OUT / 'text').resolve()): raise ValueError('Unexpected output path')
                 shutil.rmtree(stale)
         record = apply_record(record, identity_overrides)
+        wrong = wrong or (not_by.get(record.get('workId')) or {}).get('authorId')
+        if wrong and wrong in record.get('contributors', []):
+            raise ValueError(f"{rid}: an identity override credits {wrong} on a work the namesake list says is not his")
         # Oracc texts carry the export file's "CC0" header, not their own terms; credit their editors instead.
         oracc_credits.apply(oracc, record, OUT / 'text' / rid)
         records[rid] = record
@@ -358,6 +386,7 @@ def main():
             contributors[ident]['readable'] += record['availability'] == 'on-site-text'
         if record['workId'] and (record['workId'] not in route_by_work or record['availability'] == 'on-site-text'):
             route_by_work[record['workId']] = rid
+    print(f'Namesake list: {len(namesake_drops)} held copies no longer credited to the preacher they were filed under: {", ".join(namesake_drops)}', flush=True)
     # Join an edition to canonical works only on the same identified author and
     # exact normalised title. Never redirect to a merely similar book.
     title_index = {}
