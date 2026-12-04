@@ -2,6 +2,10 @@
 // Scripture. Chosen from the /mockups round, so it shares that round's styles; its text is page text and is translated.
 import "../mockups/academic-mockups.css";
 import "../mockups/theology-mockups.css";
+import { useSyncExternalStore } from "react";
+import { useSiteLanguage } from "@/lib/language";
+import { onPhrasesLearned, phrase, phraseListVersion } from "@/lib/phrase-memory";
+import { SOURCE_LANGUAGE } from "@/lib/site-languages";
 import { useUid } from "./scene-kit";
 import { Tag } from "./SceneParts";
 
@@ -16,10 +20,17 @@ function Link({ a, b, ra, rb, word, outer }: { a: number[]; b: number[]; ra: num
   if (angle > 90) angle -= 180;
   if (angle < -90) angle += 180;
   const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+  // The word is drawn in the language's own wording: left to the page translator, "IS" was read as Spanish and
+  // Portuguese "Is" (Isaiah) and stayed English there, and back in English it became "ISA" (job 1ee19a69). A word with
+  // no phrase in a language is still swapped by the translator.
+  const language = useSiteLanguage();
+  useSyncExternalStore(onPhrasesLearned, () => phraseListVersion(language)); // drawn again when the language's phrases land
+  const own = phrase(word, language);
+  const held = own !== null || language === SOURCE_LANGUAGE.code;
   return <g className={outer ? "mt-link mt-link-outer" : "mt-link"}>
     <path className="mt-band" d={`M${x1 + nx} ${y1 + ny}L${x2 + nx} ${y2 + ny}M${x1 - nx} ${y1 - ny}L${x2 - nx} ${y2 - ny}`} />
     <path className="mt-band-core" d={`M${x1} ${y1}L${x2} ${y2}`} />
-    <text className="mt-link-word" transform={`translate(${mx} ${my}) rotate(${angle})`} y="2.4" textAnchor="middle">{word}</text>
+    <text className="mt-link-word" transform={`translate(${mx} ${my}) rotate(${angle})`} y="2.4" textAnchor="middle" translate={held ? "no" : undefined}>{own ?? word}</text>
   </g>;
 }
 
