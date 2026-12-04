@@ -1859,30 +1859,6 @@
           "geocode": "US Census Bureau geocoder (onelineaddress, Public_AR_Current)"
         },
         {
-          "id": "jax-mass-clinic-food-pantry",
-          "name": "Muslim American Social Services (MASS Clinic) - Food Pantry",
-          "summary": "A food pantry run alongside a free clinic for qualifying uninsured adults; visitors may come up to twice a month. The page gives no pantry eligibility rules.",
-          "faith": null,
-          "contact": [
-            {
-              "kind": "phone",
-              "value": "904-419-8006"
-            },
-            {
-              "kind": "web",
-              "value": "https://www.massclinic.org"
-            }
-          ],
-          "hours": "Sundays 1:30-3:30 pm and Tuesdays 9:30-11:30 am",
-          "source": "https://www.massclinic.org",
-          "checked": "2026-10-20",
-          "category": "food",
-          "address": "2251 St. Johns Bluff Rd S, Jacksonville, FL 32246",
-          "lat": 30.309736,
-          "lon": -81.525449,
-          "geocode": "US Census Bureau geocoder (onelineaddress, Public_AR_Current)"
-        },
-        {
           "id": "jax-redeemer-episcopal-pantry",
           "name": "Redeemer Episcopal Church - Food Pantry",
           "summary": "A church food pantry open on Wednesday mornings. The page does not say who is eligible.",
@@ -6023,29 +5999,6 @@
           "geocode": "US Census Bureau geocoder (onelineaddress, Public_AR_Current)"
         },
         {
-          "id": "orl-masjid-tazkiah-ocoee-pantry",
-          "name": "Masjid Tazkiah (Foundation of Lights)",
-          "summary": "A mosque in Ocoee whose site says its food pantry helps people regardless of religion, race or ethnicity. The page gives no pantry days, so call first.",
-          "faith": true,
-          "contact": [
-            {
-              "kind": "phone",
-              "value": "407-592-5000"
-            },
-            {
-              "kind": "web",
-              "value": "https://www.foundationoflights.net/"
-            }
-          ],
-          "source": "https://www.foundationoflights.net/",
-          "checked": "2026-10-20",
-          "category": "food",
-          "address": "120 Floral St, Ocoee, FL 34761",
-          "lat": 28.568122,
-          "lon": -81.545573,
-          "geocode": "US Census Bureau geocoder (onelineaddress, Public_AR_Current)"
-        },
-        {
           "id": "orl-seniors-first-pantry",
           "name": "Seniors First community food pantry",
           "summary": "A senior-services nonprofit whose community food pantry is listed among services Orange County residents can use; it is held at the Seniors First offices.",
@@ -8304,33 +8257,6 @@
           "address": "1684 Brownswood Road, Johns Island, SC 29455",
           "lat": 32.722872,
           "lon": -80.086188,
-          "geocode": "US Census Bureau geocoder (onelineaddress, Public_AR_Current)"
-        },
-        {
-          "id": "chs-shifa-clinic-icna-hunger-programs",
-          "name": "Shifa Free Clinic (ICNA Relief) - Hunger Prevention Programs",
-          "summary": "A free clinic in the 29492 part of Charleston that also runs four hunger-prevention programs (on-site pick-up, monthly home delivery, child hunger prevention and Fresh Express) for patients and others in need. Its page does not say how to enrol, so call first.",
-          "faith": null,
-          "contact": [
-            {
-              "kind": "phone",
-              "value": "843-352-4580"
-            },
-            {
-              "kind": "email",
-              "value": "Shifa.sc@icnarelief.org"
-            },
-            {
-              "kind": "web",
-              "value": "https://www.icnarelief.org/shifaclinics/"
-            }
-          ],
-          "source": "https://www.icnarelief.org/shifaclinics/",
-          "checked": "2026-10-20",
-          "category": "food",
-          "address": "668 Marina Drive, Suite A-5, Charleston, SC 29492",
-          "lat": 32.888761,
-          "lon": -79.934183,
           "geocode": "US Census Bureau geocoder (onelineaddress, Public_AR_Current)"
         },
         {
@@ -11929,26 +11855,6 @@
           "address": "3865 S. Perkins Rd, Memphis, TN 38118",
           "lat": 35.042526,
           "lon": -89.909168,
-          "geocode": "US Census Bureau geocoder (onelineaddress, Public_AR_Current)"
-        },
-        {
-          "id": "mem-whitehaven-kulliye",
-          "name": "Memphis Dawah Association (Whitehaven Kulliye)",
-          "summary": "A Muslim community nonprofit that runs a food pantry for households in and around Whitehaven. Check before visiting, as schedules can change.",
-          "faith": true,
-          "contact": [
-            {
-              "kind": "phone",
-              "value": "901-654-7470"
-            }
-          ],
-          "hours": "Every Saturday, 10 a.m.-12 noon",
-          "source": "https://whitehavenkulliye.org/food-pantry/",
-          "checked": "2026-10-20",
-          "category": "food",
-          "address": "837 Craft Rd, Memphis, TN 38116",
-          "lat": 35.044583,
-          "lon": -90.036145,
           "geocode": "US Census Bureau geocoder (onelineaddress, Public_AR_Current)"
         },
         {
@@ -17736,26 +17642,6 @@
           "address": "12621 Bissonnet St, Houston, TX 77099",
           "lat": 29.677145,
           "lon": -95.599726,
-          "geocode": "US Census Bureau geocoder (onelineaddress, Public_AR_Current)"
-        },
-        {
-          "id": "hou-icna-relief-food-pantry",
-          "name": "ICNA Relief Houston food pantry",
-          "faith": true,
-          "category": "food",
-          "summary": "A food pantry run by ICNA Relief, a Muslim relief organisation; open by appointment, and the page gives a text line.",
-          "contact": [
-            {
-              "kind": "text",
-              "value": "1-888-905-4262"
-            }
-          ],
-          "hours": "Tuesday-Friday 4-6 pm and Saturday 12-2 pm, by appointment",
-          "source": "https://icnarelief.org/houston/",
-          "checked": "2026-10-20",
-          "address": "5645 Hillcroft Ave, Suite 405, Houston, TX 77036",
-          "lat": 29.721564,
-          "lon": -95.500973,
           "geocode": "US Census Bureau geocoder (onelineaddress, Public_AR_Current)"
         },
         {
