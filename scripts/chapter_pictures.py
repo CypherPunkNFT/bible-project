@@ -131,7 +131,8 @@ def need_card(torch) -> None:
     free = torch.cuda.mem_get_info()[0] / 2**30
     if free < MIN_FREE_GIB:
         sys.exit(f"The graphics card has {free:.1f} GiB free and {MIN_FREE_GIB} GiB is needed. Stop HyperQwen or other "
-                 "model servers, then press Make pictures again (finished pictures are kept).")
+                 "model servers (Ollama keeps Qwen 4 loaded: ollama stop qwen4-uncensored:35b-a3b-q4_K_M), then "
+                 "press Make pictures again (finished pictures are kept).")
 
 
 def read_prompts(torch, text, chunk: list[dict]) -> list:
